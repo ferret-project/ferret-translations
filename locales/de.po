@@ -8090,7 +8090,7 @@ msgstr ""
 msgid "It's ours"
 msgstr ""
 
-#: src/Loans.tsx
+#: src/Gone.tsx src/Loans.tsx
 msgid "It's ours now…"
 msgstr ""
 

@@ -9076,7 +9076,7 @@ msgstr "jest na kilku rzeczach — na której?"
 msgid "It's ours"
 msgstr "Jest nasze"
 
-#: src/Loans.tsx
+#: src/Gone.tsx src/Loans.tsx
 msgid "It's ours now…"
 msgstr "Teraz jest nasze…"
 
