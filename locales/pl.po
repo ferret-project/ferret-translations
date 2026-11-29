@@ -1061,6 +1061,26 @@ msgstr ""
 "{0, plural, one {Kupione} few {Kupiłem(-am) te #} many {Kupiłem(-am) te #} "
 "other {Kupiłem(-am) te #}}"
 
+#. placeholder {0}: copy.documents
+#: src/ItemEditor.tsx
+#, fuzzy
+#| msgid "{0, plural, one {# document} other {# documents}}"
+msgid ""
+"{0, plural, one {Bring its document along} other {Bring its # documents "
+"along}}"
+msgstr ""
+"{0, plural, one {# dokument} few {# dokumenty} many {# dokumentów} other {# "
+"dokumentu}}"
+
+#. placeholder {0}: copy.photos
+#: src/ItemEditor.tsx
+#, fuzzy
+#| msgid "{0, plural, one {# photo} other {# photos}}"
+msgid ""
+"{0, plural, one {Bring its photo along} other {Bring its # photos along}}"
+msgstr ""
+"{0, plural, one {# zdjęcie} few {# zdjęcia} many {# zdjęć} other {# zdjęcia}}"
+
 #. placeholder {0}: first.data!.checking ?? 0
 #: src/App.tsx
 msgid ""
@@ -3042,9 +3062,13 @@ msgid "A new thing"
 msgstr "Nowa rzecz"
 
 #: src/ItemEditor.tsx
+#, fuzzy
+#| msgid ""
+#| "A new thing with the same details. Its serial number, place, notes, "
+#| "photos and labels start empty."
 msgid ""
-"A new thing with the same details. Its serial number, place, notes, photos "
-"and labels start empty."
+"A new thing with the same details. Its serial number, place, notes and "
+"labels start empty."
 msgstr ""
 "Nowa rzecz z tymi samymi danymi. Numer seryjny, miejsce, notatki, zdjęcia i "
 "etykiety będą puste."
@@ -4743,6 +4767,11 @@ msgstr "Pożyczone od: {person}, {date}"
 #: src/Loans.tsx
 msgid "Borrowed from {person} since {since}"
 msgstr "Pożyczone od: {person}, od {since}"
+
+#: src/ItemEditor.tsx
+msgid ""
+"Both things show the same files, stored once, so they take no extra space."
+msgstr ""
 
 #: ../server/src/lib/item-sheet.ts src/Duplicates.tsx src/Everything.tsx
 #: src/Offline.tsx src/Report.tsx
