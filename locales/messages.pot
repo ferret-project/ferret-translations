@@ -793,6 +793,16 @@ msgstr ""
 msgid "{0, plural, one {Bought it} other {Bought these #}}"
 msgstr ""
 
+#. placeholder {0}: copy.documents
+#: src/ItemEditor.tsx
+msgid "{0, plural, one {Bring its document along} other {Bring its # documents along}}"
+msgstr ""
+
+#. placeholder {0}: copy.photos
+#: src/ItemEditor.tsx
+msgid "{0, plural, one {Bring its photo along} other {Bring its # photos along}}"
+msgstr ""
+
 #. placeholder {0}: first.data!.checking ?? 0
 #: src/App.tsx
 msgid "{0, plural, one {Checking one more possible match…} other {Checking # more possible matches…}}"
@@ -2347,7 +2357,7 @@ msgid "A new thing"
 msgstr ""
 
 #: src/ItemEditor.tsx
-msgid "A new thing with the same details. Its serial number, place, notes, photos and labels start empty."
+msgid "A new thing with the same details. Its serial number, place, notes and labels start empty."
 msgstr ""
 
 #: src/NewVersion.tsx
@@ -3844,6 +3854,10 @@ msgstr ""
 
 #: src/Loans.tsx
 msgid "Borrowed from {person} since {since}"
+msgstr ""
+
+#: src/ItemEditor.tsx
+msgid "Both things show the same files, stored once, so they take no extra space."
 msgstr ""
 
 #: ../server/src/lib/item-sheet.ts
