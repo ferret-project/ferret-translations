@@ -89,6 +89,12 @@ msgstr " · pierwszy {when}"
 msgid " · from {issuer}"
 msgstr " · z {issuer}"
 
+#: src/History.tsx
+#, fuzzy
+#| msgid "from a Ferret export"
+msgid " · from the export"
+msgstr "z eksportu Ferret"
+
 #: src/Shopping.tsx
 msgid " · keep at least {minQuantity}"
 msgstr " · miej co najmniej {minQuantity}"
@@ -1131,6 +1137,36 @@ msgstr ""
 #. placeholder {0}: o.locations
 #: src/Overview.tsx
 msgid "{0, plural, one {In # place} other {In # places}}"
+msgstr ""
+"{0, plural, one {W # miejscu} few {W # miejscach} many {W # miejscach} other "
+"{W # miejsca}}"
+
+#. placeholder {0}: seen.counts.history
+#: src/ImportFerret.tsx
+#, fuzzy
+#| msgid ""
+#| "{0, plural, one {# price has changed:} other {# prices have changed:}}"
+msgid ""
+"{0, plural, one {Its history (# line) and stock changes} other {Its history "
+"(# lines) and stock changes}}"
+msgstr ""
+"{0, plural, one {Zmieniła się # cena:} few {Zmieniły się # ceny:} many "
+"{Zmieniło się # cen:} other {Zmieniło się # ceny:}}"
+
+#. placeholder {0}: seen.counts.history
+#: src/ImportFerret.tsx
+#, fuzzy
+#| msgid "{0, plural, one {Import # thing} other {Import # things}}"
+msgid "{0, plural, one {Its history (# line)} other {Its history (# lines)}}"
+msgstr ""
+"{0, plural, one {Zaimportuj # rzecz} few {Zaimportuj # rzeczy} many "
+"{Zaimportuj # rzeczy} other {Zaimportuj # rzeczy}}"
+
+#. placeholder {0}: seen.counts.loans
+#: src/ImportFerret.tsx
+#, fuzzy
+#| msgid "{0, plural, one {In # place} other {In # places}}"
+msgid "{0, plural, one {Its loan} other {Its # loans}}"
 msgstr ""
 "{0, plural, one {W # miejscu} few {W # miejscach} many {W # miejscach} other "
 "{W # miejsca}}"
@@ -4837,6 +4873,10 @@ msgstr ""
 "Marka, model, numer seryjny, kod kreskowy, data zakupu i zapłacona cena — "
 "tylko puste pola"
 
+#: src/ImportFerret.tsx
+msgid "Bring along"
+msgstr ""
+
 #: src/Gone.tsx
 msgid "Bring it back"
 msgstr "Przywróć"
@@ -5274,11 +5314,17 @@ msgid "Choose the column with each thing's name."
 msgstr "Wybierz kolumnę z nazwą każdej rzeczy."
 
 #: src/ImportFerret.tsx
+#, fuzzy
+#| msgid ""
+#| "Choose the ZIP from a thing's Print or export. Ferret checks its "
+#| "signature first and shows you what's in it; nothing is added until you "
+#| "say so. It comes in as a new thing, with its photos, documents, "
+#| "warranties, maintenance and repairs."
 msgid ""
 "Choose the ZIP from a thing's Print or export. Ferret checks its signature "
 "first and shows you what's in it; nothing is added until you say so. It "
 "comes in as a new thing, with its photos, documents, warranties, maintenance "
-"and repairs."
+"and repairs — and its history and loans, if you like."
 msgstr ""
 "Wybierz plik ZIP z opcji „Drukuj lub eksportuj” rzeczy. Ferret najpierw "
 "sprawdza podpis i pokazuje, co jest w środku; nic nie zostanie dodane, "
@@ -9164,6 +9210,10 @@ msgstr ""
 msgid "Its front, its label, its receipt — one new thing, read together"
 msgstr "Przód, etykieta, paragon — jedna nowa rzecz, odczytana razem"
 
+#: src/ImportFerret.tsx
+msgid "Its history can only come along from a signed ZIP that hasn't changed."
+msgstr ""
+
 #: src/Collections.tsx
 msgid "Its name"
 msgstr "Nazwa"
@@ -11286,6 +11336,11 @@ msgstr "Często 200 $."
 #: src/ScanSession.tsx
 msgid "OK"
 msgstr "OK"
+
+#: src/ImportFerret.tsx
+msgid ""
+"Old history keeps its dates and who did what, marked as from the export."
+msgstr ""
 
 #: src/Nav.tsx
 msgid ""

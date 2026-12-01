@@ -83,6 +83,10 @@ msgstr ""
 msgid " · from {issuer}"
 msgstr ""
 
+#: src/History.tsx
+msgid " · from the export"
+msgstr ""
+
 #: src/Shopping.tsx
 msgid " · keep at least {minQuantity}"
 msgstr ""
@@ -879,6 +883,23 @@ msgstr ""
 #. placeholder {0}: o.locations
 #: src/Overview.tsx
 msgid "{0, plural, one {In # place} other {In # places}}"
+msgstr ""
+
+#. placeholder {0}: seen.counts.history
+#: src/ImportFerret.tsx
+msgid ""
+"{0, plural, one {Its history (# line) and stock changes} other {Its history "
+"(# lines) and stock changes}}"
+msgstr ""
+
+#. placeholder {0}: seen.counts.history
+#: src/ImportFerret.tsx
+msgid "{0, plural, one {Its history (# line)} other {Its history (# lines)}}"
+msgstr ""
+
+#. placeholder {0}: seen.counts.loans
+#: src/ImportFerret.tsx
+msgid "{0, plural, one {Its loan} other {Its # loans}}"
 msgstr ""
 
 #. placeholder {0}: scan.photos
@@ -4149,6 +4170,10 @@ msgid ""
 "empty fields"
 msgstr ""
 
+#: src/ImportFerret.tsx
+msgid "Bring along"
+msgstr ""
+
 #: src/Gone.tsx
 msgid "Bring it back"
 msgstr ""
@@ -4573,7 +4598,7 @@ msgid ""
 "Choose the ZIP from a thing's Print or export. Ferret checks its signature "
 "first and shows you what's in it; nothing is added until you say so. It "
 "comes in as a new thing, with its photos, documents, warranties, maintenance "
-"and repairs."
+"and repairs — and its history and loans, if you like."
 msgstr ""
 
 #: src/Labels.tsx
@@ -8161,6 +8186,10 @@ msgstr ""
 msgid "Its front, its label, its receipt — one new thing, read together"
 msgstr ""
 
+#: src/ImportFerret.tsx
+msgid "Its history can only come along from a signed ZIP that hasn't changed."
+msgstr ""
+
 #: src/Collections.tsx
 msgid "Its name"
 msgstr ""
@@ -10185,6 +10214,11 @@ msgstr ""
 
 #: src/ScanSession.tsx
 msgid "OK"
+msgstr ""
+
+#: src/ImportFerret.tsx
+msgid ""
+"Old history keeps its dates and who did what, marked as from the export."
 msgstr ""
 
 #: src/Nav.tsx
