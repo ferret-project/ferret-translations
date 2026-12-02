@@ -767,6 +767,15 @@ msgstr ""
 "{0, plural, one {# arkusz} few {# arkusze} many {# arkuszy} other {# "
 "arkusza}}"
 
+#. placeholder {0}: k.toGet
+#: src/Kits.tsx
+#, fuzzy
+#| msgid "{0, plural, one {# file to add} other {# files to add}}"
+msgid "{0, plural, one {# still to get} other {# still to get}}"
+msgstr ""
+"{0, plural, one {# plik do dodania} few {# pliki do dodania} many {# plików "
+"do dodania} other {# pliku do dodania}}"
+
 #. placeholder {0}: c.suggestedTasks
 #: src/ToConfirm.tsx
 msgid ""
@@ -889,8 +898,8 @@ msgstr ""
 #. placeholder {0}: c.items
 #. placeholder {0}: folder.count
 #: src/App.tsx src/Everything.tsx src/Folder.tsx src/Gone.tsx src/Heirs.tsx
-#: src/Import.tsx src/Overview.tsx src/PayOff.tsx src/Replacements.tsx
-#: src/Templates.tsx src/Tracking.tsx
+#: src/Import.tsx src/Kits.tsx src/Overview.tsx src/PayOff.tsx
+#: src/Replacements.tsx src/Templates.tsx src/Tracking.tsx
 msgid "{0, plural, one {# thing} other {# things}}"
 msgstr ""
 "{0, plural, one {# rzecz} few {# rzeczy} many {# rzeczy} other {# rzeczy}}"
@@ -1232,6 +1241,18 @@ msgstr ""
 "{0, plural, one {otwarto # raz} few {otwarto # razy} many {otwarto # razy} "
 "other {otwarto # razy}}"
 
+#. placeholder {0}: toPack.length
+#: src/Kits.tsx
+#, fuzzy
+#| msgid ""
+#| "{0, plural, one {Select the # thing on this page} other {Select all # on "
+#| "this page}}"
+msgid "{0, plural, one {Pack the last one} other {Pack all # that are left}}"
+msgstr ""
+"{0, plural, one {Zaznacz # rzecz na tej stronie} few {Zaznacz wszystkie # na "
+"tej stronie} many {Zaznacz wszystkie # na tej stronie} other {Zaznacz "
+"wszystkie # na tej stronie}}"
+
 #. placeholder {0}: unused.length
 #: src/Labels.tsx
 msgid ""
@@ -1333,6 +1354,14 @@ msgstr ""
 "{0, plural, one {Zaktualizuj # wartość} few {Zaktualizuj # wartości} many "
 "{Zaktualizuj # wartości} other {Zaktualizuj # wartości}}"
 
+#. placeholder {0}: it.contents
+#: src/Kits.tsx
+#, fuzzy
+#| msgid "{0, plural, one {# thing} other {# things}}"
+msgid "{0, plural, one {With # thing inside} other {With # things inside}}"
+msgstr ""
+"{0, plural, one {# rzecz} few {# rzeczy} many {# rzeczy} other {# rzeczy}}"
+
 #. placeholder {0}: row.have.length
 #: src/MusicScan.tsx
 msgid ""
@@ -1398,6 +1427,10 @@ msgstr ""
 #: ../server/src/jobs/security-alert.ts
 msgid "{app} was connected to your Ferret account"
 msgstr "Do twojego konta Ferret podłączono: {app}"
+
+#: src/Kits.tsx
+msgid "{back} of {started} put back"
+msgstr ""
 
 #: src/Labels.tsx
 msgid "{brand} (label printer)"
@@ -1778,7 +1811,7 @@ msgstr "Zmieniono: {done}"
 msgid "{done} changed · {failed} couldn't be: {reasons}"
 msgstr "Zmieniono: {done} · nie udało się: {failed} ({reasons})"
 
-#: src/Tracking.tsx
+#: src/Kits.tsx src/Tracking.tsx
 msgid "{done} of {total} checked"
 msgstr "Sprawdzono {done} z {total}"
 
@@ -2161,6 +2194,12 @@ msgstr "{owner} pożycza ci to od {since}, do oddania do {due}."
 #: src/Loans.tsx
 msgid "{owner} lent it to you on {since}."
 msgstr "{owner} pożycza ci to od {since}."
+
+#: src/Kits.tsx
+#, fuzzy
+#| msgid "{ticked} of {total} ticked"
+msgid "{packed} of {things} packed"
+msgstr "Zaznaczono {ticked} z {total}"
 
 #: src/DocumentViewer.tsx
 msgid "{pages, plural, one {# page} other {# pages}}"
@@ -3026,6 +3065,21 @@ msgstr ""
 "zgubią, <0>cli.js key recover</0> otworzy plik hasłem i je odda. Na "
 "serwerze, w folderze Ferret (lub w konsoli kontenera):"
 
+#: src/Webhooks.tsx
+msgid "A kit is packed (some or all of it)"
+msgstr ""
+
+#: src/Kits.tsx
+msgid ""
+"A kit is things that go together — camping gear, the emergency kit, the "
+"holiday lights — wherever each is kept. Pack it and each thing shows as "
+"packed, not in its place; unpack it and Ferret says where each one goes back."
+msgstr ""
+
+#: src/Webhooks.tsx
+msgid "A kit is unpacked (some or all of it)"
+msgstr ""
+
 #: src/Walkthrough.tsx
 msgid ""
 "A label, a serial number or a receipt? Take it as another photo of the same "
@@ -3403,11 +3457,11 @@ msgid "Active"
 msgstr "Aktywne"
 
 #: src/App.tsx src/Boxes.tsx src/Collections.tsx src/Files.tsx src/FromWeb.tsx
-#: src/ItemPage.tsx src/Maintenance.tsx src/Nav.tsx src/Notifications.tsx
-#: src/Offline.tsx src/Pairing.tsx src/Paperless.tsx src/Parts.tsx
-#: src/Places.tsx src/QuickAdd.tsx src/ReceiptLines.tsx src/Stock.tsx
-#: src/SuggestedMaintenance.tsx src/Suggestions.tsx src/Videos.tsx
-#: src/Warranties.tsx src/Webhooks.tsx
+#: src/ItemPage.tsx src/Kits.tsx src/Maintenance.tsx src/Nav.tsx
+#: src/Notifications.tsx src/Offline.tsx src/Pairing.tsx src/Paperless.tsx
+#: src/Parts.tsx src/Places.tsx src/QuickAdd.tsx src/ReceiptLines.tsx
+#: src/Stock.tsx src/SuggestedMaintenance.tsx src/Suggestions.tsx
+#: src/Videos.tsx src/Warranties.tsx src/Webhooks.tsx
 msgid "Add"
 msgstr "Dodaj"
 
@@ -4615,6 +4669,20 @@ msgstr "Avery 5160 — 1″ × 2⅝″, 30 sztuk na arkuszu (półki, pojemniki)
 msgid "Avery 5163 — 2″ × 4″, 10 per sheet (boxes)"
 msgstr "Avery 5163 — 2″ × 4″, 10 sztuk na arkuszu (pudełka)"
 
+#: src/Tracking.tsx
+#, fuzzy
+#| msgid "It's ours now…"
+msgid "Away for now…"
+msgstr "Teraz jest nasze…"
+
+#: src/Kits.tsx
+msgid "Away from its place"
+msgstr ""
+
+#: src/Kits.tsx
+msgid "Away: {note}"
+msgstr ""
+
 #: src/lib/words.ts
 msgid "baby monitor"
 msgstr "elektroniczna niania"
@@ -5000,7 +5068,7 @@ msgstr "Może przeglądać i pytać, ale niczego nie zmienia"
 msgid "Can't find"
 msgstr "Nie mogę znaleźć"
 
-#: src/Tracking.tsx
+#: src/Kits.tsx src/Tracking.tsx
 msgid "Can't find it"
 msgstr "Nie mogę znaleźć"
 
@@ -5012,13 +5080,13 @@ msgstr "Nie można połączyć się z Ferret"
 #: src/Connect.tsx src/DataExport.tsx src/DeleteForGood.tsx src/Duplicates.tsx
 #: src/Everything.tsx src/FromWeb.tsx src/Gone.tsx src/Graded.tsx
 #: src/Household.tsx src/ImportFerret.tsx src/Inbox.tsx src/ItemEditor.tsx
-#: src/Loans.tsx src/Maintenance.tsx src/NewHousehold.tsx src/Notifications.tsx
-#: src/Overview.tsx src/Pairing.tsx src/Paperless.tsx src/Parts.tsx
-#: src/PayOff.tsx src/PhotoCrop.tsx src/Places.tsx src/Prompts.tsx
-#: src/Providers.tsx src/ReceiptLines.tsx src/Repairs.tsx src/Security.tsx
-#: src/Server.tsx src/Settings.tsx src/Shares.tsx src/StarterTasks.tsx
-#: src/Templates.tsx src/Tracking.tsx src/Usage.tsx src/Warranties.tsx
-#: src/Webhooks.tsx
+#: src/Kits.tsx src/Loans.tsx src/Maintenance.tsx src/NewHousehold.tsx
+#: src/Notifications.tsx src/Overview.tsx src/Pairing.tsx src/Paperless.tsx
+#: src/Parts.tsx src/PayOff.tsx src/PhotoCrop.tsx src/Places.tsx
+#: src/Prompts.tsx src/Providers.tsx src/ReceiptLines.tsx src/Repairs.tsx
+#: src/Security.tsx src/Server.tsx src/Settings.tsx src/Shares.tsx
+#: src/StarterTasks.tsx src/Templates.tsx src/Tracking.tsx src/Usage.tsx
+#: src/Warranties.tsx src/Webhooks.tsx
 msgid "Cancel"
 msgstr "Anuluj"
 
@@ -5185,6 +5253,12 @@ msgstr "Sprawdź gaśnice"
 msgid "Check now"
 msgstr "Sprawdź teraz"
 
+#: src/Kits.tsx
+#, fuzzy
+#| msgid "Check eBay"
+msgid "Check the kit"
+msgstr "Sprawdź eBay"
+
 #: src/CollectibleScan.tsx
 msgid "Check the list, then save them all; nothing is added until you do."
 msgstr ""
@@ -5203,7 +5277,7 @@ msgstr "Sprawdź, co AI odczytało z twoich zdjęć i paragonów"
 msgid "Check your email"
 msgstr "Sprawdź swoją pocztę"
 
-#: src/Tracking.tsx
+#: src/Kits.tsx src/Tracking.tsx
 msgid "Checked"
 msgstr "Sprawdzone"
 
@@ -6310,8 +6384,8 @@ msgid "Donations in {year}"
 msgstr "Darowizny w {year}"
 
 #: src/Collections.tsx src/Everything.tsx src/Household.tsx
-#: src/ImportHomeAssistant.tsx src/Maintenance.tsx src/MusicScan.tsx
-#: src/Settings.tsx src/Shares.tsx src/Webhooks.tsx
+#: src/ImportHomeAssistant.tsx src/Kits.tsx src/Maintenance.tsx
+#: src/MusicScan.tsx src/Settings.tsx src/Shares.tsx src/Webhooks.tsx
 msgid "Done"
 msgstr "Gotowe"
 
@@ -7055,6 +7129,18 @@ msgstr ""
 "Wszystko tutaj jest sprawdzone. Zakończ przegląd, aby oznaczyć {name} jako "
 "przejrzane."
 
+#. placeholder {0}: kit.name
+#: src/Kits.tsx
+msgid "Everything in {0} is back where it belongs."
+msgstr ""
+
+#. placeholder {0}: kit.name
+#: src/Kits.tsx
+#, fuzzy
+#| msgid "everything in {name}"
+msgid "Everything in {0} is packed."
+msgstr "wszystko w {name}"
+
 #: src/DeleteForGood.tsx
 msgid ""
 "Everything in {householdName} — things, photos, documents, places, history — "
@@ -7084,6 +7170,13 @@ msgid ""
 msgstr ""
 "Wszystko z tego paragonu jest już w Ferret. Jeśli dodano to wcześniej, ta "
 "„New item” nie jest ci potrzebna."
+
+#. placeholder {0}: kit.name
+#: src/Kits.tsx
+#, fuzzy
+#| msgid "everything tagged {tag}"
+msgid "Everything tagged {0}"
+msgstr "wszystko oznaczone tagiem {tag}"
 
 #: src/App.tsx
 msgid "everything tagged {tag}"
@@ -7620,9 +7713,15 @@ msgstr "Odcisk"
 msgid "Finish"
 msgstr "Zakończ"
 
-#: src/Tracking.tsx
+#: src/Kits.tsx src/Tracking.tsx
 msgid "Finish now"
 msgstr "Zakończ teraz"
+
+#: src/Kits.tsx
+#, fuzzy
+#| msgid "Finish the review"
+msgid "Finish the check"
+msgstr "Zakończ przegląd"
 
 #: src/Tracking.tsx
 msgid "Finish the review"
@@ -8068,6 +8167,18 @@ msgstr "Zwrócone"
 msgid "Given to"
 msgstr "Komu"
 
+#: src/Kits.tsx
+#, fuzzy
+#| msgid ""
+#| "Everything you checked now shows when it was last seen. Anything you "
+#| "couldn't find is on the Can't find list."
+msgid ""
+"Go through the kit and check each thing is there. Each one checked shows "
+"when it was last seen; anything you can't find goes on the Can't find list."
+msgstr ""
+"Przy wszystkim, co sprawdzono, widać teraz, kiedy ostatnio to widziano. To, "
+"czego nie udało się znaleźć, jest na liście „Nie mogę znaleźć”."
+
 #: src/Tracking.tsx
 msgid ""
 "Go through them one by one. A box you can see counts for everything in it. "
@@ -8304,6 +8415,10 @@ msgstr "Pomoc"
 #: src/HelpLink.tsx
 msgid "Help: {label}"
 msgstr "Pomoc: {label}"
+
+#: src/Kits.tsx
+msgid "Here's where each thing goes back. Tap Put back as you go."
+msgstr ""
 
 #: ../server/src/app.ts
 msgid "Here's your link to sign in to Ferret."
@@ -8777,6 +8892,12 @@ msgstr ""
 "bezpieczeństwo, klucze API, „Pobierz wszystko”, członkowie i kopie zapasowe "
 "wymagają Ferret w przeglądarce."
 
+#: src/Tracking.tsx
+#, fuzzy
+#| msgid "in the app"
+msgid "In the car"
+msgstr "w aplikacji"
+
 #: src/Pairing.tsx
 msgid "In the Home app: Add Accessory → More options, and type the code."
 msgstr "W aplikacji „Dom”: Dodaj akcesorium → Więcej opcji, a potem wpisz kod."
@@ -8942,9 +9063,17 @@ msgstr "Liczy"
 msgid "It covers"
 msgstr "Obejmuje"
 
+#: src/Tracking.tsx
+msgid "It goes back in {where}."
+msgstr ""
+
 #: src/Invite.tsx
 msgid "It has expired."
 msgstr "Wygasło."
+
+#: src/Tracking.tsx
+msgid "It has no place set to go back to."
+msgstr ""
 
 #: src/Notifications.tsx
 msgid ""
@@ -9057,6 +9186,12 @@ msgid "It says now"
 msgstr "Teraz pokazuje"
 
 #: src/Tracking.tsx
+msgid ""
+"It shows as away until you put it back — its place stays where it belongs. "
+"Lent to someone? Use Lend or borrow… instead."
+msgstr ""
+
+#: src/Tracking.tsx
 msgid "It still counts as yours until it turns up or you say it's lost."
 msgstr ""
 "Nadal liczy się jako twoja, dopóki się nie znajdzie albo nie uznasz jej za "
@@ -9154,6 +9289,12 @@ msgstr "Jest nasze"
 #: src/Gone.tsx src/Loans.tsx
 msgid "It's ours now…"
 msgstr "Teraz jest nasze…"
+
+#: src/Kits.tsx
+#, fuzzy
+#| msgid "Put it there"
+msgid "It's there"
+msgstr "Umieść tam"
 
 #: src/ItemEditor.tsx
 msgid "It's wherever the box is"
@@ -9322,6 +9463,10 @@ msgstr ""
 "Zachowaj go dla siebie: każdy z tym linkiem zobaczy twoje zadania "
 "konserwacji. <0>Kłopot z dodaniem?</0>"
 
+#: src/Kits.tsx
+msgid "Keep the tag, stop using it as a kit?"
+msgstr ""
+
 #: src/Providers.tsx
 msgid ""
 "Keep your plumber, electrician and HVAC company here — one tap to call, and "
@@ -9376,9 +9521,19 @@ msgstr "Kilometry"
 msgid "Kind"
 msgstr "Rodzaj"
 
+#: src/Kits.tsx
+#, fuzzy
+#| msgid "it"
+msgid "Kit"
+msgstr "to"
+
 #: src/Setup.tsx
 msgid "Kitchen, garage, shelves and closets inside them."
 msgstr "Kuchnia, garaż, a w nich półki i szafy."
+
+#: src/Kits.tsx src/Nav.tsx
+msgid "Kits"
+msgstr ""
 
 #: src/lib/last-scanned.ts
 msgid "Label"
@@ -9462,6 +9617,12 @@ msgstr "Ostatnia zmiana"
 
 #: src/Paperless.tsx
 msgid "Last checked"
+msgstr "Ostatnio sprawdzono"
+
+#: src/Kits.tsx
+#, fuzzy
+#| msgid "Last checked"
+msgid "Last checked {when}"
 msgstr "Ostatnio sprawdzono"
 
 #: src/ItemPage.tsx
@@ -9906,6 +10067,10 @@ msgstr "Zrobić z {trim} administratora serwera?"
 msgid "Make a key file"
 msgstr "Utwórz plik klucza"
 
+#: src/Kits.tsx
+msgid "Make a kit from a tag"
+msgstr ""
+
 #: src/Boxes.tsx
 msgid "Make a new label"
 msgstr "Utwórz nową etykietę"
@@ -9964,6 +10129,10 @@ msgid ""
 msgstr ""
 "Oznacz zadanie jako zrobione i wybierz ich jako wykonawcę, a zlecenie pojawi "
 "się tutaj."
+
+#: src/Tracking.tsx
+msgid "Mark as away"
+msgstr ""
 
 #: src/Maintenance.tsx
 msgid "Mark done"
@@ -10242,6 +10411,12 @@ msgstr ""
 "zmiana nazw nadanych przez ciebie, oznaczanie rzeczy jako już nieposiadanych "
 "ani harmonogramy konserwacji — to zawsze czeka na ciebie. <0>Zobacz, co "
 "uzupełniło</0>"
+
+#: src/Kits.tsx
+#, fuzzy
+#| msgid "Server check"
+msgid "Never checked"
+msgstr "Sprawdzenie serwera"
 
 #: src/App.tsx src/MoveHere.tsx src/ScanSession.tsx
 msgid "Never mind"
@@ -10598,6 +10773,12 @@ msgstr "Bez miejsca"
 msgid "No place matches that"
 msgstr "Żadne miejsce do tego nie pasuje"
 
+#: src/Kits.tsx
+#, fuzzy
+#| msgid "No place"
+msgid "No place set"
+msgstr "Bez miejsca"
+
 #: src/Combobox.tsx
 msgid "No places yet — add them under Places"
 msgstr "Nie ma jeszcze miejsc — dodaj je w „Miejsca”"
@@ -10673,6 +10854,12 @@ msgstr "Jeszcze żadnych wizyt. Tu pokazują się linki z ?ref=."
 #: src/WarrantyList.tsx
 msgid "No warranties yet"
 msgstr "Na razie brak gwarancji"
+
+#: src/Kits.tsx
+#, fuzzy
+#| msgid "Nobody can find it (since {since})"
+msgid "Nobody can find it"
+msgstr "Nikt nie może tego znaleźć (od {since})"
 
 #: src/Tracking.tsx
 msgid "Nobody can find it (since {since})"
@@ -11079,6 +11266,11 @@ msgstr "nic w Ferret nie ma tego kodu."
 #: src/Collections.tsx
 msgid "Nothing in it yet — add the first one."
 msgstr "Na razie nic tu nie ma — dodaj pierwszą."
+
+#. placeholder {0}: kit.name
+#: src/Kits.tsx
+msgid "Nothing in it yet. Tag things {0} to put them in the kit."
+msgstr ""
 
 #: src/Paperless.tsx
 msgid "Nothing in Paperless matches that."
@@ -11712,6 +11904,12 @@ msgstr "Otwórz dokument"
 msgid "Open the inbox"
 msgstr "Otwórz skrzynkę"
 
+#: src/Kits.tsx src/Tracking.tsx
+#, fuzzy
+#| msgid "On the list"
+msgid "Open the kit"
+msgstr "Na liście"
+
 #: src/FileThumb.tsx
 msgid "Open the original"
 msgstr "Otwórz oryginał"
@@ -11859,6 +12057,34 @@ msgstr "Zaległa konserwacja"
 #: src/Household.tsx
 msgid "Owner"
 msgstr "Właściciel"
+
+#: src/Kits.tsx
+msgid "Pack"
+msgstr ""
+
+#: src/Kits.tsx
+msgid "Pack it, unpack it and check it's all there"
+msgstr ""
+
+#: src/Kits.tsx
+#, fuzzy
+#| msgid "Back to Ferret"
+msgid "Pack the rest"
+msgstr "Wróć do Ferret"
+
+#: src/Kits.tsx
+#, fuzzy
+#| msgid "Ticked"
+msgid "Packed"
+msgstr "Zaznaczone"
+
+#: src/Kits.tsx
+msgid "Packed for {kit}"
+msgstr ""
+
+#: src/Kits.tsx
+msgid "Packed for {kit} ({note})"
+msgstr ""
 
 #: src/DocumentViewer.tsx
 msgid "Page {number}"
@@ -12561,9 +12787,15 @@ msgstr ""
 msgid "Put a document on a thing"
 msgstr "Dołącz dokument do rzeczy"
 
-#: src/MoveHere.tsx
+#: src/Kits.tsx src/MoveHere.tsx src/Tracking.tsx
 msgid "Put back"
 msgstr "Odłożone z powrotem"
+
+#: src/Kits.tsx
+#, fuzzy
+#| msgid "Everything"
+msgid "Put everything back"
+msgstr "Wszystko"
 
 #: src/Install.tsx
 msgid "Put Ferret on your Home Screen"
@@ -14347,6 +14579,12 @@ msgstr "Od"
 msgid "Since {date} ({device}) — worth replacing"
 msgstr "Od {date} ({device}) — warto wymienić"
 
+#: src/Tracking.tsx
+#, fuzzy
+#| msgid "To {person} since {since}"
+msgid "since {since}"
+msgstr "Dla: {person}, od {since}"
+
 #: src/App.tsx
 msgid "Single sign-on didn't work"
 msgstr "Logowanie jednokrotne nie zadziałało"
@@ -14506,6 +14744,18 @@ msgstr "Mija termin zwrotu czegoś pożyczonego"
 msgid "Something runs low (onto the shopping list)"
 msgstr "Czegoś zaczyna brakować (trafia na listę zakupów)"
 
+#: src/Kits.tsx
+#, fuzzy
+#| msgid "Something else"
+msgid "Something the kit still needs"
+msgstr "Coś innego"
+
+#: src/Kits.tsx
+#, fuzzy
+#| msgid "Something else…"
+msgid "Something the kit still needs…"
+msgstr "Coś innego…"
+
 #: src/App.tsx src/Household.tsx src/Invite.tsx src/Offline.tsx
 #: src/Security.tsx
 msgid "Something went wrong"
@@ -14659,6 +14909,16 @@ msgstr "Nadal tutaj, razem z zawartością"
 msgid "Still nothing"
 msgstr "Nadal nic"
 
+#: src/Kits.tsx
+#, fuzzy
+#| msgid "Still nothing"
+msgid "Still to get"
+msgstr "Nadal nic"
+
+#: src/Shopping.tsx
+msgid "Still to get for {kit}"
+msgstr ""
+
 #: ../server/src/lib/item-sheet.ts src/ItemSheet.tsx src/Stock.tsx
 msgid "Stock"
 msgstr "Zapas"
@@ -14705,6 +14965,10 @@ msgid ""
 msgstr ""
 "Przestać śledzić odczyty ({meter}) dla {name}? Konserwacja według użycia "
 "przestanie się liczyć."
+
+#: src/Kits.tsx
+msgid "Stop using as a kit"
+msgstr ""
 
 #: src/Places.tsx
 msgid "Storage unit"
@@ -14781,6 +15045,12 @@ msgstr "Tag"
 #: src/Everything.tsx
 msgid "Tag {things}"
 msgstr "Otaguj {things}"
+
+#: src/Kits.tsx
+msgid ""
+"Tag the things that go together (Camping, Emergency kit…) — then make that "
+"tag a kit here or on its page."
+msgstr ""
 
 #: src/Paperless.tsx
 msgid "Tag to watch"
@@ -15331,6 +15601,12 @@ msgid "Then copy the video's link (Share → Copy link) and paste it here."
 msgstr ""
 "Potem skopiuj link do filmu (Udostępnij → Kopiuj link) i wklej go tutaj."
 
+#: src/Kits.tsx
+#, fuzzy
+#| msgid "Where"
+msgid "There"
+msgstr "Gdzie"
+
 #: src/App.tsx
 msgid ""
 "There's no Ferret account for you yet, and Ferret is invite-only — ask "
@@ -15373,6 +15649,12 @@ msgstr "Aby dołączyć, zakładają konto (lub logują się) z tym adresem."
 #: src/Server.tsx
 msgid "They're made outside this server: {where}"
 msgstr "Są tworzone poza tym serwerem: {where}"
+
+#: src/Kits.tsx
+msgid ""
+"They're on the <0>Shopping list</0> too — ticked off there as bought, each "
+"joins the kit."
+msgstr ""
 
 #: src/Demo.tsx src/Overview.tsx src/PlanUsage.tsx
 msgid "Things"
@@ -15684,6 +15966,13 @@ msgstr "Wyrzucone"
 #: src/ImportCsv.tsx src/ImportHomeAssistant.tsx src/StarterTasks.tsx
 msgid "Tick all"
 msgstr "Zaznacz wszystko"
+
+#: src/Kits.tsx
+msgid ""
+"Tick each thing as it goes in. It then shows as packed — on its page, in "
+"search and in Ask Ferret — and its place stays where it goes back. A box "
+"takes what's in it along."
+msgstr ""
 
 #: src/ImportHomeAssistant.tsx
 msgid "Tick its room under Rooms to move it there."
@@ -16023,7 +16312,8 @@ msgstr "Menniczy (UNC)"
 msgid "undo"
 msgstr "cofnięcie"
 
-#: src/AiFill.tsx src/MoveHere.tsx src/ScanSession.tsx src/Stock.tsx
+#: src/AiFill.tsx src/Kits.tsx src/MoveHere.tsx src/ScanSession.tsx
+#: src/Stock.tsx
 msgid "Undo"
 msgstr "Cofnij"
 
@@ -16066,6 +16356,10 @@ msgstr "Nieznana sieć"
 #: src/Settings.tsx
 msgid "Unnamed key"
 msgstr "Klucz bez nazwy"
+
+#: src/Kits.tsx
+msgid "Unpack"
+msgstr ""
 
 #: src/ImportCsv.tsx src/ImportHomeAssistant.tsx
 msgid "Untick all"
@@ -16221,6 +16515,12 @@ msgstr ""
 #: src/ToConfirm.tsx
 msgid "Use all"
 msgstr "Użyj wszystkich"
+
+#: src/Kits.tsx
+#, fuzzy
+#| msgid "Use it"
+msgid "Use as a kit"
+msgstr "Użyj jej"
 
 #: src/PhotoCrop.tsx
 msgid "Use as main photo, uncropped"
@@ -16722,6 +17022,12 @@ msgstr ""
 msgid "what's in the box"
 msgstr "co jest w pudełku"
 
+#: src/Kits.tsx
+#, fuzzy
+#| msgid "For a place (optional)"
+msgid "What's it packed for? (optional)"
+msgstr "Dla miejsca (opcjonalnie)"
+
 #: src/Gone.tsx src/Loans.tsx src/Repairs.tsx
 msgid "When"
 msgstr "Kiedy"
@@ -16840,6 +17146,12 @@ msgid "Where from"
 msgstr "Skąd"
 
 #: src/Tracking.tsx
+#, fuzzy
+#| msgid "Where is {name} now?"
+msgid "Where is {name} for now?"
+msgstr "Gdzie jest teraz {name}?"
+
+#: src/Tracking.tsx
 msgid "Where is {name} now?"
 msgstr "Gdzie jest teraz {name}?"
 
@@ -16855,7 +17167,7 @@ msgstr "Gdzie to jest?"
 msgid "Where it goes"
 msgstr "Gdzie trafi"
 
-#: src/Labels.tsx src/lib/words.ts src/ShareIn.tsx
+#: src/Labels.tsx src/lib/words.ts src/ShareIn.tsx src/Tracking.tsx
 msgid "Where it is"
 msgstr "Gdzie to jest"
 
@@ -17154,6 +17466,10 @@ msgstr "Rok budowy"
 #: src/Maintenance.tsx
 msgid "years"
 msgstr "lat"
+
+#: src/Kits.tsx
+msgid "Yellowstone trip"
+msgstr ""
 
 #: src/DeviceSupport.tsx
 msgid "Yes — remind me before updates stop"

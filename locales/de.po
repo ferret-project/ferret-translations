@@ -617,6 +617,11 @@ msgstr ""
 msgid "{0, plural, one {# sheet} other {# sheets}}"
 msgstr ""
 
+#. placeholder {0}: k.toGet
+#: src/Kits.tsx
+msgid "{0, plural, one {# still to get} other {# still to get}}"
+msgstr ""
+
 #. placeholder {0}: c.suggestedTasks
 #: src/ToConfirm.tsx
 msgid ""
@@ -701,8 +706,8 @@ msgstr ""
 #. placeholder {0}: c.items
 #. placeholder {0}: folder.count
 #: src/App.tsx src/Everything.tsx src/Folder.tsx src/Gone.tsx src/Heirs.tsx
-#: src/Import.tsx src/Overview.tsx src/PayOff.tsx src/Replacements.tsx
-#: src/Templates.tsx src/Tracking.tsx
+#: src/Import.tsx src/Kits.tsx src/Overview.tsx src/PayOff.tsx
+#: src/Replacements.tsx src/Templates.tsx src/Tracking.tsx
 msgid "{0, plural, one {# thing} other {# things}}"
 msgstr ""
 
@@ -944,6 +949,11 @@ msgstr ""
 msgid "{0, plural, one {opened # time} other {opened # times}}"
 msgstr ""
 
+#. placeholder {0}: toPack.length
+#: src/Kits.tsx
+msgid "{0, plural, one {Pack the last one} other {Pack all # that are left}}"
+msgstr ""
+
 #. placeholder {0}: unused.length
 #: src/Labels.tsx
 msgid ""
@@ -1015,6 +1025,11 @@ msgstr ""
 msgid "{0, plural, one {Update # value} other {Update # values}}"
 msgstr ""
 
+#. placeholder {0}: it.contents
+#: src/Kits.tsx
+msgid "{0, plural, one {With # thing inside} other {With # things inside}}"
+msgstr ""
+
 #. placeholder {0}: row.have.length
 #: src/MusicScan.tsx
 msgid ""
@@ -1066,6 +1081,10 @@ msgstr ""
 
 #: ../server/src/jobs/security-alert.ts
 msgid "{app} was connected to your Ferret account"
+msgstr ""
+
+#: src/Kits.tsx
+msgid "{back} of {started} put back"
 msgstr ""
 
 #: src/Labels.tsx
@@ -1361,7 +1380,7 @@ msgstr ""
 msgid "{done} changed · {failed} couldn't be: {reasons}"
 msgstr ""
 
-#: src/Tracking.tsx
+#: src/Kits.tsx src/Tracking.tsx
 msgid "{done} of {total} checked"
 msgstr ""
 
@@ -1707,6 +1726,10 @@ msgstr ""
 
 #: src/Loans.tsx
 msgid "{owner} lent it to you on {since}."
+msgstr ""
+
+#: src/Kits.tsx
+msgid "{packed} of {things} packed"
 msgstr ""
 
 #: src/DocumentViewer.tsx
@@ -2472,6 +2495,21 @@ msgid ""
 "Ferret's folder (or the container's console):"
 msgstr ""
 
+#: src/Webhooks.tsx
+msgid "A kit is packed (some or all of it)"
+msgstr ""
+
+#: src/Kits.tsx
+msgid ""
+"A kit is things that go together — camping gear, the emergency kit, the "
+"holiday lights — wherever each is kept. Pack it and each thing shows as "
+"packed, not in its place; unpack it and Ferret says where each one goes back."
+msgstr ""
+
+#: src/Webhooks.tsx
+msgid "A kit is unpacked (some or all of it)"
+msgstr ""
+
 #: src/Walkthrough.tsx
 msgid ""
 "A label, a serial number or a receipt? Take it as another photo of the same "
@@ -2799,11 +2837,11 @@ msgid "Active"
 msgstr ""
 
 #: src/App.tsx src/Boxes.tsx src/Collections.tsx src/Files.tsx src/FromWeb.tsx
-#: src/ItemPage.tsx src/Maintenance.tsx src/Nav.tsx src/Notifications.tsx
-#: src/Offline.tsx src/Pairing.tsx src/Paperless.tsx src/Parts.tsx
-#: src/Places.tsx src/QuickAdd.tsx src/ReceiptLines.tsx src/Stock.tsx
-#: src/SuggestedMaintenance.tsx src/Suggestions.tsx src/Videos.tsx
-#: src/Warranties.tsx src/Webhooks.tsx
+#: src/ItemPage.tsx src/Kits.tsx src/Maintenance.tsx src/Nav.tsx
+#: src/Notifications.tsx src/Offline.tsx src/Pairing.tsx src/Paperless.tsx
+#: src/Parts.tsx src/Places.tsx src/QuickAdd.tsx src/ReceiptLines.tsx
+#: src/Stock.tsx src/SuggestedMaintenance.tsx src/Suggestions.tsx
+#: src/Videos.tsx src/Warranties.tsx src/Webhooks.tsx
 msgid "Add"
 msgstr ""
 
@@ -3926,6 +3964,18 @@ msgstr ""
 msgid "Avery 5163 — 2″ × 4″, 10 per sheet (boxes)"
 msgstr ""
 
+#: src/Tracking.tsx
+msgid "Away for now…"
+msgstr ""
+
+#: src/Kits.tsx
+msgid "Away from its place"
+msgstr ""
+
+#: src/Kits.tsx
+msgid "Away: {note}"
+msgstr ""
+
 #: src/lib/words.ts
 msgid "baby monitor"
 msgstr ""
@@ -4293,7 +4343,7 @@ msgstr ""
 msgid "Can't find"
 msgstr ""
 
-#: src/Tracking.tsx
+#: src/Kits.tsx src/Tracking.tsx
 msgid "Can't find it"
 msgstr ""
 
@@ -4305,13 +4355,13 @@ msgstr ""
 #: src/Connect.tsx src/DataExport.tsx src/DeleteForGood.tsx src/Duplicates.tsx
 #: src/Everything.tsx src/FromWeb.tsx src/Gone.tsx src/Graded.tsx
 #: src/Household.tsx src/ImportFerret.tsx src/Inbox.tsx src/ItemEditor.tsx
-#: src/Loans.tsx src/Maintenance.tsx src/NewHousehold.tsx src/Notifications.tsx
-#: src/Overview.tsx src/Pairing.tsx src/Paperless.tsx src/Parts.tsx
-#: src/PayOff.tsx src/PhotoCrop.tsx src/Places.tsx src/Prompts.tsx
-#: src/Providers.tsx src/ReceiptLines.tsx src/Repairs.tsx src/Security.tsx
-#: src/Server.tsx src/Settings.tsx src/Shares.tsx src/StarterTasks.tsx
-#: src/Templates.tsx src/Tracking.tsx src/Usage.tsx src/Warranties.tsx
-#: src/Webhooks.tsx
+#: src/Kits.tsx src/Loans.tsx src/Maintenance.tsx src/NewHousehold.tsx
+#: src/Notifications.tsx src/Overview.tsx src/Pairing.tsx src/Paperless.tsx
+#: src/Parts.tsx src/PayOff.tsx src/PhotoCrop.tsx src/Places.tsx
+#: src/Prompts.tsx src/Providers.tsx src/ReceiptLines.tsx src/Repairs.tsx
+#: src/Security.tsx src/Server.tsx src/Settings.tsx src/Shares.tsx
+#: src/StarterTasks.tsx src/Templates.tsx src/Tracking.tsx src/Usage.tsx
+#: src/Warranties.tsx src/Webhooks.tsx
 msgid "Cancel"
 msgstr ""
 
@@ -4473,6 +4523,10 @@ msgstr ""
 msgid "Check now"
 msgstr ""
 
+#: src/Kits.tsx
+msgid "Check the kit"
+msgstr ""
+
 #: src/CollectibleScan.tsx
 msgid "Check the list, then save them all; nothing is added until you do."
 msgstr ""
@@ -4489,7 +4543,7 @@ msgstr ""
 msgid "Check your email"
 msgstr ""
 
-#: src/Tracking.tsx
+#: src/Kits.tsx src/Tracking.tsx
 msgid "Checked"
 msgstr ""
 
@@ -5552,8 +5606,8 @@ msgid "Donations in {year}"
 msgstr ""
 
 #: src/Collections.tsx src/Everything.tsx src/Household.tsx
-#: src/ImportHomeAssistant.tsx src/Maintenance.tsx src/MusicScan.tsx
-#: src/Settings.tsx src/Shares.tsx src/Webhooks.tsx
+#: src/ImportHomeAssistant.tsx src/Kits.tsx src/Maintenance.tsx
+#: src/MusicScan.tsx src/Settings.tsx src/Shares.tsx src/Webhooks.tsx
 msgid "Done"
 msgstr ""
 
@@ -6240,6 +6294,16 @@ msgid ""
 "Everything here is checked. Finish the review to mark {name} as reviewed."
 msgstr ""
 
+#. placeholder {0}: kit.name
+#: src/Kits.tsx
+msgid "Everything in {0} is back where it belongs."
+msgstr ""
+
+#. placeholder {0}: kit.name
+#: src/Kits.tsx
+msgid "Everything in {0} is packed."
+msgstr ""
+
 #: src/DeleteForGood.tsx
 msgid ""
 "Everything in {householdName} — things, photos, documents, places, history — "
@@ -6263,6 +6327,11 @@ msgstr ""
 msgid ""
 "Everything on this receipt is in Ferret already. If you added it before, you "
 "don't need this \"New item\"."
+msgstr ""
+
+#. placeholder {0}: kit.name
+#: src/Kits.tsx
+msgid "Everything tagged {0}"
 msgstr ""
 
 #: src/App.tsx
@@ -6734,8 +6803,12 @@ msgstr ""
 msgid "Finish"
 msgstr ""
 
-#: src/Tracking.tsx
+#: src/Kits.tsx src/Tracking.tsx
 msgid "Finish now"
+msgstr ""
+
+#: src/Kits.tsx
+msgid "Finish the check"
 msgstr ""
 
 #: src/Tracking.tsx
@@ -7152,6 +7225,12 @@ msgstr ""
 msgid "Given to"
 msgstr ""
 
+#: src/Kits.tsx
+msgid ""
+"Go through the kit and check each thing is there. Each one checked shows "
+"when it was last seen; anything you can't find goes on the Can't find list."
+msgstr ""
+
 #: src/Tracking.tsx
 msgid ""
 "Go through them one by one. A box you can see counts for everything in it. "
@@ -7374,6 +7453,10 @@ msgstr ""
 
 #: src/HelpLink.tsx
 msgid "Help: {label}"
+msgstr ""
+
+#: src/Kits.tsx
+msgid "Here's where each thing goes back. Tap Put back as you go."
 msgstr ""
 
 #: ../server/src/app.ts
@@ -7804,6 +7887,10 @@ msgid ""
 "your browser."
 msgstr ""
 
+#: src/Tracking.tsx
+msgid "In the car"
+msgstr ""
+
 #: src/Pairing.tsx
 msgid "In the Home app: Add Accessory → More options, and type the code."
 msgstr ""
@@ -7962,8 +8049,16 @@ msgstr ""
 msgid "It covers"
 msgstr ""
 
+#: src/Tracking.tsx
+msgid "It goes back in {where}."
+msgstr ""
+
 #: src/Invite.tsx
 msgid "It has expired."
+msgstr ""
+
+#: src/Tracking.tsx
+msgid "It has no place set to go back to."
 msgstr ""
 
 #: src/Notifications.tsx
@@ -8045,6 +8140,12 @@ msgstr ""
 
 #: src/Maintenance.tsx src/Usage.tsx
 msgid "It says now"
+msgstr ""
+
+#: src/Tracking.tsx
+msgid ""
+"It shows as away until you put it back — its place stays where it belongs. "
+"Lent to someone? Use Lend or borrow… instead."
 msgstr ""
 
 #: src/Tracking.tsx
@@ -8135,6 +8236,10 @@ msgstr ""
 
 #: src/Gone.tsx src/Loans.tsx
 msgid "It's ours now…"
+msgstr ""
+
+#: src/Kits.tsx
+msgid "It's there"
 msgstr ""
 
 #: src/ItemEditor.tsx
@@ -8294,6 +8399,10 @@ msgid ""
 "<0>Trouble adding it?</0>"
 msgstr ""
 
+#: src/Kits.tsx
+msgid "Keep the tag, stop using it as a kit?"
+msgstr ""
+
 #: src/Providers.tsx
 msgid ""
 "Keep your plumber, electrician and HVAC company here — one tap to call, and "
@@ -8344,8 +8453,16 @@ msgstr ""
 msgid "Kind"
 msgstr ""
 
+#: src/Kits.tsx
+msgid "Kit"
+msgstr ""
+
 #: src/Setup.tsx
 msgid "Kitchen, garage, shelves and closets inside them."
+msgstr ""
+
+#: src/Kits.tsx src/Nav.tsx
+msgid "Kits"
 msgstr ""
 
 #: src/lib/last-scanned.ts
@@ -8430,6 +8547,10 @@ msgstr ""
 
 #: src/Paperless.tsx
 msgid "Last checked"
+msgstr ""
+
+#: src/Kits.tsx
+msgid "Last checked {when}"
 msgstr ""
 
 #: src/ItemPage.tsx
@@ -8847,6 +8968,10 @@ msgstr ""
 msgid "Make a key file"
 msgstr ""
 
+#: src/Kits.tsx
+msgid "Make a kit from a tag"
+msgstr ""
+
 #: src/Boxes.tsx
 msgid "Make a new label"
 msgstr ""
@@ -8900,6 +9025,10 @@ msgstr ""
 #: src/Providers.tsx
 msgid ""
 "Mark a task done and choose them as who did it, and the job shows up here."
+msgstr ""
+
+#: src/Tracking.tsx
+msgid "Mark as away"
 msgstr ""
 
 #: src/Maintenance.tsx
@@ -9168,6 +9297,10 @@ msgid ""
 "Never by itself: merging duplicates, values or replacement costs, renaming "
 "what you named, marking things gone, or maintenance schedules — those always "
 "wait for you. <0>See what it filled in</0>"
+msgstr ""
+
+#: src/Kits.tsx
+msgid "Never checked"
 msgstr ""
 
 #: src/App.tsx src/MoveHere.tsx src/ScanSession.tsx
@@ -9511,6 +9644,10 @@ msgstr ""
 msgid "No place matches that"
 msgstr ""
 
+#: src/Kits.tsx
+msgid "No place set"
+msgstr ""
+
 #: src/Combobox.tsx
 msgid "No places yet — add them under Places"
 msgstr ""
@@ -9581,6 +9718,10 @@ msgstr ""
 
 #: src/WarrantyList.tsx
 msgid "No warranties yet"
+msgstr ""
+
+#: src/Kits.tsx
+msgid "Nobody can find it"
 msgstr ""
 
 #: src/Tracking.tsx
@@ -9975,6 +10116,11 @@ msgstr ""
 
 #: src/Collections.tsx
 msgid "Nothing in it yet — add the first one."
+msgstr ""
+
+#. placeholder {0}: kit.name
+#: src/Kits.tsx
+msgid "Nothing in it yet. Tag things {0} to put them in the kit."
 msgstr ""
 
 #: src/Paperless.tsx
@@ -10543,6 +10689,10 @@ msgstr ""
 msgid "Open the inbox"
 msgstr ""
 
+#: src/Kits.tsx src/Tracking.tsx
+msgid "Open the kit"
+msgstr ""
+
 #: src/FileThumb.tsx
 msgid "Open the original"
 msgstr ""
@@ -10685,6 +10835,30 @@ msgstr ""
 
 #: src/Household.tsx
 msgid "Owner"
+msgstr ""
+
+#: src/Kits.tsx
+msgid "Pack"
+msgstr ""
+
+#: src/Kits.tsx
+msgid "Pack it, unpack it and check it's all there"
+msgstr ""
+
+#: src/Kits.tsx
+msgid "Pack the rest"
+msgstr ""
+
+#: src/Kits.tsx
+msgid "Packed"
+msgstr ""
+
+#: src/Kits.tsx
+msgid "Packed for {kit}"
+msgstr ""
+
+#: src/Kits.tsx
+msgid "Packed for {kit} ({note})"
 msgstr ""
 
 #: src/DocumentViewer.tsx
@@ -11345,8 +11519,12 @@ msgstr ""
 msgid "Put a document on a thing"
 msgstr ""
 
-#: src/MoveHere.tsx
+#: src/Kits.tsx src/MoveHere.tsx src/Tracking.tsx
 msgid "Put back"
+msgstr ""
+
+#: src/Kits.tsx
+msgid "Put everything back"
 msgstr ""
 
 #: src/Install.tsx
@@ -13050,6 +13228,10 @@ msgstr ""
 msgid "Since {date} ({device}) — worth replacing"
 msgstr ""
 
+#: src/Tracking.tsx
+msgid "since {since}"
+msgstr ""
+
 #: src/App.tsx
 msgid "Single sign-on didn't work"
 msgstr ""
@@ -13189,6 +13371,14 @@ msgstr ""
 
 #: src/Webhooks.tsx
 msgid "Something runs low (onto the shopping list)"
+msgstr ""
+
+#: src/Kits.tsx
+msgid "Something the kit still needs"
+msgstr ""
+
+#: src/Kits.tsx
+msgid "Something the kit still needs…"
 msgstr ""
 
 #: src/App.tsx src/Household.tsx src/Invite.tsx src/Offline.tsx
@@ -13338,6 +13528,14 @@ msgstr ""
 msgid "Still nothing"
 msgstr ""
 
+#: src/Kits.tsx
+msgid "Still to get"
+msgstr ""
+
+#: src/Shopping.tsx
+msgid "Still to get for {kit}"
+msgstr ""
+
 #: ../server/src/lib/item-sheet.ts src/ItemSheet.tsx src/Stock.tsx
 msgid "Stock"
 msgstr ""
@@ -13377,6 +13575,10 @@ msgstr ""
 msgid ""
 "Stop tracking {meter} readings for {name}? Maintenance by use on it stops "
 "counting."
+msgstr ""
+
+#: src/Kits.tsx
+msgid "Stop using as a kit"
 msgstr ""
 
 #: src/Places.tsx
@@ -13451,6 +13653,12 @@ msgstr ""
 
 #: src/Everything.tsx
 msgid "Tag {things}"
+msgstr ""
+
+#: src/Kits.tsx
+msgid ""
+"Tag the things that go together (Camping, Emergency kit…) — then make that "
+"tag a kit here or on its page."
 msgstr ""
 
 #: src/Paperless.tsx
@@ -13960,6 +14168,10 @@ msgstr ""
 msgid "Then copy the video's link (Share → Copy link) and paste it here."
 msgstr ""
 
+#: src/Kits.tsx
+msgid "There"
+msgstr ""
+
 #: src/App.tsx
 msgid ""
 "There's no Ferret account for you yet, and Ferret is invite-only — ask "
@@ -13998,6 +14210,12 @@ msgstr ""
 
 #: src/Server.tsx
 msgid "They're made outside this server: {where}"
+msgstr ""
+
+#: src/Kits.tsx
+msgid ""
+"They're on the <0>Shopping list</0> too — ticked off there as bought, each "
+"joins the kit."
 msgstr ""
 
 #: src/Demo.tsx src/Overview.tsx src/PlanUsage.tsx
@@ -14261,6 +14479,13 @@ msgstr ""
 
 #: src/ImportCsv.tsx src/ImportHomeAssistant.tsx src/StarterTasks.tsx
 msgid "Tick all"
+msgstr ""
+
+#: src/Kits.tsx
+msgid ""
+"Tick each thing as it goes in. It then shows as packed — on its page, in "
+"search and in Ask Ferret — and its place stays where it goes back. A box "
+"takes what's in it along."
 msgstr ""
 
 #: src/ImportHomeAssistant.tsx
@@ -14581,7 +14806,8 @@ msgstr ""
 msgid "undo"
 msgstr ""
 
-#: src/AiFill.tsx src/MoveHere.tsx src/ScanSession.tsx src/Stock.tsx
+#: src/AiFill.tsx src/Kits.tsx src/MoveHere.tsx src/ScanSession.tsx
+#: src/Stock.tsx
 msgid "Undo"
 msgstr ""
 
@@ -14623,6 +14849,10 @@ msgstr ""
 
 #: src/Settings.tsx
 msgid "Unnamed key"
+msgstr ""
+
+#: src/Kits.tsx
+msgid "Unpack"
 msgstr ""
 
 #: src/ImportCsv.tsx src/ImportHomeAssistant.tsx
@@ -14768,6 +14998,10 @@ msgstr ""
 
 #: src/ToConfirm.tsx
 msgid "Use all"
+msgstr ""
+
+#: src/Kits.tsx
+msgid "Use as a kit"
 msgstr ""
 
 #: src/PhotoCrop.tsx
@@ -15246,6 +15480,10 @@ msgstr ""
 msgid "what's in the box"
 msgstr ""
 
+#: src/Kits.tsx
+msgid "What's it packed for? (optional)"
+msgstr ""
+
 #: src/Gone.tsx src/Loans.tsx src/Repairs.tsx
 msgid "When"
 msgstr ""
@@ -15344,6 +15582,10 @@ msgid "Where from"
 msgstr ""
 
 #: src/Tracking.tsx
+msgid "Where is {name} for now?"
+msgstr ""
+
+#: src/Tracking.tsx
 msgid "Where is {name} now?"
 msgstr ""
 
@@ -15359,7 +15601,7 @@ msgstr ""
 msgid "Where it goes"
 msgstr ""
 
-#: src/Labels.tsx src/lib/words.ts src/ShareIn.tsx
+#: src/Labels.tsx src/lib/words.ts src/ShareIn.tsx src/Tracking.tsx
 msgid "Where it is"
 msgstr ""
 
@@ -15647,6 +15889,10 @@ msgstr ""
 
 #: src/Maintenance.tsx
 msgid "years"
+msgstr ""
+
+#: src/Kits.tsx
+msgid "Yellowstone trip"
 msgstr ""
 
 #: src/DeviceSupport.tsx
