@@ -2742,14 +2742,6 @@ msgstr "<0>Zdjęcia</0>"
 msgid "<0>Possible recalls — check the model:</0>"
 msgstr "<0>Możliwe wycofania produktu — sprawdź model:</0>"
 
-#: src/Settings.tsx
-msgid ""
-"<0>Read-only</0><1>Can search and ask, but not add, change or remove "
-"anything.</1>"
-msgstr ""
-"<0>Tylko do odczytu</0><1>Może szukać i pytać, ale nie dodawać, zmieniać ani "
-"usuwać.</1>"
-
 #: src/Search.tsx
 msgid "<0>Recent searches</0>"
 msgstr "<0>Ostatnie wyszukiwania</0>"
@@ -3608,6 +3600,18 @@ msgstr "Dodaj aplikację"
 #: src/App.tsx
 msgid "Add an item…"
 msgstr "Dodaj rzecz…"
+
+#: src/Connect.tsx
+#, fuzzy
+#| msgid "Adds and changes things, invites and manages people"
+msgid "Add and change things there, but not remove them"
+msgstr "Dodaje i zmienia rzeczy, zaprasza ludzi i nimi zarządza"
+
+#: src/Settings.tsx
+#, fuzzy
+#| msgid "Adds and changes things"
+msgid "Add and change, no removing"
+msgstr "Dodaje i zmienia rzeczy"
 
 #: src/Notifications.tsx
 msgid "Add and send a test"
@@ -5063,6 +5067,16 @@ msgstr ""
 #: src/Household.tsx
 msgid "Can look and ask, but not change anything"
 msgstr "Może przeglądać i pytać, ale niczego nie zmienia"
+
+#: src/Settings.tsx
+#, fuzzy
+#| msgid "Off: it can search and ask, but not add, change or remove anything."
+msgid "Can search and ask, but not add, change or remove anything."
+msgstr "Wyłączone: może szukać i pytać, ale nie dodawać, zmieniać ani usuwać."
+
+#: src/Settings.tsx
+msgid "Can't delete things, mark them gone or merge them."
+msgstr ""
 
 #: src/Nav.tsx src/Tracking.tsx
 msgid "Can't find"
@@ -7095,7 +7109,7 @@ msgstr ""
 "Ustawienia konta są tu zablokowane — załóż własne konto, aby wypróbować i je."
 
 #: src/Everything.tsx src/ItemSearch.tsx src/Nav.tsx src/NotFound.tsx
-#: src/PayOff.tsx src/TabBar.tsx
+#: src/PayOff.tsx src/Settings.tsx src/TabBar.tsx
 msgid "Everything"
 msgstr "Wszystko"
 
@@ -9800,6 +9814,12 @@ msgstr ""
 msgid "Let it add and change things"
 msgstr "Pozwól dodawać i zmieniać rzeczy"
 
+#: src/Connect.tsx
+#, fuzzy
+#| msgid "Add, change and remove things there"
+msgid "Let it remove things too"
+msgstr "Dodawać, zmieniać i usuwać tam rzeczy"
+
 #: src/App.tsx
 msgid "Light"
 msgstr "Jasny"
@@ -10803,6 +10823,10 @@ msgstr "Bez paragonu ani instrukcji"
 msgid "No reminders sent yet"
 msgstr "Nie wysłano jeszcze żadnych przypomnień"
 
+#: src/Settings.tsx
+msgid "No removing"
+msgstr ""
+
 #: src/ImportHomeAssistant.tsx
 msgid "No room in Home Assistant"
 msgstr "Bez pomieszczenia w Home Assistant"
@@ -11508,6 +11532,14 @@ msgstr "Licznik przebiegu"
 #: src/Security.tsx src/Server.tsx
 msgid "Off"
 msgstr "Wyłączone"
+
+#: src/Connect.tsx
+#, fuzzy
+#| msgid "Off: it can search and ask, but not add, change or remove anything."
+msgid ""
+"Off: it can add and change things, but not delete them, mark them gone or "
+"merge them."
+msgstr "Wyłączone: może szukać i pytać, ale nie dodawać, zmieniać ani usuwać."
 
 #: src/Connect.tsx
 msgid "Off: it can search and ask, but not add, change or remove anything."
@@ -13984,6 +14016,12 @@ msgstr "Przeszukaj swoje rzeczy"
 #: src/Videos.tsx
 msgid "Search YouTube"
 msgstr "Szukaj na YouTube"
+
+#: src/Settings.tsx
+#, fuzzy
+#| msgid "Add, change and remove things there"
+msgid "Search, ask, add, change and remove things."
+msgstr "Dodawać, zmieniać i usuwać tam rzeczy"
 
 #: src/Nav.tsx
 msgid "Search…"
@@ -16943,6 +16981,12 @@ msgstr "Co się stało"
 msgid "What is it?"
 msgstr "Co to jest?"
 
+#: src/Settings.tsx
+#, fuzzy
+#| msgid "What a scan does"
+msgid "What it can do"
+msgstr "Co robi skan"
+
 #: src/Maintenance.tsx
 msgid "What it says now ({unit}"
 msgstr "Co teraz pokazuje ({unit}"
@@ -17747,6 +17791,13 @@ msgstr "Powiększ"
 #: src/DocumentViewer.tsx src/PhotoViewer.tsx
 msgid "Zoom out"
 msgstr "Pomniejsz"
+
+#~ msgid ""
+#~ "<0>Read-only</0><1>Can search and ask, but not add, change or remove "
+#~ "anything.</1>"
+#~ msgstr ""
+#~ "<0>Tylko do odczytu</0><1>Może szukać i pytać, ale nie dodawać, zmieniać "
+#~ "ani usuwać.</1>"
 
 #~ msgid "Worth, room by room"
 #~ msgstr "Wartość według pomieszczeń"

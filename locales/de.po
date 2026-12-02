@@ -2203,12 +2203,6 @@ msgstr ""
 msgid "<0>Possible recalls — check the model:</0>"
 msgstr ""
 
-#: src/Settings.tsx
-msgid ""
-"<0>Read-only</0><1>Can search and ask, but not add, change or remove "
-"anything.</1>"
-msgstr ""
-
 #: src/Search.tsx
 msgid "<0>Recent searches</0>"
 msgstr ""
@@ -2987,6 +2981,14 @@ msgstr ""
 
 #: src/App.tsx
 msgid "Add an item…"
+msgstr ""
+
+#: src/Connect.tsx
+msgid "Add and change things there, but not remove them"
+msgstr ""
+
+#: src/Settings.tsx
+msgid "Add and change, no removing"
 msgstr ""
 
 #: src/Notifications.tsx
@@ -4337,6 +4339,14 @@ msgstr ""
 
 #: src/Household.tsx
 msgid "Can look and ask, but not change anything"
+msgstr ""
+
+#: src/Settings.tsx
+msgid "Can search and ask, but not add, change or remove anything."
+msgstr ""
+
+#: src/Settings.tsx
+msgid "Can't delete things, mark them gone or merge them."
 msgstr ""
 
 #: src/Nav.tsx src/Tracking.tsx
@@ -6266,7 +6276,7 @@ msgid ""
 msgstr ""
 
 #: src/Everything.tsx src/ItemSearch.tsx src/Nav.tsx src/NotFound.tsx
-#: src/PayOff.tsx src/TabBar.tsx
+#: src/PayOff.tsx src/Settings.tsx src/TabBar.tsx
 msgid "Everything"
 msgstr ""
 
@@ -8722,6 +8732,10 @@ msgstr ""
 msgid "Let it add and change things"
 msgstr ""
 
+#: src/Connect.tsx
+msgid "Let it remove things too"
+msgstr ""
+
 #: src/App.tsx
 msgid "Light"
 msgstr ""
@@ -9670,6 +9684,10 @@ msgstr ""
 msgid "No reminders sent yet"
 msgstr ""
 
+#: src/Settings.tsx
+msgid "No removing"
+msgstr ""
+
 #: src/ImportHomeAssistant.tsx
 msgid "No room in Home Assistant"
 msgstr ""
@@ -10340,6 +10358,12 @@ msgstr ""
 
 #: src/Security.tsx src/Server.tsx
 msgid "Off"
+msgstr ""
+
+#: src/Connect.tsx
+msgid ""
+"Off: it can add and change things, but not delete them, mark them gone or "
+"merge them."
 msgstr ""
 
 #: src/Connect.tsx
@@ -12664,6 +12688,10 @@ msgstr ""
 
 #: src/Videos.tsx
 msgid "Search YouTube"
+msgstr ""
+
+#: src/Settings.tsx
+msgid "Search, ask, add, change and remove things."
 msgstr ""
 
 #: src/Nav.tsx
@@ -15404,6 +15432,10 @@ msgstr ""
 #: src/App.tsx src/Collections.tsx src/QuickAdd.tsx src/RoomScan.tsx
 #: src/Walkthrough.tsx
 msgid "What is it?"
+msgstr ""
+
+#: src/Settings.tsx
+msgid "What it can do"
 msgstr ""
 
 #: src/Maintenance.tsx
