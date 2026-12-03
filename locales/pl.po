@@ -8849,6 +8849,10 @@ msgstr "W dokumentach"
 msgid "In Ferret"
 msgstr "W Ferret"
 
+#: src/ItemPage.tsx
+msgid "In Ferret twice? Merge with…"
+msgstr ""
+
 #: src/ImportHomeAssistant.tsx
 msgid "In Ferret: {place}"
 msgstr "W Ferret: {place}"
@@ -9032,6 +9036,11 @@ msgstr "Zaproś domowników"
 #: src/Maintenance.tsx
 msgid "Invoice or photos"
 msgstr "Faktura lub zdjęcia"
+
+#: src/Duplicates.tsx
+msgid ""
+"Is {name} in Ferret twice? Pick the other one, then choose which to keep."
+msgstr ""
 
 #: src/Loans.tsx
 msgid "Is {name} yours now?"
@@ -10222,6 +10231,12 @@ msgstr "Połącz"
 #: src/Duplicates.tsx
 msgid "Merge two things"
 msgstr "Połącz dwie rzeczy"
+
+#: src/Duplicates.tsx
+#, fuzzy
+#| msgid "Merge…"
+msgid "Merge with…"
+msgstr "Połącz…"
 
 #: src/Duplicates.tsx
 msgid "Merge…"
@@ -15500,6 +15515,12 @@ msgid ""
 "The old secret also signs until {until}, so the receiver can switch over."
 msgstr ""
 "Stary sekret też podpisuje do {until}, żeby odbiorca zdążył się przestawić."
+
+#: src/Duplicates.tsx
+#, fuzzy
+#| msgid "The photo to name"
+msgid "The other one"
+msgstr "Zdjęcie do nazwania"
 
 #: src/Walkthrough.tsx
 msgid "The photo to name"

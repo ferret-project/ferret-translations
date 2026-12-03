@@ -7851,6 +7851,10 @@ msgstr ""
 msgid "In Ferret"
 msgstr ""
 
+#: src/ItemPage.tsx
+msgid "In Ferret twice? Merge with…"
+msgstr ""
+
 #: src/ImportHomeAssistant.tsx
 msgid "In Ferret: {place}"
 msgstr ""
@@ -8015,6 +8019,11 @@ msgstr ""
 
 #: src/Maintenance.tsx
 msgid "Invoice or photos"
+msgstr ""
+
+#: src/Duplicates.tsx
+msgid ""
+"Is {name} in Ferret twice? Pick the other one, then choose which to keep."
 msgstr ""
 
 #: src/Loans.tsx
@@ -9108,6 +9117,10 @@ msgstr ""
 
 #: src/Duplicates.tsx
 msgid "Merge two things"
+msgstr ""
+
+#: src/Duplicates.tsx
+msgid "Merge with…"
 msgstr ""
 
 #: src/Duplicates.tsx
@@ -14073,6 +14086,10 @@ msgstr ""
 #: src/Webhooks.tsx
 msgid ""
 "The old secret also signs until {until}, so the receiver can switch over."
+msgstr ""
+
+#: src/Duplicates.tsx
+msgid "The other one"
 msgstr ""
 
 #: src/Walkthrough.tsx
