@@ -90,10 +90,8 @@ msgid " · from {issuer}"
 msgstr " · z {issuer}"
 
 #: src/History.tsx
-#, fuzzy
-#| msgid "from a Ferret export"
 msgid " · from the export"
-msgstr "z eksportu Ferret"
+msgstr " · z eksportu"
 
 #: src/Shopping.tsx
 msgid " · keep at least {minQuantity}"
@@ -345,20 +343,17 @@ msgstr ""
 #. placeholder {1}: s.readThisYear.year
 #. placeholder {2}: s.readThisYear.year
 #: src/Reading.tsx
-#, fuzzy
-#| msgid "{0, plural, one {# looked up} other {# looked up}}"
 msgid "{0, plural, one {# book read in {1}} other {# books read in {2}}}"
 msgstr ""
-"{0, plural, one {Sprawdzono #} few {Sprawdzono #} many {Sprawdzono #} other "
-"{Sprawdzono #}}"
+"{0, plural, one {# książka przeczytana w {1}} few {# książki przeczytane w "
+"{2}} many {# książek przeczytanych w {2}} other {# książki przeczytanej w "
+"{2}}}"
 
 #. placeholder {0}: p.count
 #: src/Reading.tsx
-#, fuzzy
-#| msgid "{count, plural, one {# book} other {# books}}"
 msgid "{0, plural, one {# book} other {# books}}"
 msgstr ""
-"{count, plural, one {# książka} few {# książki} many {# książek} other {# "
+"{0, plural, one {# książka} few {# książki} many {# książek} other {# "
 "książki}}"
 
 #. placeholder {0}: s.brands
@@ -625,21 +620,17 @@ msgstr ""
 
 #. placeholder {0}: s.linked
 #: src/ReadingServers.tsx
-#, fuzzy
-#| msgid "{0, plural, one {# room} other {# rooms}}"
 msgid "{0, plural, one {# on your books} other {# on your books}}"
 msgstr ""
-"{0, plural, one {# pomieszczenie} few {# pomieszczenia} many {# pomieszczeń} "
-"other {# pomieszczenia}}"
+"{0, plural, one {# przy twoich książkach} few {# przy twoich książkach} many "
+"{# przy twoich książkach} other {# przy twoich książkach}}"
 
 #. placeholder {0}: c.owned
 #: src/Reading.tsx
-#, fuzzy
-#| msgid "{0, plural, one {# row} other {# rows}}"
 msgid "{0, plural, one {# owned} other {# owned}}"
 msgstr ""
-"{0, plural, one {# wiersz} few {# wiersze} many {# wierszy} other {# "
-"wiersza}}"
+"{0, plural, one {# posiadana} few {# posiadane} many {# posiadanych} other "
+"{# posiadanej}}"
 
 #. placeholder {0}: suggested.length
 #: src/Parts.tsx
@@ -807,12 +798,10 @@ msgstr ""
 
 #. placeholder {0}: k.toGet
 #: src/Kits.tsx
-#, fuzzy
-#| msgid "{0, plural, one {# file to add} other {# files to add}}"
 msgid "{0, plural, one {# still to get} other {# still to get}}"
 msgstr ""
-"{0, plural, one {# plik do dodania} few {# pliki do dodania} many {# plików "
-"do dodania} other {# pliku do dodania}}"
+"{0, plural, one {# jeszcze do zdobycia} few {# jeszcze do zdobycia} many {# "
+"jeszcze do zdobycia} other {# jeszcze do zdobycia}}"
 
 #. placeholder {0}: c.suggestedTasks
 #: src/ToConfirm.tsx
@@ -959,18 +948,16 @@ msgstr "{0, plural, one {# raz} few {# razy} many {# razy} other {# razy}}"
 
 #. placeholder {0}: s.titles
 #: src/ReadingServers.tsx
-#, fuzzy
-#| msgid "{0, plural, one {# time} other {# times}}"
 msgid "{0, plural, one {# title} other {# titles}}"
-msgstr "{0, plural, one {# raz} few {# razy} many {# razy} other {# razy}}"
+msgstr ""
+"{0, plural, one {# tytuł} few {# tytuły} many {# tytułów} other {# tytułu}}"
 
 #. placeholder {0}: s.toCheck
 #: src/ReadingServers.tsx
-#, fuzzy
-#| msgid "{0, plural, one {# match} other {# matches}}"
 msgid "{0, plural, one {# to check} other {# to check}}"
 msgstr ""
-"{0, plural, one {# wynik} few {# wyniki} many {# wyników} other {# wyniku}}"
+"{0, plural, one {# do sprawdzenia} few {# do sprawdzenia} many {# do "
+"sprawdzenia} other {# do sprawdzenia}}"
 
 #. placeholder {0}: d.attempts
 #: src/Webhooks.tsx
@@ -1009,12 +996,10 @@ msgstr ""
 
 #. placeholder {0}: c.wanted
 #: src/Reading.tsx
-#, fuzzy
-#| msgid "{0, plural, one {# scanned} other {# scanned}}"
 msgid "{0, plural, one {# wanted} other {# wanted}}"
 msgstr ""
-"{0, plural, one {Zeskanowano #} few {Zeskanowano #} many {Zeskanowano #} "
-"other {Zeskanowano #}}"
+"{0, plural, one {# poszukiwana} few {# poszukiwane} many {# poszukiwanych} "
+"other {# poszukiwanej}}"
 
 #. placeholder {0}: c.warranties
 #: src/ImportFerret.tsx
@@ -1140,23 +1125,20 @@ msgstr ""
 
 #. placeholder {0}: copy.documents
 #: src/ItemEditor.tsx
-#, fuzzy
-#| msgid "{0, plural, one {# document} other {# documents}}"
 msgid ""
 "{0, plural, one {Bring its document along} other {Bring its # documents "
 "along}}"
 msgstr ""
-"{0, plural, one {# dokument} few {# dokumenty} many {# dokumentów} other {# "
-"dokumentu}}"
+"{0, plural, one {Zabierz jej dokument} few {Zabierz jej # dokumenty} many "
+"{Zabierz jej # dokumentów} other {Zabierz jej # dokumentu}}"
 
 #. placeholder {0}: copy.photos
 #: src/ItemEditor.tsx
-#, fuzzy
-#| msgid "{0, plural, one {# photo} other {# photos}}"
 msgid ""
 "{0, plural, one {Bring its photo along} other {Bring its # photos along}}"
 msgstr ""
-"{0, plural, one {# zdjęcie} few {# zdjęcia} many {# zdjęć} other {# zdjęcia}}"
+"{0, plural, one {Zabierz jej zdjęcie} few {Zabierz jej # zdjęcia} many "
+"{Zabierz jej # zdjęć} other {Zabierz jej # zdjęcia}}"
 
 #. placeholder {0}: first.data!.checking ?? 0
 #: src/App.tsx
@@ -1214,33 +1196,27 @@ msgstr ""
 
 #. placeholder {0}: seen.counts.history
 #: src/ImportFerret.tsx
-#, fuzzy
-#| msgid ""
-#| "{0, plural, one {# price has changed:} other {# prices have changed:}}"
 msgid ""
 "{0, plural, one {Its history (# line) and stock changes} other {Its history "
 "(# lines) and stock changes}}"
 msgstr ""
-"{0, plural, one {Zmieniła się # cena:} few {Zmieniły się # ceny:} many "
-"{Zmieniło się # cen:} other {Zmieniło się # ceny:}}"
+"{0, plural, one {Jej historię (# wpis) i zmiany zapasu} few {Jej historię (# "
+"wpisy) i zmiany zapasu} many {Jej historię (# wpisów) i zmiany zapasu} other "
+"{Jej historię (# wpisu) i zmiany zapasu}}"
 
 #. placeholder {0}: seen.counts.history
 #: src/ImportFerret.tsx
-#, fuzzy
-#| msgid "{0, plural, one {Import # thing} other {Import # things}}"
 msgid "{0, plural, one {Its history (# line)} other {Its history (# lines)}}"
 msgstr ""
-"{0, plural, one {Zaimportuj # rzecz} few {Zaimportuj # rzeczy} many "
-"{Zaimportuj # rzeczy} other {Zaimportuj # rzeczy}}"
+"{0, plural, one {Jej historię (# wpis)} few {Jej historię (# wpisy)} many "
+"{Jej historię (# wpisów)} other {Jej historię (# wpisu)}}"
 
 #. placeholder {0}: seen.counts.loans
 #: src/ImportFerret.tsx
-#, fuzzy
-#| msgid "{0, plural, one {In # place} other {In # places}}"
 msgid "{0, plural, one {Its loan} other {Its # loans}}"
 msgstr ""
-"{0, plural, one {W # miejscu} few {W # miejscach} many {W # miejscach} other "
-"{W # miejsca}}"
+"{0, plural, one {Jej pożyczkę} few {Jej # pożyczki} many {Jej # pożyczek} "
+"other {Jej # pożyczki}}"
 
 #. placeholder {0}: scan.photos
 #: src/RoomScan.tsx
@@ -1305,15 +1281,10 @@ msgstr ""
 
 #. placeholder {0}: toPack.length
 #: src/Kits.tsx
-#, fuzzy
-#| msgid ""
-#| "{0, plural, one {Select the # thing on this page} other {Select all # on "
-#| "this page}}"
 msgid "{0, plural, one {Pack the last one} other {Pack all # that are left}}"
 msgstr ""
-"{0, plural, one {Zaznacz # rzecz na tej stronie} few {Zaznacz wszystkie # na "
-"tej stronie} many {Zaznacz wszystkie # na tej stronie} other {Zaznacz "
-"wszystkie # na tej stronie}}"
+"{0, plural, one {Spakuj ostatnią} few {Spakuj wszystkie # pozostałe} many "
+"{Spakuj wszystkie # pozostałych} other {Spakuj wszystkie # pozostałej}}"
 
 #. placeholder {0}: unused.length
 #: src/Labels.tsx
@@ -1327,10 +1298,10 @@ msgstr ""
 
 #. placeholder {0}: r.timesRead
 #: src/Reading.tsx
-#, fuzzy
-#| msgid "{0, plural, one {# time} other {# times}}"
 msgid "{0, plural, one {read # time} other {read # times}}"
-msgstr "{0, plural, one {# raz} few {# razy} many {# razy} other {# razy}}"
+msgstr ""
+"{0, plural, one {przeczytana # raz} few {przeczytana # razy} many "
+"{przeczytana # razy} other {przeczytana # razy}}"
 
 #. placeholder {0}: r.documents
 #: src/Gone.tsx
@@ -1425,11 +1396,10 @@ msgstr ""
 
 #. placeholder {0}: it.contents
 #: src/Kits.tsx
-#, fuzzy
-#| msgid "{0, plural, one {# thing} other {# things}}"
 msgid "{0, plural, one {With # thing inside} other {With # things inside}}"
 msgstr ""
-"{0, plural, one {# rzecz} few {# rzeczy} many {# rzeczy} other {# rzeczy}}"
+"{0, plural, one {Z # rzeczą w środku} few {Z # rzeczami w środku} many {Z # "
+"rzeczami w środku} other {Z # rzeczy w środku}}"
 
 #. placeholder {0}: row.have.length
 #: src/MusicScan.tsx
@@ -1442,14 +1412,12 @@ msgstr ""
 
 #. placeholder {0}: r.reads.length
 #: src/Reading.tsx
-#, fuzzy
-#| msgid "{0, plural, one {# repair} other {# repairs}}"
 msgid "{0, plural, one {Your read} other {Your # reads}}"
 msgstr ""
-"{0, plural, one {# naprawa} few {# naprawy} many {# napraw} other {# "
-"naprawy}}"
+"{0, plural, one {Twoje czytanie} few {Twoje # czytania} many {Twoich # "
+"czytań} other {Twoje # czytania}}"
 
-#. placeholder {0}: /** * Settings → Server → AI prompts (the server admin): extra instructions added to the end of one of Ferret's built-in * prompts, for people steering their own models. Added to, never replacing (lib/ai-prompts.ts on the server), so the * reply's shape and later fixes to the prompts stay. Advanced on purpose: a bad instruction makes AI worse everywhere. */ import type { PromptKind } from "@ferret/shared"; import { PROMPT_EXTRA_MAX } from "@ferret/shared/utils"; import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query"; import { useEffect, useState } from "react"; import type { MessageDescriptor } from "@lingui/core"; import { msg, t } from "@lingui/core/macro"; import { Trans } from "@lingui/react/macro"; import { api } from "./lib/api"; import { HelpLink } from "./HelpLink"; export const PROMPT_NAMES: Record<PromptKind, MessageDescriptor> = { photo: msg`Photos of things`, document: msg`Documents (receipts, manuals, warranties)`, describe: msg`Describe it (typed or spoken)`, roomScan: msg`Room scans`, ask: msg`Ask Ferret`, }; export function AiPrompts() { const qc = useQueryClient(); const status = useQuery({ queryKey: ["server-prompts"], queryFn: api.promptSettings }); const [kind, setKind] = useState<PromptKind>("photo"); const [draft, setDraft] = useState(""); const [confirming, setConfirming] = useState(false); const prompts = status.data?.data; const current = prompts?.find((p) => p.kind === kind); const save = useMutation({ mutationFn: (extra: string | null) => api.setPromptExtra(kind, extra), onSuccess: (data) => { qc.setQueryData(["server-prompts"], data); setConfirming(false); }, }); // The box shows the chosen prompt's saved instructions — again after switching prompts or saving. useEffect(() => setDraft(current?.extra ?? ""), [current?.kind, current?.extra]); if (!prompts || !current) return null; const dirty = draft.trim() !== (current.extra ?? ""); return ( <section className="card" aria-labelledby="ai-prompts-title"> <div className="card-body gap-3"> <h2 id="ai-prompts-title" className="card-title flex flex-wrap items-center gap-2"> <span className="icon-[tabler--message-cog] size-5 text-primary" /> <Trans>AI prompts</Trans> <span className="badge badge-soft badge-warning badge-sm"><Trans>Advanced</Trans></span> <HelpLink page="hosting/ai.html#ai-prompts" label={t`AI prompts`} /> </h2> <p className="text-sm text-base-content/70"> <Trans>Add your own instructions to the end of what Ferret asks its AI models — for example "For video games, the brand is the publisher". Ferret's own instructions stay, and improvements to them still arrive with updates. Instructions that fight Ferret's can make AI worse for every household on this server; reset them if answers look odd.</Trans> </p> <label className="flex flex-col gap-1"> <span className="text-sm font-medium"><Trans>Prompt</Trans></span> <select className="select" value={kind} onChange={(e) => { setKind(e.target.value as PromptKind); setConfirming(false); save.reset(); }}> {prompts.map((p) => ( <option key={p.kind} value={p.kind}> {p.extra ? t`${t(PROMPT_NAMES[p.kind])} — changed` : t(PROMPT_NAMES[p.kind])} </option> ))} </select> </label> <details className="rounded-box border border-base-content/15"> <summary className="cursor-pointer px-3 py-2 text-sm font-medium"><Trans>Ferret's built-in prompt</Trans></summary> {/* The prompt itself, in English as the model gets it. */} <pre className="max-h-80 overflow-auto whitespace-pre-wrap break-words border-t border-base-content/15 px-3 py-2 text-xs">{current.builtIn}</pre> </details> <label className="flex flex-col gap-1"> <span className="text-sm font-medium"><Trans>Your extra instructions</Trans></span> <textarea className="textarea min-h-28" value={draft} maxLength={PROMPT_EXTRA_MAX} placeholder={t`None — the built-in prompt as it is`} onChange={(e) => setDraft(e.target.value)} /> <span className="text-xs text-base-content/70"><Trans>Added after the built-in prompt, in the language you write them in (English works best).</Trans></span> </label> <div className="flex flex-wrap items-center gap-2"> <button type="button" className="btn btn-primary" disabled={!dirty || save.isPending} onClick={() => save.mutate(draft.trim() || null)}> <Trans>Save</Trans> </button> {current.extra && !confirming && ( <button type="button" className="btn btn-soft" disabled={save.isPending} onClick={() => setConfirming(true)}> <Trans>Reset to default</Trans> </button> )} {confirming && ( <span className="flex flex-wrap items-center gap-2"> <span className="text-sm"><Trans>Remove your instructions from this prompt?</Trans></span> <button type="button" className="btn btn-error btn-soft" disabled={save.isPending} onClick={() => save.mutate(null)}> <Trans>Reset</Trans> </button> <button type="button" className="btn btn-text" onClick={() => setConfirming(false)}> <Trans>Cancel</Trans> </button> </span> )} </div> {save.isError && <div className="alert alert-soft alert-error">{save.error.message}</div>} </div> </section> ); } 
+#. placeholder {0}: /** * Settings → Server → AI prompts (the server admin): extra instructions added to the end of one of Ferret's built-in * prompts, for people steering their own models. Added to, never replacing (lib/ai-prompts.ts on the server), so the * reply's shape and later fixes to the prompts stay. Advanced on purpose: a bad instruction makes AI worse everywhere. */ import type { PromptKind } from "@ferret/shared"; import { PROMPT_EXTRA_MAX } from "@ferret/shared/utils"; import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query"; import { useEffect, useState } from "react"; import type { MessageDescriptor } from "@lingui/core"; import { msg, t } from "@lingui/core/macro"; import { Trans } from "@lingui/react/macro"; import { api } from "./lib/api"; import { HelpLink } from "./HelpLink"; export const PROMPT_NAMES: Record<PromptKind, MessageDescriptor> = { photo: msg`Photos of things`, document: msg`Documents (receipts, manuals, warranties)`, describe: msg`Describe it (typed or spoken)`, roomScan: msg`Room scans`, ask: msg`Ask Ferret`, }; export function AiPrompts() { const qc = useQueryClient(); const status = useQuery({ queryKey: ["server-prompts"], queryFn: api.promptSettings }); const [kind, setKind] = useState<PromptKind>("photo"); const [draft, setDraft] = useState(""); const [confirming, setConfirming] = useState(false); const prompts = status.data?.data; const current = prompts?.find((p) => p.kind === kind); const save = useMutation({ mutationFn: (extra: string | null) => api.setPromptExtra(kind, extra), onSuccess: (data) => { qc.setQueryData(["server-prompts"], data); setConfirming(false); }, }); // The box shows the chosen prompt's saved instructions — again after switching prompts or saving. useEffect(() => setDraft(current?.extra ?? ""), [current?.kind, current?.extra]); if (!prompts || !current) return null; const dirty = draft.trim() !== (current.extra ?? ""); return ( <section className="card" aria-labelledby="ai-prompts-title"> <div className="card-body gap-3"> <h2 id="ai-prompts-title" className="card-title flex flex-wrap items-center gap-2"> <span className="icon-[tabler--message-cog] size-5 text-primary" /> <Trans>AI prompts</Trans> <span className="badge badge-soft badge-warning badge-sm"><Trans>Advanced</Trans></span> <HelpLink page="hosting/ai.html#ai-prompts" label={t`AI prompts`} /> </h2> <p className="text-sm text-base-content/70"> <Trans>Add your own instructions to the end of what Ferret asks its AI models — for example "For video games, the brand is the publisher". Ferret's own instructions stay, and improvements to them still arrive with updates. Instructions that fight Ferret's can make AI worse for every household on this server; reset them if answers look odd.</Trans> </p> <label className="flex flex-col gap-1"> <span className="text-sm font-medium"><Trans>Prompt</Trans></span> <select className="select" value={kind} onChange={(e) => { setKind(e.target.value as PromptKind); setConfirming(false); save.reset(); }}> {prompts.map((p) => ( <option key={p.kind} value={p.kind}> {p.extra ? t`${t(PROMPT_NAMES[p.kind])} — changed` : t(PROMPT_NAMES[p.kind])} </option> ))} </select> </label> <details className="rounded-box border border-base-content/15"> <summary className="cursor-pointer px-3 py-2 text-sm font-medium"><Trans>Ferret's built-in prompt</Trans></summary> {/* The prompt itself, in English as the model gets it. */} <pre className="max-h-80 overflow-auto whitespace-pre-wrap break-words border-t border-base-content/15 px-3 py-2 text-xs">{current.builtIn}</pre> </details> <label className="flex flex-col gap-1"> <span className="text-sm font-medium"><Trans>Your extra instructions</Trans></span> <textarea className="textarea min-h-28" value={draft} maxLength={PROMPT_EXTRA_MAX} placeholder={t`None — the built-in prompt as it is`} onChange={(e) => setDraft(e.target.value)} /> <span className="text-xs text-base-content/70"><Trans>Added after the built-in prompt, in the language you write them in (English works best).</Trans></span> </label> <div className="flex flex-wrap items-center gap-2"> <button type="button" className="btn btn-primary" disabled={!dirty || save.isPending} onClick={() => save.mutate(draft.trim() || null)}> <Trans>Save</Trans> </button> {current.extra && !confirming && ( <button type="button" className="btn btn-soft" disabled={save.isPending} onClick={() => setConfirming(true)}> <Trans>Reset to default</Trans> </button> )} {confirming && ( <span className="flex flex-wrap items-center gap-2"> <span className="text-sm"><Trans>Remove your instructions from this prompt?</Trans></span> <button type="button" className="btn btn-error btn-soft" disabled={save.isPending} onClick={() => save.mutate(null)}> <Trans>Reset</Trans> </button> <button type="button" className="btn btn-text" onClick={() => setConfirming(false)}> <Trans>Cancel</Trans> </button> </span> )} </div> {save.isError && <div className="alert alert-soft alert-error">{save.error.message}</div>} </div> </section> ); }
 #: src/Prompts.tsx
 msgid "{0} — changed"
 msgstr "{0} — zmieniono"
@@ -1508,7 +1476,7 @@ msgstr "Do twojego konta Ferret podłączono: {app}"
 
 #: src/Kits.tsx
 msgid "{back} of {started} put back"
-msgstr ""
+msgstr "Odłożone z powrotem: {back} z {started}"
 
 #: src/Labels.tsx
 msgid "{brand} (label printer)"
@@ -1725,14 +1693,13 @@ msgstr ""
 "miesiąca}}"
 
 #: ../server/src/lib/attention.ts
-#, fuzzy
-#| msgid "{0, plural, one {# new document} other {# new documents}}"
 msgid ""
 "{count, plural, one {A new volume of {name} is out} other {# new volumes of "
 "{name} are out}}"
 msgstr ""
-"{0, plural, one {# nowy dokument} few {# nowe dokumenty} many {# nowych "
-"dokumentów} other {# nowego dokumentu}}"
+"{count, plural, one {Wyszedł nowy tom serii {name}} few {Wyszły # nowe tomy "
+"serii {name}} many {Wyszło # nowych tomów serii {name}} other {Wyszło # "
+"nowego tomu serii {name}}}"
 
 #: src/lib/words.ts
 msgid "{count, plural, one {a week} other {# weeks}}"
@@ -1779,14 +1746,12 @@ msgid "{count} couldn't go up: {error}"
 msgstr "Nie udało się przesłać ({count}): {error}"
 
 #: src/Series.tsx
-#, fuzzy
-#| msgid "{count} not imported"
 msgid "{count} in it"
-msgstr "Nie zaimportowano: {count}"
+msgstr "{count} w środku"
 
 #: src/Series.tsx
 msgid "{count} new ones are out — Want them, or put them aside."
-msgstr ""
+msgstr "Wyszły {count} nowe — dodaj je do poszukiwanych albo odłóż na bok."
 
 #: src/PhotoAdd.tsx
 msgid "{count} new things, one photo each"
@@ -1801,10 +1766,8 @@ msgid "{count} of them"
 msgstr "{count} szt."
 
 #: src/Series.tsx
-#, fuzzy
-#| msgid "{count} to go"
 msgid "{count} on {source}"
-msgstr "Zostało: {count}"
+msgstr "{count} w {source}"
 
 #: src/Walkthrough.tsx
 msgid "{count} photographed"
@@ -1994,16 +1957,12 @@ msgid "{format} of {format2}"
 msgstr "{format} z {format2}"
 
 #: src/ReadingServers.tsx
-#, fuzzy
-#| msgid "{format} of {format2}"
 msgid "{format} on {server}"
-msgstr "{format} z {format2}"
+msgstr "{format} na {server}"
 
 #: src/Reading.tsx
-#, fuzzy
-#| msgid "Import progress"
 msgid "{format} progress"
-msgstr "Postęp importu"
+msgstr "Postęp: {format}"
 
 #: src/Server.tsx
 msgid "{free} free of {total}"
@@ -2157,10 +2116,8 @@ msgstr ""
 "many {# nie do znalezienia} other {# nie do znalezienia}}"
 
 #: src/Series.tsx
-#, fuzzy
-#| msgid "Nothing missing"
 msgid "{missing} missing"
-msgstr "Nic nie zaginęło"
+msgstr "Brakuje: {missing}"
 
 #: src/Suggestions.tsx
 msgid "{months, plural, one {# month} other {# months}}"
@@ -2194,10 +2151,10 @@ msgid "{n, plural, one {# mile} other {# miles}}"
 msgstr "{n, plural, one {# mila} few {# mile} many {# mil} other {# mili}}"
 
 #: src/Reading.tsx
-#, fuzzy
-#| msgid "{0, plural, one {# try} other {# tries}}"
 msgid "{n, plural, one {# star} other {# stars}}"
-msgstr "{0, plural, one {# próba} few {# próby} many {# prób} other {# próby}}"
+msgstr ""
+"{n, plural, one {# gwiazdka} few {# gwiazdki} many {# gwiazdek} other {# "
+"gwiazdki}}"
 
 #: src/Browse.tsx src/Catalog.tsx src/Collections.tsx src/Everything.tsx
 #: src/lib/places.ts
@@ -2230,20 +2187,16 @@ msgid "{name} collection"
 msgstr "Kolekcja {name}"
 
 #: src/Reading.tsx
-#, fuzzy
-#| msgid "{name} isn't needed"
 msgid "{name} didn't finish it"
-msgstr "{name} nie jest potrzebne"
+msgstr "{name} nie skończył(a) jej"
 
 #: src/Reading.tsx
 msgid "{name} finished it on {date}"
-msgstr ""
+msgstr "{name} przeczytał(a) ją {date}"
 
 #: src/Reading.tsx
-#, fuzzy
-#| msgid "{name} is ready"
 msgid "{name} has read it"
-msgstr "{name} jest gotowy"
+msgstr "{name} ją przeczytał(a)"
 
 #: src/Browse.tsx
 msgid "{name} in Apple Maps"
@@ -2258,10 +2211,8 @@ msgid "{name} is in the trolley"
 msgstr "{name} jest w koszyku"
 
 #: src/Reading.tsx
-#, fuzzy
-#| msgid "{name} is ready"
 msgid "{name} is reading it"
-msgstr "{name} jest gotowy"
+msgstr "{name} ją czyta"
 
 #: src/Settings.tsx
 msgid "{name} is ready"
@@ -2300,10 +2251,8 @@ msgid "{names} and {count} more"
 msgstr "{names} i jeszcze {count}"
 
 #: src/Reading.tsx
-#, fuzzy
-#| msgid "{name} is ready"
 msgid "{names} reading"
-msgstr "{name} jest gotowy"
+msgstr "Czytają: {names}"
 
 #: src/Overview.tsx
 msgid ""
@@ -2344,10 +2293,8 @@ msgid "{overdue} overdue"
 msgstr "Po terminie: {overdue}"
 
 #: src/Reading.tsx
-#, fuzzy
-#| msgid "{done} of {total} done"
 msgid "{owned} of {total}"
-msgstr "Zrobione: {done} z {total}"
+msgstr "{owned} z {total}"
 
 #: src/Loans.tsx
 msgid "{owner} lent it to you on {since}, to bring back by {due}."
@@ -2358,10 +2305,8 @@ msgid "{owner} lent it to you on {since}."
 msgstr "{owner} pożycza ci to od {since}."
 
 #: src/Kits.tsx
-#, fuzzy
-#| msgid "{ticked} of {total} ticked"
 msgid "{packed} of {things} packed"
-msgstr "Zaznaczono {ticked} z {total}"
+msgstr "Spakowane: {packed} z {things}"
 
 #: src/DocumentViewer.tsx
 msgid "{pages, plural, one {# page} other {# pages}}"
@@ -2374,10 +2319,8 @@ msgid "{pct}% of the limit"
 msgstr "{pct}% limitu"
 
 #: src/Reading.tsx
-#, fuzzy
-#| msgid "{percent}% complete"
 msgid "{percent}% · {format}"
-msgstr "Ukończono w {percent}%"
+msgstr "{percent}% · {format}"
 
 #: src/Collections.tsx
 msgid "{percent}% complete"
@@ -2549,6 +2492,8 @@ msgid ""
 "{server} keeps your place in this one: once you read on there, its number "
 "takes over again."
 msgstr ""
+"{server} pamięta, gdzie jesteś w tej książce: gdy poczytasz tam dalej, znów "
+"liczy się jego wynik."
 
 #: src/Server.tsx
 msgid "{service} API key"
@@ -2583,7 +2528,7 @@ msgstr ""
 
 #: src/Series.tsx
 msgid "{source} has no series by that name."
-msgstr ""
+msgstr "{source} nie ma serii o tej nazwie."
 
 #: src/ImportHomeAssistant.tsx
 msgid "{takenCount, plural, one {# change} other {# changes}}"
@@ -2761,6 +2706,9 @@ msgid ""
 "label is only needed for a code that belongs to this one thing, like an "
 "asset tag."
 msgstr ""
+"<0>{digits}</0> to już kod kreskowy rzeczy {name} — zeskanowanie go otwiera "
+"{name}. Etykieta jest potrzebna tylko dla kodu, który należy do tej jednej "
+"rzeczy, jak naklejka inwentarzowa."
 
 #: src/Boxes.tsx
 msgid ""
@@ -2768,6 +2716,9 @@ msgid ""
 "of it. Saved as {name}'s barcode, Ferret can look the product up with it, "
 "and scanning it opens {name}."
 msgstr ""
+"<0>{digits}</0> wygląda na kod kreskowy produktu, ten nadrukowany na każdym "
+"jego opakowaniu. Zapisany jako kod kreskowy rzeczy {name} pozwoli Ferret "
+"wyszukać produkt, a zeskanowanie go otworzy {name}."
 
 #: src/PlanUsage.tsx
 msgid ""
@@ -3251,7 +3202,7 @@ msgstr ""
 
 #: src/Webhooks.tsx
 msgid "A kit is packed (some or all of it)"
-msgstr ""
+msgstr "Zestaw jest spakowany (w części lub w całości)"
 
 #: src/Kits.tsx
 msgid ""
@@ -3259,10 +3210,14 @@ msgid ""
 "holiday lights — wherever each is kept. Pack it and each thing shows as "
 "packed, not in its place; unpack it and Ferret says where each one goes back."
 msgstr ""
+"Zestaw to rzeczy, które idą w parze — sprzęt kempingowy, zestaw awaryjny, "
+"lampki świąteczne — gdziekolwiek każda z nich leży. Spakuj go, a każda rzecz "
+"będzie widoczna jako spakowana, a nie na swoim miejscu; rozpakuj go, a "
+"Ferret powie, gdzie co odłożyć."
 
 #: src/Webhooks.tsx
 msgid "A kit is unpacked (some or all of it)"
-msgstr ""
+msgstr "Zestaw jest rozpakowany (w części lub w całości)"
 
 #: src/Walkthrough.tsx
 msgid ""
@@ -3329,7 +3284,7 @@ msgstr "Nowy link jest już w drodze na {unconfirmed}"
 
 #: src/Series.tsx
 msgid "A new one is out — Want it, or put it aside."
-msgstr ""
+msgstr "Wyszedł nowy tom — dodaj go do poszukiwanych albo odłóż na bok."
 
 #: src/ImportHomeAssistant.tsx
 msgid "A new place"
@@ -3340,16 +3295,12 @@ msgid "A new thing"
 msgstr "Nowa rzecz"
 
 #: src/ItemEditor.tsx
-#, fuzzy
-#| msgid ""
-#| "A new thing with the same details. Its serial number, place, notes, "
-#| "photos and labels start empty."
 msgid ""
 "A new thing with the same details. Its serial number, place, notes and "
 "labels start empty."
 msgstr ""
-"Nowa rzecz z tymi samymi danymi. Numer seryjny, miejsce, notatki, zdjęcia i "
-"etykiety będą puste."
+"Nowa rzecz z tymi samymi danymi. Jej numer seryjny, miejsce, notatki i "
+"etykiety są na początku puste."
 
 #: src/NewVersion.tsx
 msgid "A new version of Ferret is ready."
@@ -3491,10 +3442,8 @@ msgstr ""
 "możesz zaprosić do niego ludzi."
 
 #: src/Series.tsx
-#, fuzzy
-#| msgid "Whole series"
 msgid "A series?"
-msgstr "Cały serial"
+msgstr "Seria?"
 
 #: src/Labels.tsx
 msgid "A shelf or place"
@@ -3563,6 +3512,8 @@ msgid ""
 "A user of its own for Ferret, allowed only to read, is best. Ferret keeps it "
 "sealed and never shows it again."
 msgstr ""
+"Najlepiej osobny użytkownik dla Ferret, z prawem tylko do odczytu. Ferret "
+"przechowuje go zaszyfrowanego i nigdy więcej go nie pokazuje."
 
 #: src/Invite.tsx
 msgid "a viewer (look and ask, no changes)"
@@ -3810,16 +3761,12 @@ msgid "Add an item…"
 msgstr "Dodaj rzecz…"
 
 #: src/Connect.tsx
-#, fuzzy
-#| msgid "Adds and changes things, invites and manages people"
 msgid "Add and change things there, but not remove them"
-msgstr "Dodaje i zmienia rzeczy, zaprasza ludzi i nimi zarządza"
+msgstr "Dodaje i zmienia tam rzeczy, ale ich nie usuwa"
 
 #: src/Settings.tsx
-#, fuzzy
-#| msgid "Adds and changes things"
 msgid "Add and change, no removing"
-msgstr "Dodaje i zmienia rzeczy"
+msgstr "Dodawanie i zmiany, bez usuwania"
 
 #: src/Notifications.tsx
 msgid "Add and send a test"
@@ -4322,10 +4269,8 @@ msgid "Album and artist"
 msgstr "Album i wykonawca"
 
 #: src/Series.tsx
-#, fuzzy
-#| msgid "All {count} readings"
 msgid "All ({count})"
-msgstr "Wszystkie odczyty ({count})"
+msgstr "Wszystkie ({count})"
 
 #: src/Usage.tsx
 msgid "All {count} readings"
@@ -4406,19 +4351,19 @@ msgstr "Już wystawione:"
 
 #: src/ReadingServers.tsx
 msgid "Already on {server} as a comic"
-msgstr ""
+msgstr "Już jest na {server} jako komiks"
 
 #: src/ReadingServers.tsx
 msgid "Already on {server} as a PDF"
-msgstr ""
+msgstr "Już jest na {server} jako PDF"
 
 #: src/ReadingServers.tsx
 msgid "Already on {server} as an audiobook"
-msgstr ""
+msgstr "Już jest na {server} jako audiobook"
 
 #: src/ReadingServers.tsx
 msgid "Already on {server} as an e-book"
-msgstr ""
+msgstr "Już jest na {server} jako e-book"
 
 #: src/PayOff.tsx
 msgid "Also by email"
@@ -4491,6 +4436,8 @@ msgid ""
 "An address on this server's own network can only be connected by whoever "
 "runs this Ferret."
 msgstr ""
+"Adres w sieci tego serwera może podłączyć tylko osoba, która prowadzi ten "
+"Ferret."
 
 #: src/Invite.tsx
 msgid "an admin"
@@ -4506,13 +4453,15 @@ msgstr ""
 
 #: src/ReadingServers.tsx
 msgid "An API key (Komga → Account → API keys), or your email and password."
-msgstr ""
+msgstr "Klucz API (Komga → Account → API keys) albo twój e-mail i hasło."
 
 #: src/ReadingServers.tsx
 msgid ""
 "An API key: Audiobookshelf → Settings → API Keys (or your user's token under "
 "Settings → Users)."
 msgstr ""
+"Klucz API: Audiobookshelf → Settings → API Keys (albo token twojego "
+"użytkownika w Settings → Users)."
 
 #: ../server/src/jobs/security-alert.ts
 msgid "An app"
@@ -4532,7 +4481,7 @@ msgstr "Raport dla ubezpieczyciela gotowy w dniu, w którym będzie potrzebny."
 
 #: src/ReadingServers.tsx
 msgid "An OPDS user (BookLore → Settings → OPDS) and its password."
-msgstr ""
+msgstr "Użytkownik OPDS (BookLore → Settings → OPDS) i jego hasło."
 
 #: src/Invite.tsx
 msgid "an owner"
@@ -4605,10 +4554,8 @@ msgid "Another file"
 msgstr "Inny plik"
 
 #: src/ReadingServers.tsx
-#, fuzzy
-#| msgid "Another file"
 msgid "Another OPDS feed"
-msgstr "Inny plik"
+msgstr "Inny kanał OPDS"
 
 #: src/Walkthrough.tsx
 msgid "Another photo of the same thing"
@@ -4894,7 +4841,7 @@ msgstr "Dołącz z Paperless"
 
 #: src/Reading.tsx src/ReadingServers.tsx
 msgid "Audiobook"
-msgstr ""
+msgstr "Audiobook"
 
 #: src/Product.tsx
 msgid "Author"
@@ -4934,18 +4881,16 @@ msgid "Avery 5163 — 2″ × 4″, 10 per sheet (boxes)"
 msgstr "Avery 5163 — 2″ × 4″, 10 sztuk na arkuszu (pudełka)"
 
 #: src/Tracking.tsx
-#, fuzzy
-#| msgid "It's ours now…"
 msgid "Away for now…"
-msgstr "Teraz jest nasze…"
+msgstr "Na razie gdzie indziej…"
 
 #: src/Kits.tsx
 msgid "Away from its place"
-msgstr ""
+msgstr "Poza swoim miejscem"
 
 #: src/Kits.tsx
 msgid "Away: {note}"
-msgstr ""
+msgstr "Poza miejscem: {note}"
 
 #: src/lib/words.ts
 msgid "baby monitor"
@@ -5070,7 +5015,7 @@ msgstr "rower"
 
 #: src/Product.tsx
 msgid "Bigger"
-msgstr ""
+msgstr "Większe"
 
 #: src/Server.tsx
 msgid "Bike Index look-ups"
@@ -5109,10 +5054,8 @@ msgstr ""
 "Wyszukiwanie książek → Połącz z Hardcover."
 
 #: src/AttentionBell.tsx src/ReadingServers.tsx
-#, fuzzy
-#| msgid "This server"
 msgid "Book servers"
-msgstr "Ten serwer"
+msgstr "Serwery z książkami"
 
 #: src/Collectibles.tsx
 msgid "Books"
@@ -5150,6 +5093,8 @@ msgstr "Pożyczone od: {person}, od {since}"
 msgid ""
 "Both things show the same files, stored once, so they take no extra space."
 msgstr ""
+"Obie rzeczy pokazują te same pliki, zapisane raz, więc nie zajmują "
+"dodatkowego miejsca."
 
 #: ../server/src/lib/item-sheet.ts src/Duplicates.tsx src/Everything.tsx
 #: src/Offline.tsx src/Report.tsx
@@ -5217,7 +5162,7 @@ msgstr ""
 
 #: src/ImportFerret.tsx
 msgid "Bring along"
-msgstr ""
+msgstr "Zabierz ze sobą"
 
 #: src/Gone.tsx
 msgid "Bring it back"
@@ -5323,6 +5268,9 @@ msgid ""
 "Calibre's content server (Connect/share → Start Content server). A user name "
 "and password only if you turned sign-in on (Basic, not Digest)."
 msgstr ""
+"Serwer treści Calibre (Połącz/udostępnij → Uruchom serwer treści). Nazwa "
+"użytkownika i hasło tylko wtedy, gdy masz włączone logowanie (Basic, nie "
+"Digest)."
 
 #: src/lib/words.ts
 msgid "camera"
@@ -5345,14 +5293,14 @@ msgid "Can look and ask, but not change anything"
 msgstr "Może przeglądać i pytać, ale niczego nie zmienia"
 
 #: src/Settings.tsx
-#, fuzzy
-#| msgid "Off: it can search and ask, but not add, change or remove anything."
 msgid "Can search and ask, but not add, change or remove anything."
-msgstr "Wyłączone: może szukać i pytać, ale nie dodawać, zmieniać ani usuwać."
+msgstr ""
+"Może szukać i pytać, ale nie dodaje, nie zmienia ani nie usuwa niczego."
 
 #: src/Settings.tsx
 msgid "Can't delete things, mark them gone or merge them."
 msgstr ""
+"Nie może usuwać rzeczy, oznaczać ich jako już nieobecnych ani ich łączyć."
 
 #: src/Nav.tsx src/Tracking.tsx
 msgid "Can't find"
@@ -5545,10 +5493,8 @@ msgid "Check now"
 msgstr "Sprawdź teraz"
 
 #: src/Kits.tsx
-#, fuzzy
-#| msgid "Check eBay"
 msgid "Check the kit"
-msgstr "Sprawdź eBay"
+msgstr "Sprawdź zestaw"
 
 #: src/CollectibleScan.tsx
 msgid "Check the list, then save them all; nothing is added until you do."
@@ -5679,22 +5625,17 @@ msgid "Choose the column with each thing's name."
 msgstr "Wybierz kolumnę z nazwą każdej rzeczy."
 
 #: src/ImportFerret.tsx
-#, fuzzy
-#| msgid ""
-#| "Choose the ZIP from a thing's Print or export. Ferret checks its "
-#| "signature first and shows you what's in it; nothing is added until you "
-#| "say so. It comes in as a new thing, with its photos, documents, "
-#| "warranties, maintenance and repairs."
 msgid ""
 "Choose the ZIP from a thing's Print or export. Ferret checks its signature "
 "first and shows you what's in it; nothing is added until you say so. It "
 "comes in as a new thing, with its photos, documents, warranties, maintenance "
 "and repairs — and its history and loans, if you like."
 msgstr ""
-"Wybierz plik ZIP z opcji „Drukuj lub eksportuj” rzeczy. Ferret najpierw "
-"sprawdza podpis i pokazuje, co jest w środku; nic nie zostanie dodane, "
-"dopóki się nie zgodzisz. Trafi jako nowa rzecz, ze zdjęciami, dokumentami, "
-"gwarancjami, konserwacją i naprawami."
+"Wybierz plik ZIP z Drukuj lub eksportuj na stronie rzeczy. Ferret najpierw "
+"sprawdza jego podpis i pokazuje, co jest w środku; nic nie zostanie dodane, "
+"dopóki się nie zgodzisz. Przychodzi jako nowa rzecz, ze zdjęciami, "
+"dokumentami, gwarancjami, konserwacją i naprawami — oraz z historią i "
+"pożyczkami, jeśli chcesz."
 
 #: src/Labels.tsx
 msgid "Choose what it's on first"
@@ -5937,10 +5878,8 @@ msgid "Common tasks for {name}"
 msgstr "Typowe zadania dla: {name}"
 
 #: src/Series.tsx
-#, fuzzy
-#| msgid "Complete"
 msgid "complete"
-msgstr "Kompletna"
+msgstr "zakończona"
 
 #: src/Collections.tsx
 msgid "Complete"
@@ -5997,10 +5936,8 @@ msgid "Connect in Settings"
 msgstr "Połącz w Ustawieniach"
 
 #: src/ReadingServers.tsx
-#, fuzzy
-#| msgid "Create your account"
 msgid "Connect your account…"
-msgstr "Załóż swoje konto"
+msgstr "Połącz swoje konto…"
 
 #: src/Paperless.tsx
 msgid ""
@@ -6517,10 +6454,8 @@ msgid "Didn't catch that — try again"
 msgstr "Nie dosłyszałem — spróbuj ponownie"
 
 #: src/Reading.tsx
-#, fuzzy
-#| msgid "Can't find it"
 msgid "Didn't finish"
-msgstr "Nie mogę znaleźć"
+msgstr "Nie skończone"
 
 #: src/Inbox.tsx src/Offline.tsx src/RoomScan.tsx src/ShareIn.tsx
 msgid "Discard"
@@ -6564,7 +6499,7 @@ msgstr "Odłączyć? Pliki już skopiowane zostaną przy swoich rzeczach."
 
 #: src/ReadingServers.tsx
 msgid "Disconnect? Its titles go from your books; your reading stays."
-msgstr ""
+msgstr "Odłączyć? Jego tytuły znikną z twoich książek; twoje czytanie zostaje."
 
 #: src/Paperless.tsx src/ReadingServers.tsx
 msgid "Disconnect…"
@@ -6866,17 +6801,15 @@ msgstr "DVD, Blu-ray i boksy, po tytule albo ze zdjęcia pudełka — z TMDB"
 
 #: src/Reading.tsx src/ReadingServers.tsx
 msgid "E-book"
-msgstr ""
+msgstr "E-book"
 
 #: src/Collections.tsx
 msgid "e.g. 1881-S Morgan dollar"
 msgstr "np. dolar Morgana 1881-S"
 
 #: src/Collections.tsx
-#, fuzzy
-#| msgid "e.g. n8n"
 msgid "e.g. 3"
-msgstr "np. n8n"
+msgstr "np. 3"
 
 #: src/Boxes.tsx
 msgid "e.g. 7HQ2MX"
@@ -7044,7 +6977,7 @@ msgstr "np. Górna półka"
 
 #: src/Collections.tsx
 msgid "e.g. Vol. 3, Annual 2"
-msgstr ""
+msgstr "np. Tom 3, Rocznik 2"
 
 #: src/CollectibleScan.tsx
 msgid "e.g. Washington quarter"
@@ -7460,14 +7393,12 @@ msgstr ""
 #. placeholder {0}: kit.name
 #: src/Kits.tsx
 msgid "Everything in {0} is back where it belongs."
-msgstr ""
+msgstr "Wszystko z zestawu {0} jest z powrotem na swoim miejscu."
 
 #. placeholder {0}: kit.name
 #: src/Kits.tsx
-#, fuzzy
-#| msgid "everything in {name}"
 msgid "Everything in {0} is packed."
-msgstr "wszystko w {name}"
+msgstr "Wszystko z zestawu {0} jest spakowane."
 
 #: src/DeleteForGood.tsx
 msgid ""
@@ -7501,10 +7432,8 @@ msgstr ""
 
 #. placeholder {0}: kit.name
 #: src/Kits.tsx
-#, fuzzy
-#| msgid "everything tagged {tag}"
 msgid "Everything tagged {0}"
-msgstr "wszystko oznaczone tagiem {tag}"
+msgstr "Wszystko z tagiem {0}"
 
 #: src/App.tsx
 msgid "everything tagged {tag}"
@@ -7688,10 +7617,8 @@ msgstr ""
 "poproszono {name} o połączenie."
 
 #: ../server/src/lib/attention.ts
-#, fuzzy
-#| msgid "Ferret can't reach Paperless"
 msgid "Ferret can't reach {name}"
-msgstr "Ferret nie może połączyć się z Paperless"
+msgstr "Ferret nie może połączyć się z {name}"
 
 #: ../server/src/lib/attention.ts
 msgid "Ferret can't reach Paperless"
@@ -8025,15 +7952,15 @@ msgstr "Znajdź wszystko, co masz."
 
 #: src/ReadingServers.tsx
 msgid "Find it on your book servers"
-msgstr ""
+msgstr "Znajdź ją na swoich serwerach z książkami"
 
 #: src/ReadingServers.tsx
 msgid "Find it on your book servers…"
-msgstr ""
+msgstr "Znajdź ją na swoich serwerach z książkami…"
 
 #: src/Series.tsx
 msgid "Find its series…"
-msgstr ""
+msgstr "Znajdź jej serię…"
 
 #: src/Videos.tsx
 msgid "Find one on YouTube"
@@ -8064,32 +7991,24 @@ msgid "Finish now"
 msgstr "Zakończ teraz"
 
 #: src/Kits.tsx
-#, fuzzy
-#| msgid "Finish the review"
 msgid "Finish the check"
-msgstr "Zakończ przegląd"
+msgstr "Zakończ sprawdzanie"
 
 #: src/Tracking.tsx
 msgid "Finish the review"
 msgstr "Zakończ przegląd"
 
 #: src/Reading.tsx
-#, fuzzy
-#| msgid "Finish"
 msgid "Finished"
-msgstr "Zakończ"
+msgstr "Przeczytane"
 
 #: src/Reading.tsx
-#, fuzzy
-#| msgid "Filed {date}"
 msgid "Finished {date}"
-msgstr "Zgłoszona {date}"
+msgstr "Przeczytana {date}"
 
 #: src/Reading.tsx
-#, fuzzy
-#| msgid "Finish"
 msgid "Finished it"
-msgstr "Zakończ"
+msgstr "Przeczytane"
 
 #: src/Tracking.tsx
 msgid "Finishing now leaves the rest unchecked."
@@ -8142,7 +8061,7 @@ msgstr "Zwiń menu do ikon"
 
 #: src/Reading.tsx
 msgid "Following new ones"
-msgstr ""
+msgstr "Śledzisz nowe tomy"
 
 #: src/ReceiptLines.tsx
 msgid "Food or drink, so it isn't ticked"
@@ -8254,14 +8173,12 @@ msgstr ""
 "start. Wybierz szablon przy dodawaniu lub edycji rzeczy."
 
 #: src/ReadingServers.tsx
-#, fuzzy
-#| msgid "Forgot it?"
 msgid "Forget it"
-msgstr "Nie pamiętasz?"
+msgstr "Zapomnij"
 
 #: src/ReadingServers.tsx
 msgid "Forget my key…"
-msgstr ""
+msgstr "Zapomnij mój klucz…"
 
 #: src/Graded.tsx
 msgid "Forget this certificate? The thing stays as it is."
@@ -8269,7 +8186,7 @@ msgstr "Zapomnieć ten certyfikat? Rzecz zostanie bez zmian."
 
 #: src/ReadingServers.tsx
 msgid "Forget your key? What it brought into your reading stays."
-msgstr ""
+msgstr "Zapomnieć twój klucz? To, co wniósł do twojego czytania, zostaje."
 
 #: src/App.tsx
 msgid "Forgot it?"
@@ -8346,7 +8263,7 @@ msgstr "Od: {person}, od {since}"
 
 #: src/Reading.tsx
 msgid "From {server} {when}"
-msgstr ""
+msgstr "Z {server} {when}"
 
 #: src/Product.tsx
 msgid "From {source} — check before applying."
@@ -8554,16 +8471,13 @@ msgid "Given to"
 msgstr "Komu"
 
 #: src/Kits.tsx
-#, fuzzy
-#| msgid ""
-#| "Everything you checked now shows when it was last seen. Anything you "
-#| "couldn't find is on the Can't find list."
 msgid ""
 "Go through the kit and check each thing is there. Each one checked shows "
 "when it was last seen; anything you can't find goes on the Can't find list."
 msgstr ""
-"Przy wszystkim, co sprawdzono, widać teraz, kiedy ostatnio to widziano. To, "
-"czego nie udało się znaleźć, jest na liście „Nie mogę znaleźć”."
+"Przejdź przez zestaw i sprawdź, czy każda rzecz jest na miejscu. Przy każdej "
+"sprawdzonej widać, kiedy ostatnio ją widziano; czego nie możesz znaleźć, "
+"trafia na listę Nie mogę znaleźć."
 
 #: src/Tracking.tsx
 msgid ""
@@ -8771,10 +8685,8 @@ msgid "Have another one? Add another like this"
 msgstr "Masz jeszcze jedną? Dodaj kolejną taką samą"
 
 #: src/Series.tsx
-#, fuzzy
-#| msgid "I have it"
 msgid "Have it"
-msgstr "Mam to"
+msgstr "Mam"
 
 #: src/Collections.tsx
 msgid "Have it or want it"
@@ -8810,7 +8722,7 @@ msgstr "Pomoc: {label}"
 
 #: src/Kits.tsx
 msgid "Here's where each thing goes back. Tap Put back as you go."
-msgstr ""
+msgstr "Oto gdzie odłożyć każdą rzecz. Stukaj Odłóż z powrotem po drodze."
 
 #: ../server/src/app.ts
 msgid "Here's your link to sign in to Ferret."
@@ -8909,17 +8821,15 @@ msgstr "Jak"
 
 #: src/Reading.tsx
 msgid "How far (%)"
-msgstr ""
+msgstr "Postęp (%)"
 
 #: src/Reading.tsx
 msgid "How far are you?"
-msgstr ""
+msgstr "Ile już przeczytałeś?"
 
 #: src/Reading.tsx
-#, fuzzy
-#| msgid "How many"
 msgid "How far:"
-msgstr "Ile"
+msgstr "Postęp:"
 
 #: src/CardScan.tsx src/CollectibleScan.tsx src/Collections.tsx src/Labels.tsx
 #: src/Maintenance.tsx src/Offline.tsx src/ReceiptLines.tsx src/RoomScan.tsx
@@ -9079,6 +8989,8 @@ msgid ""
 "If this collection is a book or comic series, Ferret can list every volume — "
 "what you have, what's missing — and tell you when a new one comes out."
 msgstr ""
+"Jeśli ta kolekcja to seria książek lub komiksów, Ferret może wypisać każdy "
+"tom — co masz, czego brakuje — i powiedzieć, gdy wyjdzie nowy."
 
 #: ../server/src/app.ts
 msgid ""
@@ -9249,7 +9161,7 @@ msgstr "W Ferret"
 
 #: src/ItemPage.tsx
 msgid "In Ferret twice? Merge with…"
-msgstr ""
+msgstr "Dwa razy w Ferret? Połącz z…"
 
 #: src/ImportHomeAssistant.tsx
 msgid "In Ferret: {place}"
@@ -9309,10 +9221,8 @@ msgstr ""
 "wymagają Ferret w przeglądarce."
 
 #: src/Tracking.tsx
-#, fuzzy
-#| msgid "in the app"
 msgid "In the car"
-msgstr "w aplikacji"
+msgstr "W samochodzie"
 
 #: src/Pairing.tsx
 msgid "In the Home app: Add Accessory → More options, and type the code."
@@ -9439,6 +9349,8 @@ msgstr "Faktura lub zdjęcia"
 msgid ""
 "Is {name} in Ferret twice? Pick the other one, then choose which to keep."
 msgstr ""
+"Czy {name} jest w Ferret dwa razy? Wybierz tę drugą rzecz, a potem zdecyduj, "
+"którą zostawić."
 
 #: src/Loans.tsx
 msgid "Is {name} yours now?"
@@ -9458,7 +9370,7 @@ msgstr "Czy to {device}?"
 
 #: src/ReadingServers.tsx
 msgid "Is this it? {title}{by} ({format} on {server})"
-msgstr ""
+msgstr "Czy to ta? {title}{by} ({format} na {server})"
 
 #: src/Boxes.tsx
 msgid "it"
@@ -9474,7 +9386,7 @@ msgstr ""
 
 #: src/ReadingServers.tsx
 msgid "It asks for a user name and password"
-msgstr ""
+msgstr "Prosi o nazwę użytkownika i hasło"
 
 #: src/Connect.tsx
 msgid "It can use <0>{household}</0>."
@@ -9494,7 +9406,7 @@ msgstr "Obejmuje"
 
 #: src/Tracking.tsx
 msgid "It goes back in {where}."
-msgstr ""
+msgstr "Wraca do: {where}."
 
 #: src/Invite.tsx
 msgid "It has expired."
@@ -9502,7 +9414,7 @@ msgstr "Wygasło."
 
 #: src/Tracking.tsx
 msgid "It has no place set to go back to."
-msgstr ""
+msgstr "Nie ma ustawionego miejsca, do którego wraca."
 
 #: src/Notifications.tsx
 msgid ""
@@ -9612,7 +9524,7 @@ msgstr ""
 
 #: src/Boxes.tsx
 msgid "It replaces the barcode it has now, <0>{barcode}</0>."
-msgstr ""
+msgstr "Zastąpi obecny kod kreskowy, <0>{barcode}</0>."
 
 #: src/Maintenance.tsx src/Usage.tsx
 msgid "It says now"
@@ -9623,6 +9535,9 @@ msgid ""
 "It shows as away until you put it back — its place stays where it belongs. "
 "Lent to someone? Use Lend or borrow… instead."
 msgstr ""
+"Będzie widoczna jako poza miejscem, dopóki jej nie odłożysz — jej miejsce "
+"zostaje tam, gdzie należy. Pożyczona komuś? Użyj zamiast tego Pożycz komuś "
+"lub od kogoś…."
 
 #: src/Tracking.tsx
 msgid "It still counts as yours until it turns up or you say it's lost."
@@ -9724,16 +9639,12 @@ msgid "It's ours now…"
 msgstr "Teraz jest nasze…"
 
 #: src/Kits.tsx
-#, fuzzy
-#| msgid "Put it there"
 msgid "It's there"
-msgstr "Umieść tam"
+msgstr "Jest"
 
 #: src/ReadingServers.tsx
-#, fuzzy
-#| msgid "It's a box"
 msgid "It's this book"
-msgstr "To pudełko"
+msgstr "To ta książka"
 
 #: src/ItemEditor.tsx
 msgid "It's wherever the box is"
@@ -9793,6 +9704,7 @@ msgstr "Przód, etykieta, paragon — jedna nowa rzecz, odczytana razem"
 #: src/ImportFerret.tsx
 msgid "Its history can only come along from a signed ZIP that hasn't changed."
 msgstr ""
+"Historia może przyjść tylko z podpisanego pliku ZIP, który się nie zmienił."
 
 #: src/Collections.tsx
 msgid "Its name"
@@ -9851,10 +9763,8 @@ msgid "Join your household"
 msgstr "Dołącz do swojego gospodarstwa domowego"
 
 #: src/ReadingServers.tsx
-#, fuzzy
-#| msgid "Put it there"
 msgid "Just added it there?"
-msgstr "Umieść tam"
+msgstr "Właśnie ją tam dodałeś?"
 
 #: src/ImportFerret.tsx
 msgid "Just its details"
@@ -9911,7 +9821,7 @@ msgstr ""
 
 #: src/Kits.tsx
 msgid "Keep the tag, stop using it as a kit?"
-msgstr ""
+msgstr "Zostawić tag i przestać używać go jako zestawu?"
 
 #: src/Providers.tsx
 msgid ""
@@ -9968,10 +9878,8 @@ msgid "Kind"
 msgstr "Rodzaj"
 
 #: src/Kits.tsx
-#, fuzzy
-#| msgid "it"
 msgid "Kit"
-msgstr "to"
+msgstr "Zestaw"
 
 #: src/Setup.tsx
 msgid "Kitchen, garage, shelves and closets inside them."
@@ -9979,7 +9887,7 @@ msgstr "Kuchnia, garaż, a w nich półki i szafy."
 
 #: src/Kits.tsx src/Nav.tsx
 msgid "Kits"
-msgstr ""
+msgstr "Zestawy"
 
 #: src/lib/last-scanned.ts
 msgid "Label"
@@ -10066,10 +9974,8 @@ msgid "Last checked"
 msgstr "Ostatnio sprawdzono"
 
 #: src/Kits.tsx
-#, fuzzy
-#| msgid "Last checked"
 msgid "Last checked {when}"
-msgstr "Ostatnio sprawdzono"
+msgstr "Ostatnio sprawdzony {when}"
 
 #: src/ItemPage.tsx
 msgid "last day"
@@ -10222,7 +10128,7 @@ msgstr "Pożyczone: {person}, {date}"
 
 #: src/Product.tsx
 msgid "Less"
-msgstr ""
+msgstr "Mniej"
 
 #: ../server/src/lib/loans.ts
 msgid "Let {who} know"
@@ -10251,10 +10157,8 @@ msgid "Let it add and change things"
 msgstr "Pozwól dodawać i zmieniać rzeczy"
 
 #: src/Connect.tsx
-#, fuzzy
-#| msgid "Add, change and remove things there"
 msgid "Let it remove things too"
-msgstr "Dodawać, zmieniać i usuwać tam rzeczy"
+msgstr "Pozwól mu też usuwać rzeczy"
 
 #: src/App.tsx
 msgid "Light"
@@ -10292,7 +10196,7 @@ msgstr "Etykieta linku {number}"
 
 #: src/ReadingServers.tsx
 msgid "Link {title} on {server} to this book"
-msgstr ""
+msgstr "Połącz {title} na {server} z tą książką"
 
 #: src/Boxes.tsx src/ItemPage.tsx
 msgid "Link copied"
@@ -10308,10 +10212,8 @@ msgid "Linked to {0}."
 msgstr "Podlinkowano do: {0}."
 
 #: src/ReadingServers.tsx
-#, fuzzy
-#| msgid "Linked to {0}."
 msgid "linked to {thing}"
-msgstr "Podlinkowano do: {0}."
+msgstr "połączona z {thing}"
 
 #: ../server/src/lib/item-sheet.ts src/ItemSheet.tsx src/Links.tsx
 msgid "Links"
@@ -10336,14 +10238,12 @@ msgid "List"
 msgstr "Lista"
 
 #: src/Reading.tsx
-#, fuzzy
-#| msgid "This server"
 msgid "Listen in {server}"
-msgstr "Ten serwer"
+msgstr "Słuchaj w {server}"
 
 #: src/Reading.tsx
 msgid "Listen to {title} in {server}"
-msgstr ""
+msgstr "Słuchaj {title} w {server}"
 
 #: src/Nav.tsx
 msgid "Lists"
@@ -10387,10 +10287,8 @@ msgstr ""
 "konto."
 
 #: src/ReadingServers.tsx
-#, fuzzy
-#| msgid "Borrow again"
 msgid "Look again now"
-msgstr "Pożycz ponownie"
+msgstr "Szukaj ponownie"
 
 #: src/ItemPage.tsx
 msgid "Look for its manual on archive.org"
@@ -10428,10 +10326,8 @@ msgid "Looking up barcode {barcode}…"
 msgstr "Sprawdzam kod kreskowy {barcode}…"
 
 #: src/ReadingServers.tsx
-#, fuzzy
-#| msgid "Loading…"
 msgid "Looking…"
-msgstr "Ładowanie…"
+msgstr "Szukam…"
 
 #: src/Parts.tsx
 msgid ""
@@ -10557,7 +10453,7 @@ msgstr "Utwórz plik klucza"
 
 #: src/Kits.tsx
 msgid "Make a kit from a tag"
-msgstr ""
+msgstr "Zrób zestaw z tagu"
 
 #: src/Boxes.tsx
 msgid "Make a new label"
@@ -10620,7 +10516,7 @@ msgstr ""
 
 #: src/Tracking.tsx
 msgid "Mark as away"
-msgstr ""
+msgstr "Oznacz jako poza miejscem"
 
 #: src/Maintenance.tsx
 msgid "Mark done"
@@ -10692,10 +10588,8 @@ msgid "Merge two things"
 msgstr "Połącz dwie rzeczy"
 
 #: src/Duplicates.tsx
-#, fuzzy
-#| msgid "Merge…"
 msgid "Merge with…"
-msgstr "Połącz…"
+msgstr "Połącz z…"
 
 #: src/Duplicates.tsx
 msgid "Merge…"
@@ -10723,7 +10617,7 @@ msgstr "Zaginione"
 
 #: src/Series.tsx
 msgid "Missing ({count})"
-msgstr ""
+msgstr "Brakuje ({count})"
 
 #: src/Tracking.tsx
 msgid "missing since {day}"
@@ -10868,10 +10762,8 @@ msgid "Name"
 msgstr "Nazwa"
 
 #: src/ReadingServers.tsx
-#, fuzzy
-#| msgid "Note (optional)"
 msgid "Name (optional)"
-msgstr "Notatka (opcjonalnie)"
+msgstr "Nazwa (opcjonalnie)"
 
 #: src/MusicScan.tsx
 msgid "Name for {code}"
@@ -10917,10 +10809,8 @@ msgstr ""
 "uzupełniło</0>"
 
 #: src/Kits.tsx
-#, fuzzy
-#| msgid "Server check"
 msgid "Never checked"
-msgstr "Sprawdzenie serwera"
+msgstr "Nigdy nie sprawdzony"
 
 #: src/App.tsx src/MoveHere.tsx src/ScanSession.tsx
 msgid "Never mind"
@@ -11024,7 +10914,7 @@ msgstr "Nowa rzecz…"
 
 #: src/Webhooks.tsx
 msgid "New titles come in from a book server"
-msgstr ""
+msgstr "Nowe tytuły przychodzą z serwera z książkami"
 
 #: ../server/src/lib/invitation-email.ts
 msgid ""
@@ -11124,6 +11014,8 @@ msgid ""
 "No books yet. Scan a book's barcode (its ISBN) to add it — then Start "
 "reading on its page."
 msgstr ""
+"Nie ma jeszcze książek. Zeskanuj kod kreskowy książki (jej ISBN), żeby ją "
+"dodać — a potem Zacznij czytać na jej stronie."
 
 #: src/Combobox.tsx
 msgid "No boxes yet — mark an item as a box"
@@ -11252,10 +11144,8 @@ msgid "No longer in Home Assistant ({count})"
 msgstr "Nie ma ich już w Home Assistant ({count})"
 
 #: src/ReadingServers.tsx
-#, fuzzy
-#| msgid "No longer have {name}?"
 msgid "No longer on {servers}"
-msgstr "Nie masz już {name}?"
+msgstr "Już nie ma na {servers}"
 
 #: src/Providers.tsx
 msgid ""
@@ -11294,10 +11184,8 @@ msgid "No place matches that"
 msgstr "Żadne miejsce do tego nie pasuje"
 
 #: src/Kits.tsx
-#, fuzzy
-#| msgid "No place"
 msgid "No place set"
-msgstr "Bez miejsca"
+msgstr "Brak ustawionego miejsca"
 
 #: src/Combobox.tsx
 msgid "No places yet — add them under Places"
@@ -11325,7 +11213,7 @@ msgstr "Nie wysłano jeszcze żadnych przypomnień"
 
 #: src/Settings.tsx
 msgid "No removing"
-msgstr ""
+msgstr "Bez usuwania"
 
 #: src/ImportHomeAssistant.tsx
 msgid "No room in Home Assistant"
@@ -11380,10 +11268,8 @@ msgid "No warranties yet"
 msgstr "Na razie brak gwarancji"
 
 #: src/Kits.tsx
-#, fuzzy
-#| msgid "Nobody can find it (since {since})"
 msgid "Nobody can find it"
-msgstr "Nikt nie może tego znaleźć (od {since})"
+msgstr "Nikt nie może tego znaleźć"
 
 #: src/Tracking.tsx
 msgid "Nobody can find it (since {since})"
@@ -11515,7 +11401,7 @@ msgstr "Nie ma takiego miejsca w Ferret"
 
 #: src/Series.tsx
 msgid "Not a series…"
-msgstr ""
+msgstr "To nie seria…"
 
 #: ../server/src/lib/item-sheet.ts
 msgid "not back yet"
@@ -11650,10 +11536,8 @@ msgid "Not set up on this server yet (it needs VAPID keys)."
 msgstr "Jeszcze nieskonfigurowane na tym serwerze (potrzebne są klucze VAPID)."
 
 #: src/Reading.tsx
-#, fuzzy
-#| msgid "Getting started"
 msgid "Not started"
-msgstr "Pierwsze kroki"
+msgstr "Nie zaczęta"
 
 #: src/Paperless.tsx
 msgid "Not sure yet"
@@ -11668,10 +11552,8 @@ msgid "Not this"
 msgstr "Nie to"
 
 #: src/ReadingServers.tsx
-#, fuzzy
-#| msgid "Not this one?"
 msgid "Not this book"
-msgstr "Nie ta pozycja?"
+msgstr "To nie ta książka"
 
 #: src/ToConfirm.tsx
 msgid "Not this estimate for {name}"
@@ -11811,6 +11693,7 @@ msgstr "Na razie nic tu nie ma — dodaj pierwszą."
 #: src/Kits.tsx
 msgid "Nothing in it yet. Tag things {0} to put them in the kit."
 msgstr ""
+"Nic w nim jeszcze nie ma. Otaguj rzeczy tagiem {0}, żeby dodać je do zestawu."
 
 #: src/Paperless.tsx
 msgid "Nothing in Paperless matches that."
@@ -11844,10 +11727,8 @@ msgid "Nothing left to review"
 msgstr "Nie ma już nic do przejrzenia"
 
 #: src/ReadingServers.tsx
-#, fuzzy
-#| msgid "Nothing kept here yet."
 msgid "Nothing like that on your book servers yet."
-msgstr "Na razie nic tu nie jest przechowywane."
+msgstr "Na twoich serwerach z książkami nie ma jeszcze nic takiego."
 
 #: src/Combobox.tsx
 msgid "Nothing matches \"{q}\""
@@ -12040,10 +11921,8 @@ msgid "Nowhere yet (I'll place it)"
 msgstr "Jeszcze nigdzie (umieszczę ją sam)"
 
 #: src/Collections.tsx
-#, fuzzy
-#| msgid "Remove this collection"
 msgid "Number in the collection"
-msgstr "Usuń tę kolekcję"
+msgstr "Numer w kolekcji"
 
 #: src/ImportCsv.tsx
 msgid "Numbers, Excel or Google Sheets: File → Export / Download → CSV."
@@ -12062,12 +11941,12 @@ msgid "Off"
 msgstr "Wyłączone"
 
 #: src/Connect.tsx
-#, fuzzy
-#| msgid "Off: it can search and ask, but not add, change or remove anything."
 msgid ""
 "Off: it can add and change things, but not delete them, mark them gone or "
 "merge them."
-msgstr "Wyłączone: może szukać i pytać, ale nie dodawać, zmieniać ani usuwać."
+msgstr ""
+"Wyłączone: może dodawać i zmieniać rzeczy, ale nie usuwać ich, oznaczać jako "
+"już nieobecnych ani łączyć."
 
 #: src/Connect.tsx
 msgid "Off: it can search and ask, but not add, change or remove anything."
@@ -12093,6 +11972,8 @@ msgstr "OK"
 msgid ""
 "Old history keeps its dates and who did what, marked as from the export."
 msgstr ""
+"Stara historia zachowuje swoje daty i to, kto co zrobił, oznaczona jako z "
+"eksportu."
 
 #: src/Nav.tsx
 msgid ""
@@ -12116,10 +11997,8 @@ msgid "On {date} ({device}) — time to plan a replacement"
 msgstr "{date} ({device}) — czas zaplanować wymianę"
 
 #: src/Series.tsx
-#, fuzzy
-#| msgid "On {service}"
 msgid "On {servers}"
-msgstr "W {service}"
+msgstr "Na {servers}"
 
 #: src/Collectibles.tsx src/CollectibleScan.tsx src/Graded.tsx
 msgid "On {service}"
@@ -12297,16 +12176,12 @@ msgid "On this thing"
 msgstr "Przy tej rzeczy"
 
 #: src/ReadingServers.tsx
-#, fuzzy
-#| msgid "Run your own Ferret"
 msgid "On your book servers"
-msgstr "Uruchom własny Ferret"
+msgstr "Na twoich serwerach z książkami"
 
 #: src/Reading.tsx
-#, fuzzy
-#| msgid "On the list"
 msgid "On your to-read list"
-msgstr "Na liście"
+msgstr "Na twojej liście do przeczytania"
 
 #: src/Reminders.tsx
 msgid ""
@@ -12447,10 +12322,8 @@ msgid "Open hardcover.app/link"
 msgstr "Otwórz hardcover.app/link"
 
 #: src/ReadingServers.tsx
-#, fuzzy
-#| msgid "On {service}"
 msgid "Open in {server}"
-msgstr "W {service}"
+msgstr "Otwórz w {server}"
 
 #: src/DocumentViewer.tsx
 msgid "Open in a new tab"
@@ -12481,10 +12354,8 @@ msgid "Open on YouTube"
 msgstr "Otwórz na YouTube"
 
 #: src/ReadingServers.tsx
-#, fuzzy
-#| msgid "Open the original of {filename}"
 msgid "Open the {format} in {server}"
-msgstr "Otwórz oryginał {filename}"
+msgstr "Otwórz {format} w {server}"
 
 #: src/ItemSearch.tsx
 msgid "Open the document"
@@ -12495,10 +12366,8 @@ msgid "Open the inbox"
 msgstr "Otwórz skrzynkę"
 
 #: src/Kits.tsx src/Tracking.tsx
-#, fuzzy
-#| msgid "On the list"
 msgid "Open the kit"
-msgstr "Na liście"
+msgstr "Otwórz zestaw"
 
 #: src/FileThumb.tsx
 msgid "Open the original"
@@ -12633,10 +12502,8 @@ msgid "Other ways"
 msgstr "Inne sposoby"
 
 #: src/Series.tsx
-#, fuzzy
-#| msgid "Due {date}"
 msgid "Out {date}"
-msgstr "Termin {date}"
+msgstr "Wychodzi {date}"
 
 #: src/Overview.tsx
 msgid "Over time"
@@ -12656,31 +12523,27 @@ msgstr "Właściciel"
 
 #: src/Kits.tsx
 msgid "Pack"
-msgstr ""
+msgstr "Spakuj"
 
 #: src/Kits.tsx
 msgid "Pack it, unpack it and check it's all there"
-msgstr ""
+msgstr "Spakuj go, rozpakuj i sprawdź, czy wszystko jest"
 
 #: src/Kits.tsx
-#, fuzzy
-#| msgid "Back to Ferret"
 msgid "Pack the rest"
-msgstr "Wróć do Ferret"
+msgstr "Spakuj resztę"
 
 #: src/Kits.tsx
-#, fuzzy
-#| msgid "Ticked"
 msgid "Packed"
-msgstr "Zaznaczone"
+msgstr "Spakowane"
 
 #: src/Kits.tsx
 msgid "Packed for {kit}"
-msgstr ""
+msgstr "Spakowane: {kit}"
 
 #: src/Kits.tsx
 msgid "Packed for {kit} ({note})"
-msgstr ""
+msgstr "Spakowane: {kit} ({note})"
 
 #: src/DocumentViewer.tsx
 msgid "Page {number}"
@@ -12861,7 +12724,7 @@ msgstr "Cennik PCGS ({dollars})"
 
 #: src/ReadingServers.tsx
 msgid "PDF"
-msgstr ""
+msgstr "PDF"
 
 #: src/PlanUsage.tsx
 msgid "People"
@@ -13283,7 +13146,7 @@ msgstr "Wydrukuj lub zapisz jako PDF"
 
 #: src/Reading.tsx
 msgid "Printed copy"
-msgstr ""
+msgstr "Wydanie papierowe"
 
 #: src/lib/words.ts
 msgid "printer"
@@ -13310,10 +13173,8 @@ msgid "Problem: {problem}"
 msgstr "Problem: {problem}"
 
 #: src/Product.tsx
-#, fuzzy
-#| msgid "Use product photo {number}"
 msgid "Product photo {number}, added"
-msgstr "Użyj zdjęcia produktu {number}"
+msgstr "Zdjęcie produktu {number}, dodane"
 
 #: src/Product.tsx
 msgid "Product photos — tap one to add it"
@@ -13398,20 +13259,16 @@ msgid "Put a document on a thing"
 msgstr "Dołącz dokument do rzeczy"
 
 #: src/Series.tsx
-#, fuzzy
-#| msgid "Put in"
 msgid "Put aside"
-msgstr "Włóż"
+msgstr "Odłóż na bok"
 
 #: src/Kits.tsx src/MoveHere.tsx src/Tracking.tsx
 msgid "Put back"
 msgstr "Odłożone z powrotem"
 
 #: src/Kits.tsx
-#, fuzzy
-#| msgid "Everything"
 msgid "Put everything back"
-msgstr "Wszystko"
+msgstr "Odłóż wszystko z powrotem"
 
 #: src/Install.tsx
 msgid "Put Ferret on your Home Screen"
@@ -13544,7 +13401,7 @@ msgstr "Przeczytaj {filename} ponownie"
 
 #: src/Reading.tsx
 msgid "Read {title} in {server}"
-msgstr ""
+msgstr "Czytaj {title} w {server}"
 
 #: src/ReadLabel.tsx
 msgid "Read a label or receipt"
@@ -13564,10 +13421,8 @@ msgid "Read from {name}"
 msgstr "Odczytano z: {name}"
 
 #: src/Reading.tsx
-#, fuzzy
-#| msgid "On {service}"
 msgid "Read in {server}"
-msgstr "W {service}"
+msgstr "Czytaj w {server}"
 
 #: src/Files.tsx src/ItemPage.tsx src/Reading.tsx
 msgid "Read it again"
@@ -13579,51 +13434,43 @@ msgstr "Najpierw odczytaj"
 
 #: src/ReadingServers.tsx
 msgid "Read my progress now"
-msgstr ""
+msgstr "Odczytaj teraz mój postęp"
 
 #: src/Reading.tsx
 msgid "Read your place from {server} now"
-msgstr ""
+msgstr "Odczytaj teraz, gdzie jesteś, z {server}"
 
 #: src/Reading.tsx
 msgid "Read your place in {title} from {server} now"
-msgstr ""
+msgstr "Odczytaj teraz, gdzie jesteś w {title}, z {server}"
 
 #: src/Settings.tsx
 msgid "Read-only"
 msgstr "Tylko do odczytu"
 
 #: src/Nav.tsx src/Reading.tsx
-#, fuzzy
-#| msgid "Reading…"
 msgid "Reading"
-msgstr "Odczytuję…"
+msgstr "Czytanie"
 
 #: src/ReadLabel.tsx
 msgid "Reading it…"
 msgstr "Odczytuję…"
 
 #: src/ReadingServers.tsx
-#, fuzzy
-#| msgid "Reading its documents…"
 msgid "reading its catalog…"
-msgstr "Czytam jej dokumenty…"
+msgstr "czytam katalog…"
 
 #: src/Ask.tsx
 msgid "Reading its documents…"
 msgstr "Czytam jej dokumenty…"
 
 #: src/Reading.tsx
-#, fuzzy
-#| msgid "Reading it…"
 msgid "Reading now"
-msgstr "Odczytuję…"
+msgstr "Czytasz teraz"
 
 #: src/Reading.tsx
-#, fuzzy
-#| msgid "Failed since {date}"
 msgid "Reading since {date}"
-msgstr "Nieudane od {date}"
+msgstr "Czytasz od {date}"
 
 #: src/CardScan.tsx
 msgid "Reading the card…"
@@ -13996,10 +13843,8 @@ msgid "Remove this loan? (Use “It's back” when it's back.)"
 msgstr "Usunąć tę pożyczkę? (Gdy rzecz wróci, użyj „Wróciło”)."
 
 #: src/Reading.tsx
-#, fuzzy
-#| msgid "Remove the repair"
 msgid "Remove this read"
-msgstr "Usuń naprawę"
+msgstr "Usuń to czytanie"
 
 #: src/Repairs.tsx
 msgid "Remove this repair? Its photos and warranty stay with the item."
@@ -14383,10 +14228,8 @@ msgid "Save a copy of Ferret's keys"
 msgstr "Zapisz kopię kluczy Ferret"
 
 #: src/Boxes.tsx
-#, fuzzy
-#| msgid "Scan a barcode"
 msgid "Save as its barcode"
-msgstr "Zeskanuj kod kreskowy"
+msgstr "Zapisz jako jej kod kreskowy"
 
 #: src/Pairing.tsx src/ScanSession.tsx
 msgid "Save code"
@@ -14412,10 +14255,8 @@ msgid "Save warranty"
 msgstr "Zapisz gwarancję"
 
 #: src/ReadingServers.tsx
-#, fuzzy
-#| msgid "Leave empty to keep the one saved"
 msgid "Saved — leave empty to keep it"
-msgstr "Zostaw puste, aby zachować zapisany"
+msgstr "Zapisane — zostaw puste, żeby go zachować"
 
 #: src/App.tsx
 msgid "Saved in Ferret before"
@@ -14658,10 +14499,8 @@ msgid "Search this item…"
 msgstr "Przeszukaj tę rzecz…"
 
 #: src/ReadingServers.tsx
-#, fuzzy
-#| msgid "Search your stuff"
 msgid "Search your book servers"
-msgstr "Przeszukaj swoje rzeczy"
+msgstr "Szukaj na swoich serwerach z książkami"
 
 #: src/Nav.tsx src/Search.tsx
 msgid "Search your stuff"
@@ -14672,10 +14511,8 @@ msgid "Search YouTube"
 msgstr "Szukaj na YouTube"
 
 #: src/Settings.tsx
-#, fuzzy
-#| msgid "Add, change and remove things there"
 msgid "Search, ask, add, change and remove things."
-msgstr "Dodawać, zmieniać i usuwać tam rzeczy"
+msgstr "Szuka, pyta, dodaje, zmienia i usuwa rzeczy."
 
 #: src/Nav.tsx
 msgid "Search…"
@@ -14729,7 +14566,7 @@ msgstr "Zobacz wszystkie sześć"
 
 #: src/Series.tsx
 msgid "See it on {source}"
-msgstr ""
+msgstr "Zobacz w {source}"
 
 #: src/Bikes.tsx
 msgid "See the report"
@@ -14882,10 +14719,8 @@ msgid "Serial: {serialNumber}"
 msgstr "Nr seryjny: {serialNumber}"
 
 #: src/Reading.tsx
-#, fuzzy
-#| msgid "Serial"
 msgid "Series"
-msgstr "Nr seryjny"
+msgstr "Serie"
 
 #: src/CollectibleScan.tsx
 msgid "Series and issue, e.g. Amazing Spider-Man 300"
@@ -15094,20 +14929,16 @@ msgid "Show the photo full screen"
 msgstr "Pokaż zdjęcie na całym ekranie"
 
 #: src/Suggestions.tsx
-#, fuzzy
-#| msgid "Suggestions from your files"
 msgid "Show the suggestions from your files"
-msgstr "Sugestie z twoich plików"
+msgstr "Pokaż sugestie z twoich plików"
 
 #: src/MaintenanceCalendar.tsx
 msgid "Show the whole month"
 msgstr "Pokaż cały miesiąc"
 
 #: src/Product.tsx
-#, fuzzy
-#| msgid "From the barcode"
 msgid "Show what the barcode found"
-msgstr "Z kodu kreskowego"
+msgstr "Pokaż, co znalazł kod kreskowy"
 
 #: src/Collections.tsx
 msgid "Show whole photos, not cropped"
@@ -15122,10 +14953,8 @@ msgid "Showing whole photos — tap to crop them square"
 msgstr "Pokazuję całe zdjęcia — dotknij, aby przyciąć je do kwadratu"
 
 #: src/Collections.tsx
-#, fuzzy
-#| msgid "Note (optional)"
 msgid "Shown as (optional)"
-msgstr "Notatka (opcjonalnie)"
+msgstr "Wyświetlane jako (opcjonalnie)"
 
 #: src/Server.tsx
 msgid ""
@@ -15195,7 +15024,7 @@ msgstr "Zaloguj się za pomocą klucza dostępu"
 
 #: src/ReadingServers.tsx
 msgid "Sign in with a user name and password instead"
-msgstr ""
+msgstr "Zaloguj się zamiast tego nazwą użytkownika i hasłem"
 
 #: src/Security.tsx
 msgid ""
@@ -15304,10 +15133,8 @@ msgid "Since {date} ({device}) — worth replacing"
 msgstr "Od {date} ({device}) — warto wymienić"
 
 #: src/Tracking.tsx
-#, fuzzy
-#| msgid "To {person} since {since}"
 msgid "since {since}"
-msgstr "Dla: {person}, od {since}"
+msgstr "od {since}"
 
 #: src/App.tsx
 msgid "Single sign-on didn't work"
@@ -15337,7 +15164,7 @@ msgstr ""
 
 #: src/Product.tsx
 msgid "Smaller"
-msgstr ""
+msgstr "Mniejsze"
 
 #: src/Server.tsx
 msgid "Smart search"
@@ -15434,7 +15261,7 @@ msgstr ""
 
 #: src/Webhooks.tsx
 msgid "Someone finishes a book"
-msgstr ""
+msgstr "Ktoś kończy książkę"
 
 #: ../server/src/jobs/security-alert.ts
 msgid "Someone is trying your Ferret password"
@@ -15477,16 +15304,12 @@ msgid "Something runs low (onto the shopping list)"
 msgstr "Czegoś zaczyna brakować (trafia na listę zakupów)"
 
 #: src/Kits.tsx
-#, fuzzy
-#| msgid "Something else"
 msgid "Something the kit still needs"
-msgstr "Coś innego"
+msgstr "Coś, czego zestaw jeszcze potrzebuje"
 
 #: src/Kits.tsx
-#, fuzzy
-#| msgid "Something else…"
 msgid "Something the kit still needs…"
-msgstr "Coś innego…"
+msgstr "Coś, czego zestaw jeszcze potrzebuje…"
 
 #: src/App.tsx src/Household.tsx src/Invite.tsx src/Offline.tsx
 #: src/Security.tsx
@@ -15586,10 +15409,8 @@ msgid "Start keeping track of everything you own."
 msgstr "Zacznij prowadzić spis wszystkiego, co masz."
 
 #: src/Reading.tsx
-#, fuzzy
-#| msgid "Start tracking"
 msgid "Start reading"
-msgstr "Zacznij śledzić"
+msgstr "Zacznij czytać"
 
 #: src/MusicScan.tsx
 msgid "Start scanning"
@@ -15648,14 +15469,12 @@ msgid "Still nothing"
 msgstr "Nadal nic"
 
 #: src/Kits.tsx
-#, fuzzy
-#| msgid "Still nothing"
 msgid "Still to get"
-msgstr "Nadal nic"
+msgstr "Jeszcze do zdobycia"
 
 #: src/Shopping.tsx
 msgid "Still to get for {kit}"
-msgstr ""
+msgstr "Jeszcze do zdobycia do zestawu {kit}"
 
 #: ../server/src/lib/item-sheet.ts src/ItemSheet.tsx src/Stock.tsx
 msgid "Stock"
@@ -15671,7 +15490,7 @@ msgstr "skradziony {when}"
 
 #: src/Series.tsx
 msgid "Stop"
-msgstr ""
+msgstr "Przestań"
 
 #: src/Stock.tsx
 msgid "Stop counting with {label}"
@@ -15710,17 +15529,15 @@ msgstr ""
 
 #: src/Series.tsx
 msgid "Stop treating it as a series? Your things stay."
-msgstr ""
+msgstr "Przestać traktować ją jako serię? Twoje rzeczy zostają."
 
 #: src/Kits.tsx
 msgid "Stop using as a kit"
-msgstr ""
+msgstr "Przestań używać jako zestawu"
 
 #: src/Reading.tsx
-#, fuzzy
-#| msgid "Done {date}"
 msgid "Stopped {date}"
-msgstr "Zrobione {date}"
+msgstr "Przerwane {date}"
 
 #: src/Places.tsx
 msgid "Storage unit"
@@ -15783,20 +15600,16 @@ msgid "Switched off — its deliveries kept failing ({error})"
 msgstr "Wyłączony — dostawy wciąż się nie udawały ({error})"
 
 #: src/ReadingServers.tsx
-#, fuzzy
-#| msgid "On {service}"
 msgid "Sync {server} now"
-msgstr "W {service}"
+msgstr "Synchronizuj {server} teraz"
 
 #: src/ReadingServers.tsx
 msgid "Sync now"
-msgstr ""
+msgstr "Synchronizuj teraz"
 
 #: src/ReadingServers.tsx
-#, fuzzy
-#| msgid "Scanned {when}"
 msgid "synced {when}"
-msgstr "Zeskanowano {when}"
+msgstr "zsynchronizowany {when}"
 
 #: src/Collections.tsx src/Everything.tsx
 msgid "Table"
@@ -15819,6 +15632,8 @@ msgid ""
 "Tag the things that go together (Camping, Emergency kit…) — then make that "
 "tag a kit here or on its page."
 msgstr ""
+"Otaguj rzeczy, które idą w parze (Kemping, Zestaw awaryjny…) — a potem zrób "
+"z tego tagu zestaw tutaj albo na jego stronie."
 
 #: src/Paperless.tsx
 msgid "Tag to watch"
@@ -15928,7 +15743,7 @@ msgstr "Zadanie"
 
 #: src/Series.tsx
 msgid "Tell me when a new one comes out"
-msgstr ""
+msgstr "Powiedz mi, gdy wyjdzie nowy tom"
 
 #: src/Webhooks.tsx
 msgid ""
@@ -16110,6 +15925,7 @@ msgid ""
 "The collection lists its things in this order — a series' volumes, issues, "
 "years."
 msgstr ""
+"Kolekcja pokazuje swoje rzeczy w tej kolejności — tomy serii, numery, lata."
 
 #: src/Server.tsx
 msgid "The connection wasn't allowed on Hardcover."
@@ -16169,7 +15985,7 @@ msgstr ""
 #: src/ReadingServers.tsx
 msgid ""
 "The feed's own address, and a user name and password if it asks for one."
-msgstr ""
+msgstr "Adres samego kanału oraz nazwa użytkownika i hasło, jeśli o nie prosi."
 
 #: src/FileThumb.tsx
 msgid "the file"
@@ -16193,10 +16009,8 @@ msgid "The help's Server check page says what to do about each."
 msgstr "Strona „Sprawdzenie serwera” w pomocy mówi, co zrobić z każdym z nich."
 
 #: src/Reading.tsx
-#, fuzzy
-#| msgid "Their households"
 msgid "The household this year"
-msgstr "Ich gospodarstwa domowe"
+msgstr "Gospodarstwo domowe w tym roku"
 
 #: src/PlanUsage.tsx
 msgid "The household's owner manages its plan."
@@ -16253,10 +16067,8 @@ msgstr ""
 "Stary sekret też podpisuje do {until}, żeby odbiorca zdążył się przestawić."
 
 #: src/Duplicates.tsx
-#, fuzzy
-#| msgid "The photo to name"
 msgid "The other one"
-msgstr "Zdjęcie do nazwania"
+msgstr "Ta druga"
 
 #: src/Walkthrough.tsx
 msgid "The photo to name"
@@ -16325,28 +16137,24 @@ msgstr ""
 "w swoich kopiach zapasowych."
 
 #: src/Series.tsx
-#, fuzzy
-#| msgid "Whole series"
 msgid "The series"
-msgstr "Cały serial"
+msgstr "Seria"
 
 #: src/Series.tsx
-#, fuzzy
-#| msgid "{service} can't be reached right now."
 msgid "The series' list can't be read right now."
-msgstr "{service} jest teraz niedostępny."
+msgstr "Listy tej serii nie da się teraz odczytać."
 
 #: src/Series.tsx
-#, fuzzy
-#| msgid "Whole series"
 msgid "The series' name"
-msgstr "Cały serial"
+msgstr "Nazwa serii"
 
 #: src/Series.tsx
 msgid ""
 "The server admin can connect Hardcover (books) or save a Comic Vine key "
 "(comics) in Settings → Server to find series."
 msgstr ""
+"Administrator serwera może podłączyć Hardcover (książki) albo zapisać klucz "
+"Comic Vine (komiksy) w Ustawienia → Serwer, żeby wyszukiwać serie."
 
 #: src/Security.tsx
 msgid "The server didn't offer an authenticator code"
@@ -16421,10 +16229,8 @@ msgstr ""
 "Potem skopiuj link do filmu (Udostępnij → Kopiuj link) i wklej go tutaj."
 
 #: src/Kits.tsx
-#, fuzzy
-#| msgid "Where"
 msgid "There"
-msgstr "Gdzie"
+msgstr "Jest"
 
 #: src/App.tsx
 msgid ""
@@ -16474,6 +16280,8 @@ msgid ""
 "They're on the <0>Shopping list</0> too — ticked off there as bought, each "
 "joins the kit."
 msgstr ""
+"Są też na <0>Liście zakupów</0> — odhaczone tam jako kupione, każda dołącza "
+"do zestawu."
 
 #: src/Demo.tsx src/Overview.tsx src/PlanUsage.tsx
 msgid "Things"
@@ -16792,6 +16600,9 @@ msgid ""
 "search and in Ask Ferret — and its place stays where it goes back. A box "
 "takes what's in it along."
 msgstr ""
+"Odhaczaj każdą rzecz, gdy ją pakujesz. Będzie wtedy widoczna jako spakowana "
+"— na swojej stronie, w wyszukiwaniu i w Zapytaj Ferret — a jej miejsce "
+"zostaje tam, gdzie wraca. Pudełko zabiera ze sobą to, co jest w środku."
 
 #: src/ImportHomeAssistant.tsx
 msgid "Tick its room under Rooms to move it there."
@@ -16853,7 +16664,7 @@ msgstr "Tytuł i autor, np. Hobbit Tolkien"
 
 #: src/ReadingServers.tsx
 msgid "Title, author or ISBN"
-msgstr ""
+msgstr "Tytuł, autor lub ISBN"
 
 #: src/CollectibleScan.tsx
 msgid "Title, e.g. Breaking Bad season 2"
@@ -16901,10 +16712,8 @@ msgid "To name"
 msgstr "Do nazwania"
 
 #: src/Reading.tsx
-#, fuzzy
-#| msgid "Now {reading}"
 msgid "To read"
-msgstr "Teraz {reading}"
+msgstr "Do przeczytania"
 
 #: src/ItemEditor.tsx
 msgid "To replace new"
@@ -17188,7 +16997,7 @@ msgstr "Klucz bez nazwy"
 
 #: src/Kits.tsx
 msgid "Unpack"
-msgstr ""
+msgstr "Rozpakuj"
 
 #: src/ImportCsv.tsx src/ImportHomeAssistant.tsx
 msgid "Untick all"
@@ -17219,16 +17028,12 @@ msgid "Up to date — {version} is the newest release."
 msgstr "Aktualny — {version} to najnowsze wydanie."
 
 #: src/Reading.tsx
-#, fuzzy
-#| msgid "Updates"
 msgid "Update"
-msgstr "Aktualizacje"
+msgstr "Zmień"
 
 #: src/Reading.tsx
-#, fuzzy
-#| msgid "Import progress"
 msgid "Update {format} progress"
-msgstr "Postęp importu"
+msgstr "Zmień postęp: {format}"
 
 #: src/Cards.tsx src/Collectibles.tsx src/Graded.tsx
 msgid "Update its value to {price}"
@@ -17358,10 +17163,8 @@ msgid "Use all"
 msgstr "Użyj wszystkich"
 
 #: src/Kits.tsx
-#, fuzzy
-#| msgid "Use it"
 msgid "Use as a kit"
-msgstr "Użyj jej"
+msgstr "Używaj jako zestawu"
 
 #: src/PhotoCrop.tsx
 msgid "Use as main photo, uncropped"
@@ -17385,7 +17188,7 @@ msgstr "Użyj jej"
 
 #: src/Boxes.tsx
 msgid "Use it as a label anyway"
-msgstr ""
+msgstr "Użyj mimo to jako etykiety"
 
 #: src/CollectibleScan.tsx
 msgid ""
@@ -17440,10 +17243,8 @@ msgid "Used one"
 msgstr "Zużyto jedną"
 
 #: src/ReadingServers.tsx
-#, fuzzy
-#| msgid "Its name"
 msgid "User name"
-msgstr "Nazwa"
+msgstr "Nazwa użytkownika"
 
 #: ../server/src/lib/item-sheet.ts
 msgid "Uses"
@@ -17567,10 +17368,8 @@ msgid "Visits"
 msgstr "Wizyty"
 
 #: src/Series.tsx
-#, fuzzy
-#| msgid "Goes in a place you have"
 msgid "Volumes you have"
-msgstr "Trafia do miejsca, które już masz"
+msgstr "Tomy, które masz"
 
 #: src/Walkthrough.tsx
 msgid "Wait for a suggestion, or type it"
@@ -17627,30 +17426,24 @@ msgid "Walkthrough steps"
 msgstr "Kroki obchodu"
 
 #: src/Series.tsx
-#, fuzzy
-#| msgid "Wanted"
 msgid "Want"
-msgstr "Poszukiwane"
+msgstr "Chcę"
 
 #: src/Series.tsx
-#, fuzzy
-#| msgid "Watch {title}"
 msgid "Want {title}"
-msgstr "Obejrzyj „{title}”"
+msgstr "Chcę {title}"
 
 #: ../server/src/lib/attention.ts
 msgid "Want it, or put it aside"
-msgstr ""
+msgstr "Dodaj do poszukiwanych albo odłóż na bok"
 
 #: src/Collections.tsx
 msgid "Want list"
 msgstr "Lista poszukiwanych"
 
 #: src/Reading.tsx
-#, fuzzy
-#| msgid "Scan to add"
 msgid "Want to read"
-msgstr "Skanuj, aby dodać"
+msgstr "Chcę przeczytać"
 
 #: src/Collections.tsx src/Series.tsx
 msgid "Wanted"
@@ -17823,10 +17616,8 @@ msgid "What is it?"
 msgstr "Co to jest?"
 
 #: src/Settings.tsx
-#, fuzzy
-#| msgid "What a scan does"
 msgid "What it can do"
-msgstr "Co robi skan"
+msgstr "Co może robić"
 
 #: src/Maintenance.tsx
 msgid "What it says now ({unit}"
@@ -17908,10 +17699,8 @@ msgid "what's in the box"
 msgstr "co jest w pudełku"
 
 #: src/Kits.tsx
-#, fuzzy
-#| msgid "For a place (optional)"
 msgid "What's it packed for? (optional)"
-msgstr "Dla miejsca (opcjonalnie)"
+msgstr "Na co spakowane? (opcjonalnie)"
 
 #: src/Gone.tsx src/Loans.tsx src/Repairs.tsx
 msgid "When"
@@ -18031,8 +17820,6 @@ msgid "Where from"
 msgstr "Skąd"
 
 #: src/Tracking.tsx
-#, fuzzy
-#| msgid "Where is {name} now?"
 msgid "Where is {name} for now?"
 msgstr "Gdzie jest teraz {name}?"
 
@@ -18326,7 +18113,7 @@ msgstr "Piszę szkic…"
 
 #: src/ReadingServers.tsx
 msgid "Wrong book?"
-msgstr ""
+msgstr "Zła książka?"
 
 #: src/Pairing.tsx
 msgid "X-HM://…, MT:…, 123-45-678"
@@ -18358,7 +18145,7 @@ msgstr "lat"
 
 #: src/Kits.tsx
 msgid "Yellowstone trip"
-msgstr ""
+msgstr "Wyjazd do Yellowstone"
 
 #: src/DeviceSupport.tsx
 msgid "Yes — remind me before updates stop"
@@ -18399,10 +18186,8 @@ msgstr ""
 "Ustawienia → Powiadomienia."
 
 #: src/Series.tsx
-#, fuzzy
-#| msgid " · {number} of {count}"
 msgid "You have {owned} of {count}"
-msgstr " · {number} z {count}"
+msgstr "Masz {owned} z {count}"
 
 #: src/ScanSession.tsx
 msgid "You have this"
@@ -18421,14 +18206,12 @@ msgid "you have this already."
 msgstr "już to masz."
 
 #: src/Reading.tsx
-#, fuzzy
-#| msgid " · first {when}"
 msgid "You set it {when}"
-msgstr " · pierwszy {when}"
+msgstr "Ustawiłeś to {when}"
 
 #: src/Reading.tsx
 msgid "You set it {when} · {server} takes over once you read it there"
-msgstr ""
+msgstr "Ustawiłeś to {when} · {server} przejmie, gdy tam poczytasz"
 
 #: src/Household.tsx
 msgid "You'll get a link to send them"
@@ -18514,7 +18297,7 @@ msgstr ""
 
 #: src/ReadingServers.tsx
 msgid "Your API key: Kavita → Settings → Account → API Key."
-msgstr ""
+msgstr "Twój klucz API: Kavita → Settings → Account → API Key."
 
 #: src/ReadingServers.tsx
 msgid ""
@@ -18522,6 +18305,9 @@ msgid ""
 "Audiobookshelf or another OPDS server show on the books you own here, with a "
 "link to read or listen there. Ferret only reads their catalogs."
 msgstr ""
+"Twoje e-booki, komiksy i audiobooki z Calibre, Kavita, Komga, Audiobookshelf "
+"lub innego serwera OPDS widać tu przy książkach, które masz, z linkiem do "
+"czytania lub słuchania tam. Ferret tylko czyta ich katalogi."
 
 #: src/App.tsx
 msgid "Your email is confirmed. Sign in to carry on."
@@ -18578,12 +18364,12 @@ msgid ""
 "Your own {server} account brings your progress into your reading, and "
 "Finished it marks it read there too."
 msgstr ""
+"Twoje własne konto {server} wnosi twój postęp do twojego czytania, a "
+"Przeczytane oznacza książkę jako przeczytaną także tam."
 
 #: src/ReadingServers.tsx
-#, fuzzy
-#| msgid "{service} API key"
 msgid "Your own {server} API key"
-msgstr "Klucz API {service}"
+msgstr "Twój własny klucz API {server}"
 
 #: src/Server.tsx
 msgid "Your own certificate authority, or a service's self-signed certificate."
@@ -18622,19 +18408,15 @@ msgstr ""
 
 #: src/ReadingServers.tsx
 msgid "Your progress comes from here"
-msgstr ""
+msgstr "Stąd przychodzi twój postęp"
 
 #: src/Reading.tsx
-#, fuzzy
-#| msgid "Your listing"
 msgid "Your rating"
-msgstr "Twoja oferta"
+msgstr "Twoja ocena"
 
 #: src/Reading.tsx
-#, fuzzy
-#| msgid "Now {reading}"
 msgid "Your reading"
-msgstr "Teraz {reading}"
+msgstr "Twoje czytanie"
 
 #: ../server/src/app.ts
 msgid "Your sign-in link"
@@ -18653,12 +18435,12 @@ msgid ""
 "Your user name and password (OPDS must be on: Admin → Edit Basic "
 "Configuration → Feature Configuration)."
 msgstr ""
+"Twoja nazwa użytkownika i hasło (OPDS musi być włączone: Admin → Edit Basic "
+"Configuration → Feature Configuration)."
 
 #: src/ReadingServers.tsx
-#, fuzzy
-#| msgid "Choose a new password"
 msgid "Your user name and password."
-msgstr "Wybierz nowe hasło"
+msgstr "Twoja nazwa użytkownika i hasło."
 
 #: ../server/src/lib/digest.ts
 msgid "Your week in Ferret"
@@ -18704,6 +18486,9 @@ msgstr "Powiększ"
 msgid "Zoom out"
 msgstr "Pomniejsz"
 
+msgid "Worth, by category"
+msgstr "Wartość według kategorii"
+
 #~ msgid ""
 #~ "<0>Read-only</0><1>Can search and ask, but not add, change or remove "
 #~ "anything.</1>"
@@ -18719,6 +18504,3 @@ msgstr "Pomniejsz"
 
 #~ msgid "Tap a line to see the items that still need it."
 #~ msgstr "Dotknij wiersza, aby zobaczyć rzeczy, którym jeszcze tego brakuje."
-
-#~ msgid "Worth, by category"
-#~ msgstr "Wartość według kategorii"
