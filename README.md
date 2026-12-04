@@ -69,6 +69,7 @@ pnpm dev
 
 | Language | Maintainers |
 | -------- | ----------- |
+| Hungarian | [@levnetet](https://github.com/levnetet) |
 | _yours?_ | Open an issue to start a language, or to help look after one. |
 
 Each language is looked after by its own translators, who review changes to it. Ferret's maintainers don't review
