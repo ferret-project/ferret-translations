@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-12-05 21:18+0000\n"
+"PO-Revision-Date: 2026-12-06 10:20+0000\n"
 "Last-Translator: Levente Toth <levnetet@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Hungarian <https://hosted.weblate.org/projects/ferret/app/hu/>"
 "\n"
@@ -3390,7 +3390,7 @@ msgstr "Hivatkozás hozzáadása"
 
 #: src/Parts.tsx
 msgid "Add a part"
-msgstr "Alkatrész hozzáadása"
+msgstr "Egy alkatrész hozzáadása"
 
 #: src/Parts.tsx
 msgid "Add a part for {name}"
@@ -5583,7 +5583,7 @@ msgstr "Szokásos feladatok ehhez: {name}"
 
 #: src/Series.tsx
 msgid "complete"
-msgstr "Kész"
+msgstr "kész"
 
 #: src/Collections.tsx
 msgid "Complete"
@@ -8365,7 +8365,7 @@ msgstr "Add át"
 
 #: src/Server.tsx
 msgid "Hand over to"
-msgstr "Tulajdonjog átadása neki:"
+msgstr "Átadás neki:"
 
 #: src/Server.tsx
 msgid "Hand over…"
@@ -8462,7 +8462,7 @@ msgstr "Itt a hivatkozás a Ferretbe való bejelentkezéshez."
 #: ../server/src/app.ts ../server/src/lib/email-verification.ts
 #: ../server/src/lib/loans.ts
 msgid "Hi {name},"
-msgstr "Kedves {name}!"
+msgstr "Szia {name}!"
 
 #: src/Loans.tsx
 msgid "Hi {person} — you have {owner}'s {itemName}"
@@ -11408,7 +11408,7 @@ msgstr ""
 
 #: src/App.tsx
 msgid "Nothing has barcode"
-msgstr "Egy tárgynak sincs ilyen vonalkódja:"
+msgstr "Egy tárgynak sincs vonalkódja"
 
 #: src/App.tsx
 msgid "Nothing has barcode <0>{code}</0> yet. What is it?"
@@ -11715,7 +11715,7 @@ msgstr "Kapcsolat nélkül"
 
 #: src/PayOff.tsx
 msgid "Often $2,500."
-msgstr "Gyakran 2500 USD."
+msgstr "Gyakran 2.500 USD."
 
 #: src/PayOff.tsx
 msgid "Often $200."
@@ -14502,7 +14502,7 @@ msgstr "Gyári szám: {serial}"
 
 #: src/Duplicates.tsx
 msgid "Serial {serialNumber}"
-msgstr "Gyári szám: {serialNumber}"
+msgstr "Sorozat szám: {serialNumber}"
 
 #: ../server/src/lib/item-sheet.ts src/AiFill.tsx src/Duplicates.tsx
 #: src/ImportHomeAssistant.tsx src/ItemEditor.tsx src/lib/words.ts
@@ -14516,7 +14516,7 @@ msgstr "Gyári szám (értékes tárgyak)"
 
 #: src/ItemPage.tsx
 msgid "Serial: {serialNumber}"
-msgstr "Gyári szám: {serialNumber}"
+msgstr "Sorozat szám: {serialNumber}"
 
 #: src/Reading.tsx
 msgid "Series"
@@ -15348,7 +15348,7 @@ msgstr "Raktár"
 
 #: src/Places.tsx
 msgid "Street address"
-msgstr "Cím"
+msgstr "Utca cím"
 
 #: src/SuggestedMaintenance.tsx
 msgid "Suggest typical upkeep"
@@ -17375,7 +17375,7 @@ msgstr "hét"
 
 #: src/App.tsx
 msgid "Welcome back"
-msgstr "Üdv újra!"
+msgstr "Üdv újra"
 
 #: src/lib/words.ts
 msgid "well pump"
