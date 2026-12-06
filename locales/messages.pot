@@ -2437,6 +2437,10 @@ msgstr ""
 msgid "A certificate authority's certificate, or a service's own self-signed one, in PEM form (<0>-----BEGIN CERTIFICATE-----</0>). Never its private key."
 msgstr ""
 
+#: src/Setup.tsx
+msgid "A collection"
+msgstr ""
+
 #: src/Webhooks.tsx
 msgid "A device's security updates stop within 90 days"
 msgstr ""
@@ -2563,6 +2567,10 @@ msgstr ""
 msgid "A passkey was just added from {device}. It can sign in to your account without a password. If that wasn't you, remove it and sign out everywhere else in Settings → Security."
 msgstr ""
 
+#: src/Setup.tsx
+msgid "A photo of the receipt or manual on each thing worth claiming."
+msgstr ""
+
 #: src/Repairs.tsx
 msgid "A photo of the repair"
 msgstr ""
@@ -2605,6 +2613,10 @@ msgstr ""
 
 #: src/Webhooks.tsx
 msgid "A recall matches a thing"
+msgstr ""
+
+#: src/Setup.tsx
+msgid "A record for insurance"
 msgstr ""
 
 #: src/Gone.tsx
@@ -2984,6 +2996,10 @@ msgstr ""
 msgid "Add category"
 msgstr ""
 
+#: src/Setup.tsx
+msgid "Add common house tasks"
+msgstr ""
+
 #: src/MusicScan.tsx
 msgid "Add each album's cover as its photo"
 msgstr ""
@@ -2994,6 +3010,10 @@ msgstr ""
 
 #: src/CardScan.tsx
 msgid "Add each card's picture as its photo"
+msgstr ""
+
+#: src/Setup.tsx
+msgid "Add each one — then Read a label in its Edit, with a photo of the rating plate, fills in the model and serial."
 msgstr ""
 
 #: src/FromWeb.tsx
@@ -3154,6 +3174,7 @@ msgstr ""
 msgid "Add to Home Screen"
 msgstr ""
 
+#: src/Setup.tsx
 #: src/ShareIn.tsx
 msgid "Add to it"
 msgstr ""
@@ -3164,6 +3185,10 @@ msgstr ""
 
 #: src/Suggestions.tsx
 msgid "Add warranty: {display}"
+msgstr ""
+
+#: src/Setup.tsx
+msgid "Add your appliances"
 msgstr ""
 
 #: src/Setup.tsx
@@ -3189,6 +3214,7 @@ msgid "Add your own instructions to the end of what Ferret asks its AI models �
 msgstr ""
 
 #: src/PayOff.tsx
+#: src/Setup.tsx
 msgid "Add your policy's limits"
 msgstr ""
 
@@ -4063,6 +4089,10 @@ msgstr ""
 msgid "Blank labels to stick on boxes as you pack. Scan one later and say what it is — a new box, or something already in Ferret."
 msgstr ""
 
+#: src/Setup.tsx
+msgid "Blank ones to stick on boxes as you pack, or one for each shelf."
+msgstr ""
+
 #: src/Nav.tsx
 msgid "Blank QR labels"
 msgstr ""
@@ -4171,6 +4201,10 @@ msgstr ""
 
 #: src/Labels.tsx
 msgid "Box name"
+msgstr ""
+
+#: src/Setup.tsx
+msgid "Boxes and storage"
 msgstr ""
 
 #: ../server/src/lib/item-sheet.ts
@@ -4877,6 +4911,10 @@ msgstr ""
 msgid "Coins"
 msgstr ""
 
+#: src/Setup.tsx
+msgid "Coins, cards, records, LEGO — with the fields that kind of thing needs."
+msgstr ""
+
 #: src/Collections.tsx
 msgid "Coins, dolls, trading cards, records — keep them together, with the details that matter for each kind (year, grade, edition…), what they're worth, and a want list of the ones you're still looking for."
 msgstr ""
@@ -4900,6 +4938,7 @@ msgstr ""
 #: src/Nav.tsx
 #: src/Overview.tsx
 #: src/Server.tsx
+#: src/Setup.tsx
 msgid "Collections"
 msgstr ""
 
@@ -5249,6 +5288,7 @@ msgstr ""
 
 #: src/AttentionBell.tsx
 #: src/PayOff.tsx
+#: src/Setup.tsx
 msgid "Coverage"
 msgstr ""
 
@@ -7237,6 +7277,10 @@ msgstr ""
 msgid "furnace"
 msgstr ""
 
+#: src/Setup.tsx
+msgid "Furnace filters, smoke alarms, the gutters — pick the ones your house needs."
+msgstr ""
+
 #: src/lib/words.ts
 msgid "game console"
 msgstr ""
@@ -8060,6 +8104,7 @@ msgstr ""
 
 #: src/Nav.tsx
 #: src/Report.tsx
+#: src/Setup.tsx
 msgid "Insurance report"
 msgstr ""
 
@@ -8410,6 +8455,10 @@ msgstr ""
 msgid "Jewelry & watches"
 msgstr ""
 
+#: src/Setup.tsx
+msgid "Jewelry, electronics, the total — Ferret shows where you're over."
+msgstr ""
+
 #: src/Providers.tsx
 msgid "Jobs"
 msgstr ""
@@ -8499,6 +8548,10 @@ msgstr ""
 
 #: src/Reminders.tsx
 msgid "Keep it private: anyone with the link can see your maintenance tasks. <0>Trouble adding it?</0>"
+msgstr ""
+
+#: src/Setup.tsx
+msgid "Keep receipts with them"
 msgstr ""
 
 #: src/Kits.tsx
@@ -8593,6 +8646,7 @@ msgid "Label width ({unit})"
 msgstr ""
 
 #: src/Labels.tsx
+#: src/Setup.tsx
 msgid "Labels"
 msgstr ""
 
@@ -8971,6 +9025,10 @@ msgstr ""
 msgid "Looked for {checked} of {total} files and decrypted {decrypted} · {seconds} s"
 msgstr ""
 
+#: src/Setup.tsx
+msgid "Looking after the house"
+msgstr ""
+
 #: src/FuelEconomy.tsx
 msgid "Looking it up on fueleconomy.gov…"
 msgstr ""
@@ -9075,6 +9133,7 @@ msgstr ""
 #: src/Maintenance.tsx
 #: src/Nav.tsx
 #: src/Overview.tsx
+#: src/Setup.tsx
 #: src/TabBar.tsx
 msgid "Maintenance"
 msgstr ""
@@ -9137,6 +9196,10 @@ msgstr ""
 
 #: src/Shares.tsx
 msgid "Make the link"
+msgstr ""
+
+#: src/Setup.tsx
+msgid "Make your first box"
 msgstr ""
 
 #: src/ImportHomeAssistant.tsx
@@ -10516,6 +10579,10 @@ msgstr ""
 msgid "Notifications are blocked for Ferret — allow them in your browser or iPhone Settings"
 msgstr ""
 
+#: src/Setup.tsx
+msgid "Notifications on this device, or the tasks in your calendar."
+msgstr ""
+
 #: src/Usage.tsx
 msgid "Now {reading}"
 msgstr ""
@@ -10886,6 +10953,10 @@ msgstr ""
 
 #: src/ReadingServers.tsx
 msgid "Open the {format} in {server}"
+msgstr ""
+
+#: src/Setup.tsx
+msgid "Open the box and add what's in it, or scan each thing in with Move things here."
 msgstr ""
 
 #: src/ItemSearch.tsx
@@ -11632,6 +11703,10 @@ msgstr ""
 msgid "Print or save as PDF"
 msgstr ""
 
+#: src/Setup.tsx
+msgid "Print QR labels"
+msgstr ""
+
 #: src/Reading.tsx
 msgid "Printed copy"
 msgstr ""
@@ -11741,6 +11816,10 @@ msgstr ""
 
 #: src/Paperless.tsx
 msgid "Put a document on a thing"
+msgstr ""
+
+#: src/Setup.tsx
+msgid "Put a value on your things"
 msgstr ""
 
 #: src/Series.tsx
@@ -12127,6 +12206,7 @@ msgid "Reminder settings"
 msgstr ""
 
 #: src/Reminders.tsx
+#: src/Setup.tsx
 msgid "Reminders"
 msgstr ""
 
@@ -12783,6 +12863,10 @@ msgstr ""
 msgid "Say what it is"
 msgstr ""
 
+#: src/Setup.tsx
+msgid "Say what's in your boxes"
+msgstr ""
+
 #: src/Labels.tsx
 msgid "Scale 100% (not \"Fit\"), margins None, no headers or footers."
 msgstr ""
@@ -12798,6 +12882,10 @@ msgstr ""
 msgid "Scan a barcode"
 msgstr ""
 
+#: src/Setup.tsx
+msgid "Scan a blank label, choose A new box, and say which room it's in."
+msgstr ""
+
 #: src/ItemEditor.tsx
 msgid "Scan a place's or box's label"
 msgstr ""
@@ -12805,6 +12893,10 @@ msgstr ""
 #: src/Nav.tsx
 #: src/RoomScan.tsx
 msgid "Scan a room"
+msgstr ""
+
+#: src/Setup.tsx
+msgid "Scan barcodes, cards or covers into it, and keep a want list."
 msgstr ""
 
 #: src/CardScan.tsx
@@ -13819,6 +13911,7 @@ msgid "Start a <0>collection</0> (coins, cards, dolls), or tag things (camping, 
 msgstr ""
 
 #: src/Collections.tsx
+#: src/Setup.tsx
 msgid "Start a collection"
 msgstr ""
 
@@ -15076,6 +15169,10 @@ msgstr ""
 msgid "Turn on"
 msgstr ""
 
+#: src/Setup.tsx
+msgid "Turn on reminders"
+msgstr ""
+
 #: src/Security.tsx
 msgid "Turn on two-step sign-in"
 msgstr ""
@@ -15803,6 +15900,10 @@ msgstr ""
 msgid "What did you stick it on?"
 msgstr ""
 
+#: src/Setup.tsx
+msgid "What do you want Ferret for first? Pick any, and their steps join the list. <0>What people use Ferret for</0>"
+msgstr ""
+
 #: src/Catalog.tsx
 msgid "What each thing is. The insurance report adds value up by the top level."
 msgstr ""
@@ -15887,6 +15988,10 @@ msgstr ""
 
 #: src/Gone.tsx
 msgid "What you gave, to whom and what it was worth — to print or download for your records. Whether any of it is tax-deductible is for you or your accountant to decide."
+msgstr ""
+
+#: src/Setup.tsx
+msgid "What you paid, or what it would cost today — the report adds it up."
 msgstr ""
 
 #: src/RoomScan.tsx
@@ -16215,6 +16320,14 @@ msgstr ""
 
 #: src/PayOff.tsx
 msgid "Within the limit ({amount} to spare)."
+msgstr ""
+
+#: src/Setup.tsx
+msgid "Without a receipt"
+msgstr ""
+
+#: src/Setup.tsx
+msgid "Without a value"
 msgstr ""
 
 #: src/Currency.tsx
