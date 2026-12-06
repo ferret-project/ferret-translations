@@ -5,8 +5,8 @@ msgstr ""
 "POT-Creation-Date: \n"
 "PO-Revision-Date: 2026-12-06 10:20+0000\n"
 "Last-Translator: Levente Toth <levnetet@users.noreply.hosted.weblate.org>\n"
-"Language-Team: Hungarian <https://hosted.weblate.org/projects/ferret/app/hu/>"
-"\n"
+"Language-Team: Hungarian <https://hosted.weblate.org/projects/ferret/app/hu/"
+">\n"
 "Language: hu\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -2837,6 +2837,12 @@ msgstr ""
 "tanúsítványa PEM-formátumban (<0>-----BEGIN CERTIFICATE-----</0>). Soha ne a "
 "privát kulcsot add meg."
 
+#: src/Setup.tsx
+#, fuzzy
+#| msgid "All collections"
+msgid "A collection"
+msgstr "Minden gyűjtemény"
+
 #: src/Webhooks.tsx
 msgid "A device's security updates stop within 90 days"
 msgstr "Egy eszköz biztonsági frissítései 90 napon belül megszűnnek"
@@ -3025,6 +3031,14 @@ msgstr ""
 "lehet lépni a fiókodba. Ha nem te voltál, távolítsd el, és jelentkezz ki "
 "minden más munkamenetből a Beállítások → Biztonság alatt."
 
+#: src/Setup.tsx
+#, fuzzy
+#| msgid "Photos, receipts and manuals open from each item's links."
+msgid "A photo of the receipt or manual on each thing worth claiming."
+msgstr ""
+"A fényképeket, nyugtákat és útmutatókat a tárgyak adatlapján található "
+"hivatkozásokkal nyithatod meg."
+
 #: src/Repairs.tsx
 msgid "A photo of the repair"
 msgstr "Fotó a javításról"
@@ -3096,6 +3110,12 @@ msgstr ""
 #: src/Webhooks.tsx
 msgid "A recall matches a thing"
 msgstr "Egy termékvisszahívás érinthet egy tárgyat"
+
+#: src/Setup.tsx
+#, fuzzy
+#| msgid "for insurance"
+msgid "A record for insurance"
+msgstr "biztosítási célra"
 
 #: src/Gone.tsx
 msgid ""
@@ -3488,6 +3508,12 @@ msgstr "Hozzáadás külön tárgyként"
 msgid "Add category"
 msgstr "Kategória hozzáadása"
 
+#: src/Setup.tsx
+#, fuzzy
+#| msgid "Common house tasks"
+msgid "Add common house tasks"
+msgstr "Szokásos háztartási feladatok"
+
 #: src/MusicScan.tsx
 msgid "Add each album's cover as its photo"
 msgstr "Az albumok borítójának hozzáadása fotóként"
@@ -3499,6 +3525,12 @@ msgstr "Mindegyik hozzáadása új tárgyként, vagy csatolás egy meglévőhöz
 #: src/CardScan.tsx
 msgid "Add each card's picture as its photo"
 msgstr "A kártyák képének hozzáadása fotóként"
+
+#: src/Setup.tsx
+msgid ""
+"Add each one — then Read a label in its Edit, with a photo of the rating "
+"plate, fills in the model and serial."
+msgstr ""
 
 #: src/FromWeb.tsx
 msgid "Add from a web address"
@@ -3659,7 +3691,7 @@ msgstr "Hozzáadás a naptárhoz"
 msgid "Add to Home Screen"
 msgstr "Hozzáadás a kezdőképernyőhöz"
 
-#: src/ShareIn.tsx
+#: src/Setup.tsx src/ShareIn.tsx
 msgid "Add to it"
 msgstr "Hozzáadás ehhez"
 
@@ -3670,6 +3702,12 @@ msgstr "Hozzáadás a kívánságlistához"
 #: src/Suggestions.tsx
 msgid "Add warranty: {display}"
 msgstr "Garancia hozzáadása: {display}"
+
+#: src/Setup.tsx
+#, fuzzy
+#| msgid "Add to {place}"
+msgid "Add your appliances"
+msgstr "Hozzáadás ehhez: {place}"
 
 #: src/Setup.tsx
 msgid "Add your first things"
@@ -3707,7 +3745,7 @@ msgstr ""
 "kiszolgálón lévő összes háztartásnál; ha furcsák a válaszok, állítsd vissza "
 "az alapértelmezést."
 
-#: src/PayOff.tsx
+#: src/PayOff.tsx src/Setup.tsx
 msgid "Add your policy's limits"
 msgstr "Add meg a biztosításod térítési korlátait"
 
@@ -4114,8 +4152,8 @@ msgid ""
 "download later brings in only the new orders."
 msgstr ""
 "Amazon: Fiók → Adatok lekérése → Rendelések; a letöltésből az <0>Order "
-"History.csv</0> fájlt használd (régebbinél: <1>Retail.OrderHistory.1.csv</1>)"
-". A későbbi letöltésből csak az új rendelések kerülnek be."
+"History.csv</0> fájlt használd (régebbinél: <1>Retail.OrderHistory.1.csv</"
+"1>). A későbbi letöltésből csak az új rendelések kerülnek be."
 
 #: src/Paperless.tsx
 msgid ""
@@ -4729,6 +4767,12 @@ msgstr ""
 "olvass be egyet, és add meg, mihez tartozik – egy új dobozhoz vagy egy már "
 "meglévő Ferret-tárgyhoz."
 
+#: src/Setup.tsx
+#, fuzzy
+#| msgid "To stick on boxes as you pack"
+msgid "Blank ones to stick on boxes as you pack, or one for each shelf."
+msgstr "Csomagoláskor a dobozokra ragasztható"
+
 #: src/Nav.tsx
 msgid "Blank QR labels"
 msgstr "Üres QR-címkék"
@@ -4840,6 +4884,10 @@ msgstr "{code} doboz"
 #: src/Labels.tsx
 msgid "Box name"
 msgstr "A doboz neve"
+
+#: src/Setup.tsx
+msgid "Boxes and storage"
+msgstr ""
 
 #: ../server/src/lib/item-sheet.ts src/AiFill.tsx src/App.tsx
 #: src/Duplicates.tsx src/Everything.tsx src/Inbox.tsx src/ItemEditor.tsx
@@ -4968,9 +5016,9 @@ msgid ""
 "Calibre's content server (Connect/share → Start Content server). A user name "
 "and password only if you turned sign-in on (Basic, not Digest)."
 msgstr ""
-"A Calibre tartalomszervere (Csatlakozás/megosztás → Tartalomszerver indítása)"
-". Felhasználónév és jelszó csak akkor kell, ha bekapcsoltad a bejelentkezést "
-"(Basic, nem Digest)."
+"A Calibre tartalomszervere (Csatlakozás/megosztás → Tartalomszerver "
+"indítása). Felhasználónév és jelszó csak akkor kell, ha bekapcsoltad a "
+"bejelentkezést (Basic, nem Digest)."
 
 #: src/lib/words.ts
 msgid "camera"
@@ -5517,6 +5565,10 @@ msgstr "Érme"
 msgid "Coins"
 msgstr "Érmék"
 
+#: src/Setup.tsx
+msgid "Coins, cards, records, LEGO — with the fields that kind of thing needs."
+msgstr ""
+
 #: src/Collections.tsx
 msgid ""
 "Coins, dolls, trading cards, records — keep them together, with the details "
@@ -5546,6 +5598,7 @@ msgid "Collection"
 msgstr "Gyűjtemény"
 
 #: src/Collections.tsx src/Nav.tsx src/Overview.tsx src/Server.tsx
+#: src/Setup.tsx
 msgid "Collections"
 msgstr "Gyűjtemények"
 
@@ -5882,7 +5935,7 @@ msgstr ""
 "A látogatók műveleteiről csak darabszámok készülnek — arról nem, hogy kik ők "
 "vagy mit adnak hozzá. A látogatói fiókok {days} nap után törlődnek."
 
-#: src/AttentionBell.tsx src/PayOff.tsx
+#: src/AttentionBell.tsx src/PayOff.tsx src/Setup.tsx
 msgid "Coverage"
 msgstr "Fedezet"
 
@@ -7323,8 +7376,8 @@ msgid ""
 "to connect — it sends you back to <0>{host}</0>."
 msgstr ""
 "A Ferret nem tudja ellenőrizni az alkalmazás nevét. Csak akkor engedélyezd, "
-"ha éppen a(z) {name} csatlakozását kérted — ide irányít vissza: <0>{host}</0>"
-"."
+"ha éppen a(z) {name} csatlakozását kérted — ide irányít vissza: <0>{host}</"
+"0>."
 
 #: src/Connect.tsx
 msgid ""
@@ -7484,8 +7537,8 @@ msgid ""
 "Ferret speaks MCP at the address below. Send the key as <0>Authorization: "
 "Bearer …</0>"
 msgstr ""
-"A Ferret az alábbi címen érhető el MCP-n keresztül. A kulcsot így küldd: <0>"
-"Authorization: Bearer …</0>"
+"A Ferret az alábbi címen érhető el MCP-n keresztül. A kulcsot így küldd: "
+"<0>Authorization: Bearer …</0>"
 
 #: src/Server.tsx
 msgid "Ferret stops presenting it to {join}."
@@ -8115,6 +8168,11 @@ msgstr "Teljes szélesség"
 #: src/lib/words.ts
 msgid "furnace"
 msgstr "légfűtő berendezés"
+
+#: src/Setup.tsx
+msgid ""
+"Furnace filters, smoke alarms, the gutters — pick the ones your house needs."
+msgstr ""
 
 #: src/lib/words.ts
 msgid "game console"
@@ -9043,7 +9101,7 @@ msgstr "Biztosítási fedezet"
 msgid "Insurance paid"
 msgstr "Biztosítói térítés"
 
-#: src/Nav.tsx src/Report.tsx
+#: src/Nav.tsx src/Report.tsx src/Setup.tsx
 msgid "Insurance report"
 msgstr "Biztosítási kimutatás"
 
@@ -9184,12 +9242,12 @@ msgid ""
 "restart it."
 msgstr ""
 "Nincs beállítva, ezért a bejelentkezés azon a helyi címen működik, amelyen "
-"megnyitottad a Ferretet (IP-cím vagy például umbrel.local, nem tartománynév)"
-". Az elküldött hivatkozások (meghívók, jelszó-visszaállítások, megosztások, "
-"naptárak) viszont ide mutatnak: <0>{publicUrl}</0>, és a hozzáférési "
-"kulcsok, valamint az egyszeri bejelentkezés nem működnek. Állítsd be a "
-"Ferret beállításaiban a <1>PUBLIC_URL</1> értékét — valószínűleg erre: <2>"
-"{here}</2> —, majd indítsd újra."
+"megnyitottad a Ferretet (IP-cím vagy például umbrel.local, nem "
+"tartománynév). Az elküldött hivatkozások (meghívók, jelszó-visszaállítások, "
+"megosztások, naptárak) viszont ide mutatnak: <0>{publicUrl}</0>, és a "
+"hozzáférési kulcsok, valamint az egyszeri bejelentkezés nem működnek. "
+"Állítsd be a Ferret beállításaiban a <1>PUBLIC_URL</1> értékét — "
+"valószínűleg erre: <2>{here}</2> —, majd indítsd újra."
 
 #: src/ImportFerret.tsx
 msgid ""
@@ -9481,6 +9539,10 @@ msgstr "A tárgyát törölték"
 msgid "Jewelry & watches"
 msgstr "Ékszerek és órák"
 
+#: src/Setup.tsx
+msgid "Jewelry, electronics, the total — Ferret shows where you're over."
+msgstr ""
+
 #: src/Providers.tsx
 msgid "Jobs"
 msgstr "Háttérfeladatok"
@@ -9558,6 +9620,10 @@ msgid ""
 msgstr ""
 "Tartsd bizalmasan: a hivatkozás birtokában bárki láthatja a karbantartási "
 "feladataidat. <0>Nem sikerül hozzáadni?</0>"
+
+#: src/Setup.tsx
+msgid "Keep receipts with them"
+msgstr ""
 
 #: src/Kits.tsx
 msgid "Keep the tag, stop using it as a kit?"
@@ -9654,7 +9720,7 @@ msgstr "Címke magassága ({unit})"
 msgid "Label width ({unit})"
 msgstr "Címke szélessége ({unit})"
 
-#: src/Labels.tsx
+#: src/Labels.tsx src/Setup.tsx
 msgid "Labels"
 msgstr "Címkék"
 
@@ -10046,7 +10112,14 @@ msgstr "Keresés"
 #: src/Server.tsx
 msgid ""
 "Looked for {checked} of {total} files and decrypted {decrypted} · {seconds} s"
-msgstr "{checked}/{total} fájl keresve, {decrypted} visszafejtve · {seconds} mp"
+msgstr ""
+"{checked}/{total} fájl keresve, {decrypted} visszafejtve · {seconds} mp"
+
+#: src/Setup.tsx
+#, fuzzy
+#| msgid "Could not create the household"
+msgid "Looking after the house"
+msgstr "Nem sikerült létrehozni a háztartást"
 
 #: src/FuelEconomy.tsx
 msgid "Looking it up on fueleconomy.gov…"
@@ -10158,7 +10231,7 @@ msgstr "karbantartás"
 
 #: ../server/src/lib/digest.ts ../server/src/lib/item-sheet.ts
 #: src/AttentionBell.tsx src/ItemPage.tsx src/ItemSheet.tsx src/Maintenance.tsx
-#: src/Nav.tsx src/Overview.tsx src/TabBar.tsx
+#: src/Nav.tsx src/Overview.tsx src/Setup.tsx src/TabBar.tsx
 msgid "Maintenance"
 msgstr "Karbantartás"
 
@@ -10225,6 +10298,12 @@ msgstr "Doboz létrehozása"
 #: src/Shares.tsx
 msgid "Make the link"
 msgstr "Hivatkozás létrehozása"
+
+#: src/Setup.tsx
+#, fuzzy
+#| msgid "Make the box"
+msgid "Make your first box"
+msgstr "Doboz létrehozása"
 
 #: src/ImportHomeAssistant.tsx
 msgid "Maker"
@@ -10747,7 +10826,8 @@ msgstr "Nincs sáv alul? Koppints a képernyő aljára, és visszajön."
 
 #: src/Scanner.tsx
 msgid "No barcode found in that photo. Try again, closer and in good light."
-msgstr "A képen nem található vonalkód. Próbáld újra közelebbről és jó fényben."
+msgstr ""
+"A képen nem található vonalkód. Próbáld újra közelebbről és jó fényben."
 
 #: src/Reading.tsx
 msgid ""
@@ -11658,6 +11738,10 @@ msgstr ""
 "Az értesítések le vannak tiltva a Ferret számára – engedélyezd őket a "
 "böngészőben vagy az iPhone beállításaiban"
 
+#: src/Setup.tsx
+msgid "Notifications on this device, or the tasks in your calendar."
+msgstr ""
+
 #: src/Usage.tsx
 msgid "Now {reading}"
 msgstr "Most {reading}"
@@ -12120,6 +12204,12 @@ msgstr "Megnyitás a YouTube-on"
 #: src/ReadingServers.tsx
 msgid "Open the {format} in {server}"
 msgstr "{format} megnyitása itt: {server}"
+
+#: src/Setup.tsx
+msgid ""
+"Open the box and add what's in it, or scan each thing in with Move things "
+"here."
+msgstr ""
 
 #: src/ItemSearch.tsx
 msgid "Open the document"
@@ -12687,8 +12777,8 @@ msgid ""
 "old links lead here."
 msgstr ""
 "A fényképek, dokumentumok, garanciák, karbantartás, készletadatok, QR-"
-"címkék, kölcsönzések, címkék és előzmények a megtartott tárgyhoz kerülnek. A"
-"(z) {name} a Nemrég törölt elemek közé kerül, régi hivatkozásai pedig ide "
+"címkék, kölcsönzések, címkék és előzmények a megtartott tárgyhoz kerülnek. "
+"A(z) {name} a Nemrég törölt elemek közé kerül, régi hivatkozásai pedig ide "
 "vezetnek."
 
 #: src/Report.tsx
@@ -12900,9 +12990,10 @@ msgid ""
 "footers. Try a plain page first and hold it against a label sheet to the "
 "light. If it's off, nudge it:"
 msgstr ""
-"<0>100% / Tényleges méret</0> beállítással nyomtass (ne „Oldalhoz igazítás”)"
-", fejléc és lábléc nélkül. Előbb sima papíron próbáld ki, majd a címkeívvel "
-"együtt tartsd a fény felé. Ha nem pontos az illeszkedés, igazíts rajta:"
+"<0>100% / Tényleges méret</0> beállítással nyomtass (ne „Oldalhoz "
+"igazítás”), fejléc és lábléc nélkül. Előbb sima papíron próbáld ki, majd a "
+"címkeívvel együtt tartsd a fény felé. Ha nem pontos az illeszkedés, igazíts "
+"rajta:"
 
 #: src/Labels.tsx
 msgid "Print labels"
@@ -12915,6 +13006,12 @@ msgstr "Nyomtatás vagy exportálás"
 #: src/Gone.tsx src/Heirs.tsx src/Report.tsx src/Shared.tsx
 msgid "Print or save as PDF"
 msgstr "Nyomtatás vagy mentés PDF formátumban"
+
+#: src/Setup.tsx
+#, fuzzy
+#| msgid "Print labels"
+msgid "Print QR labels"
+msgstr "Címkék nyomtatása"
 
 #: src/Reading.tsx
 msgid "Printed copy"
@@ -13029,6 +13126,12 @@ msgstr ""
 
 #: src/Paperless.tsx
 msgid "Put a document on a thing"
+msgstr "Dokumentum csatolása tárgyhoz"
+
+#: src/Setup.tsx
+#, fuzzy
+#| msgid "Put a document on a thing"
+msgid "Put a value on your things"
 msgstr "Dokumentum csatolása tárgyhoz"
 
 #: src/Series.tsx
@@ -13428,7 +13531,7 @@ msgstr "Emlékeztesd őket"
 msgid "Reminder settings"
 msgstr "Emlékeztetők beállítása"
 
-#: src/Reminders.tsx
+#: src/Reminders.tsx src/Setup.tsx
 msgid "Reminders"
 msgstr "Emlékeztetők"
 
@@ -14083,6 +14186,12 @@ msgstr "Mondd ki"
 msgid "Say what it is"
 msgstr "Add meg, mi ez"
 
+#: src/Setup.tsx
+#, fuzzy
+#| msgid "what's in the box"
+msgid "Say what's in your boxes"
+msgstr "a doboz tartalma"
+
 #: src/Labels.tsx
 msgid "Scale 100% (not \"Fit\"), margins None, no headers or footers."
 msgstr ""
@@ -14097,6 +14206,10 @@ msgstr "Szkennelés"
 msgid "Scan a barcode"
 msgstr "Vonalkód beolvasása"
 
+#: src/Setup.tsx
+msgid "Scan a blank label, choose A new box, and say which room it's in."
+msgstr ""
+
 #: src/ItemEditor.tsx
 msgid "Scan a place's or box's label"
 msgstr "Hely vagy doboz címkéjének beolvasása"
@@ -14104,6 +14217,10 @@ msgstr "Hely vagy doboz címkéjének beolvasása"
 #: src/Nav.tsx src/RoomScan.tsx
 msgid "Scan a room"
 msgstr "Helyiség felmérése"
+
+#: src/Setup.tsx
+msgid "Scan barcodes, cards or covers into it, and keep a want list."
+msgstr ""
 
 #: src/CardScan.tsx src/Collections.tsx src/Nav.tsx
 msgid "Scan cards"
@@ -15187,7 +15304,7 @@ msgstr ""
 "tárgyakat (kemping, karácsony, nagymama porcelánja), és a címkék itt "
 "összegyűjtik őket."
 
-#: src/Collections.tsx
+#: src/Collections.tsx src/Setup.tsx
 msgid "Start a collection"
 msgstr "Gyűjtemény indítása"
 
@@ -15809,8 +15926,8 @@ msgid ""
 "The file says where things are — add your home under <0>Places</0> first, or "
 "leave the \"Where it is\" column out."
 msgstr ""
-"A fájl tartalmazza a tárgyak helyét – előbb add hozzá az otthonodat a <0>"
-"Helyek</0> alatt, vagy hagyd ki a „Hol van” oszlopot."
+"A fájl tartalmazza a tárgyak helyét – előbb add hozzá az otthonodat a "
+"<0>Helyek</0> alatt, vagy hagyd ki a „Hol van” oszlopot."
 
 #: ../server/src/lib/item-sheet.ts
 msgid ""
@@ -16675,6 +16792,12 @@ msgstr "Kikapcsolás…"
 msgid "Turn on"
 msgstr "Kapcsold be"
 
+#: src/Setup.tsx
+#, fuzzy
+#| msgid "Reminders"
+msgid "Turn on reminders"
+msgstr "Emlékeztetők"
+
 #: src/Security.tsx
 msgid "Turn on two-step sign-in"
 msgstr "Kétlépcsős bejelentkezés bekapcsolása"
@@ -16708,9 +16831,9 @@ msgid ""
 "Type each card's name, and its number if you like (\"Pikachu 025/165\"). "
 "Check the list, then save them all; nothing is added until you do."
 msgstr ""
-"Add meg az egyes kártyák nevét, és ha szeretnéd, a számukat is („Pikachu 025/"
-"165”). Ellenőrizd a listát, majd mentsd az összeset; addig semmi sem kerül "
-"hozzáadásra."
+"Add meg az egyes kártyák nevét, és ha szeretnéd, a számukat is („Pikachu "
+"025/165”). Ellenőrizd a listát, majd mentsd az összeset; addig semmi sem "
+"kerül hozzáadásra."
 
 #: src/Nav.tsx
 msgid "Type it in"
@@ -17424,6 +17547,12 @@ msgstr "Mit adsz hozzá?"
 msgid "What did you stick it on?"
 msgstr "Mire ragasztottad?"
 
+#: src/Setup.tsx
+msgid ""
+"What do you want Ferret for first? Pick any, and their steps join the list. "
+"<0>What people use Ferret for</0>"
+msgstr ""
+
 #: src/Catalog.tsx
 msgid ""
 "What each thing is. The insurance report adds value up by the top level."
@@ -17520,6 +17649,10 @@ msgstr ""
 "nyilvántartásodhoz. Az adólevonhatóságról neked vagy a könyvelődnek kell "
 "döntened."
 
+#: src/Setup.tsx
+msgid "What you paid, or what it would cost today — the report adds it up."
+msgstr ""
+
 #: src/RoomScan.tsx
 msgid "what's in the box"
 msgstr "a doboz tartalma"
@@ -17591,8 +17724,8 @@ msgid ""
 msgstr ""
 "A tárgyak várható elhasználódása a jellemző élettartam és a vásárlás (vagy "
 "hozzáadás) ideje alapján. Ezek tervezést segítő becslések – sok tárgy jóval "
-"tovább használható. Az élettartamot a tárgy adatlapján vagy a <0>"
-"kategóriájánál</0> adhatod meg."
+"tovább használható. Az élettartamot a tárgy adatlapján vagy a "
+"<0>kategóriájánál</0> adhatod meg."
 
 #: src/Gone.tsx
 msgid ""
@@ -17890,6 +18023,18 @@ msgstr "Címkékkel"
 #: src/PayOff.tsx
 msgid "Within the limit ({amount} to spare)."
 msgstr "A korláton belül ({amount} tartalék)."
+
+#: src/Setup.tsx
+#, fuzzy
+#| msgid "With receipts"
+msgid "Without a receipt"
+msgstr "Nyugtákkal"
+
+#: src/Setup.tsx
+#, fuzzy
+#| msgid "Things without a value"
+msgid "Without a value"
+msgstr "Megadott érték nélküli tárgyak"
 
 #: src/Currency.tsx
 msgid "Worked out: {store}"
@@ -18191,7 +18336,8 @@ msgstr "Neved"
 
 #: src/Security.tsx
 msgid "Your old codes no longer work. Save these somewhere safe."
-msgstr "A régi kódok már nem működnek. Mentsd el ezeket egy biztonságos helyre."
+msgstr ""
+"A régi kódok már nem működnek. Mentsd el ezeket egy biztonságos helyre."
 
 #: src/ReadingServers.tsx
 msgid ""

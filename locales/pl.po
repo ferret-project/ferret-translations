@@ -1417,7 +1417,7 @@ msgstr ""
 "{0, plural, one {Twoje czytanie} few {Twoje # czytania} many {Twoich # "
 "czytań} other {Twoje # czytania}}"
 
-#. placeholder {0}: /** * Settings → Server → AI prompts (the server admin): extra instructions added to the end of one of Ferret's built-in * prompts, for people steering their own models. Added to, never replacing (lib/ai-prompts.ts on the server), so the * reply's shape and later fixes to the prompts stay. Advanced on purpose: a bad instruction makes AI worse everywhere. */ import type { PromptKind } from "@ferret/shared"; import { PROMPT_EXTRA_MAX } from "@ferret/shared/utils"; import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query"; import { useEffect, useState } from "react"; import type { MessageDescriptor } from "@lingui/core"; import { msg, t } from "@lingui/core/macro"; import { Trans } from "@lingui/react/macro"; import { api } from "./lib/api"; import { HelpLink } from "./HelpLink"; export const PROMPT_NAMES: Record<PromptKind, MessageDescriptor> = { photo: msg`Photos of things`, document: msg`Documents (receipts, manuals, warranties)`, describe: msg`Describe it (typed or spoken)`, roomScan: msg`Room scans`, ask: msg`Ask Ferret`, }; export function AiPrompts() { const qc = useQueryClient(); const status = useQuery({ queryKey: ["server-prompts"], queryFn: api.promptSettings }); const [kind, setKind] = useState<PromptKind>("photo"); const [draft, setDraft] = useState(""); const [confirming, setConfirming] = useState(false); const prompts = status.data?.data; const current = prompts?.find((p) => p.kind === kind); const save = useMutation({ mutationFn: (extra: string | null) => api.setPromptExtra(kind, extra), onSuccess: (data) => { qc.setQueryData(["server-prompts"], data); setConfirming(false); }, }); // The box shows the chosen prompt's saved instructions — again after switching prompts or saving. useEffect(() => setDraft(current?.extra ?? ""), [current?.kind, current?.extra]); if (!prompts || !current) return null; const dirty = draft.trim() !== (current.extra ?? ""); return ( <section className="card" aria-labelledby="ai-prompts-title"> <div className="card-body gap-3"> <h2 id="ai-prompts-title" className="card-title flex flex-wrap items-center gap-2"> <span className="icon-[tabler--message-cog] size-5 text-primary" /> <Trans>AI prompts</Trans> <span className="badge badge-soft badge-warning badge-sm"><Trans>Advanced</Trans></span> <HelpLink page="hosting/ai.html#ai-prompts" label={t`AI prompts`} /> </h2> <p className="text-sm text-base-content/70"> <Trans>Add your own instructions to the end of what Ferret asks its AI models — for example "For video games, the brand is the publisher". Ferret's own instructions stay, and improvements to them still arrive with updates. Instructions that fight Ferret's can make AI worse for every household on this server; reset them if answers look odd.</Trans> </p> <label className="flex flex-col gap-1"> <span className="text-sm font-medium"><Trans>Prompt</Trans></span> <select className="select" value={kind} onChange={(e) => { setKind(e.target.value as PromptKind); setConfirming(false); save.reset(); }}> {prompts.map((p) => ( <option key={p.kind} value={p.kind}> {p.extra ? t`${t(PROMPT_NAMES[p.kind])} — changed` : t(PROMPT_NAMES[p.kind])} </option> ))} </select> </label> <details className="rounded-box border border-base-content/15"> <summary className="cursor-pointer px-3 py-2 text-sm font-medium"><Trans>Ferret's built-in prompt</Trans></summary> {/* The prompt itself, in English as the model gets it. */} <pre className="max-h-80 overflow-auto whitespace-pre-wrap break-words border-t border-base-content/15 px-3 py-2 text-xs">{current.builtIn}</pre> </details> <label className="flex flex-col gap-1"> <span className="text-sm font-medium"><Trans>Your extra instructions</Trans></span> <textarea className="textarea min-h-28" value={draft} maxLength={PROMPT_EXTRA_MAX} placeholder={t`None — the built-in prompt as it is`} onChange={(e) => setDraft(e.target.value)} /> <span className="text-xs text-base-content/70"><Trans>Added after the built-in prompt, in the language you write them in (English works best).</Trans></span> </label> <div className="flex flex-wrap items-center gap-2"> <button type="button" className="btn btn-primary" disabled={!dirty || save.isPending} onClick={() => save.mutate(draft.trim() || null)}> <Trans>Save</Trans> </button> {current.extra && !confirming && ( <button type="button" className="btn btn-soft" disabled={save.isPending} onClick={() => setConfirming(true)}> <Trans>Reset to default</Trans> </button> )} {confirming && ( <span className="flex flex-wrap items-center gap-2"> <span className="text-sm"><Trans>Remove your instructions from this prompt?</Trans></span> <button type="button" className="btn btn-error btn-soft" disabled={save.isPending} onClick={() => save.mutate(null)}> <Trans>Reset</Trans> </button> <button type="button" className="btn btn-text" onClick={() => setConfirming(false)}> <Trans>Cancel</Trans> </button> </span> )} </div> {save.isError && <div className="alert alert-soft alert-error">{save.error.message}</div>} </div> </section> ); }
+#. placeholder {0}: /** * Settings → Server → AI prompts (the server admin): extra instructions added to the end of one of Ferret's built-in * prompts, for people steering their own models. Added to, never replacing (lib/ai-prompts.ts on the server), so the * reply's shape and later fixes to the prompts stay. Advanced on purpose: a bad instruction makes AI worse everywhere. */ import type { PromptKind } from "@ferret/shared"; import { PROMPT_EXTRA_MAX } from "@ferret/shared/utils"; import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query"; import { useEffect, useState } from "react"; import type { MessageDescriptor } from "@lingui/core"; import { msg, t } from "@lingui/core/macro"; import { Trans } from "@lingui/react/macro"; import { api } from "./lib/api"; import { HelpLink } from "./HelpLink"; export const PROMPT_NAMES: Record<PromptKind, MessageDescriptor> = { photo: msg`Photos of things`, document: msg`Documents (receipts, manuals, warranties)`, describe: msg`Describe it (typed or spoken)`, roomScan: msg`Room scans`, ask: msg`Ask Ferret`, }; export function AiPrompts() { const qc = useQueryClient(); const status = useQuery({ queryKey: ["server-prompts"], queryFn: api.promptSettings }); const [kind, setKind] = useState<PromptKind>("photo"); const [draft, setDraft] = useState(""); const [confirming, setConfirming] = useState(false); const prompts = status.data?.data; const current = prompts?.find((p) => p.kind === kind); const save = useMutation({ mutationFn: (extra: string | null) => api.setPromptExtra(kind, extra), onSuccess: (data) => { qc.setQueryData(["server-prompts"], data); setConfirming(false); }, }); // The box shows the chosen prompt's saved instructions — again after switching prompts or saving. useEffect(() => setDraft(current?.extra ?? ""), [current?.kind, current?.extra]); if (!prompts || !current) return null; const dirty = draft.trim() !== (current.extra ?? ""); return ( <section className="card" aria-labelledby="ai-prompts-title"> <div className="card-body gap-3"> <h2 id="ai-prompts-title" className="card-title flex flex-wrap items-center gap-2"> <span className="icon-[tabler--message-cog] size-5 text-primary" /> <Trans>AI prompts</Trans> <span className="badge badge-soft badge-warning badge-sm"><Trans>Advanced</Trans></span> <HelpLink page="hosting/ai.html#ai-prompts" label={t`AI prompts`} /> </h2> <p className="text-sm text-base-content/70"> <Trans>Add your own instructions to the end of what Ferret asks its AI models — for example "For video games, the brand is the publisher". Ferret's own instructions stay, and improvements to them still arrive with updates. Instructions that fight Ferret's can make AI worse for every household on this server; reset them if answers look odd.</Trans> </p> <label className="flex flex-col gap-1"> <span className="text-sm font-medium"><Trans>Prompt</Trans></span> <select className="select" value={kind} onChange={(e) => { setKind(e.target.value as PromptKind); setConfirming(false); save.reset(); }}> {prompts.map((p) => ( <option key={p.kind} value={p.kind}> {p.extra ? t`${t(PROMPT_NAMES[p.kind])} — changed` : t(PROMPT_NAMES[p.kind])} </option> ))} </select> </label> <details className="rounded-box border border-base-content/15"> <summary className="cursor-pointer px-3 py-2 text-sm font-medium"><Trans>Ferret's built-in prompt</Trans></summary> {/* The prompt itself, in English as the model gets it. */} <pre className="max-h-80 overflow-auto whitespace-pre-wrap break-words border-t border-base-content/15 px-3 py-2 text-xs">{current.builtIn}</pre> </details> <label className="flex flex-col gap-1"> <span className="text-sm font-medium"><Trans>Your extra instructions</Trans></span> <textarea className="textarea min-h-28" value={draft} maxLength={PROMPT_EXTRA_MAX} placeholder={t`None — the built-in prompt as it is`} onChange={(e) => setDraft(e.target.value)} /> <span className="text-xs text-base-content/70"><Trans>Added after the built-in prompt, in the language you write them in (English works best).</Trans></span> </label> <div className="flex flex-wrap items-center gap-2"> <button type="button" className="btn btn-primary" disabled={!dirty || save.isPending} onClick={() => save.mutate(draft.trim() || null)}> <Trans>Save</Trans> </button> {current.extra && !confirming && ( <button type="button" className="btn btn-soft" disabled={save.isPending} onClick={() => setConfirming(true)}> <Trans>Reset to default</Trans> </button> )} {confirming && ( <span className="flex flex-wrap items-center gap-2"> <span className="text-sm"><Trans>Remove your instructions from this prompt?</Trans></span> <button type="button" className="btn btn-error btn-soft" disabled={save.isPending} onClick={() => save.mutate(null)}> <Trans>Reset</Trans> </button> <button type="button" className="btn btn-text" onClick={() => setConfirming(false)}> <Trans>Cancel</Trans> </button> </span> )} </div> {save.isError && <div className="alert alert-soft alert-error">{save.error.message}</div>} </div> </section> ); } 
 #: src/Prompts.tsx
 msgid "{0} — changed"
 msgstr "{0} — zmieniono"
@@ -3151,6 +3151,12 @@ msgstr ""
 "w formacie PEM (<0>-----BEGIN CERTIFICATE-----</0>). Nigdy jego klucz "
 "prywatny."
 
+#: src/Setup.tsx
+#, fuzzy
+#| msgid "All collections"
+msgid "A collection"
+msgstr "Wszystkie kolekcje"
+
 #: src/Webhooks.tsx
 msgid "A device's security updates stop within 90 days"
 msgstr "Aktualizacje zabezpieczeń urządzenia skończą się w ciągu 90 dni"
@@ -3336,6 +3342,13 @@ msgstr ""
 "do twojego konta bez hasła. Jeśli to nie ty, usuń go i wyloguj się wszędzie "
 "indziej w Ustawienia → Bezpieczeństwo."
 
+#: src/Setup.tsx
+#, fuzzy
+#| msgid "Photos, receipts and manuals open from each item's links."
+msgid "A photo of the receipt or manual on each thing worth claiming."
+msgstr ""
+"Zdjęcia, paragony i instrukcje otwierają się z linków przy każdej rzeczy."
+
 #: src/Repairs.tsx
 msgid "A photo of the repair"
 msgstr "Zdjęcie naprawy"
@@ -3406,6 +3419,12 @@ msgstr ""
 #: src/Webhooks.tsx
 msgid "A recall matches a thing"
 msgstr "Wycofanie produktu pasuje do rzeczy"
+
+#: src/Setup.tsx
+#, fuzzy
+#| msgid "for insurance"
+msgid "A record for insurance"
+msgstr "do celów ubezpieczeniowych"
 
 #: src/Gone.tsx
 msgid ""
@@ -3796,6 +3815,12 @@ msgstr "Dodaj jako osobną rzecz"
 msgid "Add category"
 msgstr "Dodaj kategorię"
 
+#: src/Setup.tsx
+#, fuzzy
+#| msgid "Common house tasks"
+msgid "Add common house tasks"
+msgstr "Typowe prace w domu"
+
 #: src/MusicScan.tsx
 msgid "Add each album's cover as its photo"
 msgstr "Dodaj okładkę każdego albumu jako jego zdjęcie"
@@ -3807,6 +3832,12 @@ msgstr "Dodaj każdy jako nową rzecz albo dołącz do istniejącej"
 #: src/CardScan.tsx
 msgid "Add each card's picture as its photo"
 msgstr "Dodaj obrazek każdej karty jako jej zdjęcie"
+
+#: src/Setup.tsx
+msgid ""
+"Add each one — then Read a label in its Edit, with a photo of the rating "
+"plate, fills in the model and serial."
+msgstr ""
 
 #: src/FromWeb.tsx
 msgid "Add from a web address"
@@ -3967,7 +3998,7 @@ msgstr "Dodaj do kalendarza"
 msgid "Add to Home Screen"
 msgstr "Dodaj do ekranu głównego"
 
-#: src/ShareIn.tsx
+#: src/Setup.tsx src/ShareIn.tsx
 msgid "Add to it"
 msgstr "Dodaj do niej"
 
@@ -3978,6 +4009,12 @@ msgstr "Dodaj do listy poszukiwanych"
 #: src/Suggestions.tsx
 msgid "Add warranty: {display}"
 msgstr "Dodaj gwarancję: {display}"
+
+#: src/Setup.tsx
+#, fuzzy
+#| msgid "Add to {place}"
+msgid "Add your appliances"
+msgstr "Dodaj do: {place}"
 
 #: src/Setup.tsx
 msgid "Add your first things"
@@ -4015,7 +4052,7 @@ msgstr ""
 "instrukcjami Ferret mogą pogorszyć AI dla każdego gospodarstwa domowego na "
 "tym serwerze; przywróć domyślne, jeśli odpowiedzi wyglądają dziwnie."
 
-#: src/PayOff.tsx
+#: src/PayOff.tsx src/Setup.tsx
 msgid "Add your policy's limits"
 msgstr "Dodaj limity swojej polisy"
 
@@ -5029,6 +5066,12 @@ msgstr ""
 "Puste etykiety do naklejania na pudełka podczas pakowania. Zeskanuj jedną "
 "później i powiedz, co to jest — nowe pudełko albo coś, co już jest w Ferret."
 
+#: src/Setup.tsx
+#, fuzzy
+#| msgid "To stick on boxes as you pack"
+msgid "Blank ones to stick on boxes as you pack, or one for each shelf."
+msgstr "Do naklejania na pudełka podczas pakowania"
+
 #: src/Nav.tsx
 msgid "Blank QR labels"
 msgstr "Puste etykiety QR"
@@ -5140,6 +5183,10 @@ msgstr "Pudełko {code}"
 #: src/Labels.tsx
 msgid "Box name"
 msgstr "Nazwa pudełka"
+
+#: src/Setup.tsx
+msgid "Boxes and storage"
+msgstr ""
 
 #: ../server/src/lib/item-sheet.ts src/AiFill.tsx src/App.tsx
 #: src/Duplicates.tsx src/Everything.tsx src/Inbox.tsx src/ItemEditor.tsx
@@ -5814,6 +5861,10 @@ msgstr "Moneta"
 msgid "Coins"
 msgstr "Monety"
 
+#: src/Setup.tsx
+msgid "Coins, cards, records, LEGO — with the fields that kind of thing needs."
+msgstr ""
+
 #: src/Collections.tsx
 msgid ""
 "Coins, dolls, trading cards, records — keep them together, with the details "
@@ -5842,6 +5893,7 @@ msgid "Collection"
 msgstr "Kolekcja"
 
 #: src/Collections.tsx src/Nav.tsx src/Overview.tsx src/Server.tsx
+#: src/Setup.tsx
 msgid "Collections"
 msgstr "Kolekcje"
 
@@ -6178,7 +6230,7 @@ msgstr ""
 "Liczniki tego, co robią odwiedzający — nigdy kim są ani co dodają. Konta "
 "odwiedzających są usuwane po {days} dniach."
 
-#: src/AttentionBell.tsx src/PayOff.tsx
+#: src/AttentionBell.tsx src/PayOff.tsx src/Setup.tsx
 msgid "Coverage"
 msgstr "Pokrycie ubezpieczenia"
 
@@ -8392,6 +8444,11 @@ msgstr "Cała szerokość"
 msgid "furnace"
 msgstr "piec grzewczy"
 
+#: src/Setup.tsx
+msgid ""
+"Furnace filters, smoke alarms, the gutters — pick the ones your house needs."
+msgstr ""
+
 #: src/lib/words.ts
 msgid "game console"
 msgstr "konsola do gier"
@@ -9304,7 +9361,7 @@ msgstr "Zakres ubezpieczenia"
 msgid "Insurance paid"
 msgstr "Ubezpieczyciel wypłacił"
 
-#: src/Nav.tsx src/Report.tsx
+#: src/Nav.tsx src/Report.tsx src/Setup.tsx
 msgid "Insurance report"
 msgstr "Raport dla ubezpieczyciela"
 
@@ -9742,6 +9799,10 @@ msgstr "Jego rzecz została usunięta"
 msgid "Jewelry & watches"
 msgstr "Biżuteria i zegarki"
 
+#: src/Setup.tsx
+msgid "Jewelry, electronics, the total — Ferret shows where you're over."
+msgstr ""
+
 #: src/Providers.tsx
 msgid "Jobs"
 msgstr "Zlecenia"
@@ -9818,6 +9879,10 @@ msgid ""
 msgstr ""
 "Zachowaj go dla siebie: każdy z tym linkiem zobaczy twoje zadania "
 "konserwacji. <0>Kłopot z dodaniem?</0>"
+
+#: src/Setup.tsx
+msgid "Keep receipts with them"
+msgstr ""
 
 #: src/Kits.tsx
 msgid "Keep the tag, stop using it as a kit?"
@@ -9913,7 +9978,7 @@ msgstr "Wysokość etykiety ({unit})"
 msgid "Label width ({unit})"
 msgstr "Szerokość etykiety ({unit})"
 
-#: src/Labels.tsx
+#: src/Labels.tsx src/Setup.tsx
 msgid "Labels"
 msgstr "Etykiety"
 
@@ -10309,6 +10374,12 @@ msgstr ""
 "Sprawdzono {checked} z {total} plików i odszyfrowano {decrypted} · {seconds} "
 "s"
 
+#: src/Setup.tsx
+#, fuzzy
+#| msgid "Could not create the household"
+msgid "Looking after the house"
+msgstr "Nie udało się utworzyć gospodarstwa domowego"
+
 #: src/FuelEconomy.tsx
 msgid "Looking it up on fueleconomy.gov…"
 msgstr "Sprawdzam na fueleconomy.gov…"
@@ -10419,7 +10490,7 @@ msgstr "konserwacja"
 
 #: ../server/src/lib/digest.ts ../server/src/lib/item-sheet.ts
 #: src/AttentionBell.tsx src/ItemPage.tsx src/ItemSheet.tsx src/Maintenance.tsx
-#: src/Nav.tsx src/Overview.tsx src/TabBar.tsx
+#: src/Nav.tsx src/Overview.tsx src/Setup.tsx src/TabBar.tsx
 msgid "Maintenance"
 msgstr "Konserwacja"
 
@@ -10486,6 +10557,12 @@ msgstr "Utwórz pudełko"
 #: src/Shares.tsx
 msgid "Make the link"
 msgstr "Utwórz link"
+
+#: src/Setup.tsx
+#, fuzzy
+#| msgid "Make the box"
+msgid "Make your first box"
+msgstr "Utwórz pudełko"
 
 #: src/ImportHomeAssistant.tsx
 msgid "Maker"
@@ -11904,6 +11981,10 @@ msgstr ""
 "Powiadomienia z Ferret są zablokowane — zezwól na nie w przeglądarce lub w "
 "Ustawieniach iPhone’a"
 
+#: src/Setup.tsx
+msgid "Notifications on this device, or the tasks in your calendar."
+msgstr ""
+
 #: src/Usage.tsx
 msgid "Now {reading}"
 msgstr "Teraz {reading}"
@@ -12356,6 +12437,12 @@ msgstr "Otwórz na YouTube"
 #: src/ReadingServers.tsx
 msgid "Open the {format} in {server}"
 msgstr "Otwórz {format} w {server}"
+
+#: src/Setup.tsx
+msgid ""
+"Open the box and add what's in it, or scan each thing in with Move things "
+"here."
+msgstr ""
 
 #: src/ItemSearch.tsx
 msgid "Open the document"
@@ -13144,6 +13231,12 @@ msgstr "Drukuj lub eksportuj"
 msgid "Print or save as PDF"
 msgstr "Wydrukuj lub zapisz jako PDF"
 
+#: src/Setup.tsx
+#, fuzzy
+#| msgid "Print labels"
+msgid "Print QR labels"
+msgstr "Drukuj etykiety"
+
 #: src/Reading.tsx
 msgid "Printed copy"
 msgstr "Wydanie papierowe"
@@ -13256,6 +13349,12 @@ msgstr ""
 
 #: src/Paperless.tsx
 msgid "Put a document on a thing"
+msgstr "Dołącz dokument do rzeczy"
+
+#: src/Setup.tsx
+#, fuzzy
+#| msgid "Put a document on a thing"
+msgid "Put a value on your things"
 msgstr "Dołącz dokument do rzeczy"
 
 #: src/Series.tsx
@@ -13651,7 +13750,7 @@ msgstr "Przypomnij im"
 msgid "Reminder settings"
 msgstr "Ustawienia przypomnień"
 
-#: src/Reminders.tsx
+#: src/Reminders.tsx src/Setup.tsx
 msgid "Reminders"
 msgstr "Przypomnienia"
 
@@ -14286,6 +14385,12 @@ msgstr "Powiedz"
 msgid "Say what it is"
 msgstr "Powiedz, co to jest"
 
+#: src/Setup.tsx
+#, fuzzy
+#| msgid "what's in the box"
+msgid "Say what's in your boxes"
+msgstr "co jest w pudełku"
+
 #: src/Labels.tsx
 msgid "Scale 100% (not \"Fit\"), margins None, no headers or footers."
 msgstr "Skala 100% (nie „Dopasuj”), marginesy: brak, bez nagłówków i stopek."
@@ -14298,6 +14403,10 @@ msgstr "Skanuj"
 msgid "Scan a barcode"
 msgstr "Zeskanuj kod kreskowy"
 
+#: src/Setup.tsx
+msgid "Scan a blank label, choose A new box, and say which room it's in."
+msgstr ""
+
 #: src/ItemEditor.tsx
 msgid "Scan a place's or box's label"
 msgstr "Zeskanuj etykietę miejsca lub pudełka"
@@ -14305,6 +14414,10 @@ msgstr "Zeskanuj etykietę miejsca lub pudełka"
 #: src/Nav.tsx src/RoomScan.tsx
 msgid "Scan a room"
 msgstr "Zeskanuj pomieszczenie"
+
+#: src/Setup.tsx
+msgid "Scan barcodes, cards or covers into it, and keep a want list."
+msgstr ""
 
 #: src/CardScan.tsx src/Collections.tsx src/Nav.tsx
 msgid "Scan cards"
@@ -15384,7 +15497,7 @@ msgstr ""
 "Załóż <0>kolekcję</0> (monety, karty, lalki) albo otaguj rzeczy (kemping, "
 "Boże Narodzenie, porcelana babci), a każdy tag zbierze je tutaj."
 
-#: src/Collections.tsx
+#: src/Collections.tsx src/Setup.tsx
 msgid "Start a collection"
 msgstr "Załóż kolekcję"
 
@@ -16853,6 +16966,12 @@ msgstr "Wyłącz…"
 msgid "Turn on"
 msgstr "Włącz"
 
+#: src/Setup.tsx
+#, fuzzy
+#| msgid "Reminders"
+msgid "Turn on reminders"
+msgstr "Przypomnienia"
+
 #: src/Security.tsx
 msgid "Turn on two-step sign-in"
 msgstr "Włącz logowanie dwuetapowe"
@@ -17599,6 +17718,12 @@ msgstr "Co dodajesz?"
 msgid "What did you stick it on?"
 msgstr "Na czym ją naklejono?"
 
+#: src/Setup.tsx
+msgid ""
+"What do you want Ferret for first? Pick any, and their steps join the list. "
+"<0>What people use Ferret for</0>"
+msgstr ""
+
 #: src/Catalog.tsx
 msgid ""
 "What each thing is. The insurance report adds value up by the top level."
@@ -17693,6 +17818,10 @@ msgid ""
 msgstr ""
 "Co oddano, komu i ile było warte — do wydruku lub pobrania dla siebie. Czy "
 "cokolwiek z tego można odliczyć od podatku, decydujesz ty lub twój księgowy."
+
+#: src/Setup.tsx
+msgid "What you paid, or what it would cost today — the report adds it up."
+msgstr ""
 
 #: src/RoomScan.tsx
 msgid "what's in the box"
@@ -18061,6 +18190,18 @@ msgstr "Z tagami"
 #: src/PayOff.tsx
 msgid "Within the limit ({amount} to spare)."
 msgstr "W limicie (zapas: {amount})."
+
+#: src/Setup.tsx
+#, fuzzy
+#| msgid "With receipts"
+msgid "Without a receipt"
+msgstr "Z paragonami"
+
+#: src/Setup.tsx
+#, fuzzy
+#| msgid "Things without a value"
+msgid "Without a value"
+msgstr "Rzeczy bez wartości"
 
 #: src/Currency.tsx
 msgid "Worked out: {store}"
@@ -18486,8 +18627,8 @@ msgstr "Powiększ"
 msgid "Zoom out"
 msgstr "Pomniejsz"
 
-msgid "Worth, by category"
-msgstr "Wartość według kategorii"
+#~ msgid "Worth, by category"
+#~ msgstr "Wartość według kategorii"
 
 #~ msgid ""
 #~ "<0>Read-only</0><1>Can search and ask, but not add, change or remove "
