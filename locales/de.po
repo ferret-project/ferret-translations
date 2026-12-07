@@ -1,27 +1,28 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-11-09 21:12+0000\n"
-"Last-Translator: UmbrellaCodr "
-"<umbrellacodr@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-12-08 20:51+0000\n"
+"Last-Translator: Ralle Merklinger <ralle@users.noreply.hosted.weblate.org>\n"
 "Language-Team: German <https://hosted.weblate.org/projects/ferret/app/de/>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Weblate 2026.11.2.dev0\n"
+"X-Generator: Weblate 2026.12.2.dev0\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
 #: src/Gone.tsx
 msgid " — for {amount}"
-msgstr ""
+msgstr " — für {amount}"
 
 #: src/Gone.tsx
 msgid " — insurance paid {amount}"
-msgstr ""
+msgstr " —Versicherung bezahlt {amount}"
 
 #: src/Import.tsx
 msgid " — the first {done} went in; see Recent imports to undo them."
 msgstr ""
+" — der erste {done} wurde eingefügt; siehe aktuelle Importe, um sie "
+"rückgängig zu machen."
 
 #: src/Offline.tsx
 msgid " — when there's signal"
@@ -29,51 +30,51 @@ msgstr ""
 
 #: src/Gone.tsx
 msgid " — worth {amount}"
-msgstr ""
+msgstr " — Wert {amount}"
 
 #: src/Catalog.tsx
 msgid " · {count} inside"
-msgstr ""
+msgstr " · {count} drinnen"
 
 #: src/PhotoViewer.tsx
 msgid " · {number} of {count}"
-msgstr ""
+msgstr " · {number} von {count}"
 
 #: src/Loans.tsx
 msgid " · {person} says it's back"
-msgstr ""
+msgstr " · {person} meint, es ist zurück"
 
 #: src/Walkthrough.tsx
 msgid " · {saved} done"
-msgstr ""
+msgstr " · {saved} abgeschlossen"
 
 #: src/History.tsx
 msgid " · {times} times"
-msgstr ""
+msgstr " · {times} Zeiten"
 
 #: src/Collections.tsx
 msgid " · {wanted} wanted"
-msgstr ""
+msgstr " · {wanted} gesucht"
 
 #: src/ItemPage.tsx
 msgid " · <0>see the room photo</0>"
-msgstr ""
+msgstr " · <0>siehe Zimmerfoto</0>"
 
 #: src/Security.tsx
 msgid " · active {formatWhen}"
-msgstr ""
+msgstr " · Aktiv {formatWhen}"
 
 #: src/Maintenance.tsx
 msgid " · buy more before {date}"
-msgstr ""
+msgstr " · vor dem {date} mehr kaufen"
 
 #: src/Server.tsx
 msgid " · checking now"
-msgstr ""
+msgstr " · jetzt kontrollieren"
 
 #: src/Files.tsx src/ItemPage.tsx
 msgid " · Couldn't read it"
-msgstr ""
+msgstr " · nicht lesbar"
 
 #: src/Server.tsx
 msgid " · first {when}"
@@ -81,63 +82,63 @@ msgstr ""
 
 #: src/Server.tsx
 msgid " · from {issuer}"
-msgstr ""
+msgstr " · von {issuer}"
 
 #: src/History.tsx
 msgid " · from the export"
-msgstr ""
+msgstr " · aus dem Export"
 
 #: src/Shopping.tsx
 msgid " · keep at least {minQuantity}"
-msgstr ""
+msgstr " · mindest Anzahl {minQuantity}"
 
 #: src/Server.tsx
 msgid " · last asked {when}"
-msgstr ""
+msgstr " · zu letzt gefragt {when}"
 
 #: src/ImportCsv.tsx
 msgid " · looks like {preset}"
-msgstr ""
+msgstr " · sieht nach {preset} aus"
 
 #: src/Loans.tsx
 msgid " · overdue"
-msgstr ""
+msgstr " · überfällig"
 
 #: src/Parts.tsx
 msgid " · pack of {packSize}"
-msgstr ""
+msgstr " · Packungen mit {packSize}"
 
 #: src/Files.tsx src/ItemPage.tsx
 msgid " · Reading…"
-msgstr ""
+msgstr " · wird gelesen…"
 
 #: src/Security.tsx
 msgid " · synced (iCloud, Google…)"
-msgstr ""
+msgstr " · syncronisiert (iCloud, Google…)"
 
 #: src/Security.tsx
 msgid " · this device only"
-msgstr ""
+msgstr " · nur dieses Gerät"
 
 #: src/MaintenanceCalendar.tsx
 msgid " · Today"
-msgstr ""
+msgstr " · Heute"
 
 #: src/App.tsx
 msgid " · usually {amount}"
-msgstr ""
+msgstr " · normalerweise {amount}"
 
 #: src/Shares.tsx
 msgid " · with files"
-msgstr ""
+msgstr " · mit Dateien"
 
 #: src/Pairing.tsx
 msgid " · with its QR code"
-msgstr ""
+msgstr " · mit seinem QR-Code"
 
 #: src/PayOff.tsx
 msgid " ({unvalued} with no value)"
-msgstr ""
+msgstr " ({unvalued} ohne Wert)"
 
 #: src/ImportHomeAssistant.tsx
 msgid " (and {hidden} that are probably software or services)"
@@ -145,7 +146,7 @@ msgstr ""
 
 #: src/Setup.tsx
 msgid " (done)"
-msgstr ""
+msgstr " (erledigt)"
 
 #: src/TimeZone.tsx
 msgid " (the server's — the household's owner can choose one)"
@@ -157,7 +158,7 @@ msgstr ""
 
 #: src/Collections.tsx
 msgid " Add templates under Categories & tags."
-msgstr ""
+msgstr " Erstelle Templates unter Kategorien & Tags."
 
 #: src/PayOff.tsx
 msgid " at {property}"
