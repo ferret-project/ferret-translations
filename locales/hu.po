@@ -453,7 +453,8 @@ msgstr ""
 
 #. placeholder {0}: list.length
 #. placeholder {0}: snap.items
-#: src/Report.tsx src/Server.tsx
+#. placeholder {0}: x.items
+#: src/Catalog.tsx src/Report.tsx src/Server.tsx
 msgid "{0, plural, one {# item} other {# items}}"
 msgstr "{0, plural, one {# tárgy} other {# tárgy}}"
 
@@ -1047,6 +1048,13 @@ msgstr "{0, plural, one {Fotó elemzése…} other {# fotó elemzése…}}"
 msgid "{0, plural, one {Made # place} other {Made # places}}"
 msgstr "{0, plural, one {# hely létrehozva} other {# hely létrehozva}}"
 
+#. placeholder {0}: props.tag.items
+#: src/Catalog.tsx
+msgid ""
+"{0, plural, one {Move # item from {from} to {into}, and remove {gone}?} "
+"other {Move # items from {from} to {into}, and remove {gone}?}}"
+msgstr ""
+
 #. placeholder {0}: row.candidates.length - 1
 #: src/CollectibleScan.tsx
 msgid "{0, plural, one {Not this one? # other} other {Not this one? # others}}"
@@ -1071,13 +1079,10 @@ msgstr ""
 
 #. placeholder {0}: props.tag.items
 #: src/Catalog.tsx
-msgid ""
-"{0, plural, one {On # item. Renaming it to another tag's name merges the "
-"two.} other {On # items. Renaming it to another tag's name merges the two.}}"
-msgstr ""
-"{0, plural, one {# tárgyon szerepel. Ha egy másik címke nevére nevezed át, a "
-"kettő egyesül.} other {# tárgyon szerepel. Ha egy másik címke nevére nevezed "
-"át, a kettő egyesül.}}"
+#, fuzzy
+#| msgid "{0, plural, one {# item} other {# items}}"
+msgid "{0, plural, one {On # item.} other {On # items.}}"
+msgstr "{0, plural, one {# tárgy} other {# tárgy}}"
 
 #. placeholder {0}: l.views
 #: src/Shares.tsx
@@ -3444,7 +3449,7 @@ msgstr "Helyiség hozzáadása"
 msgid "Add a room to {name}"
 msgstr "Szoba hozzáadása a következőhöz: {name}"
 
-#: src/Everything.tsx
+#: src/Everything.tsx src/ItemPage.tsx
 msgid "Add a tag"
 msgstr "Címke hozzáadása"
 
@@ -3573,6 +3578,12 @@ msgstr ""
 "A tárgy oldalán, a Garanciák alatt adhatsz hozzá újat. Tölts fel egy nyugtát "
 "vagy garanciajegyet, és a Ferret javaslatot tesz a dátumokra."
 
+#: src/ItemPage.tsx
+#, fuzzy
+#| msgid "Remove tag"
+msgid "Add or remove tags"
+msgstr "Címke eltávolítása"
+
 #: src/Parts.tsx
 msgid "Add part"
 msgstr "Alkatrész hozzáadása"
@@ -3610,10 +3621,15 @@ msgid "Add starter templates"
 msgstr "Kezdősablonok hozzáadása"
 
 #: src/Catalog.tsx
+#, fuzzy
+#| msgid ""
+#| "Add tags while editing an item. Tap one to see everything with it and "
+#| "what it's worth. (For coins, cards and the like, with a want list, start "
+#| "a <0>collection</0>"
 msgid ""
-"Add tags while editing an item. Tap one to see everything with it and what "
-"it's worth. (For coins, cards and the like, with a want list, start a "
-"<0>collection</0>"
+"Add tags with the ＋ beside an item's tags, or while editing it. Tap one to "
+"see everything with it and what it's worth. (For coins, cards and the like, "
+"with a want list, start a <0>collection</0>"
 msgstr ""
 "Címkéket a tárgy szerkesztésekor adhatsz hozzá. Egy címkére koppintva "
 "láthatod az összes hozzá tartozó tárgyat és azok értékét. (Érmékhez, "
@@ -5342,7 +5358,7 @@ msgstr "Válassz helyet"
 msgid "Choose a room"
 msgstr "Válassz helyiséget"
 
-#: src/Everything.tsx
+#: src/Catalog.tsx src/Everything.tsx
 msgid "Choose a tag"
 msgstr "Válassz címkét"
 
@@ -10402,6 +10418,18 @@ msgstr "Tag"
 msgid "Merge"
 msgstr "Egyesítés"
 
+#: src/Catalog.tsx
+#, fuzzy
+#| msgid " in {name}"
+msgid "Merge into {name}"
+msgstr " itt: {name}"
+
+#: src/Catalog.tsx
+#, fuzzy
+#| msgid "This was merged into another"
+msgid "Merge into another tag"
+msgstr "Másik tárggyal egyesítve"
+
 #: src/Duplicates.tsx
 msgid "Merge two things"
 msgstr "Két tárgy egyesítése"
@@ -11050,6 +11078,12 @@ msgstr "Még nincsenek szobák — add hozzá őket a <0>Helyek</0> alatt"
 #: src/App.tsx src/Browse.tsx src/Places.tsx
 msgid "No rooms yet."
 msgstr "Még nincsenek helyiségek."
+
+#: src/Catalog.tsx
+#, fuzzy
+#| msgid "No place matches that"
+msgid "No tag matches that"
+msgstr "Nincs ennek megfelelő hely"
 
 #: src/Catalog.tsx
 msgid "No tags yet."
@@ -15569,6 +15603,12 @@ msgstr "Megcímkézve: {tag}"
 msgid "Tags"
 msgstr "Címkék"
 
+#: src/Catalog.tsx
+#, fuzzy
+#| msgid "Use one {name}"
+msgid "Tags on {name}"
+msgstr "Használj fel egyet ebből: {name}"
+
 #: src/lib/device.ts
 msgid "Tailscale · {ip}"
 msgstr "Tailscale · {ip}"
@@ -18468,3 +18508,12 @@ msgstr "Nagyítás"
 #: src/DocumentViewer.tsx src/PhotoViewer.tsx
 msgid "Zoom out"
 msgstr "Kicsinyítés"
+
+#~ msgid ""
+#~ "{0, plural, one {On # item. Renaming it to another tag's name merges the "
+#~ "two.} other {On # items. Renaming it to another tag's name merges the "
+#~ "two.}}"
+#~ msgstr ""
+#~ "{0, plural, one {# tárgyon szerepel. Ha egy másik címke nevére nevezed "
+#~ "át, a kettő egyesül.} other {# tárgyon szerepel. Ha egy másik címke "
+#~ "nevére nevezed át, a kettő egyesül.}}"
