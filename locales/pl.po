@@ -494,7 +494,8 @@ msgstr ""
 
 #. placeholder {0}: list.length
 #. placeholder {0}: snap.items
-#: src/Report.tsx src/Server.tsx
+#. placeholder {0}: x.items
+#: src/Catalog.tsx src/Report.tsx src/Server.tsx
 msgid "{0, plural, one {# item} other {# items}}"
 msgstr ""
 "{0, plural, one {# rzecz} few {# rzeczy} many {# rzeczy} other {# rzeczy}}"
@@ -1233,6 +1234,17 @@ msgstr ""
 "{0, plural, one {Utworzono # miejsce} few {Utworzono # miejsca} many "
 "{Utworzono # miejsc} other {Utworzono # miejsca}}"
 
+#. placeholder {0}: props.tag.items
+#: src/Catalog.tsx
+msgid ""
+"{0, plural, one {Move # item from {from} to {into}, and remove {gone}?} "
+"other {Move # items from {from} to {into}, and remove {gone}?}}"
+msgstr ""
+"{0, plural, one {Przenieść # rzecz z {from} do {into} i usunąć {gone}?} few "
+"{Przenieść # rzeczy z {from} do {into} i usunąć {gone}?} many {Przenieść # "
+"rzeczy z {from} do {into} i usunąć {gone}?} other {Przenieść # rzeczy z "
+"{from} do {into} i usunąć {gone}?}}"
+
 #. placeholder {0}: row.candidates.length - 1
 #: src/CollectibleScan.tsx
 msgid "{0, plural, one {Not this one? # other} other {Not this one? # others}}"
@@ -1262,15 +1274,10 @@ msgstr ""
 
 #. placeholder {0}: props.tag.items
 #: src/Catalog.tsx
-msgid ""
-"{0, plural, one {On # item. Renaming it to another tag's name merges the "
-"two.} other {On # items. Renaming it to another tag's name merges the two.}}"
+msgid "{0, plural, one {On # item.} other {On # items.}}"
 msgstr ""
-"{0, plural, one {Na # rzeczy. Zmiana nazwy na nazwę innego tagu połączy oba "
-"tagi.} few {Na # rzeczach. Zmiana nazwy na nazwę innego tagu połączy oba "
-"tagi.} many {Na # rzeczach. Zmiana nazwy na nazwę innego tagu połączy oba "
-"tagi.} other {Na # rzeczy. Zmiana nazwy na nazwę innego tagu połączy oba "
-"tagi.}}"
+"{0, plural, one {Na # rzeczy.} few {Na # rzeczach.} many {Na # rzeczach.} "
+"other {Na # rzeczach.}}"
 
 #. placeholder {0}: l.views
 #: src/Shares.tsx
@@ -3152,10 +3159,8 @@ msgstr ""
 "prywatny."
 
 #: src/Setup.tsx
-#, fuzzy
-#| msgid "All collections"
 msgid "A collection"
-msgstr "Wszystkie kolekcje"
+msgstr "Kolekcja"
 
 #: src/Webhooks.tsx
 msgid "A device's security updates stop within 90 days"
@@ -3343,11 +3348,9 @@ msgstr ""
 "indziej w Ustawienia → Bezpieczeństwo."
 
 #: src/Setup.tsx
-#, fuzzy
-#| msgid "Photos, receipts and manuals open from each item's links."
 msgid "A photo of the receipt or manual on each thing worth claiming."
 msgstr ""
-"Zdjęcia, paragony i instrukcje otwierają się z linków przy każdej rzeczy."
+"Zdjęcie paragonu lub instrukcji przy każdej rzeczy, którą warto zgłosić."
 
 #: src/Repairs.tsx
 msgid "A photo of the repair"
@@ -3421,10 +3424,8 @@ msgid "A recall matches a thing"
 msgstr "Wycofanie produktu pasuje do rzeczy"
 
 #: src/Setup.tsx
-#, fuzzy
-#| msgid "for insurance"
 msgid "A record for insurance"
-msgstr "do celów ubezpieczeniowych"
+msgstr "Spis dla ubezpieczyciela"
 
 #: src/Gone.tsx
 msgid ""
@@ -3751,7 +3752,7 @@ msgstr "Dodaj pomieszczenie"
 msgid "Add a room to {name}"
 msgstr "Dodaj pomieszczenie do {name}"
 
-#: src/Everything.tsx
+#: src/Everything.tsx src/ItemPage.tsx
 msgid "Add a tag"
 msgstr "Dodaj tag"
 
@@ -3816,10 +3817,8 @@ msgid "Add category"
 msgstr "Dodaj kategorię"
 
 #: src/Setup.tsx
-#, fuzzy
-#| msgid "Common house tasks"
 msgid "Add common house tasks"
-msgstr "Typowe prace w domu"
+msgstr "Dodaj typowe prace w domu"
 
 #: src/MusicScan.tsx
 msgid "Add each album's cover as its photo"
@@ -3838,6 +3837,8 @@ msgid ""
 "Add each one — then Read a label in its Edit, with a photo of the rating "
 "plate, fills in the model and serial."
 msgstr ""
+"Dodaj każde z nich — potem Odczytaj etykietę w jego edycji, ze zdjęciem "
+"tabliczki znamionowej, uzupełni model i numer seryjny."
 
 #: src/FromWeb.tsx
 msgid "Add from a web address"
@@ -3880,6 +3881,10 @@ msgstr ""
 "Dodaj ją ze strony rzeczy, w sekcji Gwarancje. Prześlij paragon lub kartę "
 "gwarancyjną, a Ferret zaproponuje daty."
 
+#: src/ItemPage.tsx
+msgid "Add or remove tags"
+msgstr "Dodaj lub usuń tagi"
+
 #: src/Parts.tsx
 msgid "Add part"
 msgstr "Dodaj część"
@@ -3918,13 +3923,13 @@ msgstr "Dodaj szablony na start"
 
 #: src/Catalog.tsx
 msgid ""
-"Add tags while editing an item. Tap one to see everything with it and what "
-"it's worth. (For coins, cards and the like, with a want list, start a "
-"<0>collection</0>"
+"Add tags with the ＋ beside an item's tags, or while editing it. Tap one to "
+"see everything with it and what it's worth. (For coins, cards and the like, "
+"with a want list, start a <0>collection</0>"
 msgstr ""
-"Tagi dodajesz podczas edycji rzeczy. Dotknij tagu, aby zobaczyć wszystko, co "
-"go ma, i ile to jest warte. (Na monety, karty i podobne, z listą "
-"poszukiwanych, załóż <0>kolekcję</0>"
+"Dodawaj tagi przyciskiem ＋ obok tagów rzeczy albo podczas jej edycji. "
+"Stuknij tag, aby zobaczyć wszystko, co go ma, i ile jest warte. (Na monety, "
+"karty i tym podobne, z listą poszukiwanych, załóż <0>kolekcję</0>"
 
 #: src/Maintenance.tsx
 msgid "Add task"
@@ -4011,10 +4016,8 @@ msgid "Add warranty: {display}"
 msgstr "Dodaj gwarancję: {display}"
 
 #: src/Setup.tsx
-#, fuzzy
-#| msgid "Add to {place}"
 msgid "Add your appliances"
-msgstr "Dodaj do: {place}"
+msgstr "Dodaj swoje urządzenia"
 
 #: src/Setup.tsx
 msgid "Add your first things"
@@ -5067,10 +5070,10 @@ msgstr ""
 "później i powiedz, co to jest — nowe pudełko albo coś, co już jest w Ferret."
 
 #: src/Setup.tsx
-#, fuzzy
-#| msgid "To stick on boxes as you pack"
 msgid "Blank ones to stick on boxes as you pack, or one for each shelf."
-msgstr "Do naklejania na pudełka podczas pakowania"
+msgstr ""
+"Puste, do naklejania na pudełka podczas pakowania, albo po jednej na każdą "
+"półkę."
 
 #: src/Nav.tsx
 msgid "Blank QR labels"
@@ -5186,7 +5189,7 @@ msgstr "Nazwa pudełka"
 
 #: src/Setup.tsx
 msgid "Boxes and storage"
-msgstr ""
+msgstr "Pudełka i przechowywanie"
 
 #: ../server/src/lib/item-sheet.ts src/AiFill.tsx src/App.tsx
 #: src/Duplicates.tsx src/Everything.tsx src/Inbox.tsx src/ItemEditor.tsx
@@ -5639,7 +5642,7 @@ msgstr "Wybierz miejsce"
 msgid "Choose a room"
 msgstr "Wybierz pomieszczenie"
 
-#: src/Everything.tsx
+#: src/Catalog.tsx src/Everything.tsx
 msgid "Choose a tag"
 msgstr "Wybierz tag"
 
@@ -5864,6 +5867,7 @@ msgstr "Monety"
 #: src/Setup.tsx
 msgid "Coins, cards, records, LEGO — with the fields that kind of thing needs."
 msgstr ""
+"Monety, karty, płyty, LEGO — z polami, jakich potrzebuje dany rodzaj rzeczy."
 
 #: src/Collections.tsx
 msgid ""
@@ -8448,6 +8452,7 @@ msgstr "piec grzewczy"
 msgid ""
 "Furnace filters, smoke alarms, the gutters — pick the ones your house needs."
 msgstr ""
+"Filtry pieca, czujniki dymu, rynny — wybierz te, których potrzebuje twój dom."
 
 #: src/lib/words.ts
 msgid "game console"
@@ -9802,6 +9807,7 @@ msgstr "Biżuteria i zegarki"
 #: src/Setup.tsx
 msgid "Jewelry, electronics, the total — Ferret shows where you're over."
 msgstr ""
+"Biżuteria, elektronika, suma — Ferret pokaże, gdzie przekraczasz limit."
 
 #: src/Providers.tsx
 msgid "Jobs"
@@ -9882,7 +9888,7 @@ msgstr ""
 
 #: src/Setup.tsx
 msgid "Keep receipts with them"
-msgstr ""
+msgstr "Trzymaj przy nich paragony"
 
 #: src/Kits.tsx
 msgid "Keep the tag, stop using it as a kit?"
@@ -10375,10 +10381,8 @@ msgstr ""
 "s"
 
 #: src/Setup.tsx
-#, fuzzy
-#| msgid "Could not create the household"
 msgid "Looking after the house"
-msgstr "Nie udało się utworzyć gospodarstwa domowego"
+msgstr "Dbanie o dom"
 
 #: src/FuelEconomy.tsx
 msgid "Looking it up on fueleconomy.gov…"
@@ -10559,10 +10563,8 @@ msgid "Make the link"
 msgstr "Utwórz link"
 
 #: src/Setup.tsx
-#, fuzzy
-#| msgid "Make the box"
 msgid "Make your first box"
-msgstr "Utwórz pudełko"
+msgstr "Utwórz pierwsze pudełko"
 
 #: src/ImportHomeAssistant.tsx
 msgid "Maker"
@@ -10659,6 +10661,14 @@ msgstr "Członek"
 #: src/Duplicates.tsx
 msgid "Merge"
 msgstr "Połącz"
+
+#: src/Catalog.tsx
+msgid "Merge into {name}"
+msgstr "Połącz z {name}"
+
+#: src/Catalog.tsx
+msgid "Merge into another tag"
+msgstr "Połącz z innym tagiem"
 
 #: src/Duplicates.tsx
 msgid "Merge two things"
@@ -11303,6 +11313,10 @@ msgstr "Nie ma jeszcze pomieszczeń — dodaj je w <0>Miejsca</0>"
 #: src/App.tsx src/Browse.tsx src/Places.tsx
 msgid "No rooms yet."
 msgstr "Na razie brak pomieszczeń."
+
+#: src/Catalog.tsx
+msgid "No tag matches that"
+msgstr "Żaden tag do tego nie pasuje"
 
 #: src/Catalog.tsx
 msgid "No tags yet."
@@ -11983,7 +11997,7 @@ msgstr ""
 
 #: src/Setup.tsx
 msgid "Notifications on this device, or the tasks in your calendar."
-msgstr ""
+msgstr "Powiadomienia na tym urządzeniu albo zadania w twoim kalendarzu."
 
 #: src/Usage.tsx
 msgid "Now {reading}"
@@ -12443,6 +12457,8 @@ msgid ""
 "Open the box and add what's in it, or scan each thing in with Move things "
 "here."
 msgstr ""
+"Otwórz pudełko i dodaj, co jest w środku, albo zeskanuj każdą rzecz przez "
+"Przenieś tu rzeczy."
 
 #: src/ItemSearch.tsx
 msgid "Open the document"
@@ -13232,10 +13248,8 @@ msgid "Print or save as PDF"
 msgstr "Wydrukuj lub zapisz jako PDF"
 
 #: src/Setup.tsx
-#, fuzzy
-#| msgid "Print labels"
 msgid "Print QR labels"
-msgstr "Drukuj etykiety"
+msgstr "Wydrukuj etykiety QR"
 
 #: src/Reading.tsx
 msgid "Printed copy"
@@ -13352,10 +13366,8 @@ msgid "Put a document on a thing"
 msgstr "Dołącz dokument do rzeczy"
 
 #: src/Setup.tsx
-#, fuzzy
-#| msgid "Put a document on a thing"
 msgid "Put a value on your things"
-msgstr "Dołącz dokument do rzeczy"
+msgstr "Określ wartość swoich rzeczy"
 
 #: src/Series.tsx
 msgid "Put aside"
@@ -14386,10 +14398,8 @@ msgid "Say what it is"
 msgstr "Powiedz, co to jest"
 
 #: src/Setup.tsx
-#, fuzzy
-#| msgid "what's in the box"
 msgid "Say what's in your boxes"
-msgstr "co jest w pudełku"
+msgstr "Zapisz, co jest w twoich pudełkach"
 
 #: src/Labels.tsx
 msgid "Scale 100% (not \"Fit\"), margins None, no headers or footers."
@@ -14406,6 +14416,8 @@ msgstr "Zeskanuj kod kreskowy"
 #: src/Setup.tsx
 msgid "Scan a blank label, choose A new box, and say which room it's in."
 msgstr ""
+"Zeskanuj pustą etykietę, wybierz Nowe pudełko i powiedz, w którym jest "
+"pomieszczeniu."
 
 #: src/ItemEditor.tsx
 msgid "Scan a place's or box's label"
@@ -14418,6 +14430,8 @@ msgstr "Zeskanuj pomieszczenie"
 #: src/Setup.tsx
 msgid "Scan barcodes, cards or covers into it, and keep a want list."
 msgstr ""
+"Skanuj do niej kody kreskowe, karty lub okładki i prowadź listę "
+"poszukiwanych."
 
 #: src/CardScan.tsx src/Collections.tsx src/Nav.tsx
 msgid "Scan cards"
@@ -15761,6 +15775,10 @@ msgstr "Z tagiem {tag}"
 msgid "Tags"
 msgstr "Tagi"
 
+#: src/Catalog.tsx
+msgid "Tags on {name}"
+msgstr "Tagi: {name}"
+
 #: src/lib/device.ts
 msgid "Tailscale · {ip}"
 msgstr "Tailscale · {ip}"
@@ -16967,10 +16985,8 @@ msgid "Turn on"
 msgstr "Włącz"
 
 #: src/Setup.tsx
-#, fuzzy
-#| msgid "Reminders"
 msgid "Turn on reminders"
-msgstr "Przypomnienia"
+msgstr "Włącz przypomnienia"
 
 #: src/Security.tsx
 msgid "Turn on two-step sign-in"
@@ -17723,6 +17739,8 @@ msgid ""
 "What do you want Ferret for first? Pick any, and their steps join the list. "
 "<0>What people use Ferret for</0>"
 msgstr ""
+"Do czego najpierw chcesz używać Ferreta? Wybierz dowolne, a ich kroki "
+"dołączą do listy. <0>Do czego ludzie używają Ferreta</0>"
 
 #: src/Catalog.tsx
 msgid ""
@@ -17821,7 +17839,7 @@ msgstr ""
 
 #: src/Setup.tsx
 msgid "What you paid, or what it would cost today — the report adds it up."
-msgstr ""
+msgstr "Ile zapłaciłeś albo ile kosztowałoby to dziś — raport to zsumuje."
 
 #: src/RoomScan.tsx
 msgid "what's in the box"
@@ -18192,16 +18210,12 @@ msgid "Within the limit ({amount} to spare)."
 msgstr "W limicie (zapas: {amount})."
 
 #: src/Setup.tsx
-#, fuzzy
-#| msgid "With receipts"
 msgid "Without a receipt"
-msgstr "Z paragonami"
+msgstr "Bez paragonu"
 
 #: src/Setup.tsx
-#, fuzzy
-#| msgid "Things without a value"
 msgid "Without a value"
-msgstr "Rzeczy bez wartości"
+msgstr "Bez wartości"
 
 #: src/Currency.tsx
 msgid "Worked out: {store}"
@@ -18626,6 +18640,17 @@ msgstr "Powiększ"
 #: src/DocumentViewer.tsx src/PhotoViewer.tsx
 msgid "Zoom out"
 msgstr "Pomniejsz"
+
+#~ msgid ""
+#~ "{0, plural, one {On # item. Renaming it to another tag's name merges the "
+#~ "two.} other {On # items. Renaming it to another tag's name merges the "
+#~ "two.}}"
+#~ msgstr ""
+#~ "{0, plural, one {Na # rzeczy. Zmiana nazwy na nazwę innego tagu połączy "
+#~ "oba tagi.} few {Na # rzeczach. Zmiana nazwy na nazwę innego tagu połączy "
+#~ "oba tagi.} many {Na # rzeczach. Zmiana nazwy na nazwę innego tagu połączy "
+#~ "oba tagi.} other {Na # rzeczy. Zmiana nazwy na nazwę innego tagu połączy "
+#~ "oba tagi.}}"
 
 #~ msgid "Worth, by category"
 #~ msgstr "Wartość według kategorii"
