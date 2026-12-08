@@ -3923,11 +3923,11 @@ msgstr "Dodaj szablony na start"
 
 #: src/Catalog.tsx
 msgid ""
-"Add tags with the ＋ beside an item's tags, or while editing it. Tap one to "
+"Add tags with the + beside an item's tags, or while editing it. Tap one to "
 "see everything with it and what it's worth. (For coins, cards and the like, "
 "with a want list, start a <0>collection</0>"
 msgstr ""
-"Dodawaj tagi przyciskiem ＋ obok tagów rzeczy albo podczas jej edycji. "
+"Dodawaj tagi przyciskiem + obok tagów rzeczy albo podczas jej edycji. "
 "Stuknij tag, aby zobaczyć wszystko, co go ma, i ile jest warte. (Na monety, "
 "karty i tym podobne, z listą poszukiwanych, załóż <0>kolekcję</0>"
 
