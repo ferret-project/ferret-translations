@@ -409,6 +409,8 @@ msgstr ""
 
 #. placeholder {0}: list.length
 #. placeholder {0}: snap.items
+#. placeholder {0}: x.items
+#: src/Catalog.tsx
 #: src/Report.tsx
 #: src/Server.tsx
 msgid "{0, plural, one {# item} other {# items}}"
@@ -910,6 +912,11 @@ msgstr ""
 msgid "{0, plural, one {Made # place} other {Made # places}}"
 msgstr ""
 
+#. placeholder {0}: props.tag.items
+#: src/Catalog.tsx
+msgid "{0, plural, one {Move # item from {from} to {into}, and remove {gone}?} other {Move # items from {from} to {into}, and remove {gone}?}}"
+msgstr ""
+
 #. placeholder {0}: row.candidates.length - 1
 #: src/CollectibleScan.tsx
 msgid "{0, plural, one {Not this one? # other} other {Not this one? # others}}"
@@ -927,7 +934,7 @@ msgstr ""
 
 #. placeholder {0}: props.tag.items
 #: src/Catalog.tsx
-msgid "{0, plural, one {On # item. Renaming it to another tag's name merges the two.} other {On # items. Renaming it to another tag's name merges the two.}}"
+msgid "{0, plural, one {On # item.} other {On # items.}}"
 msgstr ""
 
 #. placeholder {0}: l.views
@@ -2932,6 +2939,7 @@ msgid "Add a room to {name}"
 msgstr ""
 
 #: src/Everything.tsx
+#: src/ItemPage.tsx
 msgid "Add a tag"
 msgstr ""
 
@@ -3057,6 +3065,10 @@ msgstr ""
 msgid "Add one from a thing's page, under Warranties. Upload a receipt or warranty card and Ferret suggests the dates for you."
 msgstr ""
 
+#: src/ItemPage.tsx
+msgid "Add or remove tags"
+msgstr ""
+
 #: src/Parts.tsx
 msgid "Add part"
 msgstr ""
@@ -3094,7 +3106,7 @@ msgid "Add starter templates"
 msgstr ""
 
 #: src/Catalog.tsx
-msgid "Add tags while editing an item. Tap one to see everything with it and what it's worth. (For coins, cards and the like, with a want list, start a <0>collection</0>"
+msgid "Add tags with the ＋ beside an item's tags, or while editing it. Tap one to see everything with it and what it's worth. (For coins, cards and the like, with a want list, start a <0>collection</0>"
 msgstr ""
 
 #: src/Maintenance.tsx
@@ -4689,6 +4701,7 @@ msgstr ""
 msgid "Choose a room"
 msgstr ""
 
+#: src/Catalog.tsx
 #: src/Everything.tsx
 msgid "Choose a tag"
 msgstr ""
@@ -9286,6 +9299,14 @@ msgstr ""
 msgid "Merge"
 msgstr ""
 
+#: src/Catalog.tsx
+msgid "Merge into {name}"
+msgstr ""
+
+#: src/Catalog.tsx
+msgid "Merge into another tag"
+msgstr ""
+
 #: src/Duplicates.tsx
 msgid "Merge two things"
 msgstr ""
@@ -9936,6 +9957,10 @@ msgstr ""
 #: src/Browse.tsx
 #: src/Places.tsx
 msgid "No rooms yet."
+msgstr ""
+
+#: src/Catalog.tsx
+msgid "No tag matches that"
 msgstr ""
 
 #: src/Catalog.tsx
@@ -14158,6 +14183,10 @@ msgstr ""
 #: src/lib/words.ts
 #: src/Offline.tsx
 msgid "Tags"
+msgstr ""
+
+#: src/Catalog.tsx
+msgid "Tags on {name}"
 msgstr ""
 
 #: src/lib/device.ts
