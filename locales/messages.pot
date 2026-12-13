@@ -3106,7 +3106,7 @@ msgid "Add starter templates"
 msgstr ""
 
 #: src/Catalog.tsx
-msgid "Add tags with the ＋ beside an item's tags, or while editing it. Tap one to see everything with it and what it's worth. (For coins, cards and the like, with a want list, start a <0>collection</0>"
+msgid "Add tags with the + beside an item's tags, or while editing it. Tap one to see everything with it and what it's worth. (For coins, cards and the like, with a want list, start a <0>collection</0>"
 msgstr ""
 
 #: src/Maintenance.tsx
