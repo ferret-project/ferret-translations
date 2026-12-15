@@ -579,7 +579,11 @@ msgstr ""
 
 #. placeholder {0}: s.asked
 #: src/Server.tsx
-msgid "{0, plural, one {# model asked about} other {# models asked about}}"
+#, fuzzy
+#| msgid "{0, plural, one {# model asked about} other {# models asked about}}"
+msgid ""
+"{0, plural, one {# model asked about today} other {# models asked about "
+"today}}"
 msgstr ""
 "{0, plural, one {Sprawdzono # model} few {Sprawdzono # modele} many "
 "{Sprawdzono # modeli} other {Sprawdzono # modelu}}"
@@ -9077,6 +9081,19 @@ msgstr ""
 "zostanie usunięte po tygodniu."
 
 #: src/Server.tsx
+#, fuzzy
+#| msgid "API key"
+msgid "iFixit API key"
+msgstr "Klucz API"
+
+#: src/Server.tsx
+msgid ""
+"iFixit asks for an API key: nothing is looked up without one. Make one at "
+"ifixit.com/User/api_keys after signing in — it's free for personal use, and "
+"lasts up to a year (then make a new one and paste it here)."
+msgstr ""
+
+#: src/Server.tsx
 msgid ""
 "IGDB uses a Twitch app: paste its client ID and its secret, separated by a "
 "space."
@@ -10291,11 +10308,18 @@ msgid "Links"
 msgstr "Linki"
 
 #: src/Server.tsx
+#, fuzzy
+#| msgid ""
+#| "Links a thing to iFixit's page for its exact model — repair guides, parts "
+#| "and troubleshooting — when its brand and model surely match one. To find "
+#| "it, the brand and model are sent to iFixit's search (ifixit.com), each at "
+#| "most once a month; nothing else is. Ferret only links to iFixit and never "
+#| "copies its guides."
 msgid ""
 "Links a thing to iFixit's page for its exact model — repair guides, parts "
 "and troubleshooting — when its brand and model surely match one. To find it, "
 "the brand and model are sent to iFixit's search (ifixit.com), each at most "
-"once a month; nothing else is. Ferret only links to iFixit and never copies "
+"once a day; nothing else is. Ferret only links to iFixit and never copies "
 "its guides."
 msgstr ""
 "Łączy rzecz ze stroną iFixit dla jej dokładnego modelu — poradniki naprawy, "
@@ -13916,6 +13940,10 @@ msgstr "Usunąć klucz EIA? Karty nie będą pokazywać kosztu energii."
 #: src/Server.tsx
 msgid "Remove the Google Books key? Only Open Library will be asked."
 msgstr "Usunąć klucz Google Books? Pytana będzie tylko Open Library."
+
+#: src/Server.tsx
+msgid "Remove the iFixit key? Repair guide links stop being looked up."
+msgstr ""
 
 #: src/Server.tsx
 msgid "Remove the PCGS key? Coins' certificates won't be checked."
