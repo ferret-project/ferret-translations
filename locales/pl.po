@@ -1457,6 +1457,12 @@ msgstr "{amount} w ciągu roku"
 msgid "{amount} more than the limit — ask about a rider or a higher limit."
 msgstr "{amount} ponad limit — zapytaj o rozszerzenie polisy lub wyższy limit."
 
+#: src/Replacements.tsx
+#, fuzzy
+#| msgid "Use {amount} for {name}"
+msgid "{amount} on {date}"
+msgstr "Użyj {amount} dla {name}"
+
 #: src/Report.tsx
 msgid "{amount} to replace"
 msgstr "{amount} za nową"
@@ -3576,10 +3582,6 @@ msgstr "około {amount} miesięcznie"
 msgid "about {amount} a year"
 msgstr "około {amount} rocznie"
 
-#: src/Replacements.tsx
-msgid "about {amount} to replace"
-msgstr "około {amount} za nową"
-
 #: src/Energy.tsx
 msgid "About {cost} a year"
 msgstr "Około {cost} rocznie"
@@ -3812,6 +3814,12 @@ msgstr "Dodaj kolejną rzecz: {name}"
 #: src/Collections.tsx
 msgid "Add another after this one"
 msgstr "Po tej dodaj kolejną"
+
+#: src/ItemMenu.tsx
+#, fuzzy
+#| msgid "Add another limit"
+msgid "Add another like this"
+msgstr "Dodaj kolejny limit"
 
 #: src/PayOff.tsx
 msgid "Add another limit"
@@ -4929,7 +4937,7 @@ msgstr "Avery 5160 — 1″ × 2⅝″, 30 sztuk na arkuszu (półki, pojemniki)
 msgid "Avery 5163 — 2″ × 4″, 10 per sheet (boxes)"
 msgstr "Avery 5163 — 2″ × 4″, 10 sztuk na arkuszu (pudełka)"
 
-#: src/Tracking.tsx
+#: src/ItemMenu.tsx
 msgid "Away for now…"
 msgstr "Na razie gdzie indziej…"
 
@@ -5152,13 +5160,9 @@ msgstr ""
 "dodatkowego miejsca."
 
 #: ../server/src/lib/item-sheet.ts src/Duplicates.tsx src/Everything.tsx
-#: src/Offline.tsx src/Report.tsx
+#: src/Offline.tsx src/Replacements.tsx src/Report.tsx
 msgid "Bought"
 msgstr "Kupiono"
-
-#: src/ItemPage.tsx
-msgid "Bought {date}"
-msgstr "Kupiono {date}"
 
 #: src/QuickAdd.tsx
 msgid "Bought {on}"
@@ -5365,7 +5369,7 @@ msgstr ""
 msgid "Can't find"
 msgstr "Nie mogę znaleźć"
 
-#: src/Kits.tsx src/Tracking.tsx
+#: src/ItemMenu.tsx src/Kits.tsx src/Tracking.tsx
 msgid "Can't find it"
 msgstr "Nie mogę znaleźć"
 
@@ -8751,10 +8755,6 @@ msgstr "Mam"
 msgid "Have an account? <0>Sign in</0>"
 msgstr "Masz konto? <0>Zaloguj się</0>"
 
-#: src/ItemPage.tsx
-msgid "Have another one? Add another like this"
-msgstr "Masz jeszcze jedną? Dodaj kolejną taką samą"
-
 #: src/Series.tsx
 msgid "Have it"
 msgstr "Mam"
@@ -9242,10 +9242,6 @@ msgstr "W dokumentach"
 #: src/ImportHomeAssistant.tsx
 msgid "In Ferret"
 msgstr "W Ferret"
-
-#: src/ItemPage.tsx
-msgid "In Ferret twice? Merge with…"
-msgstr "Dwa razy w Ferret? Połącz z…"
 
 #: src/ImportHomeAssistant.tsx
 msgid "In Ferret: {place}"
@@ -10263,6 +10259,10 @@ msgstr "Pozwól dodawać i zmieniać rzeczy"
 msgid "Let it remove things too"
 msgstr "Pozwól mu też usuwać rzeczy"
 
+#: src/Replacements.tsx
+msgid "Lifespan"
+msgstr ""
+
 #: src/App.tsx
 msgid "Light"
 msgstr "Jasny"
@@ -10400,7 +10400,7 @@ msgstr ""
 msgid "Look again now"
 msgstr "Szukaj ponownie"
 
-#: src/ItemPage.tsx
+#: src/ItemMenu.tsx
 msgid "Look for its manual on archive.org"
 msgstr "Poszukaj instrukcji na archive.org"
 
@@ -10644,10 +10644,6 @@ msgstr "Oznacz jako zrobione"
 msgid "Marked as found"
 msgstr "Oznaczono jako znalezione"
 
-#: src/Tracking.tsx
-msgid "Marked as still here"
-msgstr "Oznaczono jako nadal tutaj"
-
 #: src/Maintenance.tsx
 msgid ""
 "Marked done, but the files couldn't be added ({reason}). Add them from the "
@@ -10713,7 +10709,7 @@ msgstr "Połącz z innym tagiem"
 msgid "Merge two things"
 msgstr "Połącz dwie rzeczy"
 
-#: src/Duplicates.tsx
+#: src/Duplicates.tsx src/ItemMenu.tsx
 msgid "Merge with…"
 msgstr "Połącz z…"
 
@@ -10776,7 +10772,7 @@ msgstr "Miesiąc"
 msgid "months"
 msgstr "miesięcy"
 
-#: src/Nav.tsx src/Overview.tsx src/Product.tsx src/TabBar.tsx
+#: src/ItemMenu.tsx src/Nav.tsx src/Overview.tsx src/Product.tsx src/TabBar.tsx
 msgid "More"
 msgstr "Więcej"
 
@@ -12700,6 +12696,7 @@ msgid "Pages"
 msgstr "Strony"
 
 #: src/Gone.tsx src/ItemEditor.tsx src/Loans.tsx src/Offline.tsx
+#: src/Replacements.tsx
 msgid "Paid"
 msgstr "Zapłacono"
 
@@ -13284,7 +13281,7 @@ msgstr ""
 msgid "Print labels"
 msgstr "Drukuj etykiety"
 
-#: src/ItemPage.tsx
+#: src/ItemMenu.tsx
 msgid "Print or export"
 msgstr "Drukuj lub eksportuj"
 
@@ -15650,11 +15647,11 @@ msgstr ""
 "Naklej etykietę QR na {name}: zeskanowanie jej aparatem telefonu otworzy "
 "{name} w Ferret."
 
-#: src/Tracking.tsx
+#: src/ItemMenu.tsx src/Tracking.tsx
 msgid "Still here"
 msgstr "Nadal tutaj"
 
-#: src/Tracking.tsx
+#: src/ItemMenu.tsx
 msgid "Still here, with what's inside"
 msgstr "Nadal tutaj, razem z zawartością"
 
@@ -16917,7 +16914,7 @@ msgstr "Do nazwania"
 msgid "To read"
 msgstr "Do przeczytania"
 
-#: src/ItemEditor.tsx
+#: src/ItemEditor.tsx src/Replacements.tsx
 msgid "To replace new"
 msgstr "Odkupienie nowej"
 
@@ -17493,7 +17490,7 @@ msgid "Valuable, no serial number"
 msgstr "Cenne, bez numeru seryjnego"
 
 #: ../server/src/lib/item-sheet.ts src/Duplicates.tsx src/Everything.tsx
-#: src/Report.tsx
+#: src/Replacements.tsx src/Report.tsx
 msgid "Value"
 msgstr "Wartość"
 
@@ -18319,7 +18316,7 @@ msgstr "warta około {worth}"
 msgid "Worth at the end of each month"
 msgstr "Wartość na koniec każdego miesiąca"
 
-#: src/ItemEditor.tsx
+#: src/ItemEditor.tsx src/Replacements.tsx
 msgid "Worth now"
 msgstr "Wartość teraz"
 
@@ -18717,6 +18714,21 @@ msgstr "Powiększ"
 #: src/DocumentViewer.tsx src/PhotoViewer.tsx
 msgid "Zoom out"
 msgstr "Pomniejsz"
+
+#~ msgid "about {amount} to replace"
+#~ msgstr "około {amount} za nową"
+
+#~ msgid "Bought {date}"
+#~ msgstr "Kupiono {date}"
+
+#~ msgid "Have another one? Add another like this"
+#~ msgstr "Masz jeszcze jedną? Dodaj kolejną taką samą"
+
+#~ msgid "In Ferret twice? Merge with…"
+#~ msgstr "Dwa razy w Ferret? Połącz z…"
+
+#~ msgid "Marked as still here"
+#~ msgstr "Oznaczono jako nadal tutaj"
 
 #~ msgid ""
 #~ "{0, plural, one {On # item. Renaming it to another tag's name merges the "

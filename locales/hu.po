@@ -1235,6 +1235,12 @@ msgstr ""
 "{amount} összeggel meghaladja a térítési korlátot – érdeklődj kiegészítő "
 "biztosításról vagy magasabb térítési korlátról."
 
+#: src/Replacements.tsx
+#, fuzzy
+#| msgid "Use {amount} for {name}"
+msgid "{amount} on {date}"
+msgstr "{amount} elfogadása ehhez: {name}"
+
 #: src/Report.tsx
 msgid "{amount} to replace"
 msgstr "{amount} a cseréhez"
@@ -3272,10 +3278,6 @@ msgstr "körülbelül {amount} havonta"
 msgid "about {amount} a year"
 msgstr "körülbelül {amount} évente"
 
-#: src/Replacements.tsx
-msgid "about {amount} to replace"
-msgstr "körülbelül {amount} a pótlása"
-
 #: src/Energy.tsx
 msgid "About {cost} a year"
 msgstr "Évente kb. {cost}"
@@ -3509,6 +3511,12 @@ msgstr "Újabb {name} hozzáadása"
 #: src/Collections.tsx
 msgid "Add another after this one"
 msgstr "Újabb hozzáadása ez után"
+
+#: src/ItemMenu.tsx
+#, fuzzy
+#| msgid "Add another limit"
+msgid "Add another like this"
+msgstr "Új korlát hozzáadása"
 
 #: src/PayOff.tsx
 msgid "Add another limit"
@@ -4642,7 +4650,7 @@ msgstr "Avery 5160 — 1″ × 2⅝″, laponként 30 (polcok, tárolók)"
 msgid "Avery 5163 — 2″ × 4″, 10 per sheet (boxes)"
 msgstr "Avery 5163 — 2″ × 4″, laponként 10 (dobozok)"
 
-#: src/Tracking.tsx
+#: src/ItemMenu.tsx
 msgid "Away for now…"
 msgstr "Átmenetileg máshol…"
 
@@ -4866,13 +4874,9 @@ msgstr ""
 "tárolva, így nem foglalnak több helyet."
 
 #: ../server/src/lib/item-sheet.ts src/Duplicates.tsx src/Everything.tsx
-#: src/Offline.tsx src/Report.tsx
+#: src/Offline.tsx src/Replacements.tsx src/Report.tsx
 msgid "Bought"
 msgstr "Vásárolva"
-
-#: src/ItemPage.tsx
-msgid "Bought {date}"
-msgstr "Vásárolva: {date}"
 
 #: src/QuickAdd.tsx
 msgid "Bought {on}"
@@ -5081,7 +5085,7 @@ msgstr ""
 msgid "Can't find"
 msgstr "Nem található"
 
-#: src/Kits.tsx src/Tracking.tsx
+#: src/ItemMenu.tsx src/Kits.tsx src/Tracking.tsx
 msgid "Can't find it"
 msgstr "Nem találom"
 
@@ -8492,10 +8496,6 @@ msgstr "Van"
 msgid "Have an account? <0>Sign in</0>"
 msgstr "Van már fiókod? <0>Bejelentkezés</0>"
 
-#: src/ItemPage.tsx
-msgid "Have another one? Add another like this"
-msgstr "Van még egy? Adj hozzá egy hasonlót"
-
 #: src/Series.tsx
 msgid "Have it"
 msgstr "Megvan"
@@ -8990,10 +8990,6 @@ msgstr "Dokumentumokban"
 #: src/ImportHomeAssistant.tsx
 msgid "In Ferret"
 msgstr "Ferretben"
-
-#: src/ItemPage.tsx
-msgid "In Ferret twice? Merge with…"
-msgstr "Kétszer szerepel a Ferretben? Egyesítés ezzel…"
 
 #: src/ImportHomeAssistant.tsx
 msgid "In Ferret: {place}"
@@ -10015,6 +10011,10 @@ msgstr "Hozzáadhat és módosíthat tárgyakat"
 msgid "Let it remove things too"
 msgstr "Tárgyakat is eltávolíthat"
 
+#: src/Replacements.tsx
+msgid "Lifespan"
+msgstr ""
+
 #: src/App.tsx
 msgid "Light"
 msgstr "Világos"
@@ -10152,7 +10152,7 @@ msgstr ""
 msgid "Look again now"
 msgstr "Újabb keresés most"
 
-#: src/ItemPage.tsx
+#: src/ItemMenu.tsx
 msgid "Look for its manual on archive.org"
 msgstr "Használati útmutató keresése az archive.org oldalon"
 
@@ -10399,10 +10399,6 @@ msgstr "Megjelölés készként"
 msgid "Marked as found"
 msgstr "Megtaláltként megjelölve"
 
-#: src/Tracking.tsx
-msgid "Marked as still here"
-msgstr "Még itt lévőként megjelölve"
-
 #: src/Maintenance.tsx
 msgid ""
 "Marked done, but the files couldn't be added ({reason}). Add them from the "
@@ -10473,7 +10469,7 @@ msgstr "Másik tárggyal egyesítve"
 msgid "Merge two things"
 msgstr "Két tárgy egyesítése"
 
-#: src/Duplicates.tsx
+#: src/Duplicates.tsx src/ItemMenu.tsx
 msgid "Merge with…"
 msgstr "Egyesítés ezzel…"
 
@@ -10536,7 +10532,7 @@ msgstr "hónap"
 msgid "months"
 msgstr "hónap"
 
-#: src/Nav.tsx src/Overview.tsx src/Product.tsx src/TabBar.tsx
+#: src/ItemMenu.tsx src/Nav.tsx src/Overview.tsx src/Product.tsx src/TabBar.tsx
 msgid "More"
 msgstr "Továbbiak"
 
@@ -12487,6 +12483,7 @@ msgid "Pages"
 msgstr "oldal"
 
 #: src/Gone.tsx src/ItemEditor.tsx src/Loans.tsx src/Offline.tsx
+#: src/Replacements.tsx
 msgid "Paid"
 msgstr "Fizetve"
 
@@ -13078,7 +13075,7 @@ msgstr ""
 msgid "Print labels"
 msgstr "Címkék nyomtatása"
 
-#: src/ItemPage.tsx
+#: src/ItemMenu.tsx
 msgid "Print or export"
 msgstr "Nyomtatás vagy exportálás"
 
@@ -15477,11 +15474,11 @@ msgstr ""
 "Ragassz QR-címkét erre: {name}. Telefonkamerával beolvasva megnyílik a(z) "
 "{name} a Ferretben."
 
-#: src/Tracking.tsx
+#: src/ItemMenu.tsx src/Tracking.tsx
 msgid "Still here"
 msgstr "Még itt van"
 
-#: src/Tracking.tsx
+#: src/ItemMenu.tsx
 msgid "Still here, with what's inside"
 msgstr "Még itt van, a tartalmával együtt"
 
@@ -16764,7 +16761,7 @@ msgstr "Elnevezésre vár"
 msgid "To read"
 msgstr "Elolvasandó"
 
-#: src/ItemEditor.tsx
+#: src/ItemEditor.tsx src/Replacements.tsx
 msgid "To replace new"
 msgstr "Újjal való pótlás költsége"
 
@@ -17345,7 +17342,7 @@ msgid "Valuable, no serial number"
 msgstr "Értékes, nincs sorozatszám"
 
 #: ../server/src/lib/item-sheet.ts src/Duplicates.tsx src/Everything.tsx
-#: src/Report.tsx
+#: src/Replacements.tsx src/Report.tsx
 msgid "Value"
 msgstr "Érték"
 
@@ -18178,7 +18175,7 @@ msgstr "becsült értéke: {worth}"
 msgid "Worth at the end of each month"
 msgstr "Érték az egyes hónapok végén"
 
-#: src/ItemEditor.tsx
+#: src/ItemEditor.tsx src/Replacements.tsx
 msgid "Worth now"
 msgstr "Jelenlegi érték"
 
@@ -18585,6 +18582,21 @@ msgstr "Nagyítás"
 #: src/DocumentViewer.tsx src/PhotoViewer.tsx
 msgid "Zoom out"
 msgstr "Kicsinyítés"
+
+#~ msgid "about {amount} to replace"
+#~ msgstr "körülbelül {amount} a pótlása"
+
+#~ msgid "Bought {date}"
+#~ msgstr "Vásárolva: {date}"
+
+#~ msgid "Have another one? Add another like this"
+#~ msgstr "Van még egy? Adj hozzá egy hasonlót"
+
+#~ msgid "In Ferret twice? Merge with…"
+#~ msgstr "Kétszer szerepel a Ferretben? Egyesítés ezzel…"
+
+#~ msgid "Marked as still here"
+#~ msgstr "Még itt lévőként megjelölve"
 
 #~ msgid ""
 #~ "{0, plural, one {On # item. Renaming it to another tag's name merges the "

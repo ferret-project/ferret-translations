@@ -1117,6 +1117,10 @@ msgstr ""
 msgid "{amount} more than the limit — ask about a rider or a higher limit."
 msgstr ""
 
+#: src/Replacements.tsx
+msgid "{amount} on {date}"
+msgstr ""
+
 #: src/Report.tsx
 msgid "{amount} to replace"
 msgstr ""
@@ -2943,10 +2947,6 @@ msgstr ""
 msgid "about {amount} a year"
 msgstr ""
 
-#: src/Replacements.tsx
-msgid "about {amount} to replace"
-msgstr ""
-
 #: src/Energy.tsx
 msgid "About {cost} a year"
 msgstr ""
@@ -3178,6 +3178,10 @@ msgstr ""
 
 #: src/Collections.tsx
 msgid "Add another after this one"
+msgstr ""
+
+#: src/ItemMenu.tsx
+msgid "Add another like this"
 msgstr ""
 
 #: src/PayOff.tsx
@@ -4205,7 +4209,7 @@ msgstr ""
 msgid "Avery 5163 — 2″ × 4″, 10 per sheet (boxes)"
 msgstr ""
 
-#: src/Tracking.tsx
+#: src/ItemMenu.tsx
 msgid "Away for now…"
 msgstr ""
 
@@ -4412,12 +4416,8 @@ msgid ""
 msgstr ""
 
 #: ../server/src/lib/item-sheet.ts src/Duplicates.tsx src/Everything.tsx
-#: src/Offline.tsx src/Report.tsx
+#: src/Offline.tsx src/Replacements.tsx src/Report.tsx
 msgid "Bought"
-msgstr ""
-
-#: src/ItemPage.tsx
-msgid "Bought {date}"
 msgstr ""
 
 #: src/QuickAdd.tsx
@@ -4614,7 +4614,7 @@ msgstr ""
 msgid "Can't find"
 msgstr ""
 
-#: src/Kits.tsx src/Tracking.tsx
+#: src/ItemMenu.tsx src/Kits.tsx src/Tracking.tsx
 msgid "Can't find it"
 msgstr ""
 
@@ -7780,10 +7780,6 @@ msgstr ""
 msgid "Have an account? <0>Sign in</0>"
 msgstr ""
 
-#: src/ItemPage.tsx
-msgid "Have another one? Add another like this"
-msgstr ""
-
 #: src/Series.tsx
 msgid "Have it"
 msgstr ""
@@ -8231,10 +8227,6 @@ msgstr ""
 
 #: src/ImportHomeAssistant.tsx
 msgid "In Ferret"
-msgstr ""
-
-#: src/ItemPage.tsx
-msgid "In Ferret twice? Merge with…"
 msgstr ""
 
 #: src/ImportHomeAssistant.tsx
@@ -9168,6 +9160,10 @@ msgstr ""
 msgid "Let it remove things too"
 msgstr ""
 
+#: src/Replacements.tsx
+msgid "Lifespan"
+msgstr ""
+
 #: src/App.tsx
 msgid "Light"
 msgstr ""
@@ -9288,7 +9284,7 @@ msgstr ""
 msgid "Look again now"
 msgstr ""
 
-#: src/ItemPage.tsx
+#: src/ItemMenu.tsx
 msgid "Look for its manual on archive.org"
 msgstr ""
 
@@ -9517,10 +9513,6 @@ msgstr ""
 msgid "Marked as found"
 msgstr ""
 
-#: src/Tracking.tsx
-msgid "Marked as still here"
-msgstr ""
-
 #: src/Maintenance.tsx
 msgid ""
 "Marked done, but the files couldn't be added ({reason}). Add them from the "
@@ -9582,7 +9574,7 @@ msgstr ""
 msgid "Merge two things"
 msgstr ""
 
-#: src/Duplicates.tsx
+#: src/Duplicates.tsx src/ItemMenu.tsx
 msgid "Merge with…"
 msgstr ""
 
@@ -9645,7 +9637,7 @@ msgstr ""
 msgid "months"
 msgstr ""
 
-#: src/Nav.tsx src/Overview.tsx src/Product.tsx src/TabBar.tsx
+#: src/ItemMenu.tsx src/Nav.tsx src/Overview.tsx src/Product.tsx src/TabBar.tsx
 msgid "More"
 msgstr ""
 
@@ -11454,6 +11446,7 @@ msgid "Pages"
 msgstr ""
 
 #: src/Gone.tsx src/ItemEditor.tsx src/Loans.tsx src/Offline.tsx
+#: src/Replacements.tsx
 msgid "Paid"
 msgstr ""
 
@@ -11997,7 +11990,7 @@ msgstr ""
 msgid "Print labels"
 msgstr ""
 
-#: src/ItemPage.tsx
+#: src/ItemMenu.tsx
 msgid "Print or export"
 msgstr ""
 
@@ -14244,11 +14237,11 @@ msgid ""
 "in Ferret."
 msgstr ""
 
-#: src/Tracking.tsx
+#: src/ItemMenu.tsx src/Tracking.tsx
 msgid "Still here"
 msgstr ""
 
-#: src/Tracking.tsx
+#: src/ItemMenu.tsx
 msgid "Still here, with what's inside"
 msgstr ""
 
@@ -15388,7 +15381,7 @@ msgstr ""
 msgid "To read"
 msgstr ""
 
-#: src/ItemEditor.tsx
+#: src/ItemEditor.tsx src/Replacements.tsx
 msgid "To replace new"
 msgstr ""
 
@@ -15942,7 +15935,7 @@ msgid "Valuable, no serial number"
 msgstr ""
 
 #: ../server/src/lib/item-sheet.ts src/Duplicates.tsx src/Everything.tsx
-#: src/Report.tsx
+#: src/Replacements.tsx src/Report.tsx
 msgid "Value"
 msgstr ""
 
@@ -16714,7 +16707,7 @@ msgstr ""
 msgid "Worth at the end of each month"
 msgstr ""
 
-#: src/ItemEditor.tsx
+#: src/ItemEditor.tsx src/Replacements.tsx
 msgid "Worth now"
 msgstr ""
 
