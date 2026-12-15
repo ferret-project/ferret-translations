@@ -463,7 +463,7 @@ msgstr ""
 
 #. placeholder {0}: s.asked
 #: src/Server.tsx
-msgid "{0, plural, one {# model asked about} other {# models asked about}}"
+msgid "{0, plural, one {# model asked about today} other {# models asked about today}}"
 msgstr ""
 
 #. placeholder {0}: Math.round(d / 30.4)
@@ -7854,6 +7854,14 @@ msgid "If you didn't sign up for Ferret, ignore this email: the account is remov
 msgstr ""
 
 #: src/Server.tsx
+msgid "iFixit API key"
+msgstr ""
+
+#: src/Server.tsx
+msgid "iFixit asks for an API key: nothing is looked up without one. Make one at ifixit.com/User/api_keys after signing in — it's free for personal use, and lasts up to a year (then make a new one and paste it here)."
+msgstr ""
+
+#: src/Server.tsx
 msgid "IGDB uses a Twitch app: paste its client ID and its secret, separated by a space."
 msgstr ""
 
@@ -8963,7 +8971,7 @@ msgid "Links"
 msgstr ""
 
 #: src/Server.tsx
-msgid "Links a thing to iFixit's page for its exact model — repair guides, parts and troubleshooting — when its brand and model surely match one. To find it, the brand and model are sent to iFixit's search (ifixit.com), each at most once a month; nothing else is. Ferret only links to iFixit and never copies its guides."
+msgid "Links a thing to iFixit's page for its exact model — repair guides, parts and troubleshooting — when its brand and model surely match one. To find it, the brand and model are sent to iFixit's search (ifixit.com), each at most once a day; nothing else is. Ferret only links to iFixit and never copies its guides."
 msgstr ""
 
 #: src/Everything.tsx
@@ -12394,6 +12402,10 @@ msgstr ""
 
 #: src/Server.tsx
 msgid "Remove the Google Books key? Only Open Library will be asked."
+msgstr ""
+
+#: src/Server.tsx
+msgid "Remove the iFixit key? Repair guide links stop being looked up."
 msgstr ""
 
 #: src/Server.tsx
