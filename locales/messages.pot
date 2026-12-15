@@ -1641,6 +1641,10 @@ msgstr ""
 msgid "{name} <0>(added {toLocaleDateString})</0>"
 msgstr ""
 
+#: src/App.tsx
+msgid "{name} already has barcode <0>{replacing}</0>. Replace it with <1>{code}</1>?"
+msgstr ""
+
 #: src/Everything.tsx
 msgid "{name} at a glance"
 msgstr ""
@@ -8351,6 +8355,10 @@ msgstr ""
 msgid "It's a label — put it on something I have"
 msgstr ""
 
+#: src/App.tsx
+msgid "It's a thing I have"
+msgstr ""
+
 #: src/Invite.tsx
 msgid "It's already been accepted."
 msgstr ""
@@ -8450,6 +8458,10 @@ msgstr ""
 
 #: src/ImportHomeAssistant.tsx
 msgid "Its own property, “{name}”"
+msgstr ""
+
+#: src/App.tsx
+msgid "Its page then shows what the barcode finds, to apply what you want."
 msgstr ""
 
 #: src/Server.tsx
@@ -11542,6 +11554,10 @@ msgstr ""
 msgid "Pick a room"
 msgstr ""
 
+#: src/App.tsx
+msgid "Pick another"
+msgstr ""
+
 #: src/Collectibles.tsx
 msgid "Picture: {by} on Numista"
 msgstr ""
@@ -12527,6 +12543,10 @@ msgstr ""
 msgid "repairs {amount}"
 msgstr ""
 
+#: src/App.tsx
+msgid "Replace it"
+msgstr ""
+
 #: src/StarterTasks.tsx
 msgid "Replace smoke and CO alarm batteries"
 msgstr ""
@@ -12861,6 +12881,10 @@ msgstr ""
 msgid "Save link"
 msgstr ""
 
+#: src/App.tsx
+msgid "Save the barcode on it"
+msgstr ""
+
 #: src/Security.tsx
 msgid "Save these backup codes. Each one signs you in once if you lose your phone."
 msgstr ""
@@ -12974,6 +12998,10 @@ msgstr ""
 
 #: src/RoomScan.tsx
 msgid "Scan of {at}"
+msgstr ""
+
+#: src/ItemEditor.tsx
+msgid "Scan the barcode"
 msgstr ""
 
 #: src/MusicScan.tsx
@@ -14410,6 +14438,10 @@ msgstr ""
 
 #: src/MoveHere.tsx
 msgid "That's {name} itself."
+msgstr ""
+
+#: src/ItemEditor.tsx
+msgid "That's a label, not a product's barcode."
 msgstr ""
 
 #: src/MoveHere.tsx
@@ -16258,6 +16290,10 @@ msgstr ""
 
 #: src/App.tsx
 msgid "Which thing is it on?"
+msgstr ""
+
+#: src/App.tsx
+msgid "Which thing is it?"
 msgstr ""
 
 #: src/Inbox.tsx
