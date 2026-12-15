@@ -1897,6 +1897,11 @@ msgstr "{name} ({percent}%-ban lefordítva)"
 msgid "{name} <0>(added {toLocaleDateString})</0>"
 msgstr "{name} <0>(hozzáadva: {toLocaleDateString})</0>"
 
+#: src/App.tsx
+msgid ""
+"{name} already has barcode <0>{replacing}</0>. Replace it with <1>{code}</1>?"
+msgstr ""
+
 #: src/Everything.tsx
 msgid "{name} at a glance"
 msgstr "{name} egy pillantással"
@@ -9441,6 +9446,12 @@ msgstr "Ez egy doboz (más tárgyakat lehet beletenni)"
 msgid "It's a label — put it on something I have"
 msgstr "Ez egy címke – tedd rá valamire, amim van"
 
+#: src/App.tsx
+#, fuzzy
+#| msgid "As things change"
+msgid "It's a thing I have"
+msgstr "Változáskor"
+
 #: src/Invite.tsx
 msgid "It's already been accepted."
 msgstr "Már elfogadták."
@@ -9547,6 +9558,10 @@ msgstr "Saját címkék"
 #: src/ImportHomeAssistant.tsx
 msgid "Its own property, “{name}”"
 msgstr "Saját ingatlan: „{name}”"
+
+#: src/App.tsx
+msgid "Its page then shows what the barcode finds, to apply what you want."
+msgstr ""
 
 #: src/Server.tsx
 msgid "Its password"
@@ -12873,6 +12888,12 @@ msgstr "Válassz helyet"
 msgid "Pick a room"
 msgstr "Válassz helyiséget"
 
+#: src/App.tsx
+#, fuzzy
+#| msgid "Take another"
+msgid "Pick another"
+msgstr "Másik készítése"
+
 #: src/Collectibles.tsx
 msgid "Picture: {by} on Numista"
 msgstr "Kép: {by} (Numista)"
@@ -13882,6 +13903,12 @@ msgstr "Javítások"
 msgid "repairs {amount}"
 msgstr "javítások: {amount}"
 
+#: src/App.tsx
+#, fuzzy
+#| msgid "Replacement cost"
+msgid "Replace it"
+msgstr "Pótlási költség"
+
 #: src/StarterTasks.tsx
 msgid "Replace smoke and CO alarm batteries"
 msgstr "Füst- és CO-érzékelők elemeinek cseréje"
@@ -14205,6 +14232,12 @@ msgstr "Kivágás mentése"
 msgid "Save link"
 msgstr "Hivatkozás mentése"
 
+#: src/App.tsx
+#, fuzzy
+#| msgid "Show what the barcode found"
+msgid "Save the barcode on it"
+msgstr "Vonalkódos keresés találatainak megjelenítése"
+
 #: src/Security.tsx
 msgid ""
 "Save these backup codes. Each one signs you in once if you lose your phone."
@@ -14323,6 +14356,12 @@ msgstr "Zenei kiadványok beolvasása"
 #: src/RoomScan.tsx
 msgid "Scan of {at}"
 msgstr "A(z) {at} szkennelése"
+
+#: src/ItemEditor.tsx
+#, fuzzy
+#| msgid "Scan a barcode"
+msgid "Scan the barcode"
+msgstr "Vonalkód beolvasása"
 
 #: src/MusicScan.tsx
 msgid ""
@@ -15869,6 +15908,10 @@ msgstr "Ez a tárgy nem található"
 #: src/MoveHere.tsx
 msgid "That's {name} itself."
 msgstr "Ez maga a(z) {name}."
+
+#: src/ItemEditor.tsx
+msgid "That's a label, not a product's barcode."
+msgstr ""
 
 #: src/MoveHere.tsx
 msgid "That's a place's label (or a blank one) — scan the things to move."
@@ -17984,6 +18027,12 @@ msgstr "Melyik szoba?"
 
 #: src/App.tsx
 msgid "Which thing is it on?"
+msgstr "Melyik tárgyon van a címke?"
+
+#: src/App.tsx
+#, fuzzy
+#| msgid "Which thing is it on?"
+msgid "Which thing is it?"
 msgstr "Melyik tárgyon van a címke?"
 
 #: src/Inbox.tsx src/Paperless.tsx

@@ -2189,6 +2189,11 @@ msgstr "{name} (przetłumaczono w {percent}%)"
 msgid "{name} <0>(added {toLocaleDateString})</0>"
 msgstr "{name} <0>(dodano {toLocaleDateString})</0>"
 
+#: src/App.tsx
+msgid ""
+"{name} already has barcode <0>{replacing}</0>. Replace it with <1>{code}</1>?"
+msgstr ""
+
 #: src/Everything.tsx
 msgid "{name} at a glance"
 msgstr "{name} w skrócie"
@@ -9689,6 +9694,12 @@ msgstr "To pudełko (wkłada się do niego inne rzeczy)"
 msgid "It's a label — put it on something I have"
 msgstr "To etykieta — naklej ją na coś, co mam"
 
+#: src/App.tsx
+#, fuzzy
+#| msgid "As things change"
+msgid "It's a thing I have"
+msgstr "Gdy rzeczy się zmieniają"
+
 #: src/Invite.tsx
 msgid "It's already been accepted."
 msgstr "Zostało już przyjęte."
@@ -9796,6 +9807,10 @@ msgstr "Jej własne etykiety"
 #: src/ImportHomeAssistant.tsx
 msgid "Its own property, “{name}”"
 msgstr "Osobna nieruchomość, „{name}”"
+
+#: src/App.tsx
+msgid "Its page then shows what the barcode finds, to apply what you want."
+msgstr ""
 
 #: src/Server.tsx
 msgid "Its password"
@@ -13080,6 +13095,12 @@ msgstr "Wybierz miejsce"
 msgid "Pick a room"
 msgstr "Wybierz pomieszczenie"
 
+#: src/App.tsx
+#, fuzzy
+#| msgid "Take another"
+msgid "Pick another"
+msgstr "Zrób kolejne"
+
 #: src/Collectibles.tsx
 msgid "Picture: {by} on Numista"
 msgstr "Zdjęcie: {by} w Numiście"
@@ -14062,6 +14083,12 @@ msgstr "Naprawy"
 msgid "repairs {amount}"
 msgstr "naprawy {amount}"
 
+#: src/App.tsx
+#, fuzzy
+#| msgid "Replacement cost"
+msgid "Replace it"
+msgstr "Koszt odkupienia"
+
 #: src/StarterTasks.tsx
 msgid "Replace smoke and CO alarm batteries"
 msgstr "Wymień baterie w czujnikach dymu i czadu"
@@ -14382,6 +14409,12 @@ msgstr "Zapisz przycięcie"
 msgid "Save link"
 msgstr "Zapisz link"
 
+#: src/App.tsx
+#, fuzzy
+#| msgid "Show what the barcode found"
+msgid "Save the barcode on it"
+msgstr "Pokaż, co znalazł kod kreskowy"
+
 #: src/Security.tsx
 msgid ""
 "Save these backup codes. Each one signs you in once if you lose your phone."
@@ -14500,6 +14533,12 @@ msgstr "Skanuj muzykę"
 #: src/RoomScan.tsx
 msgid "Scan of {at}"
 msgstr "Skan: {at}"
+
+#: src/ItemEditor.tsx
+#, fuzzy
+#| msgid "Scan a barcode"
+msgid "Scan the barcode"
+msgstr "Zeskanuj kod kreskowy"
 
 #: src/MusicScan.tsx
 msgid ""
@@ -16034,6 +16073,10 @@ msgstr "Tej rzeczy tu nie ma"
 #: src/MoveHere.tsx
 msgid "That's {name} itself."
 msgstr "To właśnie {name}."
+
+#: src/ItemEditor.tsx
+msgid "That's a label, not a product's barcode."
+msgstr ""
 
 #: src/MoveHere.tsx
 msgid "That's a place's label (or a blank one) — scan the things to move."
@@ -18128,6 +18171,12 @@ msgstr "Które pomieszczenie?"
 
 #: src/App.tsx
 msgid "Which thing is it on?"
+msgstr "Na której rzeczy jest naklejona?"
+
+#: src/App.tsx
+#, fuzzy
+#| msgid "Which thing is it on?"
+msgid "Which thing is it?"
 msgstr "Na której rzeczy jest naklejona?"
 
 #: src/Inbox.tsx src/Paperless.tsx
