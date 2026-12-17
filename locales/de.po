@@ -544,9 +544,9 @@ msgid "{0, plural, one {# photo saved} other {# photos saved}}"
 msgstr ""
 
 #. placeholder {0}: c.photos
+#. placeholder {0}: e.photoIds?.length ?? 0
 #. placeholder {0}: p.photos
-#. placeholder {0}: r.photos
-#: src/ImportFerret.tsx src/PlanUsage.tsx src/Report.tsx
+#: src/ImportFerret.tsx src/Life.tsx src/PlanUsage.tsx src/Report.tsx
 msgid "{0, plural, one {# photo} other {# photos}}"
 msgstr ""
 
@@ -1548,6 +1548,12 @@ msgstr ""
 
 #: ../server/src/lib/item-sheet.ts
 msgid "{from} to {to}"
+msgstr ""
+
+#: src/Life.tsx
+msgid ""
+"{hiddenCount, plural, one {Show # earlier moment} other {Show # earlier "
+"moments}}"
 msgstr ""
 
 #: src/FuelEconomy.tsx
@@ -3092,6 +3098,10 @@ msgstr ""
 msgid "Add a link"
 msgstr ""
 
+#: src/ItemMenu.tsx src/Life.tsx
+msgid "Add a note"
+msgstr ""
+
 #: src/Parts.tsx
 msgid "Add a part"
 msgstr ""
@@ -3516,6 +3526,10 @@ msgstr ""
 #. placeholder {0}: done.item.name
 #: src/Paperless.tsx
 msgid "Added to {0}, with its file."
+msgstr ""
+
+#: src/Life.tsx
+msgid "Added to Ferret"
 msgstr ""
 
 #: src/Walkthrough.tsx
@@ -4047,6 +4061,10 @@ msgid ""
 "are real."
 msgstr ""
 
+#: src/Life.tsx
+msgid "Around {year}"
+msgstr ""
+
 #: src/PayOff.tsx
 msgid "Art & collectibles"
 msgstr ""
@@ -4233,6 +4251,10 @@ msgstr ""
 msgid "back {date}"
 msgstr ""
 
+#: src/Life.tsx
+msgid "Back from {person}"
+msgstr ""
+
 #: src/Invite.tsx
 msgid "Back to Ferret"
 msgstr ""
@@ -4398,7 +4420,7 @@ msgstr ""
 msgid "Borrowed"
 msgstr ""
 
-#: src/Everything.tsx
+#: src/Everything.tsx src/Life.tsx
 msgid "Borrowed from {person}"
 msgstr ""
 
@@ -4416,7 +4438,7 @@ msgid ""
 msgstr ""
 
 #: ../server/src/lib/item-sheet.ts src/Duplicates.tsx src/Everything.tsx
-#: src/Offline.tsx src/Replacements.tsx src/Report.tsx
+#: src/Life.tsx src/Offline.tsx src/Replacements.tsx src/Report.tsx
 msgid "Bought"
 msgstr ""
 
@@ -4626,14 +4648,15 @@ msgstr ""
 #: src/Collections.tsx src/Connect.tsx src/DataExport.tsx src/DeleteForGood.tsx
 #: src/Duplicates.tsx src/Everything.tsx src/FromWeb.tsx src/Gone.tsx
 #: src/Graded.tsx src/Household.tsx src/ImportFerret.tsx src/Inbox.tsx
-#: src/ItemEditor.tsx src/Kits.tsx src/Loans.tsx src/Maintenance.tsx
-#: src/NewHousehold.tsx src/Notifications.tsx src/Overview.tsx src/Pairing.tsx
-#: src/Paperless.tsx src/Parts.tsx src/PayOff.tsx src/PhotoCrop.tsx
-#: src/Places.tsx src/Prompts.tsx src/Providers.tsx src/Reading.tsx
-#: src/ReadingServers.tsx src/ReceiptLines.tsx src/Repairs.tsx src/Security.tsx
-#: src/Series.tsx src/Server.tsx src/Settings.tsx src/Shares.tsx
-#: src/StarterTasks.tsx src/Templates.tsx src/Tracking.tsx src/Usage.tsx
-#: src/Warranties.tsx src/Webhooks.tsx
+#: src/ItemEditor.tsx src/Kits.tsx src/Life.tsx src/Loans.tsx
+#: src/Maintenance.tsx src/NewHousehold.tsx src/Notifications.tsx
+#: src/Overview.tsx src/Pairing.tsx src/Paperless.tsx src/Parts.tsx
+#: src/PayOff.tsx src/PhotoCrop.tsx src/Places.tsx src/Prompts.tsx
+#: src/Providers.tsx src/Reading.tsx src/ReadingServers.tsx
+#: src/ReceiptLines.tsx src/Repairs.tsx src/Security.tsx src/Series.tsx
+#: src/Server.tsx src/Settings.tsx src/Shares.tsx src/StarterTasks.tsx
+#: src/Templates.tsx src/Tracking.tsx src/Usage.tsx src/Warranties.tsx
+#: src/Webhooks.tsx
 msgid "Cancel"
 msgstr ""
 
@@ -4749,6 +4772,14 @@ msgstr ""
 
 #: src/Server.tsx
 msgid "Change key"
+msgstr ""
+
+#: src/Life.tsx
+msgid "Change the note"
+msgstr ""
+
+#: src/Life.tsx
+msgid "Change the note: {note}"
 msgstr ""
 
 #: src/Paperless.tsx src/ReadingServers.tsx src/Series.tsx
@@ -4958,6 +4989,14 @@ msgstr ""
 
 #: src/AttentionBell.tsx
 msgid "Claim"
+msgstr ""
+
+#: src/Life.tsx
+msgid "Claim closed"
+msgstr ""
+
+#: src/Life.tsx
+msgid "Claim closed: {status}"
 msgstr ""
 
 #: ../server/src/lib/item-sheet.ts
@@ -5933,6 +5972,10 @@ msgstr ""
 msgid "Done on"
 msgstr ""
 
+#: src/Life.tsx
+msgid "Done: {task}"
+msgstr ""
+
 #: src/Labels.tsx
 msgid "Down"
 msgstr ""
@@ -6053,6 +6096,10 @@ msgstr ""
 msgid "Due tomorrow"
 msgstr ""
 
+#: src/Life.tsx
+msgid "Due: {task}"
+msgstr ""
+
 #: src/Nav.tsx
 msgid ""
 "DVDs, Blu-rays and box sets, by title or a photo of the case — from TMDB"
@@ -6087,6 +6134,10 @@ msgstr ""
 #: src/Catalog.tsx
 msgid ""
 "e.g. a TV's screen size, a painting's artist. Subcategories get these too."
+msgstr ""
+
+#: src/Life.tsx
+msgid "e.g. Anode rod looked worn — replace it at the next flush"
 msgstr ""
 
 #: src/Catalog.tsx
@@ -7580,6 +7631,10 @@ msgctxt "Past things: borrowed, then returned to its owner"
 msgid "Given back"
 msgstr ""
 
+#: src/Life.tsx
+msgid "Given back to {person}"
+msgstr ""
+
 #: src/Gone.tsx
 msgid "Given to"
 msgstr ""
@@ -8339,6 +8394,19 @@ msgstr ""
 msgid "Install"
 msgstr ""
 
+#: ../server/src/lib/item-sheet.ts src/Everything.tsx src/Life.tsx
+#: src/Offline.tsx src/Replacements.tsx
+msgid "Installed"
+msgstr ""
+
+#: src/Replacements.tsx
+msgid "installed {year}"
+msgstr ""
+
+#: src/ItemEditor.tsx src/lib/words.ts
+msgid "Installed on"
+msgstr ""
+
 #: src/Nav.tsx
 msgid "Insurance"
 msgstr ""
@@ -8452,6 +8520,12 @@ msgstr ""
 
 #: src/Tracking.tsx
 msgid "It goes back in {where}."
+msgstr ""
+
+#: src/Life.tsx
+msgid ""
+"It goes on its life at that day. For something always true of it (settings, "
+"where the spare key is), use Notes in Edit."
 msgstr ""
 
 #: src/Invite.tsx
@@ -8708,6 +8782,10 @@ msgstr ""
 msgid "Its history can only come along from a signed ZIP that hasn't changed."
 msgstr ""
 
+#: src/ItemPage.tsx src/Life.tsx
+msgid "Its life"
+msgstr ""
+
 #: src/Collections.tsx
 msgid "Its name"
 msgstr ""
@@ -8855,6 +8933,10 @@ msgstr ""
 msgid "Kept in {place}."
 msgstr ""
 
+#: src/Life.tsx
+msgid "Kept it, from {person}"
+msgstr ""
+
 #: src/Offline.tsx
 msgid "Kept on this device: what you looked at last, as it was then."
 msgstr ""
@@ -8987,7 +9069,7 @@ msgstr ""
 msgid "last day"
 msgstr ""
 
-#: ../server/src/lib/attention.ts
+#: ../server/src/lib/attention.ts src/Life.tsx
 msgid "Last day to return it"
 msgstr ""
 
@@ -9121,7 +9203,7 @@ msgstr ""
 msgid "Lent out"
 msgstr ""
 
-#: src/Everything.tsx
+#: src/Everything.tsx src/Life.tsx
 msgid "Lent to {person}"
 msgstr ""
 
@@ -9174,6 +9256,10 @@ msgstr ""
 
 #: src/Replacements.tsx
 msgid "Likely due around {year}"
+msgstr ""
+
+#: src/Life.tsx
+msgid "Likely due for replacement (lasts about {years} years)"
 msgstr ""
 
 #: src/ImportCsv.tsx
@@ -9693,6 +9779,10 @@ msgstr ""
 msgid "Moved here from {from}"
 msgstr ""
 
+#: src/Life.tsx
+msgid "Moved: {where}"
+msgstr ""
+
 #: src/Tracking.tsx
 msgid "Moved…"
 msgstr ""
@@ -10098,7 +10188,7 @@ msgstr ""
 msgid "No longer have {name}?"
 msgstr ""
 
-#: ../server/src/lib/item-sheet.ts
+#: ../server/src/lib/item-sheet.ts src/Life.tsx
 msgid "No longer have it"
 msgstr ""
 
@@ -10534,7 +10624,7 @@ msgstr ""
 msgid "Not your other households, your password or your settings"
 msgstr ""
 
-#: src/Gone.tsx src/Loans.tsx src/Maintenance.tsx src/PayOff.tsx
+#: src/Gone.tsx src/Life.tsx src/Loans.tsx src/Maintenance.tsx src/PayOff.tsx
 msgid "Note"
 msgstr ""
 
@@ -10915,7 +11005,7 @@ msgid ""
 "Library"
 msgstr ""
 
-#: src/Security.tsx src/Server.tsx src/Usage.tsx
+#: src/Life.tsx src/Security.tsx src/Server.tsx src/Usage.tsx
 msgid "On"
 msgstr ""
 
@@ -11403,6 +11493,10 @@ msgstr ""
 
 #: ../server/src/jobs/remind.ts
 msgid "Overdue maintenance"
+msgstr ""
+
+#: src/Life.tsx
+msgid "Overdue: {task}"
 msgstr ""
 
 #: src/Household.tsx
@@ -12248,6 +12342,10 @@ msgstr ""
 msgid "Re-index everything…"
 msgstr ""
 
+#: src/Life.tsx
+msgid "Reached its typical life (about {years} years)"
+msgstr ""
+
 #: src/Files.tsx src/ItemPage.tsx
 msgid "Read {filename} again"
 msgstr ""
@@ -12503,8 +12601,8 @@ msgid "Reminding {email} {every} · last {date}"
 msgstr ""
 
 #: src/Claims.tsx src/Collections.tsx src/Household.tsx src/ItemEditor.tsx
-#: src/Maintenance.tsx src/Notifications.tsx src/Offline.tsx src/Pairing.tsx
-#: src/Places.tsx src/Security.tsx src/Server.tsx src/Stock.tsx
+#: src/Life.tsx src/Maintenance.tsx src/Notifications.tsx src/Offline.tsx
+#: src/Pairing.tsx src/Places.tsx src/Security.tsx src/Server.tsx src/Stock.tsx
 #: src/Templates.tsx src/Videos.tsx src/Webhooks.tsx
 msgid "Remove"
 msgstr ""
@@ -12681,6 +12779,10 @@ msgstr ""
 msgid "Remove this loan? (Use “It's back” when it's back.)"
 msgstr ""
 
+#: src/Life.tsx
+msgid "Remove this note?"
+msgstr ""
+
 #: src/Reading.tsx
 msgid "Remove this read"
 msgstr ""
@@ -12751,6 +12853,10 @@ msgstr ""
 
 #: src/Repairs.tsx
 msgid "Repair warranty until {day}"
+msgstr ""
+
+#: src/Life.tsx
+msgid "Repaired: {work}"
 msgstr ""
 
 #: ../server/src/lib/item-sheet.ts src/ItemPage.tsx src/ItemSheet.tsx
@@ -13046,10 +13152,11 @@ msgid "Same engine as the VIN"
 msgstr ""
 
 #: src/Catalog.tsx src/Claims.tsx src/Collections.tsx src/Everything.tsx
-#: src/Household.tsx src/ItemEditor.tsx src/Loans.tsx src/Maintenance.tsx
-#: src/Overview.tsx src/Paperless.tsx src/PayOff.tsx src/Places.tsx
-#: src/Prompts.tsx src/Providers.tsx src/Reading.tsx src/ReadingServers.tsx
-#: src/Repairs.tsx src/Stock.tsx src/Templates.tsx src/Webhooks.tsx
+#: src/Household.tsx src/ItemEditor.tsx src/Life.tsx src/Loans.tsx
+#: src/Maintenance.tsx src/Overview.tsx src/Paperless.tsx src/PayOff.tsx
+#: src/Places.tsx src/Prompts.tsx src/Providers.tsx src/Reading.tsx
+#: src/ReadingServers.tsx src/Repairs.tsx src/Stock.tsx src/Templates.tsx
+#: src/Webhooks.tsx
 msgid "Save"
 msgstr ""
 
@@ -13750,8 +13857,12 @@ msgstr ""
 msgid "Show the menu's names"
 msgstr ""
 
-#: src/Walkthrough.tsx
+#: src/Life.tsx src/Walkthrough.tsx
 msgid "Show the photo full screen"
+msgstr ""
+
+#: src/History.tsx
+msgid "Show the record of changes"
 msgstr ""
 
 #: src/Suggestions.tsx
@@ -15400,7 +15511,7 @@ msgid ""
 "stores update it from their own screens."
 msgstr ""
 
-#: src/MaintenanceCalendar.tsx src/Overview.tsx
+#: src/Life.tsx src/MaintenanceCalendar.tsx src/Overview.tsx
 msgid "Today"
 msgstr ""
 
@@ -16118,6 +16229,30 @@ msgstr ""
 
 #: src/Claims.tsx
 msgid "Warranty claim"
+msgstr ""
+
+#: src/Life.tsx
+msgid "Warranty claim: {problem}"
+msgstr ""
+
+#: src/Life.tsx
+msgid "Warranty ended"
+msgstr ""
+
+#: src/Life.tsx
+msgid "Warranty ends"
+msgstr ""
+
+#: src/Life.tsx
+msgid "Warranty from {provider}"
+msgstr ""
+
+#: src/Life.tsx
+msgid "Warranty from {provider} ends"
+msgstr ""
+
+#: src/Life.tsx
+msgid "Warranty started"
 msgstr ""
 
 #: src/AiFill.tsx src/lib/words.ts

@@ -585,9 +585,9 @@ msgid "{0, plural, one {# photo saved} other {# photos saved}}"
 msgstr "{0, plural, one {# fotó mentve} other {# fotó mentve}}"
 
 #. placeholder {0}: c.photos
+#. placeholder {0}: e.photoIds?.length ?? 0
 #. placeholder {0}: p.photos
-#. placeholder {0}: r.photos
-#: src/ImportFerret.tsx src/PlanUsage.tsx src/Report.tsx
+#: src/ImportFerret.tsx src/Life.tsx src/PlanUsage.tsx src/Report.tsx
 msgid "{0, plural, one {# photo} other {# photos}}"
 msgstr "{0, plural, one {# fotó} other {# fotó}}"
 
@@ -1715,6 +1715,15 @@ msgstr ""
 #: ../server/src/lib/item-sheet.ts
 msgid "{from} to {to}"
 msgstr "{from} – {to}"
+
+#: src/Life.tsx
+#, fuzzy
+#| msgid "{0, plural, one {Show # more} other {Show # more}}"
+msgid ""
+"{hiddenCount, plural, one {Show # earlier moment} other {Show # earlier "
+"moments}}"
+msgstr ""
+"{0, plural, one {További # megjelenítése} other {További # megjelenítése}}"
 
 #: src/FuelEconomy.tsx
 msgid "{highway} highway"
@@ -3424,6 +3433,12 @@ msgstr "Térítési korlát hozzáadása"
 msgid "Add a link"
 msgstr "Hivatkozás hozzáadása"
 
+#: src/ItemMenu.tsx src/Life.tsx
+#, fuzzy
+#| msgid "Add another"
+msgid "Add a note"
+msgstr "Újabb hozzáadása"
+
 #: src/Parts.tsx
 msgid "Add a part"
 msgstr "Egy alkatrész hozzáadása"
@@ -3879,6 +3894,12 @@ msgstr ""
 #: src/Paperless.tsx
 msgid "Added to {0}, with its file."
 msgstr "Hozzáadva ehhez: {0}, a fájljával együtt."
+
+#: src/Life.tsx
+#, fuzzy
+#| msgid "Shared to Ferret"
+msgid "Added to Ferret"
+msgstr "Megosztva a Ferrettel"
 
 #: src/Walkthrough.tsx
 msgid "Added to the thing before it"
@@ -4472,6 +4493,12 @@ msgstr ""
 "Alkalmazások, szolgáltatások, integrációk és a Home Assistant saját hídjai. "
 "Jelöld be azokat, amelyek valódiak."
 
+#: src/Life.tsx
+#, fuzzy
+#| msgid "bought {year}"
+msgid "Around {year}"
+msgstr "vásárlás: {year}"
+
 #: src/PayOff.tsx
 msgid "Art & collectibles"
 msgstr "Műtárgyak és gyűjthető tárgyak"
@@ -4674,6 +4701,12 @@ msgstr "Vissza"
 msgid "back {date}"
 msgstr "Visszakerülés: {date}"
 
+#: src/Life.tsx
+#, fuzzy
+#| msgid "Borrowed from {person}"
+msgid "Back from {person}"
+msgstr "Kölcsönkapva tőle: {person}"
+
 #: src/Invite.tsx
 msgid "Back to Ferret"
 msgstr "Vissza a Ferrethez"
@@ -4854,7 +4887,7 @@ msgstr "Újbóli kölcsönzés"
 msgid "Borrowed"
 msgstr "Kölcsönkapva"
 
-#: src/Everything.tsx
+#: src/Everything.tsx src/Life.tsx
 msgid "Borrowed from {person}"
 msgstr "Kölcsönkapva tőle: {person}"
 
@@ -4874,7 +4907,7 @@ msgstr ""
 "tárolva, így nem foglalnak több helyet."
 
 #: ../server/src/lib/item-sheet.ts src/Duplicates.tsx src/Everything.tsx
-#: src/Offline.tsx src/Replacements.tsx src/Report.tsx
+#: src/Life.tsx src/Offline.tsx src/Replacements.tsx src/Report.tsx
 msgid "Bought"
 msgstr "Vásárolva"
 
@@ -5097,14 +5130,15 @@ msgstr "A Ferret nem érhető el"
 #: src/Collections.tsx src/Connect.tsx src/DataExport.tsx src/DeleteForGood.tsx
 #: src/Duplicates.tsx src/Everything.tsx src/FromWeb.tsx src/Gone.tsx
 #: src/Graded.tsx src/Household.tsx src/ImportFerret.tsx src/Inbox.tsx
-#: src/ItemEditor.tsx src/Kits.tsx src/Loans.tsx src/Maintenance.tsx
-#: src/NewHousehold.tsx src/Notifications.tsx src/Overview.tsx src/Pairing.tsx
-#: src/Paperless.tsx src/Parts.tsx src/PayOff.tsx src/PhotoCrop.tsx
-#: src/Places.tsx src/Prompts.tsx src/Providers.tsx src/Reading.tsx
-#: src/ReadingServers.tsx src/ReceiptLines.tsx src/Repairs.tsx src/Security.tsx
-#: src/Series.tsx src/Server.tsx src/Settings.tsx src/Shares.tsx
-#: src/StarterTasks.tsx src/Templates.tsx src/Tracking.tsx src/Usage.tsx
-#: src/Warranties.tsx src/Webhooks.tsx
+#: src/ItemEditor.tsx src/Kits.tsx src/Life.tsx src/Loans.tsx
+#: src/Maintenance.tsx src/NewHousehold.tsx src/Notifications.tsx
+#: src/Overview.tsx src/Pairing.tsx src/Paperless.tsx src/Parts.tsx
+#: src/PayOff.tsx src/PhotoCrop.tsx src/Places.tsx src/Prompts.tsx
+#: src/Providers.tsx src/Reading.tsx src/ReadingServers.tsx
+#: src/ReceiptLines.tsx src/Repairs.tsx src/Security.tsx src/Series.tsx
+#: src/Server.tsx src/Settings.tsx src/Shares.tsx src/StarterTasks.tsx
+#: src/Templates.tsx src/Tracking.tsx src/Usage.tsx src/Warranties.tsx
+#: src/Webhooks.tsx
 msgid "Cancel"
 msgstr "Mégse"
 
@@ -5227,6 +5261,18 @@ msgstr "{name} módosítása"
 #: src/Server.tsx
 msgid "Change key"
 msgstr "Kulcs módosítása"
+
+#: src/Life.tsx
+#, fuzzy
+#| msgid "Change {name}"
+msgid "Change the note"
+msgstr "{name} módosítása"
+
+#: src/Life.tsx
+#, fuzzy
+#| msgid "Change {name}"
+msgid "Change the note: {note}"
+msgstr "{name} módosítása"
 
 #: src/Paperless.tsx src/ReadingServers.tsx src/Series.tsx
 msgid "Change…"
@@ -5450,6 +5496,16 @@ msgstr "Város"
 #: src/AttentionBell.tsx
 msgid "Claim"
 msgstr "Garanciális ügy"
+
+#: src/Life.tsx
+msgid "Claim closed"
+msgstr ""
+
+#: src/Life.tsx
+#, fuzzy
+#| msgid "Upload failed ({status})"
+msgid "Claim closed: {status}"
+msgstr "Sikertelen feltöltés ({status})"
 
 #: ../server/src/lib/item-sheet.ts
 msgid "Claim filed {date}: {problem}"
@@ -6457,6 +6513,12 @@ msgstr "Kiválasztás befejezése"
 msgid "Done on"
 msgstr "Elvégzés dátuma"
 
+#: src/Life.tsx
+#, fuzzy
+#| msgid "Done {date}"
+msgid "Done: {task}"
+msgstr "Kész {date}"
+
 #: src/Labels.tsx
 msgid "Down"
 msgstr "Le"
@@ -6583,6 +6645,12 @@ msgstr "Ma esedékes"
 msgid "Due tomorrow"
 msgstr "Holnap esedékes"
 
+#: src/Life.tsx
+#, fuzzy
+#| msgid "{day}: {tasks}"
+msgid "Due: {task}"
+msgstr "{day}: {tasks}"
+
 #: src/Nav.tsx
 msgid ""
 "DVDs, Blu-rays and box sets, by title or a photo of the case — from TMDB"
@@ -6624,6 +6692,10 @@ msgid ""
 msgstr ""
 "pl. tévéképernyő mérete, festmény alkotója. Az alkategóriák is megkapják "
 "ezeket."
+
+#: src/Life.tsx
+msgid "e.g. Anode rod looked worn — replace it at the next flush"
+msgstr ""
 
 #: src/Catalog.tsx
 msgid "e.g. camping, Christmas"
@@ -8277,6 +8349,12 @@ msgctxt "Past things: borrowed, then returned to its owner"
 msgid "Given back"
 msgstr "Visszaadva"
 
+#: src/Life.tsx
+#, fuzzy
+#| msgid "Give {thing} back to {person}"
+msgid "Given back to {person}"
+msgstr "Add vissza neki: {person} – {thing}"
+
 #: src/Gone.tsx
 msgid "Given to"
 msgstr "Átvevő"
@@ -9119,6 +9197,25 @@ msgstr "Tető ellenőrzése"
 msgid "Install"
 msgstr "Telepítés"
 
+#: ../server/src/lib/item-sheet.ts src/Everything.tsx src/Life.tsx
+#: src/Offline.tsx src/Replacements.tsx
+#, fuzzy
+#| msgid "Install"
+msgid "Installed"
+msgstr "Telepítés"
+
+#: src/Replacements.tsx
+#, fuzzy
+#| msgid "added {year}"
+msgid "installed {year}"
+msgstr "hozzáadva: {year}"
+
+#: src/ItemEditor.tsx src/lib/words.ts
+#, fuzzy
+#| msgid "Install"
+msgid "Installed on"
+msgstr "Telepítés"
+
 #: src/Nav.tsx
 msgid "Insurance"
 msgstr "Biztosítás"
@@ -9237,6 +9334,12 @@ msgstr "Erre terjed ki"
 #: src/Tracking.tsx
 msgid "It goes back in {where}."
 msgstr "Ide kell visszatenni: {where}."
+
+#: src/Life.tsx
+msgid ""
+"It goes on its life at that day. For something always true of it (settings, "
+"where the spare key is), use Notes in Edit."
+msgstr ""
 
 #: src/Invite.tsx
 msgid "It has expired."
@@ -9543,6 +9646,12 @@ msgstr "Elölnézet, címke, nyugta — egy új tárgy, együtt feldolgozva"
 msgid "Its history can only come along from a signed ZIP that hasn't changed."
 msgstr "Az előzményeit csak változatlan, aláírt ZIP-fájlból lehet átvenni."
 
+#: src/ItemPage.tsx src/Life.tsx
+#, fuzzy
+#| msgid "Its name"
+msgid "Its life"
+msgstr "A neve"
+
 #: src/Collections.tsx
 msgid "Its name"
 msgstr "A neve"
@@ -9698,6 +9807,12 @@ msgstr "Helye: {place}"
 msgid "Kept in {place}."
 msgstr "Helye: {place}."
 
+#: src/Life.tsx
+#, fuzzy
+#| msgid "Lent to {person}"
+msgid "Kept it, from {person}"
+msgstr "Kölcsönvevő: {person}"
+
 #: src/Offline.tsx
 msgid "Kept on this device: what you looked at last, as it was then."
 msgstr ""
@@ -9832,7 +9947,7 @@ msgstr "Utolsó ellenőrzés: {when}"
 msgid "last day"
 msgstr "utolsó nap"
 
-#: ../server/src/lib/attention.ts
+#: ../server/src/lib/attention.ts src/Life.tsx
 msgid "Last day to return it"
 msgstr "Visszaküldési határidő"
 
@@ -9969,7 +10084,7 @@ msgstr "Kölcsönadott és kölcsönkapott tárgyak"
 msgid "Lent out"
 msgstr "Kölcsönadva"
 
-#: src/Everything.tsx
+#: src/Everything.tsx src/Life.tsx
 msgid "Lent to {person}"
 msgstr "Kölcsönvevő: {person}"
 
@@ -10028,6 +10143,12 @@ msgstr ""
 #: src/Replacements.tsx
 msgid "Likely due around {year}"
 msgstr "Várható csere: {year} körül"
+
+#: src/Life.tsx
+#, fuzzy
+#| msgid "Things in {category} last about {years} years"
+msgid "Likely due for replacement (lasts about {years} years)"
+msgstr "A(z) {category} tárgyainak jellemző élettartama {years} év"
 
 #: src/ImportCsv.tsx
 msgid "Line {line}"
@@ -10588,6 +10709,12 @@ msgstr "Ide áthelyezve"
 msgid "Moved here from {from}"
 msgstr "Ide áthelyezve innen: {from}"
 
+#: src/Life.tsx
+#, fuzzy
+#| msgid "Moved here"
+msgid "Moved: {where}"
+msgstr "Ide áthelyezve"
+
 #: src/Tracking.tsx
 msgid "Moved…"
 msgstr "Áthelyezve…"
@@ -11018,7 +11145,7 @@ msgstr "Még nincsenek kulcsok. Hozz létre egyet a Claude csatlakoztatásához.
 msgid "No longer have {name}?"
 msgstr "Már nincs {name}?"
 
-#: ../server/src/lib/item-sheet.ts
+#: ../server/src/lib/item-sheet.ts src/Life.tsx
 msgid "No longer have it"
 msgstr "Már nincs meg"
 
@@ -11479,7 +11606,7 @@ msgstr "Még nem"
 msgid "Not your other households, your password or your settings"
 msgstr "A többi háztartásodat, jelszavadat vagy beállításaidat nem érinti"
 
-#: src/Gone.tsx src/Loans.tsx src/Maintenance.tsx src/PayOff.tsx
+#: src/Gone.tsx src/Life.tsx src/Loans.tsx src/Maintenance.tsx src/PayOff.tsx
 msgid "Note"
 msgstr "Megjegyzés"
 
@@ -11893,7 +12020,7 @@ msgstr ""
 "Régebbi, vonalkód nélküli könyvek cím és szerző vagy fénykép alapján – az "
 "Open Library adatbázisából"
 
-#: src/Security.tsx src/Server.tsx src/Usage.tsx
+#: src/Life.tsx src/Security.tsx src/Server.tsx src/Usage.tsx
 msgid "On"
 msgstr "Bekapcsolva"
 
@@ -12441,6 +12568,12 @@ msgstr "Késedelmes"
 #: ../server/src/jobs/remind.ts
 msgid "Overdue maintenance"
 msgstr "Elmaradt karbantartás"
+
+#: src/Life.tsx
+#, fuzzy
+#| msgid "Overdue"
+msgid "Overdue: {task}"
+msgstr "Késedelmes"
 
 #: src/Household.tsx
 msgid "Owner"
@@ -13345,6 +13478,12 @@ msgstr "Minden újraindexelése"
 msgid "Re-index everything…"
 msgstr "Minden újraindexelése…"
 
+#: src/Life.tsx
+#, fuzzy
+#| msgid "Past its typical life (since about {year})"
+msgid "Reached its typical life (about {years} years)"
+msgstr "Túl a jellemző élettartamán (kb. {year} óta)"
+
 #: src/Files.tsx src/ItemPage.tsx
 msgid "Read {filename} again"
 msgstr "{filename} újraolvasása"
@@ -13620,8 +13759,8 @@ msgid "Reminding {email} {every} · last {date}"
 msgstr "Emlékeztetés: {email}, {every} · legutóbb: {date}"
 
 #: src/Claims.tsx src/Collections.tsx src/Household.tsx src/ItemEditor.tsx
-#: src/Maintenance.tsx src/Notifications.tsx src/Offline.tsx src/Pairing.tsx
-#: src/Places.tsx src/Security.tsx src/Server.tsx src/Stock.tsx
+#: src/Life.tsx src/Maintenance.tsx src/Notifications.tsx src/Offline.tsx
+#: src/Pairing.tsx src/Places.tsx src/Security.tsx src/Server.tsx src/Stock.tsx
 #: src/Templates.tsx src/Videos.tsx src/Webhooks.tsx
 msgid "Remove"
 msgstr "Eltávolítás"
@@ -13818,6 +13957,12 @@ msgstr ""
 "Eltávolítod a kölcsönzést? Ha a tárgy visszakerült, inkább a „Visszakerült” "
 "gombot használd."
 
+#: src/Life.tsx
+#, fuzzy
+#| msgid "Remove this warranty?"
+msgid "Remove this note?"
+msgstr "Eltávolítod ezt a garanciát?"
+
 #: src/Reading.tsx
 msgid "Remove this read"
 msgstr "Olvasási bejegyzés eltávolítása"
@@ -13890,6 +14035,10 @@ msgstr "Javítási garancia lejárata"
 #: src/Repairs.tsx
 msgid "Repair warranty until {day}"
 msgstr "Javítási garancia lejárata: {day}"
+
+#: src/Life.tsx
+msgid "Repaired: {work}"
+msgstr ""
 
 #: ../server/src/lib/item-sheet.ts src/ItemPage.tsx src/ItemSheet.tsx
 #: src/Repairs.tsx
@@ -14198,10 +14347,11 @@ msgid "Same engine as the VIN"
 msgstr "Az alvázszám szerinti motorral megegyező"
 
 #: src/Catalog.tsx src/Claims.tsx src/Collections.tsx src/Everything.tsx
-#: src/Household.tsx src/ItemEditor.tsx src/Loans.tsx src/Maintenance.tsx
-#: src/Overview.tsx src/Paperless.tsx src/PayOff.tsx src/Places.tsx
-#: src/Prompts.tsx src/Providers.tsx src/Reading.tsx src/ReadingServers.tsx
-#: src/Repairs.tsx src/Stock.tsx src/Templates.tsx src/Webhooks.tsx
+#: src/Household.tsx src/ItemEditor.tsx src/Life.tsx src/Loans.tsx
+#: src/Maintenance.tsx src/Overview.tsx src/Paperless.tsx src/PayOff.tsx
+#: src/Places.tsx src/Prompts.tsx src/Providers.tsx src/Reading.tsx
+#: src/ReadingServers.tsx src/Repairs.tsx src/Stock.tsx src/Templates.tsx
+#: src/Webhooks.tsx
 msgid "Save"
 msgstr "Mentés"
 
@@ -14936,9 +15086,15 @@ msgstr "Titkos kulcs megjelenítése"
 msgid "Show the menu's names"
 msgstr "A menük nevének megjelenítése"
 
-#: src/Walkthrough.tsx
+#: src/Life.tsx src/Walkthrough.tsx
 msgid "Show the photo full screen"
 msgstr "A fénykép megjelenítése teljes képernyőn"
+
+#: src/History.tsx
+#, fuzzy
+#| msgid "Show what the barcode found"
+msgid "Show the record of changes"
+msgstr "Vonalkódos keresés találatainak megjelenítése"
 
 #: src/Suggestions.tsx
 msgid "Show the suggestions from your files"
@@ -16783,7 +16939,7 @@ msgstr ""
 "újra a konténert (docker compose pull, majd docker compose up -d). Az "
 "Unraid, a TrueNAS és a többi alkalmazásáruház saját felületén frissíthető."
 
-#: src/MaintenanceCalendar.tsx src/Overview.tsx
+#: src/Life.tsx src/MaintenanceCalendar.tsx src/Overview.tsx
 msgid "Today"
 msgstr "Ma"
 
@@ -17530,6 +17686,42 @@ msgstr "Garancia"
 
 #: src/Claims.tsx
 msgid "Warranty claim"
+msgstr "Garanciális ügy"
+
+#: src/Life.tsx
+#, fuzzy
+#| msgid "Warranty claim"
+msgid "Warranty claim: {problem}"
+msgstr "Garanciális ügy"
+
+#: src/Life.tsx
+#, fuzzy
+#| msgid "Warranty"
+msgid "Warranty ended"
+msgstr "Garancia"
+
+#: src/Life.tsx
+#, fuzzy
+#| msgid "Warranties"
+msgid "Warranty ends"
+msgstr "Garanciák"
+
+#: src/Life.tsx
+#, fuzzy
+#| msgid "{thing} warranty ({provider})"
+msgid "Warranty from {provider}"
+msgstr "{thing} jótállása ({provider})"
+
+#: src/Life.tsx
+#, fuzzy
+#| msgid "{thing} warranty ({provider})"
+msgid "Warranty from {provider} ends"
+msgstr "{thing} jótállása ({provider})"
+
+#: src/Life.tsx
+#, fuzzy
+#| msgid "Warranty claim"
+msgid "Warranty started"
 msgstr "Garanciális ügy"
 
 #: src/AiFill.tsx src/lib/words.ts
