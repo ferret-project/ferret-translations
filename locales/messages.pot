@@ -1682,6 +1682,10 @@ msgstr ""
 msgid "{name} is already here."
 msgstr ""
 
+#: src/MoveHere.tsx
+msgid "{name} is back where it was."
+msgstr ""
+
 #: src/Shopping.tsx
 msgid "{name} is in the trolley"
 msgstr ""
@@ -3172,6 +3176,7 @@ msgstr ""
 msgid "Add this"
 msgstr ""
 
+#: src/Boxes.tsx
 #: src/Collections.tsx
 #: src/ShareIn.tsx
 msgid "Add to {name}"
@@ -3522,6 +3527,10 @@ msgstr ""
 
 #: src/ImportCsv.tsx
 msgid "already in Ferret"
+msgstr ""
+
+#: src/MoveHere.tsx
+msgid "Already in Ferret"
 msgstr ""
 
 #. placeholder {0}: already(r)!.name
@@ -8013,6 +8022,7 @@ msgid "in {box}"
 msgstr ""
 
 #: src/Everything.tsx
+#: src/MoveHere.tsx
 #: src/QuickAdd.tsx
 #: src/Report.tsx
 msgid "In {box}"
@@ -9528,6 +9538,10 @@ msgstr ""
 msgid "Move {things}"
 msgstr ""
 
+#: src/MoveHere.tsx
+msgid "Move here"
+msgstr ""
+
 #: src/Tracking.tsx
 msgid "Move it"
 msgstr ""
@@ -9542,6 +9556,14 @@ msgstr ""
 
 #: src/Tracking.tsx
 msgid "Moved"
+msgstr ""
+
+#: src/MoveHere.tsx
+msgid "Moved {name} here from {from}."
+msgstr ""
+
+#: src/MoveHere.tsx
+msgid "Moved {name} here."
 msgstr ""
 
 #: src/MoveHere.tsx
@@ -10033,6 +10055,10 @@ msgstr ""
 
 #: src/Kits.tsx
 msgid "No place set"
+msgstr ""
+
+#: src/MoveHere.tsx
+msgid "No place yet"
 msgstr ""
 
 #: src/Combobox.tsx
@@ -11193,10 +11219,6 @@ msgstr ""
 msgid "Or pick from your photos"
 msgstr ""
 
-#: src/Boxes.tsx
-msgid "Or put something already in Ferret in it"
-msgstr ""
-
 #: src/NotFound.tsx
 msgid "Or search for it: press <0>/</0> on the home screen."
 msgstr ""
@@ -11988,10 +12010,6 @@ msgstr ""
 
 #: src/Install.tsx
 msgid "Put Ferret on your Home Screen"
-msgstr ""
-
-#: src/Boxes.tsx
-msgid "Put in"
 msgstr ""
 
 #: src/Paperless.tsx
