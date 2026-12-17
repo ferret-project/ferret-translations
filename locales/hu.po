@@ -1945,6 +1945,12 @@ msgstr "{name} az Apple Mapsben"
 msgid "{name} is already here."
 msgstr "{name} már itt van."
 
+#: src/MoveHere.tsx
+#, fuzzy
+#| msgid "{name} is already here."
+msgid "{name} is back where it was."
+msgstr "{name} már itt van."
+
 #: src/Shopping.tsx
 msgid "{name} is in the trolley"
 msgstr "A(z) {name} a kosárban van"
@@ -3711,7 +3717,7 @@ msgstr "Tárgyak hozzáadása"
 msgid "Add this"
 msgstr "Ennek hozzáadása"
 
-#: src/Collections.tsx src/ShareIn.tsx
+#: src/Boxes.tsx src/Collections.tsx src/ShareIn.tsx
 msgid "Add to {name}"
 msgstr "Hozzáadás ehhez: {name}"
 
@@ -4121,6 +4127,12 @@ msgstr "Már visszaadtad, vagy nem kérsz több emlékeztetőt? Jelezd neki: {wh
 #: src/ImportCsv.tsx
 msgid "already in Ferret"
 msgstr "már a Ferretben"
+
+#: src/MoveHere.tsx
+#, fuzzy
+#| msgid "Already in Ferret?"
+msgid "Already in Ferret"
+msgstr "Már szerepel a Ferretben?"
 
 #. placeholder {0}: already(r)!.name
 #: src/ReceiptLines.tsx
@@ -9010,7 +9022,7 @@ msgstr "Itt: {0}"
 msgid "in {box}"
 msgstr "itt: {box}"
 
-#: src/Everything.tsx src/QuickAdd.tsx src/Report.tsx
+#: src/Everything.tsx src/MoveHere.tsx src/QuickAdd.tsx src/Report.tsx
 msgid "In {box}"
 msgstr "Itt: {box}"
 
@@ -10685,6 +10697,12 @@ msgstr "Feljebb helyezés: {name}"
 msgid "Move {things}"
 msgstr "Áthelyezés: {things}"
 
+#: src/MoveHere.tsx
+#, fuzzy
+#| msgid "Moved here"
+msgid "Move here"
+msgstr "Ide áthelyezve"
+
 #: src/Tracking.tsx
 msgid "Move it"
 msgstr "Áthelyezés"
@@ -10700,6 +10718,18 @@ msgstr "Áthelyezés ide…"
 #: src/Tracking.tsx
 msgid "Moved"
 msgstr "Áthelyezve"
+
+#: src/MoveHere.tsx
+#, fuzzy
+#| msgid "Moved here from {from}"
+msgid "Moved {name} here from {from}."
+msgstr "Ide áthelyezve innen: {from}"
+
+#: src/MoveHere.tsx
+#, fuzzy
+#| msgid "Move {name} up"
+msgid "Moved {name} here."
+msgstr "Feljebb helyezés: {name}"
 
 #: src/MoveHere.tsx
 msgid "Moved here"
@@ -11199,6 +11229,12 @@ msgstr "Nincs ennek megfelelő hely"
 
 #: src/Kits.tsx
 msgid "No place set"
+msgstr "Nincs megadva hely"
+
+#: src/MoveHere.tsx
+#, fuzzy
+#| msgid "No place set"
+msgid "No place yet"
 msgstr "Nincs megadva hely"
 
 #: src/Combobox.tsx
@@ -12505,10 +12541,6 @@ msgstr "Vagy illeszd be"
 msgid "Or pick from your photos"
 msgstr "Vagy válassz a fényképeid közül"
 
-#: src/Boxes.tsx
-msgid "Or put something already in Ferret in it"
-msgstr "Vagy tegyél bele egy már meglévő Ferret-tárgyat"
-
 #: src/NotFound.tsx
 msgid "Or search for it: press <0>/</0> on the home screen."
 msgstr "Vagy keress rá: a kezdőképernyőn nyomd meg a <0>/</0> billentyűt."
@@ -13358,10 +13390,6 @@ msgstr "Minden visszahelyezése"
 #: src/Install.tsx
 msgid "Put Ferret on your Home Screen"
 msgstr "Tedd a Ferretet a kezdőképernyőre"
-
-#: src/Boxes.tsx
-msgid "Put in"
-msgstr "Tedd be"
 
 #: src/Paperless.tsx
 msgid "Put it on"
@@ -18774,6 +18802,12 @@ msgstr "Nagyítás"
 #: src/DocumentViewer.tsx src/PhotoViewer.tsx
 msgid "Zoom out"
 msgstr "Kicsinyítés"
+
+#~ msgid "Or put something already in Ferret in it"
+#~ msgstr "Vagy tegyél bele egy már meglévő Ferret-tárgyat"
+
+#~ msgid "Put in"
+#~ msgstr "Tedd be"
 
 #~ msgid "about {amount} to replace"
 #~ msgstr "körülbelül {amount} a pótlása"

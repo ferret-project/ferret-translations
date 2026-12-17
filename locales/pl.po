@@ -2238,6 +2238,12 @@ msgstr "{name} w Mapach Apple"
 msgid "{name} is already here."
 msgstr "{name} już tu jest."
 
+#: src/MoveHere.tsx
+#, fuzzy
+#| msgid "{name} is already here."
+msgid "{name} is back where it was."
+msgstr "{name} już tu jest."
+
 #: src/Shopping.tsx
 msgid "{name} is in the trolley"
 msgstr "{name} jest w koszyku"
@@ -4008,7 +4014,7 @@ msgstr "Dodaj rzeczy"
 msgid "Add this"
 msgstr "Dodaj to"
 
-#: src/Collections.tsx src/ShareIn.tsx
+#: src/Boxes.tsx src/Collections.tsx src/ShareIn.tsx
 msgid "Add to {name}"
 msgstr "Dodaj do {name}"
 
@@ -4414,6 +4420,12 @@ msgstr "Już oddane albo nie chcesz tych przypomnień? Daj znać {who}:"
 #: src/ImportCsv.tsx
 msgid "already in Ferret"
 msgstr "już w Ferret"
+
+#: src/MoveHere.tsx
+#, fuzzy
+#| msgid "Already in Ferret?"
+msgid "Already in Ferret"
+msgstr "Już jest w Ferret?"
 
 #. placeholder {0}: already(r)!.name
 #: src/ReceiptLines.tsx
@@ -9267,7 +9279,7 @@ msgstr "W: {0}"
 msgid "in {box}"
 msgstr "w: {box}"
 
-#: src/Everything.tsx src/QuickAdd.tsx src/Report.tsx
+#: src/Everything.tsx src/MoveHere.tsx src/QuickAdd.tsx src/Report.tsx
 msgid "In {box}"
 msgstr "W {box}"
 
@@ -10926,6 +10938,12 @@ msgstr "Przesuń {name} w górę"
 msgid "Move {things}"
 msgstr "Przenieś {things}"
 
+#: src/MoveHere.tsx
+#, fuzzy
+#| msgid "Moved here"
+msgid "Move here"
+msgstr "Przeniesione tutaj"
+
 #: src/Tracking.tsx
 msgid "Move it"
 msgstr "Przenieś"
@@ -10941,6 +10959,18 @@ msgstr "Przenieś do…"
 #: src/Tracking.tsx
 msgid "Moved"
 msgstr "Przeniesione"
+
+#: src/MoveHere.tsx
+#, fuzzy
+#| msgid "Moved here from {from}"
+msgid "Moved {name} here from {from}."
+msgstr "Przeniesione tutaj z: {from}"
+
+#: src/MoveHere.tsx
+#, fuzzy
+#| msgid "Move {name} up"
+msgid "Moved {name} here."
+msgstr "Przesuń {name} w górę"
 
 #: src/MoveHere.tsx
 msgid "Moved here"
@@ -11435,6 +11465,12 @@ msgstr "Żadne miejsce do tego nie pasuje"
 
 #: src/Kits.tsx
 msgid "No place set"
+msgstr "Brak ustawionego miejsca"
+
+#: src/MoveHere.tsx
+#, fuzzy
+#| msgid "No place set"
+msgid "No place yet"
 msgstr "Brak ustawionego miejsca"
 
 #: src/Combobox.tsx
@@ -12719,10 +12755,6 @@ msgstr "Albo wklej"
 msgid "Or pick from your photos"
 msgstr "Albo wybierz ze swoich zdjęć"
 
-#: src/Boxes.tsx
-msgid "Or put something already in Ferret in it"
-msgstr "Albo włóż do niego coś, co już jest w Ferret"
-
 #: src/NotFound.tsx
 msgid "Or search for it: press <0>/</0> on the home screen."
 msgstr "Albo wyszukaj: naciśnij <0>/</0> na ekranie głównym."
@@ -13560,10 +13592,6 @@ msgstr "Odłóż wszystko z powrotem"
 #: src/Install.tsx
 msgid "Put Ferret on your Home Screen"
 msgstr "Dodaj Ferret do ekranu głównego"
-
-#: src/Boxes.tsx
-msgid "Put in"
-msgstr "Włóż"
 
 #: src/Paperless.tsx
 msgid "Put it on"
@@ -18907,6 +18935,12 @@ msgstr "Powiększ"
 #: src/DocumentViewer.tsx src/PhotoViewer.tsx
 msgid "Zoom out"
 msgstr "Pomniejsz"
+
+#~ msgid "Or put something already in Ferret in it"
+#~ msgstr "Albo włóż do niego coś, co już jest w Ferret"
+
+#~ msgid "Put in"
+#~ msgstr "Włóż"
 
 #~ msgid "about {amount} to replace"
 #~ msgstr "około {amount} za nową"
