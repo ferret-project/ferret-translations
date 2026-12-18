@@ -3031,6 +3031,12 @@ msgstr ""
 msgid "A friendly reminder from {who}"
 msgstr "Barátságos emlékeztető tőle: {who}"
 
+#: src/Webhooks.tsx
+#, fuzzy
+#| msgid "Where to buy it (optional)"
+msgid "A header of its own (optional)"
+msgstr "Beszerzési hely (nem kötelező)"
+
 #: ../server/src/jobs/security-alert.ts
 msgid "a household"
 msgstr "egy háztartás"
@@ -7196,6 +7202,10 @@ msgstr ""
 "a már beágyazott tárgyakat találja meg; a kulcsszavas keresés változatlanul "
 "működik."
 
+#: src/Webhooks.tsx
+msgid "Empty the name to stop sending it."
+msgstr ""
+
 #: src/Boxes.tsx
 msgid "Empty."
 msgstr "Üres."
@@ -8138,6 +8148,13 @@ msgstr ""
 msgid "For a place (optional)"
 msgstr "Helyhez (nem kötelező)"
 
+#: src/Webhooks.tsx
+msgid ""
+"For a receiver that wants a fixed header besides the signature, like n8n's "
+"Header Auth or a bearer token. Its value is kept encrypted and isn't shown "
+"again."
+msgstr ""
+
 #: src/Maintenance.tsx
 msgid "For an item"
 msgstr "Tárgyhoz"
@@ -8783,6 +8800,12 @@ msgstr "Megvan vagy keresem"
 #: src/StarterTasks.tsx
 msgid "Have the chimney inspected"
 msgstr "Kémény ellenőriztetése"
+
+#: src/Webhooks.tsx
+#, fuzzy
+#| msgid "User name"
+msgid "Header name"
+msgstr "Felhasználónév"
 
 #: src/lib/words.ts
 msgid "headphones"
@@ -10217,6 +10240,12 @@ msgstr "Távozás"
 
 #: src/Webhooks.tsx
 msgid "Leave blank to keep {host}"
+msgstr "Üresen hagyva megmarad: {host}"
+
+#: src/Webhooks.tsx
+#, fuzzy
+#| msgid "Leave blank to keep {host}"
+msgid "Leave blank to keep it"
 msgstr "Üresen hagyva megmarad: {host}"
 
 #: src/Paperless.tsx
@@ -17947,7 +17976,7 @@ msgid "Valuable, no serial number"
 msgstr "Értékes, nincs sorozatszám"
 
 #: ../server/src/lib/item-sheet.ts src/Duplicates.tsx src/Everything.tsx
-#: src/Replacements.tsx src/Report.tsx
+#: src/Replacements.tsx src/Report.tsx src/Webhooks.tsx
 msgid "Value"
 msgstr "Érték"
 

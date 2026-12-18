@@ -3349,6 +3349,12 @@ msgstr ""
 msgid "A friendly reminder from {who}"
 msgstr "Przyjazne przypomnienie od {who}"
 
+#: src/Webhooks.tsx
+#, fuzzy
+#| msgid "Where to buy it (optional)"
+msgid "A header of its own (optional)"
+msgstr "Gdzie kupić (opcjonalnie)"
+
 #: ../server/src/jobs/security-alert.ts
 msgid "a household"
 msgstr "gospodarstwo domowe"
@@ -7476,6 +7482,10 @@ msgstr ""
 "Ponowne osadzanie wszystkiego. Do końca inteligentne wyszukiwanie znajdzie "
 "tylko rzeczy już osadzone; wyszukiwanie po słowach działa jak zwykle."
 
+#: src/Webhooks.tsx
+msgid "Empty the name to stop sending it."
+msgstr ""
+
 #: src/Boxes.tsx
 msgid "Empty."
 msgstr "Puste."
@@ -8410,6 +8420,13 @@ msgstr ""
 msgid "For a place (optional)"
 msgstr "Dla miejsca (opcjonalnie)"
 
+#: src/Webhooks.tsx
+msgid ""
+"For a receiver that wants a fixed header besides the signature, like n8n's "
+"Header Auth or a bearer token. Its value is kept encrypted and isn't shown "
+"again."
+msgstr ""
+
 #: src/Maintenance.tsx
 msgid "For an item"
 msgstr "Dla rzeczy"
@@ -9046,6 +9063,12 @@ msgstr "Mam albo szukam"
 #: src/StarterTasks.tsx
 msgid "Have the chimney inspected"
 msgstr "Zleć przegląd komina"
+
+#: src/Webhooks.tsx
+#, fuzzy
+#| msgid "User name"
+msgid "Header name"
+msgstr "Nazwa użytkownika"
 
 #: src/lib/words.ts
 msgid "headphones"
@@ -10469,6 +10492,12 @@ msgstr "Opuść"
 
 #: src/Webhooks.tsx
 msgid "Leave blank to keep {host}"
+msgstr "Zostaw puste, aby zachować {host}"
+
+#: src/Webhooks.tsx
+#, fuzzy
+#| msgid "Leave blank to keep {host}"
+msgid "Leave blank to keep it"
 msgstr "Zostaw puste, aby zachować {host}"
 
 #: src/Paperless.tsx
@@ -18099,7 +18128,7 @@ msgid "Valuable, no serial number"
 msgstr "Cenne, bez numeru seryjnego"
 
 #: ../server/src/lib/item-sheet.ts src/Duplicates.tsx src/Everything.tsx
-#: src/Replacements.tsx src/Report.tsx
+#: src/Replacements.tsx src/Report.tsx src/Webhooks.tsx
 msgid "Value"
 msgstr "Wartość"
 
