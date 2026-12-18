@@ -579,14 +579,12 @@ msgstr ""
 
 #. placeholder {0}: s.asked
 #: src/Server.tsx
-#, fuzzy
-#| msgid "{0, plural, one {# model asked about} other {# models asked about}}"
 msgid ""
 "{0, plural, one {# model asked about today} other {# models asked about "
 "today}}"
 msgstr ""
-"{0, plural, one {Sprawdzono # model} few {Sprawdzono # modele} many "
-"{Sprawdzono # modeli} other {Sprawdzono # modelu}}"
+"{0, plural, one {Dziś sprawdzono # model} few {Dziś sprawdzono # modele} "
+"many {Dziś sprawdzono # modeli} other {Dziś sprawdzono # modelu}}"
 
 #. placeholder {0}: Math.round(d / 30.4)
 #: src/Warranties.tsx
@@ -1458,10 +1456,8 @@ msgid "{amount} more than the limit — ask about a rider or a higher limit."
 msgstr "{amount} ponad limit — zapytaj o rozszerzenie polisy lub wyższy limit."
 
 #: src/Replacements.tsx
-#, fuzzy
-#| msgid "Use {amount} for {name}"
 msgid "{amount} on {date}"
-msgstr "Użyj {amount} dla {name}"
+msgstr "{amount}, {date}"
 
 #: src/Report.tsx
 msgid "{amount} to replace"
@@ -1653,11 +1649,10 @@ msgstr ""
 "wymaga} other {# rzeczy wymaga}} uwagi"
 
 #: ../server/src/lib/alerts.ts
-#, fuzzy
-#| msgid "{n, plural, one {# thing} other {# things}}"
 msgid "{count, plural, one {# thing} other {# things}}"
 msgstr ""
-"{n, plural, one {# rzecz} few {# rzeczy} many {# rzeczy} other {# rzeczy}}"
+"{count, plural, one {# rzecz} few {# rzeczy} many {# rzeczy} other {# "
+"rzeczy}}"
 
 #: ../server/src/lib/attention.ts
 msgid "{count, plural, one {# thing} other {# things}} found"
@@ -1774,10 +1769,8 @@ msgid "{count} in it"
 msgstr "{count} w środku"
 
 #: ../server/src/lib/alerts.ts
-#, fuzzy
-#| msgid "{quantity} left — on the shopping list"
 msgid "{count} left — it's on the shopping list."
-msgstr "Zostało {quantity} — na liście zakupów"
+msgstr "Zostało {count} — jest na liście zakupów."
 
 #: src/Series.tsx
 msgid "{count} new ones are out — Want them, or put them aside."
@@ -2011,14 +2004,13 @@ msgid "{from} to {to}"
 msgstr "{from} – {to}"
 
 #: src/Life.tsx
-#, fuzzy
-#| msgid "{0, plural, one {Show # more} other {Show # more}}"
 msgid ""
 "{hiddenCount, plural, one {Show # earlier moment} other {Show # earlier "
 "moments}}"
 msgstr ""
-"{0, plural, one {Pokaż jeszcze #} few {Pokaż jeszcze #} many {Pokaż jeszcze "
-"#} other {Pokaż jeszcze #}}"
+"{hiddenCount, plural, one {Pokaż # wcześniejszy moment} few {Pokaż # "
+"wcześniejsze momenty} many {Pokaż # wcześniejszych momentów} other {Pokaż # "
+"wcześniejszego momentu}}"
 
 #: src/FuelEconomy.tsx
 msgid "{highway} highway"
@@ -2065,16 +2057,12 @@ msgid "{kind} code ({category})"
 msgstr "Kod {kind} ({category})"
 
 #: ../server/src/lib/alerts.ts
-#, fuzzy
-#| msgid "{file} was added"
 msgid "{kit} was packed"
-msgstr "Dodano: {file}"
+msgstr "Spakowano: {kit}"
 
 #: ../server/src/lib/alerts.ts
-#, fuzzy
-#| msgid "{file} was added"
 msgid "{kit} was unpacked"
-msgstr "Dodano: {file}"
+msgstr "Rozpakowano: {kit}"
 
 #: src/ImportCsv.tsx
 msgid ""
@@ -2234,6 +2222,8 @@ msgstr "{name} <0>(dodano {toLocaleDateString})</0>"
 msgid ""
 "{name} already has barcode <0>{replacing}</0>. Replace it with <1>{code}</1>?"
 msgstr ""
+"{name} ma już kod kreskowy <0>{replacing}</0>. Zastąpić go kodem <1>{code}</"
+"1>?"
 
 #: src/Everything.tsx
 msgid "{name} at a glance"
@@ -2256,10 +2246,8 @@ msgid "{name} has read it"
 msgstr "{name} ją przeczytał(a)"
 
 #: ../server/src/lib/alerts.ts
-#, fuzzy
-#| msgid "{name} has read it"
 msgid "{name} has run out"
-msgstr "{name} ją przeczytał(a)"
+msgstr "Skończyło się: {name}"
 
 #: src/Browse.tsx
 msgid "{name} in Apple Maps"
@@ -2270,26 +2258,20 @@ msgid "{name} is already here."
 msgstr "{name} już tu jest."
 
 #: ../server/src/lib/alerts.ts
-#, fuzzy
-#| msgid "Borrowed from {person}"
 msgid "{name} is back from {person}"
-msgstr "Pożyczone od: {person}"
+msgstr "Zwrot od: {person} — {name}"
 
 #: src/MoveHere.tsx
-#, fuzzy
-#| msgid "{name} is already here."
 msgid "{name} is back where it was."
-msgstr "{name} już tu jest."
+msgstr "{name}: z powrotem na swoim miejscu."
 
 #: src/Shopping.tsx
 msgid "{name} is in the trolley"
 msgstr "{name} jest w koszyku"
 
 #: ../server/src/lib/alerts.ts
-#, fuzzy
-#| msgid "Is {name} yours now?"
 msgid "{name} is ours now"
-msgstr "Czy {name} należy teraz do ciebie?"
+msgstr "{name} należy teraz do nas"
 
 #: src/Reading.tsx
 msgid "{name} is reading it"
@@ -2304,16 +2286,12 @@ msgid "{name} is reviewed"
 msgstr "{name} — przegląd zakończony"
 
 #: ../server/src/lib/alerts.ts
-#, fuzzy
-#| msgid "{low} running low"
 msgid "{name} is running low"
-msgstr "Kończy się: {low}"
+msgstr "Kończy się: {name}"
 
 #: ../server/src/lib/alerts.ts
-#, fuzzy
-#| msgid "{name}: use, restock or open?"
 msgid "{name} is stocked up again"
-msgstr "{name}: zużyć, uzupełnić czy otworzyć?"
+msgstr "Uzupełniono: {name}"
 
 #: src/Parts.tsx
 msgid "{name} isn't a part of this"
@@ -2328,28 +2306,20 @@ msgid "{name} moved to Past things, as given back."
 msgstr "{name}: przeniesiono do Dawnych rzeczy jako zwrócone."
 
 #: ../server/src/lib/alerts.ts
-#, fuzzy
-#| msgid "{file} was added"
 msgid "{name} was added"
-msgstr "Dodano: {file}"
+msgstr "Dodano: {name}"
 
 #: ../server/src/lib/alerts.ts
-#, fuzzy
-#| msgid "{name} is ready"
 msgid "{name} was moved"
-msgstr "{name} jest gotowy"
+msgstr "Przeniesiono: {name}"
 
 #: ../server/src/lib/alerts.ts
-#, fuzzy
-#| msgid "Give {thing} back to {person}"
 msgid "{name} went back to {person}"
-msgstr "Oddaj {thing} — {person}"
+msgstr "Oddano właścicielowi ({person}): {name}"
 
 #: ../server/src/lib/alerts.ts
-#, fuzzy
-#| msgid "{name} isn't a part of this"
 msgid "{name} went to Past things"
-msgstr "{name} nie jest częścią tej rzeczy"
+msgstr "{name}: przeniesiono do Dawnych rzeczy"
 
 #: src/ScanSession.tsx
 msgid "{name}: use, restock or open?"
@@ -2457,20 +2427,16 @@ msgstr ""
 "etykiet.} other {Wskazówka: pełny arkusz to # etykiety.}}"
 
 #: ../server/src/lib/alerts.ts
-#, fuzzy
-#| msgid "To {person} since {since}"
 msgid "{person} added {name}"
-msgstr "Dla: {person}, od {since}"
+msgstr "{person}: dodano {name}"
 
 #: src/Loans.tsx
 msgid "{person} asked for no more reminders"
 msgstr "{person} poprosił(a) o koniec przypomnień"
 
 #: ../server/src/lib/alerts.ts
-#, fuzzy
-#| msgid "Overdue"
 msgid "{person} did: {task}"
-msgstr "Po terminie"
+msgstr "{person}: zrobione — {task}"
 
 #: src/Loans.tsx
 msgid "{person} gave it to us"
@@ -2489,22 +2455,16 @@ msgstr ""
 "w swoim domu."
 
 #: ../server/src/lib/alerts.ts
-#, fuzzy
-#| msgid "Remove {name}"
 msgid "{person} moved {name}"
-msgstr "Usuń {name}"
+msgstr "{person}: przeniesiono {name}"
 
 #: ../server/src/lib/alerts.ts
-#, fuzzy
-#| msgid "{name} moved to Past things, as given back."
 msgid "{person} moved {name} to Past things"
-msgstr "{name}: przeniesiono do Dawnych rzeczy jako zwrócone."
+msgstr "{person}: przeniesiono {name} do Dawnych rzeczy"
 
 #: ../server/src/lib/alerts.ts
-#, fuzzy
-#| msgid "To {person} since {since}"
 msgid "{person} packed {kit}"
-msgstr "Dla: {person}, od {since}"
+msgstr "{person}: spakowano {kit}"
 
 #: ../server/src/lib/attention.ts
 msgid "{person} says {thing} is back"
@@ -2515,10 +2475,8 @@ msgid "{person} says it's back."
 msgstr "{person} mówi, że to już wróciło."
 
 #: ../server/src/lib/alerts.ts
-#, fuzzy
-#| msgid "To {person} since {since}"
 msgid "{person} unpacked {kit}"
-msgstr "Dla: {person}, od {since}"
+msgstr "{person}: rozpakowano {kit}"
 
 #: src/ShareIn.tsx
 msgid "{photos, plural, one {# photo} other {# photos}}"
@@ -2774,11 +2732,9 @@ msgid "{used}% used"
 msgstr "Zajęte {used}%"
 
 #: src/Automations.tsx
-#, fuzzy
-#| msgid "{count, plural, one {a week} other {# weeks}}"
 msgid "{w, plural, one {# week} other {# weeks}}"
 msgstr ""
-"{count, plural, one {tydzień} few {# tygodnie} many {# tygodni} other {# "
+"{w, plural, one {# tydzień} few {# tygodnie} many {# tygodni} other {# "
 "tygodnia}}"
 
 #: src/lib/last-scanned.ts
@@ -3350,10 +3306,8 @@ msgid "A friendly reminder from {who}"
 msgstr "Przyjazne przypomnienie od {who}"
 
 #: src/Webhooks.tsx
-#, fuzzy
-#| msgid "Where to buy it (optional)"
 msgid "A header of its own (optional)"
-msgstr "Gdzie kupić (opcjonalnie)"
+msgstr "Własny nagłówek (opcjonalnie)"
 
 #: ../server/src/jobs/security-alert.ts
 msgid "a household"
@@ -3584,10 +3538,8 @@ msgid "A recall matches a thing"
 msgstr "Wycofanie produktu pasuje do rzeczy"
 
 #: src/Automations.tsx
-#, fuzzy
-#| msgid "A recall matches a thing"
 msgid "A recall may match one of our things"
-msgstr "Wycofanie produktu pasuje do rzeczy"
+msgstr "Wycofanie produktu może dotyczyć jednej z naszych rzeczy"
 
 #: src/Setup.tsx
 msgid "A record for insurance"
@@ -3681,7 +3633,7 @@ msgstr "Rzeczy już nie ma (sprzedana, oddana, zgubiona…)"
 
 #: src/Webhooks.tsx
 msgid "A thing moves to another place or box"
-msgstr ""
+msgstr "Rzecz trafia w inne miejsce lub do innego pudełka"
 
 #: src/SigningKey.tsx
 msgid ""
@@ -3883,10 +3835,8 @@ msgid "Add a link"
 msgstr "Dodaj link"
 
 #: src/ItemMenu.tsx src/Life.tsx
-#, fuzzy
-#| msgid "Add another"
 msgid "Add a note"
-msgstr "Dodaj kolejną"
+msgstr "Dodaj notatkę"
 
 #: src/Parts.tsx
 msgid "Add a part"
@@ -3977,10 +3927,8 @@ msgid "Add another after this one"
 msgstr "Po tej dodaj kolejną"
 
 #: src/ItemMenu.tsx
-#, fuzzy
-#| msgid "Add another limit"
 msgid "Add another like this"
-msgstr "Dodaj kolejny limit"
+msgstr "Dodaj kolejną taką rzecz"
 
 #: src/PayOff.tsx
 msgid "Add another limit"
@@ -4337,10 +4285,8 @@ msgid "Added to {0}, with its file."
 msgstr "Dodano do: {0}, razem z plikiem."
 
 #: src/Life.tsx
-#, fuzzy
-#| msgid "Shared to Ferret"
 msgid "Added to Ferret"
-msgstr "Udostępnione do Ferret"
+msgstr "Dodane do Ferret"
 
 #: src/Walkthrough.tsx
 msgid "Added to the thing before it"
@@ -4561,10 +4507,8 @@ msgid "already in Ferret"
 msgstr "już w Ferret"
 
 #: src/MoveHere.tsx
-#, fuzzy
-#| msgid "Already in Ferret?"
 msgid "Already in Ferret"
-msgstr "Już jest w Ferret?"
+msgstr "Już w Ferret"
 
 #. placeholder {0}: already(r)!.name
 #: src/ReceiptLines.tsx
@@ -4933,10 +4877,8 @@ msgstr ""
 "które są prawdziwymi rzeczami."
 
 #: src/Life.tsx
-#, fuzzy
-#| msgid "bought {year}"
 msgid "Around {year}"
-msgstr "kupiono {year}"
+msgstr "Około {year}"
 
 #: src/PayOff.tsx
 msgid "Art & collectibles"
@@ -5141,10 +5083,8 @@ msgid "back {date}"
 msgstr "zwrócone {date}"
 
 #: src/Life.tsx
-#, fuzzy
-#| msgid "Borrowed from {person}"
 msgid "Back from {person}"
-msgstr "Pożyczone od: {person}"
+msgstr "Zwrot od: {person}"
 
 #: src/Invite.tsx
 msgid "Back to Ferret"
@@ -5326,10 +5266,8 @@ msgid "Borrowed"
 msgstr "Pożyczone od kogoś"
 
 #: ../server/src/lib/alerts.ts
-#, fuzzy
-#| msgid "Borrowed from {person}"
 msgid "Borrowed {name} from {person}"
-msgstr "Pożyczone od: {person}"
+msgstr "Pożyczono {name} od: {person}"
 
 #: src/Everything.tsx src/Life.tsx
 msgid "Borrowed from {person}"
@@ -5435,10 +5373,8 @@ msgid "Buy {thing}"
 msgstr "Kup: {thing}"
 
 #: ../server/src/lib/alerts.ts
-#, fuzzy
-#| msgid "By person"
 msgid "By {person}."
-msgstr "Według osób"
+msgstr "Przez: {person}."
 
 #: src/lib/origin.ts
 msgid "by a script (API key)"
@@ -5710,16 +5646,12 @@ msgid "Change key"
 msgstr "Zmień klucz"
 
 #: src/Life.tsx
-#, fuzzy
-#| msgid "Change {name}"
 msgid "Change the note"
-msgstr "Zmień {name}"
+msgstr "Zmień notatkę"
 
 #: src/Life.tsx
-#, fuzzy
-#| msgid "Change {name}"
 msgid "Change the note: {note}"
-msgstr "Zmień {name}"
+msgstr "Zmień notatkę: {note}"
 
 #: src/Paperless.tsx src/ReadingServers.tsx src/Series.tsx
 msgid "Change…"
@@ -5947,13 +5879,11 @@ msgstr "Reklamacja"
 
 #: src/Life.tsx
 msgid "Claim closed"
-msgstr ""
+msgstr "Reklamacja zamknięta"
 
 #: src/Life.tsx
-#, fuzzy
-#| msgid "Upload failed ({status})"
 msgid "Claim closed: {status}"
-msgstr "Przesyłanie nie powiodło się ({status})"
+msgstr "Reklamacja zamknięta: {status}"
 
 #: ../server/src/lib/item-sheet.ts
 msgid "Claim filed {date}: {problem}"
@@ -6846,7 +6776,7 @@ msgstr "DK-2210 — 29 mm ciągła (cięta co 50 mm)"
 
 #: src/Automations.tsx
 msgid "Do it for us"
-msgstr ""
+msgstr "Zrób to za nas"
 
 #: ../server/src/lib/item-pdf.ts ../server/src/lib/item-sheet.ts
 #: src/ItemPage.tsx src/ItemSheet.tsx
@@ -6913,10 +6843,8 @@ msgid "Donated it"
 msgstr "Przekazałem(-am) jako darowiznę"
 
 #: ../server/src/lib/alerts.ts
-#, fuzzy
-#| msgid "Donated"
 msgid "Donated."
-msgstr "Przekazane jako darowizna"
+msgstr "Przekazane jako darowizna."
 
 #: src/Gone.tsx
 msgid "Donations"
@@ -6966,10 +6894,8 @@ msgid "Done on"
 msgstr "Data wykonania"
 
 #: ../server/src/lib/alerts.ts src/Life.tsx
-#, fuzzy
-#| msgid "Done {date}"
 msgid "Done: {task}"
-msgstr "Zrobione {date}"
+msgstr "Zrobione: {task}"
 
 #: src/Labels.tsx
 msgid "Down"
@@ -7052,20 +6978,16 @@ msgid "due back {date}"
 msgstr "zwrot do {date}"
 
 #: ../server/src/lib/alerts.ts
-#, fuzzy
-#| msgid "due back {date}"
 msgid "Due back {date}."
-msgstr "zwrot do {date}"
+msgstr "Zwrot do {date}."
 
 #: ../server/src/lib/attention.ts
 msgid "Due back {due} (since {since})"
 msgstr "Termin zwrotu {due} (od {since})"
 
 #: src/Automations.tsx
-#, fuzzy
-#| msgid "due back {date}"
 msgid "Due back after"
-msgstr "zwrot do {date}"
+msgstr "Termin zwrotu po"
 
 #: ../server/src/lib/attention.ts
 msgid "Due back in {days, plural, one {# day} other {# days}}"
@@ -7112,10 +7034,8 @@ msgid "Due tomorrow"
 msgstr "Termin jutro"
 
 #: src/Life.tsx
-#, fuzzy
-#| msgid "{day}: {tasks}"
 msgid "Due: {task}"
-msgstr "{day}: {tasks}"
+msgstr "Termin: {task}"
 
 #: src/Nav.tsx
 msgid ""
@@ -7158,7 +7078,7 @@ msgstr ""
 
 #: src/Life.tsx
 msgid "e.g. Anode rod looked worn — replace it at the next flush"
-msgstr ""
+msgstr "np. Anoda wyglądała na zużytą — wymień ją przy następnym płukaniu"
 
 #: src/Catalog.tsx
 msgid "e.g. camping, Christmas"
@@ -7484,7 +7404,7 @@ msgstr ""
 
 #: src/Webhooks.tsx
 msgid "Empty the name to stop sending it."
-msgstr ""
+msgstr "Wyczyść nazwę, aby przestać go wysyłać."
 
 #: src/Boxes.tsx
 msgid "Empty."
@@ -8426,6 +8346,9 @@ msgid ""
 "Header Auth or a bearer token. Its value is kept encrypted and isn't shown "
 "again."
 msgstr ""
+"Dla odbiorcy, który oprócz podpisu chce stałego nagłówka, jak Header Auth w "
+"n8n albo token typu bearer. Jego wartość jest przechowywana zaszyfrowana i "
+"nie zostanie pokazana ponownie."
 
 #: src/Maintenance.tsx
 msgid "For an item"
@@ -8592,10 +8515,8 @@ msgid "from {from} · {date}"
 msgstr "źródło: {from} · {date}"
 
 #: ../server/src/lib/alerts.ts
-#, fuzzy
-#| msgid "{from} to {to}"
 msgid "From {from} to {to}"
-msgstr "{from} – {to}"
+msgstr "{from} → {to}"
 
 #: src/Duplicates.tsx
 msgid "From {name}, filling gaps: {fields}"
@@ -8808,10 +8729,8 @@ msgid "Given away"
 msgstr "Oddane"
 
 #: ../server/src/lib/alerts.ts
-#, fuzzy
-#| msgid "Given away"
 msgid "Given away."
-msgstr "Oddane"
+msgstr "Oddane."
 
 #: ../server/src/lib/item-sheet.ts src/Loans.tsx
 msgid "Given back"
@@ -8823,16 +8742,12 @@ msgid "Given back"
 msgstr "Zwrócone"
 
 #: src/Life.tsx
-#, fuzzy
-#| msgid "Give {thing} back to {person}"
 msgid "Given back to {person}"
-msgstr "Oddaj {thing} — {person}"
+msgstr "Oddane: {person}"
 
 #: ../server/src/lib/alerts.ts
-#, fuzzy
-#| msgid "Give {thing} back to {person}"
 msgid "Given back to its owner."
-msgstr "Oddaj {thing} — {person}"
+msgstr "Oddane właścicielowi."
 
 #: src/Gone.tsx
 msgid "Given to"
@@ -8894,7 +8809,7 @@ msgstr "Już nie ma"
 
 #: src/Automations.tsx
 msgid "Gone things let go of what's open"
-msgstr ""
+msgstr "Rzeczy, których już nie ma, kończą to, co otwarte"
 
 #: src/Tracking.tsx
 msgid "Gone…"
@@ -9065,10 +8980,8 @@ msgid "Have the chimney inspected"
 msgstr "Zleć przegląd komina"
 
 #: src/Webhooks.tsx
-#, fuzzy
-#| msgid "User name"
 msgid "Header name"
-msgstr "Nazwa użytkownika"
+msgstr "Nazwa nagłówka"
 
 #: src/lib/words.ts
 msgid "headphones"
@@ -9087,6 +9000,9 @@ msgid ""
 "Hear about what others in the household do as it happens — never what you "
 "did yourself. It comes where your reminders do. Just for you."
 msgstr ""
+"Dowiaduj się na bieżąco, co robią inni w gospodarstwie domowym — nigdy o "
+"twoich własnych zmianach. Trafia tam, gdzie twoje przypomnienia. Tylko dla "
+"ciebie."
 
 #: src/lib/words.ts
 msgid "heat pump"
@@ -9395,10 +9311,8 @@ msgstr ""
 "zostanie usunięte po tygodniu."
 
 #: src/Server.tsx
-#, fuzzy
-#| msgid "API key"
 msgid "iFixit API key"
-msgstr "Klucz API"
+msgstr "Klucz API iFixit"
 
 #: src/Server.tsx
 msgid ""
@@ -9406,6 +9320,9 @@ msgid ""
 "ifixit.com/User/api_keys after signing in — it's free for personal use, and "
 "lasts up to a year (then make a new one and paste it here)."
 msgstr ""
+"iFixit wymaga klucza API: bez niego nic nie jest wyszukiwane. Utwórz go na "
+"ifixit.com/User/api_keys po zalogowaniu — jest bezpłatny do użytku "
+"osobistego i ważny do roku (potem utwórz nowy i wklej go tutaj)."
 
 #: src/Server.tsx
 msgid ""
@@ -9639,7 +9556,7 @@ msgstr "W tej rzeczy"
 
 #: src/Automations.tsx
 msgid "In this place (and inside it)"
-msgstr ""
+msgstr "W tym miejscu (i w jego wnętrzu)"
 
 #: src/Inbox.tsx src/Nav.tsx
 msgid "Inbox"
@@ -9683,22 +9600,16 @@ msgstr "Zainstaluj"
 
 #: ../server/src/lib/item-sheet.ts src/Everything.tsx src/Life.tsx
 #: src/Offline.tsx src/Replacements.tsx
-#, fuzzy
-#| msgid "Install"
 msgid "Installed"
-msgstr "Zainstaluj"
+msgstr "Zainstalowane"
 
 #: src/Replacements.tsx
-#, fuzzy
-#| msgid "added {year}"
 msgid "installed {year}"
-msgstr "dodano {year}"
+msgstr "zainstalowano {year}"
 
 #: src/ItemEditor.tsx src/lib/words.ts
-#, fuzzy
-#| msgid "Install"
 msgid "Installed on"
-msgstr "Zainstaluj"
+msgstr "Data instalacji"
 
 #: src/Nav.tsx
 msgid "Insurance"
@@ -9801,10 +9712,8 @@ msgid "It asks for a user name and password"
 msgstr "Prosi o nazwę użytkownika i hasło"
 
 #: ../server/src/lib/alerts.ts
-#, fuzzy
-#| msgid "Borrowed from {person}"
 msgid "It came from {person}."
-msgstr "Pożyczone od: {person}"
+msgstr "Pochodzi od: {person}."
 
 #: src/Connect.tsx
 msgid "It can use <0>{household}</0>."
@@ -9831,6 +9740,8 @@ msgid ""
 "It goes on its life at that day. For something always true of it (settings, "
 "where the spare key is), use Notes in Edit."
 msgstr ""
+"Trafia do historii życia rzeczy pod tym dniem. Na coś, co jest o niej zawsze "
+"prawdą (ustawienia, gdzie jest zapasowy klucz), użyj Notatek w Edytuj."
 
 #: src/Invite.tsx
 msgid "It has expired."
@@ -10035,10 +9946,8 @@ msgid "It's a label — put it on something I have"
 msgstr "To etykieta — naklej ją na coś, co mam"
 
 #: src/App.tsx
-#, fuzzy
-#| msgid "As things change"
 msgid "It's a thing I have"
-msgstr "Gdy rzeczy się zmieniają"
+msgstr "To rzecz, którą mam"
 
 #: src/Invite.tsx
 msgid "It's already been accepted."
@@ -10061,10 +9970,8 @@ msgid "it's on several things — which?"
 msgstr "jest na kilku rzeczach — na której?"
 
 #: ../server/src/lib/alerts.ts
-#, fuzzy
-#| msgid "On the shopping list"
 msgid "It's on the shopping list."
-msgstr "Na liście zakupów"
+msgstr "Jest na liście zakupów."
 
 #: src/Loans.tsx
 msgid "It's ours"
@@ -10143,10 +10050,8 @@ msgstr ""
 "Historia może przyjść tylko z podpisanego pliku ZIP, który się nie zmienił."
 
 #: src/ItemPage.tsx src/Life.tsx
-#, fuzzy
-#| msgid "Its name"
 msgid "Its life"
-msgstr "Nazwa"
+msgstr "Historia życia"
 
 #: src/Collections.tsx
 msgid "Its name"
@@ -10163,6 +10068,7 @@ msgstr "Osobna nieruchomość, „{name}”"
 #: src/App.tsx
 msgid "Its page then shows what the barcode finds, to apply what you want."
 msgstr ""
+"Jej strona pokaże wtedy, co znalazł kod kreskowy — zastosuj, co chcesz."
 
 #: src/Server.tsx
 msgid "Its password"
@@ -10303,10 +10209,8 @@ msgid "Kept in {place}."
 msgstr "Przechowywane w: {place}."
 
 #: src/Life.tsx
-#, fuzzy
-#| msgid "Lent to {person}"
 msgid "Kept it, from {person}"
-msgstr "Pożyczone: {person}"
+msgstr "Zatrzymane, od: {person}"
 
 #: src/Offline.tsx
 msgid "Kept on this device: what you looked at last, as it was then."
@@ -10495,10 +10399,8 @@ msgid "Leave blank to keep {host}"
 msgstr "Zostaw puste, aby zachować {host}"
 
 #: src/Webhooks.tsx
-#, fuzzy
-#| msgid "Leave blank to keep {host}"
 msgid "Leave blank to keep it"
-msgstr "Zostaw puste, aby zachować {host}"
+msgstr "Zostaw puste, aby go zachować"
 
 #: src/Paperless.tsx
 msgid "Leave empty to keep the one saved"
@@ -10574,16 +10476,16 @@ msgid ""
 "Lending something without a due date gives it one, so you and the borrower "
 "get reminded. You can still clear it."
 msgstr ""
+"Pożyczenie czegoś bez terminu zwrotu nadaje mu termin, żeby tobie i "
+"pożyczającemu o nim przypomnieć. Nadal możesz go usunąć."
 
 #: src/Everything.tsx
 msgid "Lent"
 msgstr "Pożyczone komuś"
 
 #: ../server/src/lib/alerts.ts
-#, fuzzy
-#| msgid "Lent to {person}"
 msgid "Lent {name} to {person}"
-msgstr "Pożyczone: {person}"
+msgstr "Pożyczono {name}: {person}"
 
 #: src/AttentionBell.tsx src/Loans.tsx src/Nav.tsx
 msgid "Lent & borrowed"
@@ -10599,7 +10501,7 @@ msgstr "Pożyczone komuś"
 
 #: src/Automations.tsx
 msgid "Lent things are due back"
-msgstr ""
+msgstr "Pożyczone rzeczy mają termin zwrotu"
 
 #: src/Everything.tsx src/Life.tsx
 msgid "Lent to {person}"
@@ -10645,7 +10547,7 @@ msgstr "Pozwól mu też usuwać rzeczy"
 
 #: src/Replacements.tsx
 msgid "Lifespan"
-msgstr ""
+msgstr "Żywotność"
 
 #: src/App.tsx
 msgid "Light"
@@ -10662,10 +10564,8 @@ msgid "Likely due around {year}"
 msgstr "Prawdopodobnie do wymiany około {year}"
 
 #: src/Life.tsx
-#, fuzzy
-#| msgid "Things in {category} last about {years} years"
 msgid "Likely due for replacement (lasts about {years} years)"
-msgstr "Rzeczy w kategorii {category} wytrzymują około {years} lat"
+msgstr "Pewnie do wymiany (wytrzymuje około {years} lat)"
 
 #: src/ImportCsv.tsx
 msgid "Line {line}"
@@ -10713,13 +10613,6 @@ msgid "Links"
 msgstr "Linki"
 
 #: src/Server.tsx
-#, fuzzy
-#| msgid ""
-#| "Links a thing to iFixit's page for its exact model — repair guides, parts "
-#| "and troubleshooting — when its brand and model surely match one. To find "
-#| "it, the brand and model are sent to iFixit's search (ifixit.com), each at "
-#| "most once a month; nothing else is. Ferret only links to iFixit and never "
-#| "copies its guides."
 msgid ""
 "Links a thing to iFixit's page for its exact model — repair guides, parts "
 "and troubleshooting — when its brand and model surely match one. To find it, "
@@ -10730,8 +10623,8 @@ msgstr ""
 "Łączy rzecz ze stroną iFixit dla jej dokładnego modelu — poradniki naprawy, "
 "części i rozwiązywanie problemów — gdy marka i model na pewno do niej "
 "pasują. Aby ją znaleźć, marka i model są wysyłane do wyszukiwarki iFixit "
-"(ifixit.com), każde najwyżej raz w miesiącu; nic więcej. Ferret tylko "
-"linkuje do iFixit i nigdy nie kopiuje jego poradników."
+"(ifixit.com), każde najwyżej raz dziennie; nic więcej. Ferret tylko linkuje "
+"do iFixit i nigdy nie kopiuje jego poradników."
 
 #: src/Everything.tsx src/Maintenance.tsx
 msgid "List"
@@ -10890,10 +10783,8 @@ msgid "Lost your phone? Use a backup code"
 msgstr "Zgubiony telefon? Użyj kodu zapasowego"
 
 #: ../server/src/lib/alerts.ts
-#, fuzzy
-#| msgid "Lost"
 msgid "Lost."
-msgstr "Zgubione"
+msgstr "Zgubione."
 
 #: src/Collectibles.tsx
 msgid "lowest for sale on Discogs now"
@@ -10950,10 +10841,8 @@ msgid "Maintenance is due within a week"
 msgstr "Konserwacja przypada w ciągu tygodnia"
 
 #: src/Webhooks.tsx
-#, fuzzy
-#| msgid "Maintenance is overdue"
 msgid "Maintenance is marked done"
-msgstr "Konserwacja jest zaległa"
+msgstr "Konserwacja oznaczona jako zrobiona"
 
 #: src/Webhooks.tsx
 msgid "Maintenance is overdue"
@@ -11047,10 +10936,8 @@ msgid "Marked as found"
 msgstr "Oznaczono jako znalezione"
 
 #: ../server/src/lib/alerts.ts
-#, fuzzy
-#| msgid "Borrowed from {person}"
 msgid "Marked by {person}."
-msgstr "Pożyczone od: {person}"
+msgstr "Oznaczone przez: {person}."
 
 #: src/Maintenance.tsx
 msgid ""
@@ -11074,6 +10961,8 @@ msgid ""
 "Marking a thing sold, given away or lost ends its loan and takes it out of "
 "its kits."
 msgstr ""
+"Oznaczenie rzeczy jako sprzedanej, oddanej lub zgubionej kończy jej pożyczkę "
+"i wyjmuje ją z zestawów."
 
 #: src/Maintenance.tsx
 msgid "Marks it done."
@@ -11219,10 +11108,8 @@ msgid "Move {things}"
 msgstr "Przenieś {things}"
 
 #: src/MoveHere.tsx
-#, fuzzy
-#| msgid "Moved here"
 msgid "Move here"
-msgstr "Przeniesione tutaj"
+msgstr "Przenieś tutaj"
 
 #: src/Tracking.tsx
 msgid "Move it"
@@ -11241,28 +11128,20 @@ msgid "Moved"
 msgstr "Przeniesione"
 
 #: src/MoveHere.tsx
-#, fuzzy
-#| msgid "Moved here from {from}"
 msgid "Moved {name} here from {from}."
-msgstr "Przeniesione tutaj z: {from}"
+msgstr "Przeniesiono {name} tutaj z: {from}."
 
 #: src/MoveHere.tsx
-#, fuzzy
-#| msgid "Move {name} up"
 msgid "Moved {name} here."
-msgstr "Przesuń {name} w górę"
+msgstr "Przeniesiono {name} tutaj."
 
 #: src/lib/last-scanned.ts
-#, fuzzy
-#| msgid "Moved here"
 msgid "Moved {when}"
-msgstr "Przeniesione tutaj"
+msgstr "Przeniesione {when}"
 
 #: src/lib/last-scanned.ts
-#, fuzzy
-#| msgid "Seen {when} by {person}"
 msgid "Moved {when} by {person}"
-msgstr "Widziane {when}, przez: {person}"
+msgstr "Przeniesione {when}, przez: {person}"
 
 #: src/MoveHere.tsx
 msgid "Moved here"
@@ -11273,10 +11152,8 @@ msgid "Moved here from {from}"
 msgstr "Przeniesione tutaj z: {from}"
 
 #: src/Life.tsx
-#, fuzzy
-#| msgid "Moved here"
 msgid "Moved: {where}"
-msgstr "Przeniesione tutaj"
+msgstr "Przeniesione: {where}"
 
 #: src/Tracking.tsx
 msgid "Moved…"
@@ -11292,7 +11169,7 @@ msgstr "Filmy i seriale"
 
 #: src/Automations.tsx
 msgid "Moving a thing counts as seeing it"
-msgstr ""
+msgstr "Przeniesienie rzeczy liczy się jako jej zobaczenie"
 
 #: src/MoveHere.tsx
 msgid "Moving things to {name}"
@@ -11513,10 +11390,8 @@ msgid "Next due"
 msgstr "Następny termin"
 
 #: ../server/src/lib/alerts.ts
-#, fuzzy
-#| msgid "Next due by date"
 msgid "Next due {date}."
-msgstr "Następny termin według daty"
+msgstr "Następny termin: {date}."
 
 #: src/Maintenance.tsx
 msgid "Next due by date"
@@ -11758,10 +11633,8 @@ msgid "No photos yet. A photo makes it easy to recognise later."
 msgstr "Na razie brak zdjęć. Zdjęcie ułatwi rozpoznanie tej rzeczy później."
 
 #: ../server/src/lib/alerts.ts
-#, fuzzy
-#| msgid "No place"
 msgid "no place"
-msgstr "Bez miejsca"
+msgstr "bez miejsca"
 
 #: src/CardScan.tsx src/CollectibleScan.tsx src/MusicScan.tsx
 msgid "No place"
@@ -11776,10 +11649,8 @@ msgid "No place set"
 msgstr "Brak ustawionego miejsca"
 
 #: src/MoveHere.tsx
-#, fuzzy
-#| msgid "No place set"
 msgid "No place yet"
-msgstr "Brak ustawionego miejsca"
+msgstr "Jeszcze bez miejsca"
 
 #: src/Combobox.tsx
 msgid "No places yet — add them under Places"
@@ -12467,6 +12338,8 @@ msgid ""
 "Nothing will arrive yet: turn on push on this device under Reminders, or add "
 "another app below."
 msgstr ""
+"Na razie nic nie dotrze: włącz powiadomienia push na tym urządzeniu w "
+"Przypomnieniach albo dodaj inną aplikację poniżej."
 
 #: src/Ebay.tsx
 msgid "Nothing with this barcode is listed on eBay right now."
@@ -12513,10 +12386,8 @@ msgid "Notifications on this device, or the tasks in your calendar."
 msgstr "Powiadomienia na tym urządzeniu albo zadania w twoim kalendarzu."
 
 #: ../server/src/lib/alerts.ts
-#, fuzzy
-#| msgid "Buy {count}"
 msgid "Now {count}."
-msgstr "Kup {count}"
+msgstr "Teraz: {count}."
 
 #: src/Usage.tsx
 msgid "Now {reading}"
@@ -12883,10 +12754,8 @@ msgid "Only a small copy of this photo is kept."
 msgstr "Przechowywana jest tylko mała kopia tego zdjęcia."
 
 #: src/Automations.tsx
-#, fuzzy
-#| msgid "Put on a thing…"
 msgid "Only about things…"
-msgstr "Dołącz do rzeczy…"
+msgstr "Tylko o rzeczach…"
 
 #: src/Server.tsx
 msgid ""
@@ -13038,6 +12907,8 @@ msgid ""
 "Opens it in your password manager, which asks you to sign in. The password "
 "itself isn't in Ferret."
 msgstr ""
+"Otwiera wpis w twoim menedżerze haseł, który poprosi o zalogowanie. Samego "
+"hasła nie ma w Ferret."
 
 #: src/Reminders.tsx
 msgid "Opens your Calendar app, which asks to subscribe — say yes."
@@ -13148,10 +13019,8 @@ msgid "Overdue maintenance"
 msgstr "Zaległa konserwacja"
 
 #: src/Life.tsx
-#, fuzzy
-#| msgid "Overdue"
 msgid "Overdue: {task}"
-msgstr "Po terminie"
+msgstr "Po terminie: {task}"
 
 #: src/Household.tsx
 msgid "Owner"
@@ -13303,14 +13172,12 @@ msgid "Password changed"
 msgstr "Hasło zostało zmienione"
 
 #: src/Links.tsx
-#, fuzzy
-#| msgid "Read in {server}"
 msgid "Password in {service}"
-msgstr "Czytaj w {server}"
+msgstr "Hasło w {service}"
 
 #: src/Links.tsx
 msgid "Password in your vault"
-msgstr ""
+msgstr "Hasło w twoim sejfie"
 
 #: src/Replacements.tsx
 msgid "Past its typical life (since about {year})"
@@ -13601,10 +13468,8 @@ msgid "Pick a room"
 msgstr "Wybierz pomieszczenie"
 
 #: src/App.tsx
-#, fuzzy
-#| msgid "Take another"
 msgid "Pick another"
-msgstr "Zrób kolejne"
+msgstr "Wybierz inną"
 
 #: src/Collectibles.tsx
 msgid "Picture: {by} on Numista"
@@ -13692,10 +13557,8 @@ msgid "Possible duplicates"
 msgstr "Możliwe duplikaty"
 
 #: ../server/src/lib/alerts.ts
-#, fuzzy
-#| msgid "Possible recall: {thing}"
 msgid "Possible recall: {name}"
-msgstr "Możliwe wycofanie: {thing}"
+msgstr "Możliwe wycofanie: {name}"
 
 #: ../server/src/lib/attention.ts
 msgid "Possible recall: {thing}"
@@ -14059,10 +13922,8 @@ msgid "Re-index everything…"
 msgstr "Zaindeksuj wszystko ponownie…"
 
 #: src/Life.tsx
-#, fuzzy
-#| msgid "Past its typical life (since about {year})"
 msgid "Reached its typical life (about {years} years)"
-msgstr "Po typowej żywotności (od około {year})"
+msgstr "Osiągnęła typową żywotność (około {years} lat)"
 
 #: src/Files.tsx src/ItemPage.tsx
 msgid "Read {filename} again"
@@ -14478,6 +14339,7 @@ msgstr "Usunąć klucz Google Books? Pytana będzie tylko Open Library."
 #: src/Server.tsx
 msgid "Remove the iFixit key? Repair guide links stop being looked up."
 msgstr ""
+"Usunąć klucz iFixit? Linki do poradników naprawy przestaną być wyszukiwane."
 
 #: src/Server.tsx
 msgid "Remove the PCGS key? Coins' certificates won't be checked."
@@ -14516,10 +14378,8 @@ msgid "Remove this loan? (Use “It's back” when it's back.)"
 msgstr "Usunąć tę pożyczkę? (Gdy rzecz wróci, użyj „Wróciło”)."
 
 #: src/Life.tsx
-#, fuzzy
-#| msgid "Remove this warranty?"
 msgid "Remove this note?"
-msgstr "Usunąć tę gwarancję?"
+msgstr "Usunąć tę notatkę?"
 
 #: src/Reading.tsx
 msgid "Remove this read"
@@ -14595,7 +14455,7 @@ msgstr "Gwarancja na naprawę do {day}"
 
 #: src/Life.tsx
 msgid "Repaired: {work}"
-msgstr ""
+msgstr "Naprawiono: {work}"
 
 #: ../server/src/lib/item-sheet.ts src/ItemPage.tsx src/ItemSheet.tsx
 #: src/Repairs.tsx
@@ -14607,10 +14467,8 @@ msgid "repairs {amount}"
 msgstr "naprawy {amount}"
 
 #: src/App.tsx
-#, fuzzy
-#| msgid "Replacement cost"
 msgid "Replace it"
-msgstr "Koszt odkupienia"
+msgstr "Zastąp"
 
 #: src/StarterTasks.tsx
 msgid "Replace smoke and CO alarm batteries"
@@ -14685,10 +14543,8 @@ msgid "Restock (put in)"
 msgstr "Uzupełnij (dodaj)"
 
 #: src/Automations.tsx
-#, fuzzy
-#| msgid "Restock (put in)"
 msgid "Restocking is buying"
-msgstr "Uzupełnij (dodaj)"
+msgstr "Uzupełnienie to zakup"
 
 #: src/Automations.tsx
 msgid ""
@@ -14696,6 +14552,9 @@ msgid ""
 "sets its purchase date to that day — for filters and batteries, not a set of "
 "chairs."
 msgstr ""
+"Uzupełnienie czegoś z ustawionym „Miej co najmniej”, co było na liście "
+"zakupów, ustawia datę zakupu na ten dzień — dla filtrów i baterii, nie "
+"kompletu krzeseł."
 
 #: src/Deleted.tsx
 msgid "Restore"
@@ -14947,10 +14806,8 @@ msgid "Save link"
 msgstr "Zapisz link"
 
 #: src/App.tsx
-#, fuzzy
-#| msgid "Show what the barcode found"
 msgid "Save the barcode on it"
-msgstr "Pokaż, co znalazł kod kreskowy"
+msgstr "Zapisz na niej kod kreskowy"
 
 #: src/Security.tsx
 msgid ""
@@ -15072,8 +14929,6 @@ msgid "Scan of {at}"
 msgstr "Skan: {at}"
 
 #: src/ItemEditor.tsx
-#, fuzzy
-#| msgid "Scan a barcode"
 msgid "Scan the barcode"
 msgstr "Zeskanuj kod kreskowy"
 
@@ -15660,10 +15515,8 @@ msgid "Show the photo full screen"
 msgstr "Pokaż zdjęcie na całym ekranie"
 
 #: src/History.tsx
-#, fuzzy
-#| msgid "Show what the barcode found"
 msgid "Show the record of changes"
-msgstr "Pokaż, co znalazł kod kreskowy"
+msgstr "Pokaż zapis zmian"
 
 #: src/Suggestions.tsx
 msgid "Show the suggestions from your files"
@@ -15904,6 +15757,8 @@ msgid ""
 "Small things Ferret can do by itself after a change. Each is written into "
 "the thing's history, like a change you made."
 msgstr ""
+"Drobne rzeczy, które Ferret może zrobić sam po zmianie. Każda trafia do "
+"historii rzeczy, jak zmiana wprowadzona przez ciebie."
 
 #: src/Product.tsx
 msgid "Smaller"
@@ -15958,10 +15813,8 @@ msgid "Sold on"
 msgstr "Data sprzedaży"
 
 #: ../server/src/lib/alerts.ts
-#, fuzzy
-#| msgid "Sold"
 msgid "Sold."
-msgstr "Sprzedane"
+msgstr "Sprzedane."
 
 #: src/PayOff.tsx
 msgid "Some policies limit these."
@@ -15993,10 +15846,8 @@ msgstr ""
 "Ferret."
 
 #: src/Automations.tsx
-#, fuzzy
-#| msgid "Done adding"
 msgid "Someone adds a thing"
-msgstr "Gotowe"
+msgstr "Ktoś dodaje rzecz"
 
 #: ../server/src/jobs/unlock.ts
 msgid ""
@@ -16023,40 +15874,28 @@ msgid "Someone is trying your Ferret password"
 msgstr "Ktoś próbuje zgadnąć twoje hasło do Ferret"
 
 #: src/Automations.tsx
-#, fuzzy
-#| msgid "Something lent or borrowed is due back"
 msgid "Someone lends or borrows something"
-msgstr "Mija termin zwrotu czegoś pożyczonego"
+msgstr "Ktoś coś komuś pożycza lub od kogoś pożycza"
 
 #: src/Automations.tsx
-#, fuzzy
-#| msgid "A thing is gone (sold, given away, lost…)"
 msgid "Someone marks a thing sold, given away or lost"
-msgstr "Rzeczy już nie ma (sprzedana, oddana, zgubiona…)"
+msgstr "Ktoś oznacza rzecz jako sprzedaną, oddaną lub zgubioną"
 
 #: src/Automations.tsx
-#, fuzzy
-#| msgid "Calendar (maintenance)"
 msgid "Someone marks maintenance done"
-msgstr "Kalendarz (konserwacja)"
+msgstr "Ktoś oznacza konserwację jako zrobioną"
 
 #: src/Automations.tsx
-#, fuzzy
-#| msgid "Choose rooms and things"
 msgid "Someone moves a thing"
-msgstr "Wybierz pomieszczenia i rzeczy"
+msgstr "Ktoś przenosi rzecz"
 
 #: src/Automations.tsx
-#, fuzzy
-#| msgid "Use as a kit"
 msgid "Someone packs a kit"
-msgstr "Używaj jako zestawu"
+msgstr "Ktoś pakuje zestaw"
 
 #: src/Automations.tsx
-#, fuzzy
-#| msgid "Stop using as a kit"
 msgid "Someone unpacks a kit"
-msgstr "Przestań używać jako zestawu"
+msgstr "Ktoś rozpakowuje zestaw"
 
 #: src/Loans.tsx
 msgid "Someone's, borrowed by us"
@@ -16087,28 +15926,20 @@ msgstr ""
 "zmianę."
 
 #: src/Webhooks.tsx
-#, fuzzy
-#| msgid "Something lent or borrowed is due back"
 msgid "Something is lent or borrowed"
-msgstr "Mija termin zwrotu czegoś pożyczonego"
+msgstr "Coś zostaje pożyczone komuś lub od kogoś"
 
 #: src/Automations.tsx
-#, fuzzy
-#| msgid "Something in Ferret"
 msgid "Something is restocked"
-msgstr "Coś w Ferret"
+msgstr "Coś zostaje uzupełnione"
 
 #: src/Webhooks.tsx
-#, fuzzy
-#| msgid "Something runs low (onto the shopping list)"
 msgid "Something is restocked (off the shopping list)"
-msgstr "Czegoś zaczyna brakować (trafia na listę zakupów)"
+msgstr "Coś zostaje uzupełnione (znika z listy zakupów)"
 
 #: src/Automations.tsx src/Webhooks.tsx
-#, fuzzy
-#| msgid "Something lent or borrowed is due back"
 msgid "Something lent or borrowed is back"
-msgstr "Mija termin zwrotu czegoś pożyczonego"
+msgstr "Coś pożyczonego wraca"
 
 #: src/Webhooks.tsx
 msgid "Something lent or borrowed is due back"
@@ -16119,10 +15950,8 @@ msgid "Something runs low (onto the shopping list)"
 msgstr "Czegoś zaczyna brakować (trafia na listę zakupów)"
 
 #: src/Automations.tsx
-#, fuzzy
-#| msgid "Something's run out"
 msgid "Something runs low or out"
-msgstr "Coś się skończyło"
+msgstr "Czegoś brakuje lub się skończyło"
 
 #: src/Kits.tsx
 msgid "Something the kit still needs"
@@ -16310,10 +16139,8 @@ msgid "stolen {when}"
 msgstr "skradziony {when}"
 
 #: ../server/src/lib/alerts.ts
-#, fuzzy
-#| msgid "Stolen"
 msgid "Stolen."
-msgstr "Skradzione"
+msgstr "Skradzione."
 
 #: src/Series.tsx
 msgid "Stop"
@@ -16573,10 +16400,8 @@ msgid "Task"
 msgstr "Zadanie"
 
 #: src/Automations.tsx
-#, fuzzy
-#| msgid "Gave it away"
 msgid "Tell me right away"
-msgstr "Oddałem(-am)"
+msgstr "Powiadamiaj mnie od razu"
 
 #: src/Series.tsx
 msgid "Tell me when a new one comes out"
@@ -16715,7 +16540,7 @@ msgstr "To właśnie {name}."
 
 #: src/ItemEditor.tsx
 msgid "That's a label, not a product's barcode."
-msgstr ""
+msgstr "To etykieta, a nie kod kreskowy produktu."
 
 #: src/MoveHere.tsx
 msgid "That's a place's label (or a blank one) — scan the things to move."
@@ -16854,10 +16679,8 @@ msgid "The household this year"
 msgstr "Gospodarstwo domowe w tym roku"
 
 #: src/Automations.tsx
-#, fuzzy
-#| msgid "The household's owner manages its plan."
 msgid "The household's owner and admins change these."
-msgstr "Planem gospodarstwa domowego zarządza jego właściciel."
+msgstr "Zmienia je właściciel i administratorzy gospodarstwa domowego."
 
 #: src/PlanUsage.tsx
 msgid "The household's owner manages its plan."
@@ -17311,6 +17134,8 @@ msgid ""
 "This is a Bitwarden Send: anyone who can see this thing could open it and "
 "read what's in it. Link the entry in your vault instead."
 msgstr ""
+"To jest Bitwarden Send: każdy, kto widzi tę rzecz, mógłby go otworzyć i "
+"przeczytać jego zawartość. Zamiast tego podlinkuj wpis w swoim sejfie."
 
 #: src/Server.tsx
 msgid ""
@@ -17444,10 +17269,8 @@ msgid "Thrown out"
 msgstr "Wyrzucone"
 
 #: ../server/src/lib/alerts.ts
-#, fuzzy
-#| msgid "Thrown out"
 msgid "Thrown out."
-msgstr "Wyrzucone"
+msgstr "Wyrzucone."
 
 #: src/ImportCsv.tsx src/ImportHomeAssistant.tsx src/StarterTasks.tsx
 msgid "Tick all"
@@ -18343,40 +18166,28 @@ msgid "Warranty claim"
 msgstr "Reklamacja gwarancyjna"
 
 #: src/Life.tsx
-#, fuzzy
-#| msgid "Warranty claim"
 msgid "Warranty claim: {problem}"
-msgstr "Reklamacja gwarancyjna"
+msgstr "Reklamacja gwarancyjna: {problem}"
 
 #: src/Life.tsx
-#, fuzzy
-#| msgid "Warranty"
 msgid "Warranty ended"
-msgstr "Gwarancja"
+msgstr "Gwarancja wygasła"
 
 #: src/Life.tsx
-#, fuzzy
-#| msgid "Warranties"
 msgid "Warranty ends"
-msgstr "Gwarancje"
+msgstr "Gwarancja wygasa"
 
 #: src/Life.tsx
-#, fuzzy
-#| msgid "{thing} warranty ({provider})"
 msgid "Warranty from {provider}"
-msgstr "Gwarancja: {thing} ({provider})"
+msgstr "Gwarancja od: {provider}"
 
 #: src/Life.tsx
-#, fuzzy
-#| msgid "{thing} warranty ({provider})"
 msgid "Warranty from {provider} ends"
-msgstr "Gwarancja: {thing} ({provider})"
+msgstr "Gwarancja od: {provider} wygasa"
 
 #: src/Life.tsx
-#, fuzzy
-#| msgid "Warranty claim"
 msgid "Warranty started"
-msgstr "Reklamacja gwarancyjna"
+msgstr "Gwarancja rozpoczęta"
 
 #: src/AiFill.tsx src/lib/words.ts
 msgid "Warranty until"
@@ -18581,10 +18392,8 @@ msgid "What to look up"
 msgstr "Czego szukać"
 
 #: src/Automations.tsx
-#, fuzzy
-#| msgid "What to look up"
 msgid "What to tell you about"
-msgstr "Czego szukać"
+msgstr "O czym cię powiadamiać"
 
 #: src/Repairs.tsx
 msgid "What was done"
@@ -18665,6 +18474,9 @@ msgid ""
 "When someone moves a thing to another place or box, \"Last seen\" becomes "
 "that moment. Things carried along inside a box don't count."
 msgstr ""
+"Gdy ktoś przeniesie rzecz w inne miejsce lub do innego pudełka, „Ostatnio "
+"widziane” ustawia się na ten moment. Rzeczy przeniesione razem z pudełkiem "
+"się nie liczą."
 
 #: src/Webhooks.tsx
 msgid "When something needs attention (once each)"
@@ -18879,10 +18691,8 @@ msgid "Which thing is it on?"
 msgstr "Na której rzeczy jest naklejona?"
 
 #: src/App.tsx
-#, fuzzy
-#| msgid "Which thing is it on?"
 msgid "Which thing is it?"
-msgstr "Na której rzeczy jest naklejona?"
+msgstr "Która to rzecz?"
 
 #: src/Inbox.tsx src/Paperless.tsx
 msgid "Which thing?"
@@ -18988,10 +18798,8 @@ msgid "With tags"
 msgstr "Z tagami"
 
 #: src/Automations.tsx
-#, fuzzy
-#| msgid "With tags"
 msgid "With this tag"
-msgstr "Z tagami"
+msgstr "Z tym tagiem"
 
 #: src/PayOff.tsx
 msgid "Within the limit ({amount} to spare)."
