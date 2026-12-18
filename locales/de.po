@@ -11646,6 +11646,12 @@ msgstr ""
 msgid "Opening…"
 msgstr ""
 
+#: src/Links.tsx
+msgid ""
+"Opens it in your password manager, which asks you to sign in. The password "
+"itself isn't in Ferret."
+msgstr ""
+
 #: src/Reminders.tsx
 msgid "Opens your Calendar app, which asks to subscribe — say yes."
 msgstr ""
@@ -11901,6 +11907,14 @@ msgstr ""
 
 #: src/App.tsx
 msgid "Password changed"
+msgstr ""
+
+#: src/Links.tsx
+msgid "Password in {service}"
+msgstr ""
+
+#: src/Links.tsx
+msgid "Password in your vault"
 msgstr ""
 
 #: src/Replacements.tsx
@@ -15606,6 +15620,12 @@ msgstr ""
 
 #: src/Loans.tsx
 msgid "This is"
+msgstr ""
+
+#: src/Links.tsx
+msgid ""
+"This is a Bitwarden Send: anyone who can see this thing could open it and "
+"read what's in it. Link the entry in your vault instead."
 msgstr ""
 
 #: src/Server.tsx

@@ -12815,6 +12815,12 @@ msgstr "Nyisd meg a böngésző menüjét, és koppints erre: {SHARE}"
 msgid "Opening…"
 msgstr "Megnyitás…"
 
+#: src/Links.tsx
+msgid ""
+"Opens it in your password manager, which asks you to sign in. The password "
+"itself isn't in Ferret."
+msgstr ""
+
 #: src/Reminders.tsx
 msgid "Opens your Calendar app, which asks to subscribe — say yes."
 msgstr "Megnyitja a Naptár alkalmazást, amely feliratkozást kér – fogadd el."
@@ -13078,6 +13084,16 @@ msgstr "Jelszó"
 #: src/App.tsx
 msgid "Password changed"
 msgstr "Jelszó módosítva"
+
+#: src/Links.tsx
+#, fuzzy
+#| msgid "Read in {server}"
+msgid "Password in {service}"
+msgstr "Olvasás itt: {server}"
+
+#: src/Links.tsx
+msgid "Password in your vault"
+msgstr ""
 
 #: src/Replacements.tsx
 msgid "Past its typical life (since about {year})"
@@ -17130,6 +17146,12 @@ msgstr ""
 #: src/Loans.tsx
 msgid "This is"
 msgstr "Ez az"
+
+#: src/Links.tsx
+msgid ""
+"This is a Bitwarden Send: anyone who can see this thing could open it and "
+"read what's in it. Link the entry in your vault instead."
+msgstr ""
 
 #: src/Server.tsx
 msgid ""
