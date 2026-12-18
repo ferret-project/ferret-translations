@@ -1186,6 +1186,10 @@ msgstr ""
 msgid "{count, plural, one {# thing needs} other {# things need}} attention"
 msgstr ""
 
+#: ../server/src/lib/alerts.ts
+msgid "{count, plural, one {# thing} other {# things}}"
+msgstr ""
+
 #: ../server/src/lib/attention.ts
 msgid "{count, plural, one {# thing} other {# things}} found"
 msgstr ""
@@ -1264,6 +1268,10 @@ msgstr ""
 
 #: src/Series.tsx
 msgid "{count} in it"
+msgstr ""
+
+#: ../server/src/lib/alerts.ts
+msgid "{count} left — it's on the shopping list."
 msgstr ""
 
 #: src/Series.tsx
@@ -1513,6 +1521,14 @@ msgstr ""
 msgid "{kind} code ({category})"
 msgstr ""
 
+#: ../server/src/lib/alerts.ts
+msgid "{kit} was packed"
+msgstr ""
+
+#: ../server/src/lib/alerts.ts
+msgid "{kit} was unpacked"
+msgstr ""
+
 #: src/ImportCsv.tsx
 msgid "{knownCount, plural, one {# line is already in Ferret from an earlier import of this file, so it's left out.} other {# lines are already in Ferret from an earlier import of this file, so they're left out.}}"
 msgstr ""
@@ -1674,6 +1690,10 @@ msgstr ""
 msgid "{name} has read it"
 msgstr ""
 
+#: ../server/src/lib/alerts.ts
+msgid "{name} has run out"
+msgstr ""
+
 #: src/Browse.tsx
 msgid "{name} in Apple Maps"
 msgstr ""
@@ -1682,12 +1702,20 @@ msgstr ""
 msgid "{name} is already here."
 msgstr ""
 
+#: ../server/src/lib/alerts.ts
+msgid "{name} is back from {person}"
+msgstr ""
+
 #: src/MoveHere.tsx
 msgid "{name} is back where it was."
 msgstr ""
 
 #: src/Shopping.tsx
 msgid "{name} is in the trolley"
+msgstr ""
+
+#: ../server/src/lib/alerts.ts
+msgid "{name} is ours now"
 msgstr ""
 
 #: src/Reading.tsx
@@ -1702,6 +1730,14 @@ msgstr ""
 msgid "{name} is reviewed"
 msgstr ""
 
+#: ../server/src/lib/alerts.ts
+msgid "{name} is running low"
+msgstr ""
+
+#: ../server/src/lib/alerts.ts
+msgid "{name} is stocked up again"
+msgstr ""
+
 #: src/Parts.tsx
 msgid "{name} isn't a part of this"
 msgstr ""
@@ -1712,6 +1748,22 @@ msgstr ""
 
 #: src/Loans.tsx
 msgid "{name} moved to Past things, as given back."
+msgstr ""
+
+#: ../server/src/lib/alerts.ts
+msgid "{name} was added"
+msgstr ""
+
+#: ../server/src/lib/alerts.ts
+msgid "{name} was moved"
+msgstr ""
+
+#: ../server/src/lib/alerts.ts
+msgid "{name} went back to {person}"
+msgstr ""
+
+#: ../server/src/lib/alerts.ts
+msgid "{name} went to Past things"
 msgstr ""
 
 #: src/ScanSession.tsx
@@ -1794,8 +1846,16 @@ msgstr ""
 msgid "{perSheet, plural, one {Tip: a full sheet is # label.} other {Tip: a full sheet is # labels.}}"
 msgstr ""
 
+#: ../server/src/lib/alerts.ts
+msgid "{person} added {name}"
+msgstr ""
+
 #: src/Loans.tsx
 msgid "{person} asked for no more reminders"
+msgstr ""
+
+#: ../server/src/lib/alerts.ts
+msgid "{person} did: {task}"
 msgstr ""
 
 #: src/Loans.tsx
@@ -1810,12 +1870,28 @@ msgstr ""
 msgid "{person} invited you to join “{household}” on Ferret, where they keep track of the things in their home."
 msgstr ""
 
+#: ../server/src/lib/alerts.ts
+msgid "{person} moved {name}"
+msgstr ""
+
+#: ../server/src/lib/alerts.ts
+msgid "{person} moved {name} to Past things"
+msgstr ""
+
+#: ../server/src/lib/alerts.ts
+msgid "{person} packed {kit}"
+msgstr ""
+
 #: ../server/src/lib/attention.ts
 msgid "{person} says {thing} is back"
 msgstr ""
 
 #: src/Loans.tsx
 msgid "{person} says it's back."
+msgstr ""
+
+#: ../server/src/lib/alerts.ts
+msgid "{person} unpacked {kit}"
 msgstr ""
 
 #: src/ShareIn.tsx
@@ -2019,6 +2095,10 @@ msgstr ""
 
 #: src/Server.tsx
 msgid "{used}% used"
+msgstr ""
+
+#: src/Automations.tsx
+msgid "{w, plural, one {# week} other {# weeks}}"
 msgstr ""
 
 #: src/lib/last-scanned.ts
@@ -2639,6 +2719,10 @@ msgstr ""
 msgid "A recall matches a thing"
 msgstr ""
 
+#: src/Automations.tsx
+msgid "A recall may match one of our things"
+msgstr ""
+
 #: src/Setup.tsx
 msgid "A record for insurance"
 msgstr ""
@@ -2709,6 +2793,10 @@ msgstr ""
 
 #: src/Webhooks.tsx
 msgid "A thing is gone (sold, given away, lost…)"
+msgstr ""
+
+#: src/Webhooks.tsx
+msgid "A thing moves to another place or box"
 msgstr ""
 
 #: src/SigningKey.tsx
@@ -3747,6 +3835,7 @@ msgstr ""
 msgid "Any list of things — you say which column is which. Ferret's own export and Amazon's order history are recognised."
 msgstr ""
 
+#: src/Automations.tsx
 #: src/Everything.tsx
 msgid "Any tag"
 msgstr ""
@@ -3771,6 +3860,7 @@ msgstr ""
 msgid "Anything you remove in the next {TRASH_DAYS} days will wait here in case you change your mind."
 msgstr ""
 
+#: src/Automations.tsx
 #: src/Everything.tsx
 msgid "Anywhere"
 msgstr ""
@@ -4189,6 +4279,10 @@ msgstr ""
 msgid "Borrowed"
 msgstr ""
 
+#: ../server/src/lib/alerts.ts
+msgid "Borrowed {name} from {person}"
+msgstr ""
+
 #: src/Everything.tsx
 #: src/Life.tsx
 msgid "Borrowed from {person}"
@@ -4299,6 +4393,10 @@ msgstr ""
 
 #: ../server/src/lib/attention.ts
 msgid "Buy {thing}"
+msgstr ""
+
+#: ../server/src/lib/alerts.ts
+msgid "By {person}."
 msgstr ""
 
 #: src/lib/origin.ts
@@ -5748,6 +5846,10 @@ msgstr ""
 msgid "DK-2210 — 29 mm continuous (cut at 50 mm)"
 msgstr ""
 
+#: src/Automations.tsx
+msgid "Do it for us"
+msgstr ""
+
 #: ../server/src/lib/item-pdf.ts
 #: ../server/src/lib/item-sheet.ts
 #: src/ItemPage.tsx
@@ -5803,6 +5905,10 @@ msgstr ""
 
 #: src/Gone.tsx
 msgid "Donated it"
+msgstr ""
+
+#: ../server/src/lib/alerts.ts
+msgid "Donated."
 msgstr ""
 
 #: src/Gone.tsx
@@ -5861,6 +5967,7 @@ msgstr ""
 msgid "Done on"
 msgstr ""
 
+#: ../server/src/lib/alerts.ts
 #: src/Life.tsx
 msgid "Done: {task}"
 msgstr ""
@@ -5944,8 +6051,16 @@ msgstr ""
 msgid "due back {date}"
 msgstr ""
 
+#: ../server/src/lib/alerts.ts
+msgid "Due back {date}."
+msgstr ""
+
 #: ../server/src/lib/attention.ts
 msgid "Due back {due} (since {since})"
+msgstr ""
+
+#: src/Automations.tsx
+msgid "Due back after"
 msgstr ""
 
 #: ../server/src/lib/attention.ts
@@ -7222,6 +7337,10 @@ msgstr ""
 msgid "from {from} · {date}"
 msgstr ""
 
+#: ../server/src/lib/alerts.ts
+msgid "From {from} to {to}"
+msgstr ""
+
 #: src/Duplicates.tsx
 msgid "From {name}, filling gaps: {fields}"
 msgstr ""
@@ -7424,6 +7543,10 @@ msgstr ""
 msgid "Given away"
 msgstr ""
 
+#: ../server/src/lib/alerts.ts
+msgid "Given away."
+msgstr ""
+
 #: ../server/src/lib/item-sheet.ts
 #: src/Loans.tsx
 msgid "Given back"
@@ -7436,6 +7559,10 @@ msgstr ""
 
 #: src/Life.tsx
 msgid "Given back to {person}"
+msgstr ""
+
+#: ../server/src/lib/alerts.ts
+msgid "Given back to its owner."
 msgstr ""
 
 #: src/Gone.tsx
@@ -7485,6 +7612,10 @@ msgstr ""
 
 #: src/Tracking.tsx
 msgid "Gone"
+msgstr ""
+
+#: src/Automations.tsx
+msgid "Gone things let go of what's open"
 msgstr ""
 
 #: src/Tracking.tsx
@@ -7647,6 +7778,10 @@ msgstr ""
 
 #: src/Reminders.tsx
 msgid "Hear about filters, servicing and warranties about to end, when it matters. Just for you."
+msgstr ""
+
+#: src/Automations.tsx
+msgid "Hear about what others in the household do as it happens — never what you did yourself. It comes where your reminders do. Just for you."
 msgstr ""
 
 #: src/lib/words.ts
@@ -8017,6 +8152,7 @@ msgstr ""
 msgid "In {0}"
 msgstr ""
 
+#: ../server/src/lib/alerts.ts
 #: ../server/src/lib/item-sheet.ts
 msgid "in {box}"
 msgstr ""
@@ -8129,6 +8265,10 @@ msgstr ""
 
 #: src/ItemSearch.tsx
 msgid "In this item"
+msgstr ""
+
+#: src/Automations.tsx
+msgid "In this place (and inside it)"
 msgstr ""
 
 #: src/Inbox.tsx
@@ -8282,6 +8422,10 @@ msgstr ""
 
 #: src/ReadingServers.tsx
 msgid "It asks for a user name and password"
+msgstr ""
+
+#: ../server/src/lib/alerts.ts
+msgid "It came from {person}."
 msgstr ""
 
 #: src/Connect.tsx
@@ -8459,6 +8603,10 @@ msgstr ""
 
 #: src/Offline.tsx
 msgid "it's on several things — which?"
+msgstr ""
+
+#: ../server/src/lib/alerts.ts
+msgid "It's on the shopping list."
 msgstr ""
 
 #: src/Loans.tsx
@@ -8958,8 +9106,16 @@ msgstr ""
 msgid "Lending"
 msgstr ""
 
+#: src/Automations.tsx
+msgid "Lending something without a due date gives it one, so you and the borrower get reminded. You can still clear it."
+msgstr ""
+
 #: src/Everything.tsx
 msgid "Lent"
+msgstr ""
+
+#: ../server/src/lib/alerts.ts
+msgid "Lent {name} to {person}"
 msgstr ""
 
 #: src/AttentionBell.tsx
@@ -8976,6 +9132,10 @@ msgstr ""
 #: ../server/src/lib/digest.ts
 #: src/Loans.tsx
 msgid "Lent out"
+msgstr ""
+
+#: src/Automations.tsx
+msgid "Lent things are due back"
 msgstr ""
 
 #: src/Everything.tsx
@@ -9225,6 +9385,10 @@ msgstr ""
 msgid "Lost your phone? Use a backup code"
 msgstr ""
 
+#: ../server/src/lib/alerts.ts
+msgid "Lost."
+msgstr ""
+
 #: src/Collectibles.tsx
 msgid "lowest for sale on Discogs now"
 msgstr ""
@@ -9286,6 +9450,10 @@ msgstr ""
 
 #: src/Webhooks.tsx
 msgid "Maintenance is due within a week"
+msgstr ""
+
+#: src/Webhooks.tsx
+msgid "Maintenance is marked done"
 msgstr ""
 
 #: src/Webhooks.tsx
@@ -9372,6 +9540,10 @@ msgstr ""
 msgid "Marked as found"
 msgstr ""
 
+#: ../server/src/lib/alerts.ts
+msgid "Marked by {person}."
+msgstr ""
+
 #: src/Maintenance.tsx
 msgid "Marked done, but the files couldn't be added ({reason}). Add them from the task's Done before list."
 msgstr ""
@@ -9382,6 +9554,10 @@ msgstr ""
 
 #: src/Cards.tsx
 msgid "Market prices for ungraded cards (TCGplayer in dollars, Cardmarket in euros)."
+msgstr ""
+
+#: src/Automations.tsx
+msgid "Marking a thing sold, given away or lost ends its loan and takes it out of its kits."
 msgstr ""
 
 #: src/Maintenance.tsx
@@ -9566,6 +9742,14 @@ msgstr ""
 msgid "Moved {name} here."
 msgstr ""
 
+#: src/lib/last-scanned.ts
+msgid "Moved {when}"
+msgstr ""
+
+#: src/lib/last-scanned.ts
+msgid "Moved {when} by {person}"
+msgstr ""
+
 #: src/MoveHere.tsx
 msgid "Moved here"
 msgstr ""
@@ -9590,6 +9774,10 @@ msgstr ""
 #: src/Nav.tsx
 #: src/Server.tsx
 msgid "Movies & TV"
+msgstr ""
+
+#: src/Automations.tsx
+msgid "Moving a thing counts as seeing it"
 msgstr ""
 
 #: src/MoveHere.tsx
@@ -9820,6 +10008,10 @@ msgstr ""
 msgid "Next due"
 msgstr ""
 
+#: ../server/src/lib/alerts.ts
+msgid "Next due {date}."
+msgstr ""
+
 #: src/Maintenance.tsx
 msgid "Next due by date"
 msgstr ""
@@ -10041,6 +10233,10 @@ msgstr ""
 
 #: src/ItemPage.tsx
 msgid "No photos yet. A photo makes it easy to recognise later."
+msgstr ""
+
+#: ../server/src/lib/alerts.ts
+msgid "no place"
 msgstr ""
 
 #: src/CardScan.tsx
@@ -10717,6 +10913,10 @@ msgstr ""
 msgid "Nothing was shared"
 msgstr ""
 
+#: src/Automations.tsx
+msgid "Nothing will arrive yet: turn on push on this device under Reminders, or add another app below."
+msgstr ""
+
 #: src/Ebay.tsx
 msgid "Nothing with this barcode is listed on eBay right now."
 msgstr ""
@@ -10747,6 +10947,10 @@ msgstr ""
 
 #: src/Setup.tsx
 msgid "Notifications on this device, or the tasks in your calendar."
+msgstr ""
+
+#: ../server/src/lib/alerts.ts
+msgid "Now {count}."
 msgstr ""
 
 #: src/Usage.tsx
@@ -11031,6 +11235,10 @@ msgstr ""
 
 #: src/PhotoViewer.tsx
 msgid "Only a small copy of this photo is kept."
+msgstr ""
+
+#: src/Automations.tsx
+msgid "Only about things…"
 msgstr ""
 
 #: src/Server.tsx
@@ -11767,6 +11975,10 @@ msgstr ""
 #: src/Duplicates.tsx
 #: src/Nav.tsx
 msgid "Possible duplicates"
+msgstr ""
+
+#: ../server/src/lib/alerts.ts
+msgid "Possible recall: {name}"
 msgstr ""
 
 #: ../server/src/lib/attention.ts
@@ -12744,6 +12956,14 @@ msgstr ""
 
 #: src/Stock.tsx
 msgid "Restock (put in)"
+msgstr ""
+
+#: src/Automations.tsx
+msgid "Restocking is buying"
+msgstr ""
+
+#: src/Automations.tsx
+msgid "Restocking something with a \"keep at least\" that was on the shopping list sets its purchase date to that day — for filters and batteries, not a set of chairs."
 msgstr ""
 
 #: src/Deleted.tsx
@@ -13911,6 +14131,10 @@ msgstr ""
 msgid "Small pictures (thumbnails) missing from the file store — those things show no picture in lists."
 msgstr ""
 
+#: src/Automations.tsx
+msgid "Small things Ferret can do by itself after a change. Each is written into the thing's history, like a change you made."
+msgstr ""
+
 #: src/Product.tsx
 msgid "Smaller"
 msgstr ""
@@ -13966,6 +14190,10 @@ msgstr ""
 msgid "Sold on"
 msgstr ""
 
+#: ../server/src/lib/alerts.ts
+msgid "Sold."
+msgstr ""
+
 #: src/PayOff.tsx
 msgid "Some policies limit these."
 msgstr ""
@@ -13984,6 +14212,10 @@ msgstr ""
 msgid "Someone — hopefully you — asked to reset your Ferret password."
 msgstr ""
 
+#: src/Automations.tsx
+msgid "Someone adds a thing"
+msgstr ""
+
 #: ../server/src/jobs/unlock.ts
 msgid "Someone asked to clear the wrong-password count on your Ferret account, so you can sign in again straight away."
 msgstr ""
@@ -13998,6 +14230,30 @@ msgstr ""
 
 #: ../server/src/jobs/security-alert.ts
 msgid "Someone is trying your Ferret password"
+msgstr ""
+
+#: src/Automations.tsx
+msgid "Someone lends or borrows something"
+msgstr ""
+
+#: src/Automations.tsx
+msgid "Someone marks a thing sold, given away or lost"
+msgstr ""
+
+#: src/Automations.tsx
+msgid "Someone marks maintenance done"
+msgstr ""
+
+#: src/Automations.tsx
+msgid "Someone moves a thing"
+msgstr ""
+
+#: src/Automations.tsx
+msgid "Someone packs a kit"
+msgstr ""
+
+#: src/Automations.tsx
+msgid "Someone unpacks a kit"
 msgstr ""
 
 #: src/Loans.tsx
@@ -14026,11 +14282,32 @@ msgid "Something in it changed after it was signed. Only import it if you made t
 msgstr ""
 
 #: src/Webhooks.tsx
+msgid "Something is lent or borrowed"
+msgstr ""
+
+#: src/Automations.tsx
+msgid "Something is restocked"
+msgstr ""
+
+#: src/Webhooks.tsx
+msgid "Something is restocked (off the shopping list)"
+msgstr ""
+
+#: src/Automations.tsx
+#: src/Webhooks.tsx
+msgid "Something lent or borrowed is back"
+msgstr ""
+
+#: src/Webhooks.tsx
 msgid "Something lent or borrowed is due back"
 msgstr ""
 
 #: src/Webhooks.tsx
 msgid "Something runs low (onto the shopping list)"
+msgstr ""
+
+#: src/Automations.tsx
+msgid "Something runs low or out"
 msgstr ""
 
 #: src/Kits.tsx
@@ -14214,6 +14491,10 @@ msgstr ""
 
 #: src/Bikes.tsx
 msgid "stolen {when}"
+msgstr ""
+
+#: ../server/src/lib/alerts.ts
+msgid "Stolen."
 msgstr ""
 
 #: src/Series.tsx
@@ -14458,6 +14739,10 @@ msgstr ""
 msgid "Task"
 msgstr ""
 
+#: src/Automations.tsx
+msgid "Tell me right away"
+msgstr ""
+
 #: src/Series.tsx
 msgid "Tell me when a new one comes out"
 msgstr ""
@@ -14689,6 +14974,10 @@ msgstr ""
 
 #: src/Reading.tsx
 msgid "The household this year"
+msgstr ""
+
+#: src/Automations.tsx
+msgid "The household's owner and admins change these."
 msgstr ""
 
 #: src/PlanUsage.tsx
@@ -15139,6 +15428,10 @@ msgstr ""
 #: ../server/src/lib/item-sheet.ts
 #: src/Gone.tsx
 msgid "Thrown out"
+msgstr ""
+
+#: ../server/src/lib/alerts.ts
+msgid "Thrown out."
 msgstr ""
 
 #: src/ImportCsv.tsx
@@ -16212,6 +16505,10 @@ msgstr ""
 msgid "What to look up"
 msgstr ""
 
+#: src/Automations.tsx
+msgid "What to tell you about"
+msgstr ""
+
 #: src/Repairs.tsx
 msgid "What was done"
 msgstr ""
@@ -16261,6 +16558,10 @@ msgstr ""
 
 #: src/Server.tsx
 msgid "When phones, tablets, watches, e-readers and the like stop getting security updates, from endoflife.date. A thing that looks like one of its devices is offered on its page to confirm; once confirmed, the bell warns 90 days before its updates stop. Ferret downloads endoflife.date's public device lists once a day — nothing about your things is sent."
+msgstr ""
+
+#: src/Automations.tsx
+msgid "When someone moves a thing to another place or box, \"Last seen\" becomes that moment. Things carried along inside a box don't count."
 msgstr ""
 
 #: src/Webhooks.tsx
@@ -16559,6 +16860,10 @@ msgstr ""
 
 #: src/Templates.tsx
 msgid "With tags"
+msgstr ""
+
+#: src/Automations.tsx
+msgid "With this tag"
 msgstr ""
 
 #: src/PayOff.tsx
