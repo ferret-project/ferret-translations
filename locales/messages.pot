@@ -2565,6 +2565,10 @@ msgstr ""
 msgid "A friendly reminder from {who}"
 msgstr ""
 
+#: src/Webhooks.tsx
+msgid "A header of its own (optional)"
+msgstr ""
+
 #: ../server/src/jobs/security-alert.ts
 msgid "a household"
 msgstr ""
@@ -6436,6 +6440,10 @@ msgstr ""
 msgid "Embedding everything again. Until it's done, smart search finds only the things already embedded; keyword search works as usual."
 msgstr ""
 
+#: src/Webhooks.tsx
+msgid "Empty the name to stop sending it."
+msgstr ""
+
 #: src/Boxes.tsx
 msgid "Empty."
 msgstr ""
@@ -7212,6 +7220,10 @@ msgstr ""
 msgid "For a place (optional)"
 msgstr ""
 
+#: src/Webhooks.tsx
+msgid "For a receiver that wants a fixed header besides the signature, like n8n's Header Auth or a bearer token. Its value is kept encrypted and isn't shown again."
+msgstr ""
+
 #: src/Maintenance.tsx
 msgid "For an item"
 msgstr ""
@@ -7770,6 +7782,10 @@ msgstr ""
 
 #: src/StarterTasks.tsx
 msgid "Have the chimney inspected"
+msgstr ""
+
+#: src/Webhooks.tsx
+msgid "Header name"
 msgstr ""
 
 #: src/lib/words.ts
@@ -9038,6 +9054,10 @@ msgstr ""
 
 #: src/Webhooks.tsx
 msgid "Leave blank to keep {host}"
+msgstr ""
+
+#: src/Webhooks.tsx
+msgid "Leave blank to keep it"
 msgstr ""
 
 #: src/Paperless.tsx
@@ -16105,6 +16125,7 @@ msgstr ""
 #: src/Everything.tsx
 #: src/Replacements.tsx
 #: src/Report.tsx
+#: src/Webhooks.tsx
 msgid "Value"
 msgstr ""
 
