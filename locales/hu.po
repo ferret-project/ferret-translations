@@ -275,6 +275,12 @@ msgstr ""
 "A(z) „{find}” nem szerepel a fájl szövegében — lehet, hogy szkennelt "
 "dokumentum."
 
+#: src/lib/holidays.ts
+msgid ""
+"\"Life's most persistent and urgent question is, 'What are you doing for "
+"others?'\" — Martin Luther King Jr."
+msgstr ""
+
 #: src/MusicScan.tsx
 msgid "({found} found)"
 msgstr "({found} találat)"
@@ -2992,11 +2998,29 @@ msgstr ""
 "tanúsítványa PEM-formátumban (<0>-----BEGIN CERTIFICATE-----</0>). Soha ne a "
 "privát kulcsot add meg."
 
+#: src/lib/holidays.ts
+msgid "A clean house welcomes good luck. Ferret's here for the tidying."
+msgstr ""
+
 #: src/Setup.tsx
 #, fuzzy
 #| msgid "All collections"
 msgid "A collection"
 msgstr "Minden gyűjtemény"
+
+#: src/lib/holidays.ts
+msgid ""
+"A day of service. Coats, blankets and canned food you don't use could warm "
+"someone else this week."
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "A day off, well earned. The to-do list can wait until tomorrow."
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "A day to remember, reflect and celebrate together."
+msgstr ""
 
 #: src/Webhooks.tsx
 msgid "A device's security updates stop within 90 days"
@@ -3105,6 +3129,11 @@ msgstr ""
 #: src/Listing.tsx
 msgid "A listing for {name}"
 msgstr "Hirdetés ehhez: {name}"
+
+#: src/lib/holidays.ts
+msgid ""
+"A long weekend: a good time to sort the garage. Or not. Ferret won't tell."
+msgstr ""
 
 #: src/Demo.tsx
 msgid ""
@@ -4410,6 +4439,14 @@ msgstr "Egy Apprise URL, például ntfys://ntfy.sh/your-topic"
 msgid "An estimate — check a current price before relying on it."
 msgstr "Ez csak becslés. Mielőtt alapoznál rá, ellenőrizd az aktuális árat."
 
+#: src/lib/holidays.ts
+msgid "An extra hour! Spend a minute of it testing the smoke alarms."
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "An hour less sleep, a good day to test the smoke alarms."
+msgstr ""
+
 #: src/AuthLayout.tsx
 msgid "An insurance report ready the day you need one."
 msgstr "Biztosítási kimutatás, amikor csak szükséged van rá."
@@ -4486,6 +4523,12 @@ msgstr "Másik kód (csomag vonalkódja, tároló címkéje…)"
 
 #: src/ImportCsv.tsx
 msgid "Another file"
+msgstr "Egy másik fájl"
+
+#: src/Overview.tsx
+#, fuzzy
+#| msgid "Another file"
+msgid "Another greeting"
 msgstr "Egy másik fájl"
 
 #: src/ReadingServers.tsx
@@ -4960,6 +5003,14 @@ msgstr ""
 msgid "Before the first freeze"
 msgstr "Az első fagy előtt"
 
+#: src/lib/holidays.ts
+msgid "Before you buy another extension cord, check: you might own four."
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Before you buy, check: maybe someone in the house already has one."
+msgstr ""
+
 #: src/lib/words.ts
 msgid "bicycle"
 msgstr "kerékpár"
@@ -4994,6 +5045,11 @@ msgstr "Üres QR-címkék"
 #: src/lib/words.ts
 msgid "boiler"
 msgstr "kazán"
+
+#: src/lib/holidays.ts
+msgid ""
+"Boo! Did Ferret scare you? Your decorations are in the attic, by the way."
+msgstr ""
 
 #: src/Collectibles.tsx
 msgid "Book"
@@ -5382,6 +5438,14 @@ msgstr ""
 "CD-k és hanglemezek egymás után: a Ferret mindegyikre rákeres a MusicBrainz "
 "adatbázisában"
 
+#: src/lib/holidays.ts
+msgid "Celebrating family, community and culture, one candle at a time."
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Celebrating freedom, and the people who never stopped fighting for it."
+msgstr ""
+
 #: src/Labels.tsx
 msgid "Center on the page"
 msgstr "Középre igazítás az oldalon"
@@ -5544,6 +5608,10 @@ msgstr ""
 "értesítések között jelzi. Ehhez a tárgyak márkanevét küldi el a CPSC-nek "
 "(saferproducts.gov), márkánként legfeljebb hetente egyszer; más adatot nem "
 "küld."
+
+#: src/lib/holidays.ts
+msgid "Cheers to a year of finding things on the first try."
+msgstr ""
 
 #: src/Fields.tsx
 msgid "Choices"
@@ -5773,8 +5841,21 @@ msgstr "A(z) {serviceName} hiba törlése"
 msgid "Client certificates"
 msgstr "Ügyféltanúsítványok"
 
+#: src/lib/holidays.ts
+msgid "Clocks changed? So should the smoke alarm batteries."
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Clocks fell back"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Clocks sprang forward"
+msgstr ""
+
 #: src/DocumentViewer.tsx src/Everything.tsx src/Maintenance.tsx src/Modal.tsx
-#: src/PhotoViewer.tsx src/Series.tsx src/Shares.tsx src/Videos.tsx
+#: src/Overview.tsx src/PhotoViewer.tsx src/Series.tsx src/Shares.tsx
+#: src/Videos.tsx
 msgid "Close"
 msgstr "Bezárás"
 
@@ -6297,6 +6378,10 @@ msgstr "Elintézve"
 #: src/Claims.tsx
 msgid "deductible, shipping…"
 msgstr "önrész, szállítás…"
+
+#: src/lib/holidays.ts
+msgid "Deep breaths. Next year, add receipts as you go and today is easy."
+msgstr ""
 
 #: src/Server.tsx
 msgid "Default ({size})"
@@ -7142,6 +7227,10 @@ msgstr "szerkesztve"
 msgid "EIA API key"
 msgstr "EIA API-kulcs"
 
+#: src/lib/holidays.ts
+msgid "Eight nights of light, and Ferret always knows where the candles are."
+msgstr ""
+
 #: src/Providers.tsx
 msgid "Electrician"
 msgstr "Villanyszerelő"
@@ -7259,6 +7348,11 @@ msgstr "Ma véget ér"
 #: src/Server.tsx
 msgid "ENERGY STAR look-ups"
 msgstr "ENERGY STAR-keresések"
+
+#: src/lib/holidays.ts
+msgid ""
+"Enjoy the fireworks, and keep the pets (and ferrets) safe and calm inside."
+msgstr ""
 
 #: src/FuelEconomy.tsx
 msgid "EPA's estimate at US average prices, for {miles} miles a year"
@@ -7695,6 +7789,10 @@ msgid "Ferret can't use the microphone — check the browser's permission"
 msgstr ""
 "A Ferret nem tudja használni a mikrofont – ellenőrizd a böngésző engedélyeit"
 
+#: src/lib/holidays.ts
+msgid "Ferret checked his list twice. Everything's where it should be."
+msgstr ""
+
 #: src/ShareIn.tsx
 msgid "Ferret couldn't keep what was shared. Try sharing it again."
 msgstr ""
@@ -7745,6 +7843,14 @@ msgstr ""
 "A Ferret automatikusan újrabeágyaz mindent, ha az EMBED_MODEL vagy a "
 "vektortár változik. Az Újraindexelés olyan változáshoz kell, amit nem "
 "érzékel, például azonos modellnév mögött új súlyokhoz."
+
+#: src/lib/holidays.ts
+msgid "Ferret found a four-leaf clover. He's adding it to the inventory."
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Ferret hid your remote. Kidding! It's in the couch cushions. Probably."
+msgstr ""
 
 #: src/App.tsx src/Nav.tsx
 msgid "Ferret home"
@@ -7811,6 +7917,11 @@ msgid "Ferret remembers it: next time anyone scans this code, it knows."
 msgstr ""
 "A Ferret megjegyzi: ha legközelebb valaki beolvassa ezt a kódot, felismeri."
 
+#: src/lib/holidays.ts
+msgid ""
+"Ferret saw his shadow. Six more weeks of knowing where the snow shovel is."
+msgstr ""
+
 #: src/Maintenance.tsx
 msgid "Ferret schedules the next one {every} from this day."
 msgstr "A Ferret ettől a naptól számítva {every} múlva ütemezi a következőt."
@@ -7850,6 +7961,18 @@ msgstr "A Ferret beépített promptja"
 #: src/ImportCsv.tsx
 msgid "Ferret's own export"
 msgstr "A Ferret saját exportja"
+
+#: src/lib/holidays.ts
+msgid "Ferret's packing a donation box today. Got anything to add?"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Ferret's planting a seed today. What will you grow?"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Ferret's tip for the egg hunt: write down where you hide them."
+msgstr ""
 
 #: src/Server.tsx
 msgid "Fetching this week's fuel prices from the EIA…"
@@ -8510,6 +8633,12 @@ msgstr "Visszaadtam"
 msgid "generator"
 msgstr "generátor"
 
+#: src/lib/holidays.ts
+msgid ""
+"George Washington kept careful records of everything at Mount Vernon. Ferret "
+"approves."
+msgstr ""
+
 #. placeholder {0}: c.service
 #: src/Server.tsx
 msgid "Get one free at <0>{0}</0> after signing in."
@@ -8723,9 +8852,25 @@ msgstr "Minősítő: {service}"
 msgid "Graded coins and cards"
 msgstr "Minősített érmék és kártyák"
 
+#: src/lib/holidays.ts
+msgid ""
+"Grateful for good company, good pie, and knowing exactly which box the gravy "
+"boat is in."
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid ""
+"Great deals deserve their receipts. Add them now, thank yourself at return "
+"time."
+msgstr ""
+
 #: src/lib/words.ts
 msgid "grill"
 msgstr "grill"
+
+#: src/lib/holidays.ts
+msgid "Grill, cooler, folding chairs: Ferret knows where the whole cookout is."
+msgstr ""
 
 #: src/Server.tsx
 msgid "Groceries and household goods"
@@ -8754,6 +8899,86 @@ msgstr "Átadás…"
 #: src/Providers.tsx
 msgid "Handyman"
 msgstr "Ezermester"
+
+#: src/lib/holidays.ts
+msgid "Happy April Fools' Day!"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Happy Black Friday!"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Happy Earth Day!"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Happy Easter!"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Happy Father's Day!"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Happy first day of fall!"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Happy Fourth of July!"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Happy Groundhog Day!"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Happy Halloween!"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Happy Hanukkah!"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Happy Juneteenth!"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Happy Kwanzaa!"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Happy Labor Day!"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Happy Lunar New Year!"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Happy Mother's Day!"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Happy New Year!"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Happy Presidents' Day!"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Happy St. Patrick's Day!"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Happy Thanksgiving!"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Happy Valentine's Day!"
+msgstr ""
 
 #: src/Server.tsx
 msgid ""
@@ -8837,6 +9062,14 @@ msgstr "Súgó"
 msgid "Help: {label}"
 msgstr "Súgó: {label}"
 
+#: src/lib/holidays.ts
+msgid "Here's to the fixers, the builders, and the keepers of the toolbox."
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Here's to the people (and things) you'd never want to lose."
+msgstr ""
+
 #: src/Kits.tsx
 msgid "Here's where each thing goes back. Tap Put back as you go."
 msgstr ""
@@ -8889,6 +9122,20 @@ msgstr "Otthoni hálózat · {ip}"
 #: src/Pairing.tsx
 msgid "HomeKit / Matter code"
 msgstr "HomeKit / Matter kód"
+
+#: src/lib/holidays.ts
+msgid "Honoring the fallen, and the families who carry their memory."
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Honoring the veterans in our families and communities today."
+msgstr ""
+
+#: src/lib/holidays.ts
+#, fuzzy
+#| msgid "A thing exported from Ferret"
+msgid "Hoppy Easter from Ferret!"
+msgstr "A Ferretből exportált tárgy"
 
 #: src/Server.tsx
 msgid ""
@@ -9111,6 +9358,12 @@ msgstr ""
 "Ha ez a gyűjtemény könyv- vagy képregénysorozat, a Ferret felsorolhatja az "
 "összes kötetet – a meglévőket és a hiányzókat is –, és értesíthet, ha új "
 "kötet jelenik meg."
+
+#: src/lib/holidays.ts
+msgid ""
+"If today feels like a repeat, at least the car keys are where they were "
+"yesterday."
+msgstr ""
 
 #: ../server/src/app.ts
 msgid ""
@@ -9822,6 +10075,12 @@ msgstr "A miénk"
 msgid "It's ours now…"
 msgstr "Most már a miénk…"
 
+#: src/lib/holidays.ts
+#, fuzzy
+#| msgid "It's a box"
+msgid "It's Tax Day"
+msgstr "Ez egy doboz"
+
 #: src/Kits.tsx
 msgid "It's there"
 msgstr "Megvan"
@@ -10138,6 +10397,10 @@ msgstr "Címkék száma soronként"
 msgid "Labels down"
 msgstr "Címkék száma oszloponként"
 
+#: src/lib/holidays.ts
+msgid "Land of the free, home of the well-organized."
+msgstr ""
+
 #: src/Providers.tsx
 msgid "Landscaper"
 msgstr "Kertépítő"
@@ -10279,6 +10542,10 @@ msgstr "Kilépés ebből a háztartásból"
 #: src/Household.tsx
 msgid "Leave?"
 msgstr "Kilépsz?"
+
+#: src/lib/holidays.ts
+msgid "Leaves are falling; your rake is in the garage. Probably. Ask Ferret."
+msgstr ""
 
 #: src/Overview.tsx
 msgid "Left"
@@ -10644,6 +10911,10 @@ msgstr "Elveszett a telefonod? Használj helyreállító kódot"
 msgid "Lost."
 msgstr "Elveszett"
 
+#: src/lib/holidays.ts
+msgid "Love is never having to ask \"have you seen my keys?\""
+msgstr ""
+
 #: src/Collectibles.tsx
 msgid "lowest for sale on Discogs now"
 msgstr "jelenlegi legalacsonyabb kínálati ár a Discogson"
@@ -10831,6 +11102,10 @@ msgstr ""
 msgid "Marks it done."
 msgstr "Késznek jelöli."
 
+#: src/lib/holidays.ts
+msgid "Martin Luther King Jr. Day"
+msgstr ""
+
 #: src/ItemRow.tsx
 msgid "Matched by meaning"
 msgstr "Jelentés szerint egyeztetve"
@@ -10838,6 +11113,10 @@ msgstr "Jelentés szerint egyeztetve"
 #: src/lib/words.ts
 msgid "mattress"
 msgstr "matrac"
+
+#: src/lib/holidays.ts
+msgid "May your keys always be in the first pocket you check."
+msgstr ""
 
 #: src/Settings.tsx
 msgid "MCP server URL"
@@ -10858,6 +11137,10 @@ msgstr "Mértékegység"
 #: src/Household.tsx
 msgid "Member"
 msgstr "Tag"
+
+#: src/lib/holidays.ts
+msgid "Memorial Day"
+msgstr ""
 
 #: src/Duplicates.tsx
 msgid "Merge"
@@ -10886,6 +11169,10 @@ msgstr "Egyesítés ezzel…"
 #: src/Duplicates.tsx
 msgid "Merge…"
 msgstr "Egyesítés…"
+
+#: src/lib/holidays.ts
+msgid "Merry Christmas!"
+msgstr ""
 
 #: src/lib/words.ts
 msgid "microwave"
@@ -10929,6 +11216,10 @@ msgstr "Modell"
 #: src/QuickAdd.tsx
 msgid "Model {model}"
 msgstr "Modell: {model}"
+
+#: src/lib/holidays.ts
+msgid "Moms were finding lost things long before Ferret came along."
+msgstr ""
 
 #: src/lib/words.ts
 msgid "monitor"
@@ -11256,6 +11547,11 @@ msgstr ""
 "Még nincs Ferret-fiókod? Előbb hozz létre egyet ezzel az e-mail-címmel. Ha "
 "nem erre számítottál, hagyd figyelmen kívül."
 
+#: src/lib/holidays.ts
+msgid ""
+"New year, same you, but now you'll always know where the good scissors are."
+msgstr ""
+
 #: src/Everything.tsx
 msgid "Newest"
 msgstr "Legújabb"
@@ -11545,6 +11841,10 @@ msgstr "Nincs megadva hely"
 #: src/Combobox.tsx
 msgid "No places yet — add them under Places"
 msgstr "Még nincsenek helyek – add hozzá őket a Helyek alatt"
+
+#: src/lib/holidays.ts
+msgid "No pranks here. Everything is exactly where Ferret says it is."
+msgstr ""
 
 #: src/CardScan.tsx
 msgid "No price"
@@ -12918,6 +13218,10 @@ msgstr "Egyéb módok"
 msgid "Out {date}"
 msgstr "Kikerült: {date}"
 
+#: src/lib/holidays.ts
+msgid "Out with the clutter, in with the sunshine."
+msgstr ""
+
 #: src/Overview.tsx
 msgid "Over time"
 msgstr "Időbeli alakulás"
@@ -13155,6 +13459,12 @@ msgstr "PCGS árútmutató ({dollars})"
 #: src/ReadingServers.tsx
 msgid "PDF"
 msgstr "PDF"
+
+#: src/lib/holidays.ts
+msgid ""
+"Peace on earth, and the tape, scissors and spare batteries exactly where you "
+"left them."
+msgstr ""
 
 #: src/PlanUsage.tsx
 msgid "People"
@@ -14037,6 +14347,10 @@ msgstr ""
 "A Paperlessben megjelölt nyugták és kézikönyvek — mindegyik új tárgy lesz "
 "vagy meglévőhöz kerül."
 
+#: src/lib/holidays.ts
+msgid "Receipts in order? Ferret's been keeping them."
+msgstr ""
+
 #: src/ItemPage.tsx
 msgid "Receipts, manuals and warranties go here."
 msgstr "A nyugták, kézikönyvek és garanciák ide kerülnek."
@@ -14489,6 +14803,11 @@ msgstr "Hivatkozás visszaállítása"
 msgid "Reset to default"
 msgstr "Alapértelmezés visszaállítása"
 
+#: src/lib/holidays.ts
+msgid ""
+"Resolution idea: one shelf a week. By December, Ferret knows the whole house."
+msgstr ""
+
 #: ../server/src/lib/item-sheet.ts src/Claims.tsx
 msgid "Resolved"
 msgstr "Lezárva"
@@ -14699,6 +15018,12 @@ msgstr "A szobák helye"
 #: src/Places.tsx
 msgid "Rooms, closets, shelves, boxes — as fine as you like"
 msgstr "Szobák, gardróbok, polcok, dobozok – ahogy tetszik"
+
+#: src/lib/holidays.ts
+msgid ""
+"Roses are red, boxes are brown, Ferret knows where every last thing can be "
+"found."
+msgstr ""
 
 #: src/Webhooks.tsx
 msgid "Rotate"
@@ -15408,6 +15733,10 @@ msgstr ""
 msgid "Sheets (any printer)"
 msgstr "Címkeívek (bármilyen nyomtatóhoz)"
 
+#: src/lib/holidays.ts
+msgid "Shop smart: Ferret remembers what you already have."
+msgstr ""
+
 #: src/Overview.tsx
 msgid "Shopping"
 msgstr "Vásárlás"
@@ -15806,6 +16135,10 @@ msgstr ""
 "Központi Bank árfolyamait naponta egyszer kéri le a Frankfurter "
 "szolgáltatásból (frankfurter.dev) – senkiről sem küld adatot."
 
+#: src/lib/holidays.ts
+msgid "Some things are fun to hunt for. Your passport isn't one of them."
+msgstr ""
+
 #: src/History.tsx src/Overview.tsx src/Shared.tsx
 msgid "Someone"
 msgstr "Valaki"
@@ -16010,6 +16343,17 @@ msgstr "tavasz"
 #: src/StarterTasks.tsx
 msgid "Spring and fall"
 msgstr "Tavasz és ősz"
+
+#: src/lib/holidays.ts
+msgid ""
+"Spring cleaning season: everything you dust off, Ferret can keep track of."
+msgstr ""
+
+#: src/lib/holidays.ts
+#, fuzzy
+#| msgid "Signing secret"
+msgid "Spring is here!"
+msgstr "Titkos aláírókulcs"
 
 #: src/PhotoCrop.tsx
 msgid "Square (as photos show in lists)"
@@ -16229,6 +16573,14 @@ msgstr "Javaslatok a fájlokból"
 msgid "sump pump"
 msgstr "zsomp-/aknaszivattyú"
 
+#: src/lib/holidays.ts
+msgid "Swap the snow boots for sandals, and tell Ferret where the boots went."
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Sweater weather! Ferret knows which box they're in."
+msgstr ""
+
 #: src/App.tsx
 msgid "Switch household"
 msgstr "Háztartásváltás"
@@ -16443,6 +16795,14 @@ msgstr "Füst- és CO-érzékelők tesztelése"
 msgid "Test the sump pump"
 msgstr "Aknaszivattyú tesztelése"
 
+#: src/lib/holidays.ts
+msgid "Thank you to everyone who has served."
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Thankful for you, and for every lid that matches its container."
+msgstr ""
+
 #: src/Loans.tsx
 msgid "Thanks — {owner} knows it's back. No more reminders."
 msgstr ""
@@ -16578,6 +16938,12 @@ msgstr ""
 "Az általa ismert készülékek, tévék, hangszórók, kamerák és hálózati "
 "felszerelések – gyártójukkal, modelljükkel és helyiségükkel."
 
+#: src/lib/holidays.ts
+msgid ""
+"The best gifts come with a receipt. Snap a photo of it before the wrapping "
+"paper goes out."
+msgstr ""
+
 #: src/Inbox.tsx
 msgid "the box"
 msgstr "a doboz"
@@ -16679,6 +17045,12 @@ msgstr ""
 msgid ""
 "The first says \"Good signature\"; the second says \"OK\" for every file."
 msgstr "Az első eredménye „Good signature”, a második minden fájlnál „OK”."
+
+#: src/lib/holidays.ts
+msgid ""
+"The greenest thing is the one you already own. Repair it, lend it, or pass "
+"it on."
+msgstr ""
 
 #: src/Server.tsx
 msgid "The help's Server check page says what to do about each."
@@ -16804,6 +17176,11 @@ msgstr "Új jelszó még egyszer"
 msgid "The same thing added twice? Merge or keep both"
 msgstr ""
 "Kétszer szerepel ugyanaz a tárgy? Egyesítsd őket, vagy tartsd meg mindkettőt"
+
+#: src/lib/holidays.ts
+msgid ""
+"The scariest thing tonight? Not knowing where last year's costumes went."
+msgstr ""
 
 #: src/Server.tsx
 msgid ""
@@ -17340,6 +17717,10 @@ msgstr ""
 "A bejelölt módosításokat a Ferret alkalmazza; a többit változatlanul hagyja, "
 "és nem ajánlja fel újra."
 
+#: src/lib/holidays.ts
+msgid "Time to check the furnace filter before the cold sets in."
+msgstr ""
+
 #: src/TimeZone.tsx
 msgid "Time zone"
 msgstr "Időzóna"
@@ -17397,6 +17778,15 @@ msgstr ""
 msgid "To confirm"
 msgstr "Jóváhagyásra vár"
 
+#: src/lib/holidays.ts
+msgid ""
+"To every dad who has asked \"who borrowed my tape measure?\": Ferret knows."
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "To everyone who has always known where everything is: thank you."
+msgstr ""
+
 #: ../server/src/lib/email-verification.ts
 msgid ""
 "To finish setting up your Ferret account, confirm this is your email "
@@ -17442,6 +17832,14 @@ msgstr ""
 #: src/Life.tsx src/MaintenanceCalendar.tsx src/Overview.tsx
 msgid "Today"
 msgstr "Ma"
+
+#: src/lib/holidays.ts
+msgid "Today we remember those who gave everything."
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Today's to-do list: eat, nap, repeat. Ferret's got the rest."
+msgstr ""
 
 #: src/Server.tsx
 msgid "tomorrow at {time}"
@@ -17503,6 +17901,10 @@ msgstr "Gyűjtőkártya"
 #: src/Server.tsx
 msgid "Trading cards"
 msgstr "Gyűjtőkártyák"
+
+#: src/lib/holidays.ts
+msgid "Trick or treat! Ferret's keeping an eye on the candy stash."
+msgstr ""
 
 #: src/Demo.tsx
 msgid "Tried"
@@ -18045,6 +18447,10 @@ msgstr "Nagyon szép (VF)"
 #: src/Collectibles.tsx
 msgid "Very good (VG)"
 msgstr "Nagyon jó (VG)"
+
+#: src/lib/holidays.ts
+msgid "Veterans Day"
+msgstr ""
 
 #: ../server/src/lib/item-sheet.ts
 msgid "Video"
@@ -18760,6 +19166,10 @@ msgstr "Kinél van"
 msgid "Who it's for (just for you)"
 msgstr "Kinek szól (csak neked)"
 
+#: src/lib/holidays.ts
+msgid "Who needs luck when you know where everything is?"
+msgstr ""
+
 #: src/Providers.tsx
 msgid "Who works on your home?"
 msgstr "Ki dolgozik az otthonodban?"
@@ -18799,6 +19209,18 @@ msgstr "Wi-Fi-router"
 #: src/lib/words.ts
 msgid "window air conditioner"
 msgstr "ablakklíma"
+
+#: src/lib/holidays.ts
+msgid "Wishing you a year of good fortune, good health, and nothing lost."
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Wishing you and yours a joyful Kwanzaa."
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Wishing you warm nights, bright lights and plenty of latkes."
+msgstr ""
 
 #: ../server/src/lib/digest.ts src/Loans.tsx
 msgid "With {person} since {since}"
@@ -19055,6 +19477,10 @@ msgid ""
 msgstr ""
 "Te vagy a szerver adminisztrátora. Előbb add át ezt a szerepet valaki másnak "
 "(Beállítások → Szerver)."
+
+#: src/lib/holidays.ts
+msgid "You've worked hard. Today, let Ferret do the remembering."
+msgstr ""
 
 #: src/Links.tsx
 msgid "Your {market} listing"

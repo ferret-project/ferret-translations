@@ -263,6 +263,12 @@ msgstr ""
 msgid "“{find}” isn't in this file's text — it may be a scan."
 msgstr ""
 
+#: src/lib/holidays.ts
+msgid ""
+"\"Life's most persistent and urgent question is, 'What are you doing for "
+"others?'\" — Martin Luther King Jr."
+msgstr ""
+
 #: src/MusicScan.tsx
 msgid "({found} found)"
 msgstr ""
@@ -2692,8 +2698,26 @@ msgid ""
 "in PEM form (<0>-----BEGIN CERTIFICATE-----</0>). Never its private key."
 msgstr ""
 
+#: src/lib/holidays.ts
+msgid "A clean house welcomes good luck. Ferret's here for the tidying."
+msgstr ""
+
 #: src/Setup.tsx
 msgid "A collection"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid ""
+"A day of service. Coats, blankets and canned food you don't use could warm "
+"someone else this week."
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "A day off, well earned. The to-do list can wait until tomorrow."
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "A day to remember, reflect and celebrate together."
 msgstr ""
 
 #: src/Webhooks.tsx
@@ -2774,6 +2798,11 @@ msgstr ""
 
 #: src/Listing.tsx
 msgid "A listing for {name}"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid ""
+"A long weekend: a good time to sort the garage. Or not. Ferret won't tell."
 msgstr ""
 
 #: src/Demo.tsx
@@ -3950,6 +3979,14 @@ msgstr ""
 msgid "An estimate — check a current price before relying on it."
 msgstr ""
 
+#: src/lib/holidays.ts
+msgid "An extra hour! Spend a minute of it testing the smoke alarms."
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "An hour less sleep, a good day to test the smoke alarms."
+msgstr ""
+
 #: src/AuthLayout.tsx
 msgid "An insurance report ready the day you need one."
 msgstr ""
@@ -4023,6 +4060,10 @@ msgstr ""
 
 #: src/ImportCsv.tsx
 msgid "Another file"
+msgstr ""
+
+#: src/Overview.tsx
+msgid "Another greeting"
 msgstr ""
 
 #: src/ReadingServers.tsx
@@ -4452,6 +4493,14 @@ msgstr ""
 msgid "Before the first freeze"
 msgstr ""
 
+#: src/lib/holidays.ts
+msgid "Before you buy another extension cord, check: you might own four."
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Before you buy, check: maybe someone in the house already has one."
+msgstr ""
+
 #: src/lib/words.ts
 msgid "bicycle"
 msgstr ""
@@ -4480,6 +4529,11 @@ msgstr ""
 
 #: src/lib/words.ts
 msgid "boiler"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid ""
+"Boo! Did Ferret scare you? Your decorations are in the attic, by the way."
 msgstr ""
 
 #: src/Collectibles.tsx
@@ -4844,6 +4898,14 @@ msgstr ""
 msgid "CDs and records, one after another: Ferret looks each up on MusicBrainz"
 msgstr ""
 
+#: src/lib/holidays.ts
+msgid "Celebrating family, community and culture, one candle at a time."
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Celebrating freedom, and the people who never stopped fighting for it."
+msgstr ""
+
 #: src/Labels.tsx
 msgid "Center on the page"
 msgstr ""
@@ -4992,6 +5054,10 @@ msgid ""
 "recalls, daily, and says when one matches — on the thing's page and in the "
 "bell. To do that, the brands people own are sent to the CPSC "
 "(saferproducts.gov), each at most once a week; nothing else is."
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Cheers to a year of finding things on the first try."
 msgstr ""
 
 #: src/Fields.tsx
@@ -5210,8 +5276,21 @@ msgstr ""
 msgid "Client certificates"
 msgstr ""
 
+#: src/lib/holidays.ts
+msgid "Clocks changed? So should the smoke alarm batteries."
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Clocks fell back"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Clocks sprang forward"
+msgstr ""
+
 #: src/DocumentViewer.tsx src/Everything.tsx src/Maintenance.tsx src/Modal.tsx
-#: src/PhotoViewer.tsx src/Series.tsx src/Shares.tsx src/Videos.tsx
+#: src/Overview.tsx src/PhotoViewer.tsx src/Series.tsx src/Shares.tsx
+#: src/Videos.tsx
 msgid "Close"
 msgstr ""
 
@@ -5717,6 +5796,10 @@ msgstr ""
 
 #: src/Claims.tsx
 msgid "deductible, shipping…"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Deep breaths. Next year, add receipts as you go and today is easy."
 msgstr ""
 
 #: src/Server.tsx
@@ -6515,6 +6598,10 @@ msgstr ""
 msgid "EIA API key"
 msgstr ""
 
+#: src/lib/holidays.ts
+msgid "Eight nights of light, and Ferret always knows where the candles are."
+msgstr ""
+
 #: src/Providers.tsx
 msgid "Electrician"
 msgstr ""
@@ -6614,6 +6701,11 @@ msgstr ""
 
 #: src/Server.tsx
 msgid "ENERGY STAR look-ups"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid ""
+"Enjoy the fireworks, and keep the pets (and ferrets) safe and calm inside."
 msgstr ""
 
 #: src/FuelEconomy.tsx
@@ -7000,6 +7092,10 @@ msgstr ""
 msgid "Ferret can't use the microphone — check the browser's permission"
 msgstr ""
 
+#: src/lib/holidays.ts
+msgid "Ferret checked his list twice. Everything's where it should be."
+msgstr ""
+
 #: src/ShareIn.tsx
 msgid "Ferret couldn't keep what was shared. Try sharing it again."
 msgstr ""
@@ -7035,6 +7131,14 @@ msgid ""
 "Ferret embeds everything again by itself when EMBED_MODEL or the vector "
 "store changes. Re-index everything is for a change it can't see, like new "
 "weights under the same model name."
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Ferret found a four-leaf clover. He's adding it to the inventory."
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Ferret hid your remote. Kidding! It's in the couch cushions. Probably."
 msgstr ""
 
 #: src/App.tsx src/Nav.tsx
@@ -7088,6 +7192,11 @@ msgstr ""
 msgid "Ferret remembers it: next time anyone scans this code, it knows."
 msgstr ""
 
+#: src/lib/holidays.ts
+msgid ""
+"Ferret saw his shadow. Six more weeks of knowing where the snow shovel is."
+msgstr ""
+
 #: src/Maintenance.tsx
 msgid "Ferret schedules the next one {every} from this day."
 msgstr ""
@@ -7122,6 +7231,18 @@ msgstr ""
 
 #: src/ImportCsv.tsx
 msgid "Ferret's own export"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Ferret's packing a donation box today. Got anything to add?"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Ferret's planting a seed today. What will you grow?"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Ferret's tip for the egg hunt: write down where you hide them."
 msgstr ""
 
 #: src/Server.tsx
@@ -7734,6 +7855,12 @@ msgstr ""
 msgid "generator"
 msgstr ""
 
+#: src/lib/holidays.ts
+msgid ""
+"George Washington kept careful records of everything at Mount Vernon. Ferret "
+"approves."
+msgstr ""
+
 #. placeholder {0}: c.service
 #: src/Server.tsx
 msgid "Get one free at <0>{0}</0> after signing in."
@@ -7927,8 +8054,24 @@ msgstr ""
 msgid "Graded coins and cards"
 msgstr ""
 
+#: src/lib/holidays.ts
+msgid ""
+"Grateful for good company, good pie, and knowing exactly which box the gravy "
+"boat is in."
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid ""
+"Great deals deserve their receipts. Add them now, thank yourself at return "
+"time."
+msgstr ""
+
 #: src/lib/words.ts
 msgid "grill"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Grill, cooler, folding chairs: Ferret knows where the whole cookout is."
 msgstr ""
 
 #: src/Server.tsx
@@ -7957,6 +8100,86 @@ msgstr ""
 
 #: src/Providers.tsx
 msgid "Handyman"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Happy April Fools' Day!"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Happy Black Friday!"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Happy Earth Day!"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Happy Easter!"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Happy Father's Day!"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Happy first day of fall!"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Happy Fourth of July!"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Happy Groundhog Day!"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Happy Halloween!"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Happy Hanukkah!"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Happy Juneteenth!"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Happy Kwanzaa!"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Happy Labor Day!"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Happy Lunar New Year!"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Happy Mother's Day!"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Happy New Year!"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Happy Presidents' Day!"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Happy St. Patrick's Day!"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Happy Thanksgiving!"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Happy Valentine's Day!"
 msgstr ""
 
 #: src/Server.tsx
@@ -8030,6 +8253,14 @@ msgstr ""
 msgid "Help: {label}"
 msgstr ""
 
+#: src/lib/holidays.ts
+msgid "Here's to the fixers, the builders, and the keepers of the toolbox."
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Here's to the people (and things) you'd never want to lose."
+msgstr ""
+
 #: src/Kits.tsx
 msgid "Here's where each thing goes back. Tap Put back as you go."
 msgstr ""
@@ -8079,6 +8310,18 @@ msgstr ""
 
 #: src/Pairing.tsx
 msgid "HomeKit / Matter code"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Honoring the fallen, and the families who carry their memory."
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Honoring the veterans in our families and communities today."
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Hoppy Easter from Ferret!"
 msgstr ""
 
 #: src/Server.tsx
@@ -8278,6 +8521,12 @@ msgstr ""
 msgid ""
 "If this collection is a book or comic series, Ferret can list every volume — "
 "what you have, what's missing — and tell you when a new one comes out."
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid ""
+"If today feels like a repeat, at least the car keys are where they were "
+"yesterday."
 msgstr ""
 
 #: ../server/src/app.ts
@@ -8894,6 +9143,10 @@ msgstr ""
 msgid "It's ours now…"
 msgstr ""
 
+#: src/lib/holidays.ts
+msgid "It's Tax Day"
+msgstr ""
+
 #: src/Kits.tsx
 msgid "It's there"
 msgstr ""
@@ -9190,6 +9443,10 @@ msgstr ""
 msgid "Labels down"
 msgstr ""
 
+#: src/lib/holidays.ts
+msgid "Land of the free, home of the well-organized."
+msgstr ""
+
 #: src/Providers.tsx
 msgid "Landscaper"
 msgstr ""
@@ -9328,6 +9585,10 @@ msgstr ""
 
 #: src/Household.tsx
 msgid "Leave?"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Leaves are falling; your rake is in the garage. Probably. Ask Ferret."
 msgstr ""
 
 #: src/Overview.tsx
@@ -9653,6 +9914,10 @@ msgstr ""
 msgid "Lost."
 msgstr ""
 
+#: src/lib/holidays.ts
+msgid "Love is never having to ask \"have you seen my keys?\""
+msgstr ""
+
 #: src/Collectibles.tsx
 msgid "lowest for sale on Discogs now"
 msgstr ""
@@ -9827,12 +10092,20 @@ msgstr ""
 msgid "Marks it done."
 msgstr ""
 
+#: src/lib/holidays.ts
+msgid "Martin Luther King Jr. Day"
+msgstr ""
+
 #: src/ItemRow.tsx
 msgid "Matched by meaning"
 msgstr ""
 
 #: src/lib/words.ts
 msgid "mattress"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "May your keys always be in the first pocket you check."
 msgstr ""
 
 #: src/Settings.tsx
@@ -9851,6 +10124,10 @@ msgstr ""
 
 #: src/Household.tsx
 msgid "Member"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Memorial Day"
 msgstr ""
 
 #: src/Duplicates.tsx
@@ -9875,6 +10152,10 @@ msgstr ""
 
 #: src/Duplicates.tsx
 msgid "Merge…"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Merry Christmas!"
 msgstr ""
 
 #: src/lib/words.ts
@@ -9918,6 +10199,10 @@ msgstr ""
 
 #: src/QuickAdd.tsx
 msgid "Model {model}"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Moms were finding lost things long before Ferret came along."
 msgstr ""
 
 #: src/lib/words.ts
@@ -10226,6 +10511,11 @@ msgid ""
 "weren't expecting this, ignore it."
 msgstr ""
 
+#: src/lib/holidays.ts
+msgid ""
+"New year, same you, but now you'll always know where the good scissors are."
+msgstr ""
+
 #: src/Everything.tsx
 msgid "Newest"
 msgstr ""
@@ -10489,6 +10779,10 @@ msgstr ""
 
 #: src/Combobox.tsx
 msgid "No places yet — add them under Places"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "No pranks here. Everything is exactly where Ferret says it is."
 msgstr ""
 
 #: src/CardScan.tsx
@@ -11744,6 +12038,10 @@ msgstr ""
 msgid "Out {date}"
 msgstr ""
 
+#: src/lib/holidays.ts
+msgid "Out with the clutter, in with the sunshine."
+msgstr ""
+
 #: src/Overview.tsx
 msgid "Over time"
 msgstr ""
@@ -11973,6 +12271,12 @@ msgstr ""
 
 #: src/ReadingServers.tsx
 msgid "PDF"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid ""
+"Peace on earth, and the tape, scissors and spare batteries exactly where you "
+"left them."
 msgstr ""
 
 #: src/PlanUsage.tsx
@@ -12777,6 +13081,10 @@ msgid ""
 "goes onto one you have."
 msgstr ""
 
+#: src/lib/holidays.ts
+msgid "Receipts in order? Ferret's been keeping them."
+msgstr ""
+
 #: src/ItemPage.tsx
 msgid "Receipts, manuals and warranties go here."
 msgstr ""
@@ -13197,6 +13505,11 @@ msgstr ""
 msgid "Reset to default"
 msgstr ""
 
+#: src/lib/holidays.ts
+msgid ""
+"Resolution idea: one shelf a week. By December, Ferret knows the whole house."
+msgstr ""
+
 #: ../server/src/lib/item-sheet.ts src/Claims.tsx
 msgid "Resolved"
 msgstr ""
@@ -13397,6 +13710,12 @@ msgstr ""
 
 #: src/Places.tsx
 msgid "Rooms, closets, shelves, boxes — as fine as you like"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid ""
+"Roses are red, boxes are brown, Ferret knows where every last thing can be "
+"found."
 msgstr ""
 
 #: src/Webhooks.tsx
@@ -14073,6 +14392,10 @@ msgstr ""
 msgid "Sheets (any printer)"
 msgstr ""
 
+#: src/lib/holidays.ts
+msgid "Shop smart: Ferret remembers what you already have."
+msgstr ""
+
 #: src/Overview.tsx
 msgid "Shopping"
 msgstr ""
@@ -14429,6 +14752,10 @@ msgid ""
 "day from Frankfurter (frankfurter.dev) — nothing about anyone is sent."
 msgstr ""
 
+#: src/lib/holidays.ts
+msgid "Some things are fun to hunt for. Your passport isn't one of them."
+msgstr ""
+
 #: src/History.tsx src/Overview.tsx src/Shared.tsx
 msgid "Someone"
 msgstr ""
@@ -14602,6 +14929,15 @@ msgstr ""
 
 #: src/StarterTasks.tsx
 msgid "Spring and fall"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid ""
+"Spring cleaning season: everything you dust off, Ferret can keep track of."
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Spring is here!"
 msgstr ""
 
 #: src/PhotoCrop.tsx
@@ -14807,6 +15143,14 @@ msgstr ""
 msgid "sump pump"
 msgstr ""
 
+#: src/lib/holidays.ts
+msgid "Swap the snow boots for sandals, and tell Ferret where the boots went."
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Sweater weather! Ferret knows which box they're in."
+msgstr ""
+
 #: src/App.tsx
 msgid "Switch household"
 msgstr ""
@@ -15004,6 +15348,14 @@ msgstr ""
 msgid "Test the sump pump"
 msgstr ""
 
+#: src/lib/holidays.ts
+msgid "Thank you to everyone who has served."
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Thankful for you, and for every lid that matches its container."
+msgstr ""
+
 #: src/Loans.tsx
 msgid "Thanks — {owner} knows it's back. No more reminders."
 msgstr ""
@@ -15128,6 +15480,12 @@ msgid ""
 "their maker, model and room."
 msgstr ""
 
+#: src/lib/holidays.ts
+msgid ""
+"The best gifts come with a receipt. Snap a photo of it before the wrapping "
+"paper goes out."
+msgstr ""
+
 #: src/Inbox.tsx
 msgid "the box"
 msgstr ""
@@ -15215,6 +15573,12 @@ msgstr ""
 #: ../server/src/lib/item-sheet.ts
 msgid ""
 "The first says \"Good signature\"; the second says \"OK\" for every file."
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid ""
+"The greenest thing is the one you already own. Repair it, lend it, or pass "
+"it on."
 msgstr ""
 
 #: src/Server.tsx
@@ -15326,6 +15690,11 @@ msgstr ""
 
 #: ../server/src/lib/attention.ts
 msgid "The same thing added twice? Merge or keep both"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid ""
+"The scariest thing tonight? Not knowing where last year's costumes went."
 msgstr ""
 
 #: src/Server.tsx
@@ -15781,6 +16150,10 @@ msgid ""
 "not offered again."
 msgstr ""
 
+#: src/lib/holidays.ts
+msgid "Time to check the furnace filter before the cold sets in."
+msgstr ""
+
 #: src/TimeZone.tsx
 msgid "Time zone"
 msgstr ""
@@ -15834,6 +16207,15 @@ msgstr ""
 msgid "To confirm"
 msgstr ""
 
+#: src/lib/holidays.ts
+msgid ""
+"To every dad who has asked \"who borrowed my tape measure?\": Ferret knows."
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "To everyone who has always known where everything is: thank you."
+msgstr ""
+
 #: ../server/src/lib/email-verification.ts
 msgid ""
 "To finish setting up your Ferret account, confirm this is your email "
@@ -15873,6 +16255,14 @@ msgstr ""
 
 #: src/Life.tsx src/MaintenanceCalendar.tsx src/Overview.tsx
 msgid "Today"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Today we remember those who gave everything."
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Today's to-do list: eat, nap, repeat. Ferret's got the rest."
 msgstr ""
 
 #: src/Server.tsx
@@ -15931,6 +16321,10 @@ msgstr ""
 
 #: src/Server.tsx
 msgid "Trading cards"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Trick or treat! Ferret's keeping an eye on the candy stash."
 msgstr ""
 
 #: src/Demo.tsx
@@ -16450,6 +16844,10 @@ msgstr ""
 
 #: src/Collectibles.tsx
 msgid "Very good (VG)"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Veterans Day"
 msgstr ""
 
 #: ../server/src/lib/item-sheet.ts
@@ -17100,6 +17498,10 @@ msgstr ""
 msgid "Who it's for (just for you)"
 msgstr ""
 
+#: src/lib/holidays.ts
+msgid "Who needs luck when you know where everything is?"
+msgstr ""
+
 #: src/Providers.tsx
 msgid "Who works on your home?"
 msgstr ""
@@ -17138,6 +17540,18 @@ msgstr ""
 
 #: src/lib/words.ts
 msgid "window air conditioner"
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Wishing you a year of good fortune, good health, and nothing lost."
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Wishing you and yours a joyful Kwanzaa."
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "Wishing you warm nights, bright lights and plenty of latkes."
 msgstr ""
 
 #: ../server/src/lib/digest.ts src/Loans.tsx
@@ -17371,6 +17785,10 @@ msgstr ""
 msgid ""
 "You're this server's admin. Hand that over to someone else first (Settings → "
 "Server)."
+msgstr ""
+
+#: src/lib/holidays.ts
+msgid "You've worked hard. Today, let Ferret do the remembering."
 msgstr ""
 
 #: src/Links.tsx
