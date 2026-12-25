@@ -5661,7 +5661,7 @@ msgstr "Másik ZIP-fájl kiválasztása"
 msgid "Choose categories"
 msgstr "Válassz kategóriákat"
 
-#: src/CardScan.tsx src/CollectibleScan.tsx src/RoomScan.tsx
+#: src/CardScan.tsx src/CollectibleScan.tsx src/PhotoAdd.tsx src/RoomScan.tsx
 msgid "Choose photos"
 msgstr "Fotók kiválasztása"
 
@@ -6288,6 +6288,12 @@ msgstr "Borítók"
 #: src/Product.tsx
 msgid "Covers — tap one to add it"
 msgstr "Borítók — koppints az egyikre a hozzáadásához"
+
+#: src/Catalog.tsx
+#, fuzzy
+#| msgid "Change {name}"
+msgid "Create \"{name}\""
+msgstr "{name} módosítása"
 
 #: src/App.tsx
 msgid "Create account"
@@ -11671,6 +11677,12 @@ msgid "No categories yet — add them under Categories & tags"
 msgstr "Még nincsenek kategóriák – add hozzá őket a Kategóriák és címkék alatt"
 
 #: src/Catalog.tsx
+#, fuzzy
+#| msgid "No categories yet — add them under Categories & tags"
+msgid "No categories yet — type a name to make one"
+msgstr "Még nincsenek kategóriák – add hozzá őket a Kategóriák és címkék alatt"
+
+#: src/Catalog.tsx
 msgid ""
 "No categories yet. Start with a set made for home insurance, and change it "
 "as you like."
@@ -16661,7 +16673,7 @@ msgstr "Használj fel egyet ebből: {name}"
 msgid "Tailscale · {ip}"
 msgstr "Tailscale · {ip}"
 
-#: src/Offline.tsx src/RoomScan.tsx src/Walkthrough.tsx
+#: src/Offline.tsx src/PhotoAdd.tsx src/RoomScan.tsx src/Walkthrough.tsx
 msgid "Take a photo"
 msgstr "Készíts fényképet"
 

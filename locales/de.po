@@ -5108,7 +5108,7 @@ msgstr ""
 msgid "Choose categories"
 msgstr ""
 
-#: src/CardScan.tsx src/CollectibleScan.tsx src/RoomScan.tsx
+#: src/CardScan.tsx src/CollectibleScan.tsx src/PhotoAdd.tsx src/RoomScan.tsx
 msgid "Choose photos"
 msgstr ""
 
@@ -5708,6 +5708,10 @@ msgstr ""
 
 #: src/Product.tsx
 msgid "Covers — tap one to add it"
+msgstr ""
+
+#: src/Catalog.tsx
+msgid "Create \"{name}\""
 msgstr ""
 
 #: src/App.tsx
@@ -10622,6 +10626,10 @@ msgid "No categories yet — add them under Categories & tags"
 msgstr ""
 
 #: src/Catalog.tsx
+msgid "No categories yet — type a name to make one"
+msgstr ""
+
+#: src/Catalog.tsx
 msgid ""
 "No categories yet. Start with a set made for home insurance, and change it "
 "as you like."
@@ -15224,7 +15232,7 @@ msgstr ""
 msgid "Tailscale · {ip}"
 msgstr ""
 
-#: src/Offline.tsx src/RoomScan.tsx src/Walkthrough.tsx
+#: src/Offline.tsx src/PhotoAdd.tsx src/RoomScan.tsx src/Walkthrough.tsx
 msgid "Take a photo"
 msgstr ""
 
