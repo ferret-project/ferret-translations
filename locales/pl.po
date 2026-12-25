@@ -6512,10 +6512,8 @@ msgid "Covers — tap one to add it"
 msgstr "Okładki — dotknij jednej, aby ją dodać"
 
 #: src/Catalog.tsx
-#, fuzzy
-#| msgid "Change {name}"
 msgid "Create \"{name}\""
-msgstr "Zmień {name}"
+msgstr "Utwórz „{name}”"
 
 #: src/App.tsx
 msgid "Create account"
@@ -11813,10 +11811,8 @@ msgid "No categories yet — add them under Categories & tags"
 msgstr "Nie ma jeszcze kategorii — dodaj je w „Kategorie i tagi”"
 
 #: src/Catalog.tsx
-#, fuzzy
-#| msgid "No categories yet — add them under Categories & tags"
 msgid "No categories yet — type a name to make one"
-msgstr "Nie ma jeszcze kategorii — dodaj je w „Kategorie i tagi”"
+msgstr "Nie ma jeszcze kategorii — wpisz nazwę, aby utworzyć nową"
 
 #: src/Catalog.tsx
 msgid ""
