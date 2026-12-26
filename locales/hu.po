@@ -420,7 +420,7 @@ msgstr ""
 "vonalkóddal}}"
 
 #. placeholder {0}: result.queued
-#: src/Everything.tsx
+#: src/BulkEdit.tsx
 msgid ""
 "{0, plural, one {# file queued for the AI to read} other {# files queued for "
 "the AI to read}}"
@@ -1159,7 +1159,7 @@ msgstr ""
 "eBayen}}"
 
 #. placeholder {0}: rows.length
-#: src/Everything.tsx
+#: src/BulkEdit.tsx
 msgid ""
 "{0, plural, one {Select the # thing on this page} other {Select all # on "
 "this page}}"
@@ -1624,11 +1624,11 @@ msgstr "{describeNetwork} · bejelentkezve {formatWhen}"
 msgid "{documents, plural, one {# document} other {# documents}}"
 msgstr "{documents, plural, one {# dokumentum} other {# dokumentum}}"
 
-#: src/Everything.tsx
+#: src/BulkEdit.tsx
 msgid "{done} changed"
 msgstr "{done} módosult"
 
-#: src/Everything.tsx
+#: src/BulkEdit.tsx
 msgid "{done} changed · {failed} couldn't be: {reasons}"
 msgstr "{done} módosítva · {failed} nem sikerült: {reasons}"
 
@@ -1652,7 +1652,7 @@ msgstr "{due} esedékes 2 héten belül"
 msgid "{every}, first in {season}"
 msgstr "{every}, először: {season}"
 
-#: src/Everything.tsx
+#: src/BulkEdit.tsx
 msgid "{failed} couldn't be: {reasons}"
 msgstr "{failed} nem sikerült: {reasons}"
 
@@ -1921,7 +1921,7 @@ msgstr "{n, plural, one {# mérföld} other {# mérföld}}"
 msgid "{n, plural, one {# star} other {# stars}}"
 msgstr "{n, plural, one {# csillag} other {# csillag}}"
 
-#: src/Browse.tsx src/Catalog.tsx src/Collections.tsx src/Everything.tsx
+#: src/Browse.tsx src/BulkEdit.tsx src/Catalog.tsx src/Collections.tsx
 #: src/lib/places.ts
 msgid "{n, plural, one {# thing} other {# things}}"
 msgstr "{n, plural, one {# tárgy} other {# tárgy}}"
@@ -2398,7 +2398,7 @@ msgstr "{thing} jótállása"
 msgid "{thing} warranty ({provider})"
 msgstr "{thing} jótállása ({provider})"
 
-#: src/Everything.tsx
+#: src/BulkEdit.tsx
 msgid ""
 "{things} go to <0>Recently deleted</0>, where they can be brought back for "
 "30 days."
@@ -2597,7 +2597,7 @@ msgid ""
 msgstr ""
 "<0>{left}/{limit} maradt</0><1>újra feltöltődik: {when} · állapot: {time}</1>"
 
-#: src/Everything.tsx
+#: src/BulkEdit.tsx
 msgid "<0>{n} selected</0>"
 msgstr "<0>{n} kijelölve</0>"
 
@@ -3646,7 +3646,7 @@ msgstr "Helyiség hozzáadása"
 msgid "Add a room to {name}"
 msgstr "Szoba hozzáadása a következőhöz: {name}"
 
-#: src/Everything.tsx src/ItemPage.tsx
+#: src/BulkEdit.tsx src/ItemPage.tsx
 msgid "Add a tag"
 msgstr "Címke hozzáadása"
 
@@ -4463,7 +4463,7 @@ msgstr "egy tulajdonos"
 msgid "Analysis failed for {filename}. Try again"
 msgstr "A(z) {filename} elemzése sikertelen. Próbáld újra"
 
-#: src/Everything.tsx src/ItemPage.tsx
+#: src/BulkEdit.tsx src/ItemPage.tsx
 msgid "Analyze"
 msgstr "Elemzés"
 
@@ -4479,7 +4479,7 @@ msgstr "{filename} újraelemzése"
 msgid "Analyze again"
 msgstr "Újraelemzés"
 
-#: src/Everything.tsx
+#: src/BulkEdit.tsx
 msgid "Analyze their photos and documents?"
 msgstr "Elemzed a fotóikat és dokumentumaikat?"
 
@@ -5342,19 +5342,18 @@ msgstr "Nem találom"
 msgid "Can't reach Ferret"
 msgstr "A Ferret nem érhető el"
 
-#: src/Boxes.tsx src/Cards.tsx src/Catalog.tsx src/Claims.tsx
+#: src/Boxes.tsx src/BulkEdit.tsx src/Cards.tsx src/Catalog.tsx src/Claims.tsx
 #: src/Collections.tsx src/Connect.tsx src/DataExport.tsx src/DeleteForGood.tsx
-#: src/Duplicates.tsx src/Everything.tsx src/FromWeb.tsx src/Gone.tsx
-#: src/Graded.tsx src/Household.tsx src/ImportFerret.tsx src/Inbox.tsx
-#: src/ItemEditor.tsx src/Kits.tsx src/Life.tsx src/Loans.tsx
-#: src/Maintenance.tsx src/NewHousehold.tsx src/Notifications.tsx
-#: src/Overview.tsx src/Pairing.tsx src/Paperless.tsx src/Parts.tsx
-#: src/PayOff.tsx src/PhotoCrop.tsx src/Places.tsx src/Prompts.tsx
-#: src/Providers.tsx src/Reading.tsx src/ReadingServers.tsx
-#: src/ReceiptLines.tsx src/Repairs.tsx src/Security.tsx src/Series.tsx
-#: src/Server.tsx src/Settings.tsx src/Shares.tsx src/StarterTasks.tsx
-#: src/Templates.tsx src/Tracking.tsx src/Usage.tsx src/Warranties.tsx
-#: src/Webhooks.tsx
+#: src/Duplicates.tsx src/FromWeb.tsx src/Gone.tsx src/Graded.tsx
+#: src/Household.tsx src/ImportFerret.tsx src/Inbox.tsx src/ItemEditor.tsx
+#: src/Kits.tsx src/Life.tsx src/Loans.tsx src/Maintenance.tsx
+#: src/NewHousehold.tsx src/Notifications.tsx src/Overview.tsx src/Pairing.tsx
+#: src/Paperless.tsx src/Parts.tsx src/PayOff.tsx src/PhotoCrop.tsx
+#: src/Places.tsx src/Prompts.tsx src/Providers.tsx src/Reading.tsx
+#: src/ReadingServers.tsx src/ReceiptLines.tsx src/Repairs.tsx src/Security.tsx
+#: src/Series.tsx src/Server.tsx src/Settings.tsx src/Shares.tsx
+#: src/StarterTasks.tsx src/Templates.tsx src/Tracking.tsx src/Usage.tsx
+#: src/Warranties.tsx src/Webhooks.tsx
 msgid "Cancel"
 msgstr "Mégse"
 
@@ -5422,9 +5421,10 @@ msgstr "Kategóriák és címkék"
 msgid "category"
 msgstr "kategória"
 
-#: ../server/src/lib/item-sheet.ts src/AiFill.tsx src/App.tsx src/Catalog.tsx
-#: src/Duplicates.tsx src/Everything.tsx src/ImportFerret.tsx src/lib/words.ts
-#: src/Offline.tsx src/Overview.tsx src/QuickAdd.tsx src/Suggestions.tsx
+#: ../server/src/lib/item-sheet.ts src/AiFill.tsx src/App.tsx src/BulkEdit.tsx
+#: src/Catalog.tsx src/Duplicates.tsx src/Everything.tsx src/ImportFerret.tsx
+#: src/lib/words.ts src/Offline.tsx src/Overview.tsx src/QuickAdd.tsx
+#: src/Suggestions.tsx
 msgid "Category"
 msgstr "Kategória"
 
@@ -5645,7 +5645,7 @@ msgstr "Válassz helyet"
 msgid "Choose a room"
 msgstr "Válassz helyiséget"
 
-#: src/Catalog.tsx src/Everything.tsx
+#: src/BulkEdit.tsx src/Catalog.tsx
 msgid "Choose a tag"
 msgstr "Válassz címkét"
 
@@ -5795,8 +5795,8 @@ msgstr "Hűtőszekrény hőleadó rácsának tisztítása"
 msgid "Cleaner"
 msgstr "Tisztító"
 
-#: src/CardScan.tsx src/CollectibleScan.tsx src/Everything.tsx
-#: src/MusicScan.tsx src/Search.tsx src/StarterTasks.tsx
+#: src/BulkEdit.tsx src/CardScan.tsx src/CollectibleScan.tsx src/MusicScan.tsx
+#: src/Search.tsx src/StarterTasks.tsx
 msgid "Clear"
 msgstr "Törlés"
 
@@ -6397,11 +6397,11 @@ msgstr "Alapértelmezett ({size})"
 msgid "dehumidifier"
 msgstr "páramentesítő"
 
-#: src/Deleted.tsx src/Everything.tsx src/Walkthrough.tsx
+#: src/BulkEdit.tsx src/Deleted.tsx src/Walkthrough.tsx
 msgid "Delete"
 msgstr "Törlés"
 
-#: src/Everything.tsx
+#: src/BulkEdit.tsx
 msgid "Delete {things}"
 msgstr "{things} törlése"
 
@@ -6437,7 +6437,7 @@ msgstr "Fiókom törlése"
 msgid "Delete now"
 msgstr "Törlés most"
 
-#: src/Everything.tsx
+#: src/BulkEdit.tsx
 msgid "Delete these?"
 msgstr "Törlöd a kijelölt tárgyakat?"
 
@@ -6610,7 +6610,7 @@ msgstr "mosogatógép"
 msgid "Disk space"
 msgstr "Tárhely"
 
-#: src/Everything.tsx src/FromWeb.tsx src/ItemPage.tsx src/Offline.tsx
+#: src/BulkEdit.tsx src/FromWeb.tsx src/ItemPage.tsx src/Offline.tsx
 #: src/Paperless.tsx src/Places.tsx src/Product.tsx src/RoomScan.tsx
 #: src/Suggestions.tsx
 msgid "Dismiss"
@@ -6739,7 +6739,7 @@ msgstr "Adományok évenként"
 msgid "Donations in {year}"
 msgstr "Adományok, {year}"
 
-#: src/Collections.tsx src/Everything.tsx src/Household.tsx
+#: src/BulkEdit.tsx src/Collections.tsx src/Everything.tsx src/Household.tsx
 #: src/ImportHomeAssistant.tsx src/Kits.tsx src/Maintenance.tsx
 #: src/MusicScan.tsx src/ReadingServers.tsx src/Settings.tsx src/Shares.tsx
 #: src/Webhooks.tsx
@@ -8263,7 +8263,7 @@ msgstr "Ehhez: {forTaskText}"
 msgid "For {join}"
 msgstr "Ehhez: {join}"
 
-#: src/Everything.tsx
+#: src/BulkEdit.tsx
 msgid ""
 "For {things}, the AI reads each photo and document it hasn't read yet, or "
 "couldn't read before, one at a time in the background. What it finds waits "
@@ -11255,7 +11255,7 @@ msgstr "Gyakori pénznemek"
 msgid "Most valuable"
 msgstr "A legértékesebb"
 
-#: src/Everything.tsx
+#: src/BulkEdit.tsx
 msgid "Move"
 msgstr "Áthelyezés"
 
@@ -11267,7 +11267,7 @@ msgstr "Lejjebb helyezés: {name}"
 msgid "Move {name} up"
 msgstr "Feljebb helyezés: {name}"
 
-#: src/Everything.tsx
+#: src/BulkEdit.tsx
 msgid "Move {things}"
 msgstr "Áthelyezés: {things}"
 
@@ -11285,7 +11285,7 @@ msgstr "Áthelyezés"
 msgid "Move things here"
 msgstr "Tárgyak áthelyezése ide"
 
-#: src/Everything.tsx
+#: src/BulkEdit.tsx
 msgid "Move to…"
 msgstr "Áthelyezés ide…"
 
@@ -11995,7 +11995,7 @@ msgstr "Elfogyott — a bevásárlólistán"
 msgid "None left to take"
 msgstr "Nincs több kivehető"
 
-#: src/Everything.tsx
+#: src/BulkEdit.tsx
 msgid "None of them has a tag."
 msgstr "Egyiken sincs címke."
 
@@ -12153,7 +12153,7 @@ msgstr "Nincs helyiségben"
 msgid "Not in a year"
 msgstr "Egy éve nem"
 
-#: src/Everything.tsx src/Overview.tsx
+#: src/BulkEdit.tsx src/Overview.tsx
 msgid "Not in any place"
 msgstr "Nincs tárolási helye"
 
@@ -12493,7 +12493,7 @@ msgstr "Még semmi nincs elküldve"
 msgid "Nothing sorted yet."
 msgstr "Még semmi nincs rendezve."
 
-#: src/Everything.tsx
+#: src/BulkEdit.tsx
 msgid "Nothing there was waiting to be read"
 msgstr "Ott semmi sem várt feldolgozásra"
 
@@ -14532,7 +14532,7 @@ msgstr "{thing} eltávolítása a listáról"
 msgid "Remove {title}"
 msgstr "{title} eltávolítása"
 
-#: src/Everything.tsx
+#: src/BulkEdit.tsx
 msgid "Remove a tag"
 msgstr "Címke eltávolítása"
 
@@ -14572,7 +14572,7 @@ msgstr "{number}. fotó eltávolítása"
 msgid "Remove provider"
 msgstr "Szolgáltató eltávolítása"
 
-#: src/Catalog.tsx src/Everything.tsx
+#: src/BulkEdit.tsx src/Catalog.tsx
 msgid "Remove tag"
 msgstr "Címke eltávolítása"
 
@@ -15069,7 +15069,7 @@ msgstr "Biztonság és karbantartás"
 msgid "Same engine as the VIN"
 msgstr "Az alvázszám szerinti motorral megegyező"
 
-#: src/Catalog.tsx src/Claims.tsx src/Collections.tsx src/Everything.tsx
+#: src/BulkEdit.tsx src/Catalog.tsx src/Claims.tsx src/Collections.tsx
 #: src/Household.tsx src/ItemEditor.tsx src/Life.tsx src/Loans.tsx
 #: src/Maintenance.tsx src/Overview.tsx src/Paperless.tsx src/PayOff.tsx
 #: src/Places.tsx src/Prompts.tsx src/Providers.tsx src/Reading.tsx
@@ -15500,7 +15500,7 @@ msgstr "A dobozában látva: {when}"
 msgid "Seen in its box {when} by {person}"
 msgstr "A dobozában látva: {when}, {person}"
 
-#: src/Everything.tsx
+#: src/BulkEdit.tsx
 msgid "Select"
 msgstr "Kiválasztás"
 
@@ -15512,7 +15512,7 @@ msgstr "Válaszd a {name} lehetőséget"
 msgid "Select everything on this page"
 msgstr "Az oldal összes elemének kijelölése"
 
-#: src/Everything.tsx
+#: src/BulkEdit.tsx
 msgid "Selected"
 msgstr "Kijelölve"
 
@@ -15678,7 +15678,7 @@ msgstr "Új jelszó beállítása"
 msgid "Set number or name, e.g. 75192"
 msgstr "Készletszám vagy név, pl. 75192"
 
-#: src/Everything.tsx
+#: src/BulkEdit.tsx
 msgid "Set the category"
 msgstr "Állítsd be a kategóriát"
 
@@ -16634,11 +16634,11 @@ msgstr "Táblázat"
 msgid "tablet"
 msgstr "táblagép"
 
-#: src/App.tsx src/Everything.tsx src/PayOff.tsx
+#: src/App.tsx src/BulkEdit.tsx src/Everything.tsx src/PayOff.tsx
 msgid "Tag"
 msgstr "Címke"
 
-#: src/Everything.tsx
+#: src/BulkEdit.tsx
 msgid "Tag {things}"
 msgstr "Címkézés: {things}"
 
@@ -16713,7 +16713,7 @@ msgstr "Vedd ki"
 msgid "Take photo"
 msgstr "Fotó készítése"
 
-#: src/Everything.tsx
+#: src/BulkEdit.tsx
 msgid "Take this tag off {things}"
 msgstr "A címke eltávolítása erről: {things}"
 
@@ -17389,7 +17389,7 @@ msgstr "Eladományozott tárgyak"
 msgid "Things in {category} last about {years} years"
 msgstr "A(z) {category} tárgyainak jellemző élettartama {years} év"
 
-#: src/Everything.tsx
+#: src/BulkEdit.tsx
 msgid ""
 "Things in a box come out of it; a box moved takes what's inside with it."
 msgstr ""
@@ -18984,7 +18984,7 @@ msgstr "A(z) {name} célhelye"
 msgid "Where {name}'s rooms go"
 msgstr "Hová kerüljenek a(z) {name} szobái?"
 
-#: src/Everything.tsx
+#: src/BulkEdit.tsx
 msgid "Where {things} go"
 msgstr "A(z) {things} célhelye"
 

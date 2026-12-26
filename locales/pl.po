@@ -457,7 +457,7 @@ msgstr ""
 "kreskowym.}}"
 
 #. placeholder {0}: result.queued
-#: src/Everything.tsx
+#: src/BulkEdit.tsx
 msgid ""
 "{0, plural, one {# file queued for the AI to read} other {# files queued for "
 "the AI to read}}"
@@ -1367,7 +1367,7 @@ msgstr ""
 "{Zobacz wszystkie # na eBay} other {Zobacz wszystkie # na eBay}}"
 
 #. placeholder {0}: rows.length
-#: src/Everything.tsx
+#: src/BulkEdit.tsx
 msgid ""
 "{0, plural, one {Select the # thing on this page} other {Select all # on "
 "this page}}"
@@ -1901,11 +1901,11 @@ msgstr ""
 "{documents, plural, one {# dokument} few {# dokumenty} many {# dokumentów} "
 "other {# dokumentu}}"
 
-#: src/Everything.tsx
+#: src/BulkEdit.tsx
 msgid "{done} changed"
 msgstr "Zmieniono: {done}"
 
-#: src/Everything.tsx
+#: src/BulkEdit.tsx
 msgid "{done} changed · {failed} couldn't be: {reasons}"
 msgstr "Zmieniono: {done} · nie udało się: {failed} ({reasons})"
 
@@ -1929,7 +1929,7 @@ msgstr "Termin za 2 tygodnie: {due}"
 msgid "{every}, first in {season}"
 msgstr "{every}, pierwszy raz: {season}"
 
-#: src/Everything.tsx
+#: src/BulkEdit.tsx
 msgid "{failed} couldn't be: {reasons}"
 msgstr "Nie udało się: {failed} ({reasons})"
 
@@ -2204,7 +2204,7 @@ msgstr ""
 "{n, plural, one {# gwiazdka} few {# gwiazdki} many {# gwiazdek} other {# "
 "gwiazdki}}"
 
-#: src/Browse.tsx src/Catalog.tsx src/Collections.tsx src/Everything.tsx
+#: src/Browse.tsx src/BulkEdit.tsx src/Catalog.tsx src/Collections.tsx
 #: src/lib/places.ts
 msgid "{n, plural, one {# thing} other {# things}}"
 msgstr ""
@@ -2675,7 +2675,7 @@ msgstr "Gwarancja: {thing}"
 msgid "{thing} warranty ({provider})"
 msgstr "Gwarancja: {thing} ({provider})"
 
-#: src/Everything.tsx
+#: src/BulkEdit.tsx
 msgid ""
 "{things} go to <0>Recently deleted</0>, where they can be brought back for "
 "30 days."
@@ -2877,7 +2877,7 @@ msgid ""
 msgstr ""
 "<0>Zostało {left} z {limit}</0><1>odnowi się {when} · stan na {time}</1>"
 
-#: src/Everything.tsx
+#: src/BulkEdit.tsx
 msgid "<0>{n} selected</0>"
 msgstr "<0>Zaznaczono: {n}</0>"
 
@@ -3909,7 +3909,7 @@ msgstr "Dodaj pomieszczenie"
 msgid "Add a room to {name}"
 msgstr "Dodaj pomieszczenie do {name}"
 
-#: src/Everything.tsx src/ItemPage.tsx
+#: src/BulkEdit.tsx src/ItemPage.tsx
 msgid "Add a tag"
 msgstr "Dodaj tag"
 
@@ -4708,7 +4708,7 @@ msgstr "właściciela"
 msgid "Analysis failed for {filename}. Try again"
 msgstr "Analiza {filename} się nie udała. Spróbuj ponownie"
 
-#: src/Everything.tsx src/ItemPage.tsx
+#: src/BulkEdit.tsx src/ItemPage.tsx
 msgid "Analyze"
 msgstr "Analizuj"
 
@@ -4724,7 +4724,7 @@ msgstr "Przeanalizuj {filename} ponownie"
 msgid "Analyze again"
 msgstr "Przeanalizuj ponownie"
 
-#: src/Everything.tsx
+#: src/BulkEdit.tsx
 msgid "Analyze their photos and documents?"
 msgstr "Przeanalizować ich zdjęcia i dokumenty?"
 
@@ -5571,19 +5571,18 @@ msgstr "Nie mogę znaleźć"
 msgid "Can't reach Ferret"
 msgstr "Nie można połączyć się z Ferret"
 
-#: src/Boxes.tsx src/Cards.tsx src/Catalog.tsx src/Claims.tsx
+#: src/Boxes.tsx src/BulkEdit.tsx src/Cards.tsx src/Catalog.tsx src/Claims.tsx
 #: src/Collections.tsx src/Connect.tsx src/DataExport.tsx src/DeleteForGood.tsx
-#: src/Duplicates.tsx src/Everything.tsx src/FromWeb.tsx src/Gone.tsx
-#: src/Graded.tsx src/Household.tsx src/ImportFerret.tsx src/Inbox.tsx
-#: src/ItemEditor.tsx src/Kits.tsx src/Life.tsx src/Loans.tsx
-#: src/Maintenance.tsx src/NewHousehold.tsx src/Notifications.tsx
-#: src/Overview.tsx src/Pairing.tsx src/Paperless.tsx src/Parts.tsx
-#: src/PayOff.tsx src/PhotoCrop.tsx src/Places.tsx src/Prompts.tsx
-#: src/Providers.tsx src/Reading.tsx src/ReadingServers.tsx
-#: src/ReceiptLines.tsx src/Repairs.tsx src/Security.tsx src/Series.tsx
-#: src/Server.tsx src/Settings.tsx src/Shares.tsx src/StarterTasks.tsx
-#: src/Templates.tsx src/Tracking.tsx src/Usage.tsx src/Warranties.tsx
-#: src/Webhooks.tsx
+#: src/Duplicates.tsx src/FromWeb.tsx src/Gone.tsx src/Graded.tsx
+#: src/Household.tsx src/ImportFerret.tsx src/Inbox.tsx src/ItemEditor.tsx
+#: src/Kits.tsx src/Life.tsx src/Loans.tsx src/Maintenance.tsx
+#: src/NewHousehold.tsx src/Notifications.tsx src/Overview.tsx src/Pairing.tsx
+#: src/Paperless.tsx src/Parts.tsx src/PayOff.tsx src/PhotoCrop.tsx
+#: src/Places.tsx src/Prompts.tsx src/Providers.tsx src/Reading.tsx
+#: src/ReadingServers.tsx src/ReceiptLines.tsx src/Repairs.tsx src/Security.tsx
+#: src/Series.tsx src/Server.tsx src/Settings.tsx src/Shares.tsx
+#: src/StarterTasks.tsx src/Templates.tsx src/Tracking.tsx src/Usage.tsx
+#: src/Warranties.tsx src/Webhooks.tsx
 msgid "Cancel"
 msgstr "Anuluj"
 
@@ -5651,9 +5650,10 @@ msgstr "Kategorie i tagi"
 msgid "category"
 msgstr "kategoria"
 
-#: ../server/src/lib/item-sheet.ts src/AiFill.tsx src/App.tsx src/Catalog.tsx
-#: src/Duplicates.tsx src/Everything.tsx src/ImportFerret.tsx src/lib/words.ts
-#: src/Offline.tsx src/Overview.tsx src/QuickAdd.tsx src/Suggestions.tsx
+#: ../server/src/lib/item-sheet.ts src/AiFill.tsx src/App.tsx src/BulkEdit.tsx
+#: src/Catalog.tsx src/Duplicates.tsx src/Everything.tsx src/ImportFerret.tsx
+#: src/lib/words.ts src/Offline.tsx src/Overview.tsx src/QuickAdd.tsx
+#: src/Suggestions.tsx
 msgid "Category"
 msgstr "Kategoria"
 
@@ -5870,7 +5870,7 @@ msgstr "Wybierz miejsce"
 msgid "Choose a room"
 msgstr "Wybierz pomieszczenie"
 
-#: src/Catalog.tsx src/Everything.tsx
+#: src/BulkEdit.tsx src/Catalog.tsx
 msgid "Choose a tag"
 msgstr "Wybierz tag"
 
@@ -6018,8 +6018,8 @@ msgstr "Wyczyść skraplacz lodówki"
 msgid "Cleaner"
 msgstr "Sprzątanie"
 
-#: src/CardScan.tsx src/CollectibleScan.tsx src/Everything.tsx
-#: src/MusicScan.tsx src/Search.tsx src/StarterTasks.tsx
+#: src/BulkEdit.tsx src/CardScan.tsx src/CollectibleScan.tsx src/MusicScan.tsx
+#: src/Search.tsx src/StarterTasks.tsx
 msgid "Clear"
 msgstr "Wyczyść"
 
@@ -6619,11 +6619,11 @@ msgstr "Domyślny ({size})"
 msgid "dehumidifier"
 msgstr "osuszacz powietrza"
 
-#: src/Deleted.tsx src/Everything.tsx src/Walkthrough.tsx
+#: src/BulkEdit.tsx src/Deleted.tsx src/Walkthrough.tsx
 msgid "Delete"
 msgstr "Usuń"
 
-#: src/Everything.tsx
+#: src/BulkEdit.tsx
 msgid "Delete {things}"
 msgstr "Usuń {things}"
 
@@ -6659,7 +6659,7 @@ msgstr "Usuń moje konto"
 msgid "Delete now"
 msgstr "Usuń teraz"
 
-#: src/Everything.tsx
+#: src/BulkEdit.tsx
 msgid "Delete these?"
 msgstr "Usunąć je?"
 
@@ -6828,7 +6828,7 @@ msgstr "zmywarka"
 msgid "Disk space"
 msgstr "Miejsce na dysku"
 
-#: src/Everything.tsx src/FromWeb.tsx src/ItemPage.tsx src/Offline.tsx
+#: src/BulkEdit.tsx src/FromWeb.tsx src/ItemPage.tsx src/Offline.tsx
 #: src/Paperless.tsx src/Places.tsx src/Product.tsx src/RoomScan.tsx
 #: src/Suggestions.tsx
 msgid "Dismiss"
@@ -6954,7 +6954,7 @@ msgstr "Darowizny według lat"
 msgid "Donations in {year}"
 msgstr "Darowizny w {year}"
 
-#: src/Collections.tsx src/Everything.tsx src/Household.tsx
+#: src/BulkEdit.tsx src/Collections.tsx src/Everything.tsx src/Household.tsx
 #: src/ImportHomeAssistant.tsx src/Kits.tsx src/Maintenance.tsx
 #: src/MusicScan.tsx src/ReadingServers.tsx src/Settings.tsx src/Shares.tsx
 #: src/Webhooks.tsx
@@ -8465,7 +8465,7 @@ msgstr "Do: {forTaskText}"
 msgid "For {join}"
 msgstr "Dla {join}"
 
-#: src/Everything.tsx
+#: src/BulkEdit.tsx
 msgid ""
 "For {things}, the AI reads each photo and document it hasn't read yet, or "
 "couldn't read before, one at a time in the background. What it finds waits "
@@ -11404,7 +11404,7 @@ msgstr "Najczęściej używane"
 msgid "Most valuable"
 msgstr "Najcenniejsze"
 
-#: src/Everything.tsx
+#: src/BulkEdit.tsx
 msgid "Move"
 msgstr "Przenieś"
 
@@ -11416,7 +11416,7 @@ msgstr "Przesuń {name} w dół"
 msgid "Move {name} up"
 msgstr "Przesuń {name} w górę"
 
-#: src/Everything.tsx
+#: src/BulkEdit.tsx
 msgid "Move {things}"
 msgstr "Przenieś {things}"
 
@@ -11432,7 +11432,7 @@ msgstr "Przenieś"
 msgid "Move things here"
 msgstr "Przenieś tu rzeczy"
 
-#: src/Everything.tsx
+#: src/BulkEdit.tsx
 msgid "Move to…"
 msgstr "Przenieś do…"
 
@@ -12117,7 +12117,7 @@ msgstr "Nic nie zostało — na liście zakupów"
 msgid "None left to take"
 msgstr "Nie ma już czego brać"
 
-#: src/Everything.tsx
+#: src/BulkEdit.tsx
 msgid "None of them has a tag."
 msgstr "Żadna z nich nie ma tagu."
 
@@ -12272,7 +12272,7 @@ msgstr "Poza pomieszczeniem"
 msgid "Not in a year"
 msgstr "Niewidziane od roku"
 
-#: src/Everything.tsx src/Overview.tsx
+#: src/BulkEdit.tsx src/Overview.tsx
 msgid "Not in any place"
 msgstr "Bez miejsca"
 
@@ -12606,7 +12606,7 @@ msgstr "Na razie nic nie wysłano"
 msgid "Nothing sorted yet."
 msgstr "Na razie nic nie posortowano."
 
-#: src/Everything.tsx
+#: src/BulkEdit.tsx
 msgid "Nothing there was waiting to be read"
 msgstr "Nic tam nie czekało na przeczytanie"
 
@@ -14608,7 +14608,7 @@ msgstr "Usuń {thing} z listy"
 msgid "Remove {title}"
 msgstr "Usuń „{title}”"
 
-#: src/Everything.tsx
+#: src/BulkEdit.tsx
 msgid "Remove a tag"
 msgstr "Usuń tag"
 
@@ -14648,7 +14648,7 @@ msgstr "Usuń zdjęcie {number}"
 msgid "Remove provider"
 msgstr "Usuń usługodawcę"
 
-#: src/Catalog.tsx src/Everything.tsx
+#: src/BulkEdit.tsx src/Catalog.tsx
 msgid "Remove tag"
 msgstr "Usuń tag"
 
@@ -15131,7 +15131,7 @@ msgstr "Bezpieczeństwo i utrzymanie"
 msgid "Same engine as the VIN"
 msgstr "Ten sam silnik co w VIN"
 
-#: src/Catalog.tsx src/Claims.tsx src/Collections.tsx src/Everything.tsx
+#: src/BulkEdit.tsx src/Catalog.tsx src/Claims.tsx src/Collections.tsx
 #: src/Household.tsx src/ItemEditor.tsx src/Life.tsx src/Loans.tsx
 #: src/Maintenance.tsx src/Overview.tsx src/Paperless.tsx src/PayOff.tsx
 #: src/Places.tsx src/Prompts.tsx src/Providers.tsx src/Reading.tsx
@@ -15557,7 +15557,7 @@ msgstr "Widziane w pudełku {when}"
 msgid "Seen in its box {when} by {person}"
 msgstr "Widziane w pudełku {when}, przez: {person}"
 
-#: src/Everything.tsx
+#: src/BulkEdit.tsx
 msgid "Select"
 msgstr "Zaznacz"
 
@@ -15569,7 +15569,7 @@ msgstr "Zaznacz {name}"
 msgid "Select everything on this page"
 msgstr "Zaznacz wszystko na tej stronie"
 
-#: src/Everything.tsx
+#: src/BulkEdit.tsx
 msgid "Selected"
 msgstr "Zaznaczone"
 
@@ -15735,7 +15735,7 @@ msgstr "Ustaw nowe hasło"
 msgid "Set number or name, e.g. 75192"
 msgstr "Numer lub nazwa zestawu, np. 75192"
 
-#: src/Everything.tsx
+#: src/BulkEdit.tsx
 msgid "Set the category"
 msgstr "Ustaw kategorię"
 
@@ -16661,11 +16661,11 @@ msgstr "Tabela"
 msgid "tablet"
 msgstr "tablet"
 
-#: src/App.tsx src/Everything.tsx src/PayOff.tsx
+#: src/App.tsx src/BulkEdit.tsx src/Everything.tsx src/PayOff.tsx
 msgid "Tag"
 msgstr "Tag"
 
-#: src/Everything.tsx
+#: src/BulkEdit.tsx
 msgid "Tag {things}"
 msgstr "Otaguj {things}"
 
@@ -16738,7 +16738,7 @@ msgstr "Wyjmij"
 msgid "Take photo"
 msgstr "Zrób zdjęcie"
 
-#: src/Everything.tsx
+#: src/BulkEdit.tsx
 msgid "Take this tag off {things}"
 msgstr "Zdejmij ten tag z {things}"
 
@@ -17400,7 +17400,7 @@ msgstr "Oddane rzeczy"
 msgid "Things in {category} last about {years} years"
 msgstr "Rzeczy w kategorii {category} wytrzymują około {years} lat"
 
-#: src/Everything.tsx
+#: src/BulkEdit.tsx
 msgid ""
 "Things in a box come out of it; a box moved takes what's inside with it."
 msgstr ""
@@ -18978,7 +18978,7 @@ msgstr "Gdzie trafia {name}"
 msgid "Where {name}'s rooms go"
 msgstr "Dokąd trafią pomieszczenia z {name}"
 
-#: src/Everything.tsx
+#: src/BulkEdit.tsx
 msgid "Where {things} go"
 msgstr "Dokąd trafią {things}"
 
