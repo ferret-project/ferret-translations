@@ -9,7 +9,7 @@ msgstr ""
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/ferret/app/sv/>\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"PO-Revision-Date: 2026-12-28 15:08+0000\n"
+"PO-Revision-Date: 2026-12-28 15:09+0000\n"
 
 #: src/Gone.tsx
 msgid " — for {amount}"
@@ -10772,28 +10772,30 @@ msgstr "Flyttar saker till {name}"
 
 #: src/FuelEconomy.tsx
 msgid "mpg combined"
-msgstr ""
+msgstr "mpg blandad körning"
 
 #: src/FuelEconomy.tsx
 msgid "MPGe combined"
-msgstr ""
+msgstr "MPGe blandad körning"
 
 #: src/Server.tsx
 msgid "Music look-ups"
-msgstr ""
+msgstr "Musikuppslagningar"
 
 #: src/MusicScan.tsx
 msgid "Music look-ups aren't switched on on this server. Its admin can turn them on in Settings → Server."
 msgstr ""
+"Musikuppslagningar är inte aktiverade på den här servern. Administratören "
+"kan aktivera dem under Inställningar → Server."
 
 #. placeholder {0}: row.code
 #: src/MusicScan.tsx
 msgid "MusicBrainz doesn't know <0>{0}</0>."
-msgstr ""
+msgstr "MusicBrainz känner inte till <0>{0}</0>."
 
 #: src/Links.tsx
 msgid "My listing — I'm selling it on {market}"
-msgstr ""
+msgstr "Min annons – jag säljer den på {market}"
 
 #: src/AiFill.tsx
 #: src/App.tsx
@@ -10824,178 +10826,184 @@ msgstr "Namn"
 
 #: src/ReadingServers.tsx
 msgid "Name (optional)"
-msgstr ""
+msgstr "Namn (valfritt)"
 
 #: src/MusicScan.tsx
 msgid "Name for {code}"
-msgstr ""
+msgstr "Namn för {code}"
 
 #: src/Walkthrough.tsx
 msgid "Name it yourself."
-msgstr ""
+msgstr "Ge den ett eget namn."
 
 #: src/RoomScan.tsx
 msgid "Name of thing {number}"
-msgstr ""
+msgstr "Namn på sak {number}"
 
 #: src/App.tsx
 msgid "Name your household"
-msgstr ""
+msgstr "Ge ditt hushåll ett namn"
 
 #: src/Automations.tsx
 msgid "Names"
-msgstr ""
+msgstr "Namn"
 
 #: src/lib/words.ts
 msgid "NAS"
-msgstr ""
+msgstr "NAS"
 
 #: src/AttentionBell.tsx
 msgid "Needs attention"
-msgstr ""
+msgstr "Behöver uppmärksamhet"
 
 #: src/lib/api.ts
 msgid "Network error — check your connection and try again"
-msgstr ""
+msgstr "Nätverksfel – kontrollera anslutningen och försök igen"
 
 #: src/Settings.tsx
 msgid "Never"
-msgstr ""
+msgstr "Aldrig"
 
 #: src/AiFill.tsx
 msgid "Never by itself: merging duplicates, values or replacement costs, renaming what you named, marking things gone, or maintenance schedules — those always wait for you. <0>See what it filled in</0>"
 msgstr ""
+"Aldrig på egen hand: sammanslagning av dubbletter, värden eller "
+"återanskaffningskostnader, namnbyten på det du har namngett, markering av "
+"saker som borta eller underhållsscheman – det väntar alltid på dig. <0>Se "
+"vad som fylldes i</0>"
 
 #: src/Kits.tsx
 msgid "Never checked"
-msgstr ""
+msgstr "Aldrig kontrollerad"
 
 #: src/App.tsx
 #: src/MoveHere.tsx
 #: src/ScanSession.tsx
 msgid "Never mind"
-msgstr ""
+msgstr "Äsch då"
 
 #: src/Tracking.tsx
 msgid "Never reviewed"
-msgstr ""
+msgstr "Aldrig granskad"
 
 #: src/Tracking.tsx
 msgid "Never reviewed."
-msgstr ""
+msgstr "Aldrig granskad."
 
 #: src/Settings.tsx
 msgid "never used"
-msgstr ""
+msgstr "aldrig använd"
 
 #: ../server/src/lib/item-sheet.ts
 #: src/lib/words.ts
 #: src/Series.tsx
 msgid "New"
-msgstr ""
+msgstr "Ny"
 
 #: src/Settings.tsx
 msgid "New API key"
-msgstr ""
+msgstr "Ny API-nyckel"
 
 #: src/Security.tsx
 msgid "New backup codes"
-msgstr ""
+msgstr "Nya reservkoder"
 
 #: src/Catalog.tsx
 msgid "New category"
-msgstr ""
+msgstr "Ny kategori"
 
 #: src/lib/words.ts
 msgid "New condition"
-msgstr ""
+msgstr "Nytt skick"
 
 #: src/App.tsx
 msgid "New here? <0>Create an account</0>"
-msgstr ""
+msgstr "Ny här? <0>Skapa ett konto</0>"
 
 #: src/NewHousehold.tsx
 msgid "New household"
-msgstr ""
+msgstr "Nytt hushåll"
 
 #: src/App.tsx
 #: src/Nav.tsx
 msgid "New household…"
-msgstr ""
+msgstr "Nytt hushåll …"
 
 #: src/Inbox.tsx
 #: src/ShareIn.tsx
 #: src/Walkthrough.tsx
 msgid "New item"
-msgstr ""
+msgstr "Ny sak"
 
 #: src/Settings.tsx
 msgid "New key"
-msgstr ""
+msgstr "Ny nyckel"
 
 #: src/Labels.tsx
 msgid "New label {code}"
-msgstr ""
+msgstr "Ny etikett {code}"
 
 #: src/Maintenance.tsx
 msgid "New maintenance task"
-msgstr ""
+msgstr "Ny underhållsuppgift"
 
 #: src/TidyNames.tsx
 msgid "New name for {name}"
-msgstr ""
+msgstr "Nytt namn för {name}"
 
 #: src/App.tsx
 msgid "New password"
-msgstr ""
+msgstr "Nytt lösenord"
 
 #: src/ImportHomeAssistant.tsx
 msgid "New place: {where} › {newPath}"
-msgstr ""
+msgstr "Ny plats: {where} › {newPath}"
 
 #: src/Usage.tsx
 msgid "New reading ({unit}"
-msgstr ""
+msgstr "Ny avläsning ({unit}"
 
 #: src/Webhooks.tsx
 msgid "New secret"
-msgstr ""
+msgstr "Ny hemlighet"
 
 #: src/Providers.tsx
 msgid "New service provider"
-msgstr ""
+msgstr "Ny tjänsteleverantör"
 
 #: ../server/src/jobs/security-alert.ts
 msgid "New sign-in to Ferret"
-msgstr ""
+msgstr "Ny inloggning i Ferret"
 
 #: src/Templates.tsx
 msgid "New template"
-msgstr ""
+msgstr "Ny mall"
 
 #: src/Paperless.tsx
 msgid "New thing from a document"
-msgstr ""
+msgstr "Ny sak från ett dokument"
 
 #: src/Paperless.tsx
 msgid "New thing…"
-msgstr ""
+msgstr "Ny sak …"
 
 #: src/Webhooks.tsx
 msgid "New titles come in from a book server"
-msgstr ""
+msgstr "Nya titlar hämtas från en bokserver"
 
 #: ../server/src/lib/invitation-email.ts
 msgid "New to Ferret? You'll make an account with this email address first. If you weren't expecting this, ignore it."
 msgstr ""
+"Ny i Ferret? Du skapar först ett konto med den här e-postadressen. Om du "
+"inte väntade dig detta kan du ignorera det."
 
 #: src/lib/holidays.ts
 msgid "New year, same you, but now you'll always know where the good scissors are."
-msgstr ""
+msgstr "Nytt år, samma du, men nu vet du alltid var den bra saxen finns."
 
 #: src/Everything.tsx
 msgid "Newest"
-msgstr ""
+msgstr "Nyast"
 
 #: src/Everything.tsx
 msgid "Next"
@@ -11004,36 +11012,37 @@ msgstr "Nästa"
 #: ../server/src/lib/item-sheet.ts
 #: src/Maintenance.tsx
 msgid "Next due"
-msgstr ""
+msgstr "Nästa förfallodatum"
 
 #: ../server/src/lib/alerts.ts
 msgid "Next due {date}."
-msgstr ""
+msgstr "Nästa gång {date}."
 
 #: src/Maintenance.tsx
 msgid "Next due by date"
-msgstr ""
+msgstr "Nästa förfallodatum"
 
 #: src/Overview.tsx
 msgid "Next ends {date}"
-msgstr ""
+msgstr "Nästa slutar {date}"
 
 #: src/MaintenanceCalendar.tsx
 msgid "Next month"
-msgstr ""
+msgstr "Nästa månad"
 
 #: src/DocumentViewer.tsx
 msgid "Next page with it"
-msgstr ""
+msgstr "Nästa sida med den"
 
 #: src/ItemPage.tsx
 #: src/PhotoViewer.tsx
 msgid "Next photo"
-msgstr ""
+msgstr "Nästa foto"
 
 #: src/Product.tsx
 msgid "NHTSA couldn't read VIN {vin} — check it for a typo."
 msgstr ""
+"NHTSA kunde inte läsa VIN {vin} – kontrollera om det finns ett skrivfel."
 
 #: src/ReadingServers.tsx
 #: src/Repairs.tsx
@@ -11042,106 +11051,116 @@ msgstr "Nej"
 
 #: src/Parts.tsx
 msgid "No — a new part"
-msgstr ""
+msgstr "Nej – en ny del"
 
 #: ../server/src/lib/attention.ts
 msgid "no {part} left"
-msgstr ""
+msgstr "inga {part} kvar"
 
 #: src/Settings.tsx
 msgid "No apps connected to {householdName}. An app you connect is listed under the household you picked for it."
 msgstr ""
+"Inga appar är anslutna till {householdName}. En app du ansluter visas under "
+"hushållet du valde för den."
 
 #: src/Server.tsx
 msgid "No backup has reported yet."
-msgstr ""
+msgstr "Ingen säkerhetskopia har rapporterats ännu."
 
 #: ../server/src/lib/attention.ts
 msgid "No backup has worked yet"
-msgstr ""
+msgstr "Ingen säkerhetskopiering har lyckats ännu"
 
 #: ../server/src/lib/attention.ts
 msgid "No backup since {date}"
-msgstr ""
+msgstr "Ingen säkerhetskopia sedan {date}"
 
 #: src/Server.tsx
 msgid "No backup yet — the first runs tonight, or now if you ask."
 msgstr ""
+"Ingen säkerhetskopia ännu – den första körs i kväll, eller nu om du ber om "
+"det."
 
 #: src/Install.tsx
 msgid "No bar at the bottom? Tap the very bottom of the screen and it comes back."
 msgstr ""
+"Saknas fältet längst ned? Tryck allra längst ned på skärmen så kommer det "
+"tillbaka."
 
 #: src/Scanner.tsx
 msgid "No barcode found in that photo. Try again, closer and in good light."
-msgstr ""
+msgstr "Ingen streckkod hittades i fotot. Försök igen, närmare och i bra ljus."
 
 #: src/Reading.tsx
 msgid "No books yet. Scan a book's barcode (its ISBN) to add it — then Start reading on its page."
 msgstr ""
+"Inga böcker ännu. Skanna en boks streckkod (dess ISBN) för att lägga till "
+"den – välj sedan Börja läsa på dess sida."
 
 #: src/Combobox.tsx
 msgid "No boxes yet — mark an item as a box"
-msgstr ""
+msgstr "Inga lådor ännu – markera en sak som en låda"
 
 #: src/CardScan.tsx
 msgid "No card called \"{name}\" — fix the spelling and find it again."
-msgstr ""
+msgstr "Inget kort som heter ”{name}” – rätta stavningen och sök igen."
 
 #: src/CardScan.tsx
 msgid "No cards by that name. Check the spelling, or leave out the number."
-msgstr ""
+msgstr "Inga kort med det namnet. Kontrollera stavningen eller utelämna numret."
 
 #: src/Catalog.tsx
 msgid "No categories yet — add them under Categories & tags"
-msgstr ""
+msgstr "Inga kategorier ännu – lägg till dem under Kategorier och taggar"
 
 #: src/Catalog.tsx
 msgid "No categories yet — type a name to make one"
-msgstr ""
+msgstr "Inga kategorier ännu – skriv ett namn för att skapa en"
 
 #: src/Catalog.tsx
 msgid "No categories yet. Start with a set made for home insurance, and change it as you like."
 msgstr ""
+"Inga kategorier ännu. Börja med en uppsättning för hemförsäkring och ändra "
+"den som du vill."
 
 #: src/Catalog.tsx
 #: src/Report.tsx
 #: src/RoomScan.tsx
 msgid "No category"
-msgstr ""
+msgstr "Ingen kategori"
 
 #: src/Catalog.tsx
 msgid "No category matches that"
-msgstr ""
+msgstr "Ingen kategori matchar detta"
 
 #: src/Overview.tsx
 msgid "No category yet"
-msgstr ""
+msgstr "Ingen kategori ännu"
 
 #: src/ImportHomeAssistant.tsx
 msgid "No changes ticked"
-msgstr ""
+msgstr "Inga ändringar markerade"
 
 #: src/Stock.tsx
 msgid "No codes yet — scanning one can count it in or out."
-msgstr ""
+msgstr "Inga koder ännu – skanna en för att räkna med eller utesluta den."
 
 #: src/CollectibleScan.tsx
 msgid "No coins found. Try fewer words, another year, or pick the country."
-msgstr ""
+msgstr "Inga mynt hittades. Försök med färre ord, ett annat år eller välj land."
 
 #: src/CollectibleScan.tsx
 msgid "No copies for sale on Discogs right now"
-msgstr ""
+msgstr "Inga exemplar till salu på Discogs just nu"
 
 #: src/Collectibles.tsx
 msgid "No copies for sale on Discogs right now."
-msgstr ""
+msgstr "Inga exemplar till salu på Discogs just nu."
 
 #: src/ItemPage.tsx
 #: src/ItemRow.tsx
 msgid "No details yet"
-msgstr ""
+msgstr "Inga uppgifter ännu"
 
 #: src/Duplicates.tsx
 msgid "No duplicates found"
@@ -11149,217 +11168,223 @@ msgstr "Inga dubbletter hittades"
 
 #: src/DeviceSupport.tsx
 msgid "No end date announced yet."
-msgstr ""
+msgstr "Inget slutdatum har meddelats ännu."
 
 #: src/Server.tsx
 msgid "No errors."
-msgstr ""
+msgstr "Inga fel."
 
 #: src/CollectibleScan.tsx
 msgid "No estimate for this grade"
-msgstr ""
+msgstr "Ingen uppskattning för den här graderingen"
 
 #: src/Templates.tsx
 msgid "No fields yet"
-msgstr ""
+msgstr "Inga fält ännu"
 
 #: src/ImportHomeAssistant.tsx
 msgid "No floor"
-msgstr ""
+msgstr "Inget våningsplan"
 
 #: src/Maintenance.tsx
 msgid "No item"
-msgstr ""
+msgstr "Ingen sak"
 
 #: src/Combobox.tsx
 msgid "No items yet"
-msgstr ""
+msgstr "Inga saker ännu"
 
 #: src/Report.tsx
 msgid "No items yet."
-msgstr ""
+msgstr "Inga saker ännu."
 
 #: src/Providers.tsx
 msgid "No jobs recorded yet"
-msgstr ""
+msgstr "Inga jobb registrerade ännu"
 
 #: src/Server.tsx
 msgid "No key file made yet."
-msgstr ""
+msgstr "Ingen nyckelfil skapad ännu."
 
 #: src/Settings.tsx
 msgid "No keys yet. Make one to connect Claude."
-msgstr ""
+msgstr "Inga nycklar ännu. Skapa en för att ansluta Claude."
 
 #: src/Gone.tsx
 msgid "No longer have {name}?"
-msgstr ""
+msgstr "Har du inte längre {name}?"
 
 #: ../server/src/lib/item-sheet.ts
 #: src/Life.tsx
 msgid "No longer have it"
-msgstr ""
+msgstr "Har den inte längre"
 
 #: src/ItemEditor.tsx
 msgid "No longer have it?"
-msgstr ""
+msgstr "Har den inte längre?"
 
 #: src/ImportHomeAssistant.tsx
 msgid "No longer in Home Assistant ({count})"
-msgstr ""
+msgstr "Finns inte längre i Home Assistant ({count})"
 
 #: src/ReadingServers.tsx
 msgid "No longer on {servers}"
-msgstr ""
+msgstr "Finns inte längre på {servers}"
 
 #: src/Providers.tsx
 msgid "No maintenance tasks name them yet — choose them under \"Who does it\" on a task."
 msgstr ""
+"Inga underhållsuppgifter anger dem ännu – välj dem under ”Vem gör det” på en "
+"uppgift."
 
 #: src/App.tsx
 #: src/Combobox.tsx
 msgid "No matches"
-msgstr ""
+msgstr "Inga träffar"
 
 #: src/Loans.tsx
 msgid "No more reminders will be sent."
-msgstr ""
+msgstr "Inga fler påminnelser skickas."
 
 #: src/ItemEditor.tsx
 msgid "No particular place"
-msgstr ""
+msgstr "Ingen särskild plats"
 
 #: src/Overview.tsx
 msgid "No photo yet"
-msgstr ""
+msgstr "Inget foto ännu"
 
 #: src/ItemPage.tsx
 msgid "No photos yet. A photo makes it easy to recognise later."
-msgstr ""
+msgstr "Inga foton ännu. Ett foto gör det lätt att känna igen saken senare."
 
 #: ../server/src/lib/alerts.ts
 msgid "no place"
-msgstr ""
+msgstr "ingen plats"
 
 #: src/CardScan.tsx
 #: src/CollectibleScan.tsx
 #: src/MusicScan.tsx
 msgid "No place"
-msgstr ""
+msgstr "Ingen plats"
 
 #: src/Combobox.tsx
 msgid "No place matches that"
-msgstr ""
+msgstr "Ingen plats matchar detta"
 
 #: src/Kits.tsx
 msgid "No place set"
-msgstr ""
+msgstr "Ingen plats angiven"
 
 #: src/MoveHere.tsx
 msgid "No place yet"
-msgstr ""
+msgstr "Ingen plats ännu"
 
 #: src/Combobox.tsx
 msgid "No places yet — add them under Places"
-msgstr ""
+msgstr "Inga platser ännu – lägg till dem under Platser"
 
 #: src/lib/holidays.ts
 msgid "No pranks here. Everything is exactly where Ferret says it is."
-msgstr ""
+msgstr "Inga aprilskämt här. Allt är precis där Ferret säger att det är."
 
 #: src/CardScan.tsx
 msgid "No price"
-msgstr ""
+msgstr "Inget pris"
 
 #: src/Cards.tsx
 msgid "No price for this finish in your currency (the server admin can switch on exchange rates)."
 msgstr ""
+"Inget pris för den här ytfinishen i din valuta (serveradministratören kan "
+"aktivera växelkurser)."
 
 #: src/Overview.tsx
 msgid "No receipt or manual"
-msgstr ""
+msgstr "Inget kvitto eller någon handbok"
 
 #: src/Notifications.tsx
 msgid "No reminders sent yet"
-msgstr ""
+msgstr "Inga påminnelser skickade ännu"
 
 #: src/Settings.tsx
 msgid "No removing"
-msgstr ""
+msgstr "Ingen borttagning"
 
 #: src/ImportHomeAssistant.tsx
 msgid "No room in Home Assistant"
-msgstr ""
+msgstr "Inget rum i Home Assistant"
 
 #: src/ItemEditor.tsx
 msgid "No rooms yet — add them under <0>Places</0>"
-msgstr ""
+msgstr "Inga rum ännu – lägg till dem under <0>Platser</0>"
 
 #: src/App.tsx
 #: src/Browse.tsx
 #: src/Places.tsx
 msgid "No rooms yet."
-msgstr ""
+msgstr "Inga rum ännu."
 
 #: src/Catalog.tsx
 msgid "No tag matches that"
-msgstr ""
+msgstr "Ingen tagg matchar detta"
 
 #: src/Catalog.tsx
 msgid "No tags yet."
-msgstr ""
+msgstr "Inga taggar ännu."
 
 #: src/Templates.tsx
 msgid "No templates yet. Start with ones for the usual collections, and change them as you like."
 msgstr ""
+"Inga mallar ännu. Börja med dem för vanliga samlingar och ändra dem som du "
+"vill."
 
 #: src/Invite.tsx
 msgid "No thanks"
-msgstr ""
+msgstr "Nej tack"
 
 #: src/App.tsx
 msgid "No things match"
-msgstr ""
+msgstr "Inga saker matchar"
 
 #: src/Overview.tsx
 msgid "No value or price"
-msgstr ""
+msgstr "Inget värde eller pris"
 
 #: src/Overview.tsx
 msgid "no values yet"
-msgstr ""
+msgstr "inga värden ännu"
 
 #: src/Videos.tsx
 msgid "No videos found. Try other words."
-msgstr ""
+msgstr "Inga videor hittades. Prova andra sökord."
 
 #: src/Demo.tsx
 msgid "No visits yet. Links with ?ref= show here."
-msgstr ""
+msgstr "Inga besök ännu. Länkar med ?ref= visas här."
 
 #: src/WarrantyList.tsx
 msgid "No warranties yet"
-msgstr ""
+msgstr "Inga garantier ännu"
 
 #: src/Kits.tsx
 msgid "Nobody can find it"
-msgstr ""
+msgstr "Ingen kan hitta den"
 
 #: src/Tracking.tsx
 msgid "Nobody can find it (since {since})"
-msgstr ""
+msgstr "Ingen kan hitta den (sedan {since})"
 
 #: src/Overview.tsx
 msgid "Nobody has changed anything lately."
-msgstr ""
+msgstr "Ingen har ändrat något på sistone."
 
 #: src/Heirs.tsx
 msgid "Nobody named yet"
-msgstr ""
+msgstr "Ingen namngiven ännu"
 
 #: src/ImportHomeAssistant.tsx
 msgid "none"
-msgstr ""
+msgstr "ingen"
 
 #: src/CardScan.tsx
 #: src/CollectibleScan.tsx
@@ -11370,51 +11395,51 @@ msgstr "Ingen"
 
 #: src/Prompts.tsx
 msgid "None — the built-in prompt as it is"
-msgstr ""
+msgstr "Ingen – det inbyggda meddelandet som det är"
 
 #: src/Overview.tsx
 msgid "None ending soon"
-msgstr ""
+msgstr "Ingen slutar snart"
 
 #: src/Server.tsx
 msgid "None has worked yet."
-msgstr ""
+msgstr "Ingen har fungerat ännu."
 
 #: src/Overview.tsx
 msgid "none left"
-msgstr ""
+msgstr "inga kvar"
 
 #: src/Shopping.tsx
 msgid "None left"
-msgstr ""
+msgstr "Inga kvar"
 
 #: src/Parts.tsx
 msgid "None left — on the shopping list"
-msgstr ""
+msgstr "Inga kvar – på inköpslistan"
 
 #: src/ScanSession.tsx
 msgid "None left to take"
-msgstr ""
+msgstr "Inga kvar att ta"
 
 #: src/BulkEdit.tsx
 msgid "None of them has a tag."
-msgstr ""
+msgstr "Ingen av dem har en tagg."
 
 #: src/FuelEconomy.tsx
 msgid "None of these"
-msgstr ""
+msgstr "Ingen av dessa"
 
 #: src/Security.tsx
 msgid "None recorded yet — sign-ins are kept from now on."
-msgstr ""
+msgstr "Inget registrerat ännu – inloggningar sparas från och med nu."
 
 #: ../server/src/lib/attention.ts
 msgid "None reported yet ({where})"
-msgstr ""
+msgstr "Inget rapporterat ännu ({where})"
 
 #: ../server/src/lib/attention.ts
 msgid "None since {date}"
-msgstr ""
+msgstr "Ingen sedan {date}"
 
 #: src/Server.tsx
 #: src/Warranties.tsx
