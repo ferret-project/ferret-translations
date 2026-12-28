@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-28 18:29+0000\n"
+"PO-Revision-Date: 2026-12-28 19:40+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/ferret/app/sv/>\n"
@@ -302,10 +302,8 @@ msgstr "(ingår inte i denna plan)"
 
 #. placeholder {0}: count(id)
 #: src/Guest.tsx
-#, fuzzy
-#| msgid "{0, plural, one {With # thing inside} other {With # things inside}}"
 msgid "{0, plural, =0 {Empty} one {# thing inside} other {# things inside}}"
-msgstr "{0, plural, one {Med # sak inuti} other {Med # saker inuti}}"
+msgstr "{0, plural, =0 {Tomt} one {# sak i den} other {# saker i den}}"
 
 #. placeholder {0}: matches.length
 #: src/DocumentViewer.tsx
@@ -706,16 +704,12 @@ msgstr "{0, plural, one {# ark} other {# ark}}"
 
 #. placeholder {0}: sure.length
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid ""
-#| "{0, plural, one {# recall on your things} other {# recalls on your "
-#| "things}}"
 msgid ""
 "{0, plural, one {# spool matches one of your things.} other {# spools each "
 "match one of your things.}}"
 msgstr ""
-"{0, plural, one {# återkallelse för dina saker} other {# återkallelser för "
-"dina saker}}"
+"{0, plural, one {# spole matchar en av dina saker.} other {# spolar matchar "
+"varsin av dina saker.}}"
 
 #. placeholder {0}: k.toGet
 #: src/Kits.tsx
@@ -1861,10 +1855,8 @@ msgid "{left} → {after} left"
 msgstr "{left} → {after} kvar"
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "{left} left · {reason}"
 msgid "{left} g left of {full} g"
-msgstr "{left} kvar · {reason}"
+msgstr "{left} g kvar av {full} g"
 
 #: ../server/src/lib/item-sheet.ts
 msgid "{left} left"
@@ -2070,10 +2062,8 @@ msgid "{name} went to Past things"
 msgstr "{name} flyttades till Tidigare saker"
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "{name} is ready"
 msgid "{name}, from its camera"
-msgstr "{name} är klar"
+msgstr "{name}, från dess kamera"
 
 #: src/ScanSession.tsx
 msgid "{name}: use, restock or open?"
@@ -2435,10 +2425,8 @@ msgstr "{total, plural, one {# sak} other {# saker}}"
 
 #. placeholder {0}: d.spools.length
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "{photos, plural, one {# photo} other {# photos}}"
 msgid "{total} g on {0, plural, one {# spool} other {# spools}}"
-msgstr "{photos, plural, one {# foto} other {# foton}}"
+msgstr "{total} g på {0, plural, one {# spole} other {# spolar}}"
 
 #: src/Places.tsx
 msgid "{totalCount} ({itemCount} here)"
@@ -2915,10 +2903,8 @@ msgid "30336 — 1″ × 2⅛″ (multi-purpose)"
 msgstr "30336 — 1″ × 2⅛″ (flerändamål)"
 
 #: src/AttentionBell.tsx src/Bambuddy.tsx src/Nav.tsx
-#, fuzzy
-#| msgid "printer"
 msgid "3D printers"
-msgstr "skrivare"
+msgstr "3D-skrivare"
 
 #: src/Labels.tsx
 msgid "4″ × 6″ (shipping)"
@@ -3011,7 +2997,7 @@ msgstr "En samling"
 
 #: src/GuestLinks.tsx
 msgid "A collection, wherever its things are"
-msgstr ""
+msgstr "En samling, var dess saker än finns"
 
 #: src/lib/holidays.ts
 msgid ""
@@ -3282,19 +3268,15 @@ msgid "A property — or several: a cabin, a storage unit."
 msgstr "En fastighet eller flera, till exempel en stuga eller ett förråd."
 
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid ""
-#| "A QR code for a cabinet, a box or a room: a guest scans it and sees "
-#| "what's in there, without an account. They see names, photos and where "
-#| "things are, nothing else."
 msgid ""
 "A QR code or link for a room, a cabinet, a box or a collection: a guest "
 "opens it and sees what's in there, without an account. They see names, "
 "photos and where things are, and only the other details you pick for a "
 "collection."
 msgstr ""
-"En QR-kod för ett skåp, en låda eller ett rum. En gäst skannar den och ser "
-"vad som finns där utan konto. Gästen ser bara namn, bilder och placeringar."
+"En QR-kod eller länk för ett rum, ett skåp, en låda eller en samling. En "
+"gäst öppnar den och ser vad som finns där utan konto. Gästen ser namn, "
+"bilder och placeringar samt de övriga uppgifter du väljer för en samling."
 
 #: src/Server.tsx
 msgid ""
@@ -3481,10 +3463,8 @@ msgid "About {cost} a year in fuel"
 msgstr "Cirka {cost} per år i bränsle"
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "About {cost} a year in fuel"
 msgid "About {hours} h {rest} min left"
-msgstr "Cirka {cost} per år i bränsle"
+msgstr "Cirka {hours} h {rest} min kvar"
 
 #: src/Overview.tsx
 msgid "About {name}"
@@ -3495,10 +3475,8 @@ msgid "About {price}"
 msgstr "Cirka {price}"
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "About {cost} a year"
 msgid "About {rest} min left"
-msgstr "Cirka {cost} per år"
+msgstr "Cirka {rest} min kvar"
 
 #: ../server/src/lib/item-sheet.ts
 msgid "about {years} years"
@@ -3924,10 +3902,8 @@ msgid "Add to Calendar"
 msgstr "Lägg till i Kalender"
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "Added to Ferret"
 msgid "Add to Ferret"
-msgstr "Tillagd i Ferret"
+msgstr "Lägg till i Ferret"
 
 #: src/Install.tsx
 msgid "Add to Home Screen"
@@ -4065,10 +4041,8 @@ msgid "Added from a receipt"
 msgstr "Tillagd från ett kvitto"
 
 #: src/lib/origin.ts
-#, fuzzy
-#| msgid "Added from a QR label"
 msgid "Added from Bambuddy"
-msgstr "Tillagd från en QR-etikett"
+msgstr "Tillagd från Bambuddy"
 
 #: src/lib/origin.ts
 msgid "Added from Paperless"
@@ -4136,10 +4110,8 @@ msgid "Address of a photo or PDF"
 msgstr "Adress till ett foto eller en PDF"
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "Where you are (optional)"
 msgid "Address you open it at (optional)"
-msgstr "Var du är (valfritt)"
+msgstr "Adress där du öppnar den (valfritt)"
 
 #: src/Server.tsx
 msgid ""
@@ -4303,7 +4275,7 @@ msgstr "Alla av samma sak"
 
 #: src/Bambuddy.tsx
 msgid "All printers and spools"
-msgstr ""
+msgstr "Alla skrivare och spolar"
 
 #: src/Report.tsx
 msgid "All properties"
@@ -5006,21 +4978,19 @@ msgstr "Säkerhetskopieringen har stoppats"
 
 #: src/Bambuddy.tsx
 msgid "Bambuddy"
-msgstr ""
+msgstr "Bambuddy"
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "eBay didn't answer about your listing just now."
 msgid "Bambuddy couldn't say what it's doing just now."
-msgstr "eBay svarade inte om din annons just nu."
+msgstr "Bambuddy kunde inte ange sin aktuella status."
 
 #: src/Bambuddy.tsx
 msgid "Bambuddy has no spools yet."
-msgstr ""
+msgstr "Bambuddy har inga spolar ännu."
 
 #: src/Bambuddy.tsx
 msgid "Bambuddy's address"
-msgstr ""
+msgstr "Bambuddys adress"
 
 #: ../server/src/lib/item-sheet.ts src/AiFill.tsx src/Duplicates.tsx
 #: src/ItemEditor.tsx src/lib/last-scanned.ts src/lib/words.ts
@@ -5206,7 +5176,7 @@ msgstr "Lådans namn"
 
 #: src/Guest.tsx
 msgid "Boxes"
-msgstr ""
+msgstr "Lådor"
 
 #: src/Setup.tsx
 msgid "Boxes and storage"
@@ -5388,10 +5358,8 @@ msgid "Can't reach Ferret"
 msgstr "Kan inte nå Ferret"
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "Can't find it"
 msgid "Can't tell"
-msgstr "Hittar den inte"
+msgstr "Kan inte avgöra"
 
 #: src/Bambuddy.tsx src/Boxes.tsx src/BulkEdit.tsx src/Cards.tsx
 #: src/Catalog.tsx src/Claims.tsx src/Collections.tsx src/Connect.tsx
@@ -5695,10 +5663,8 @@ msgid "Choose a tag"
 msgstr "Välj en etikett"
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "Choose a tag"
 msgid "Choose a thing…"
-msgstr "Välj en etikett"
+msgstr "Välj en sak…"
 
 #: src/ImportFerret.tsx
 msgid "Choose a ZIP"
@@ -6073,6 +6039,8 @@ msgid ""
 "Connect your Bambuddy to see your printers and the filament left on each "
 "spool."
 msgstr ""
+"Anslut din Bambuddy för att se dina skrivare och hur mycket filament som "
+"finns kvar på varje spole."
 
 #: src/Paperless.tsx
 msgid ""
@@ -6652,6 +6620,8 @@ msgstr ""
 #: src/Bambuddy.tsx
 msgid "Disconnect? Your things stay; which spool is which is forgotten."
 msgstr ""
+"Koppla från? Dina saker finns kvar, men kopplingen mellan spolarna och deras "
+"saker glöms bort."
 
 #: src/Bambuddy.tsx src/Paperless.tsx src/ReadingServers.tsx
 msgid "Disconnect…"
@@ -6745,10 +6715,8 @@ msgid "Don't"
 msgstr "Gör inte"
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "Don't"
 msgid "Don't ask"
-msgstr "Gör inte"
+msgstr "Fråga inte"
 
 #: src/PayOff.tsx
 msgid "Don't send one"
@@ -7539,15 +7507,12 @@ msgstr ""
 "ny."
 
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid ""
-#| "Every printed copy of this code stops working, and you print a new one."
 msgid ""
 "Every printed copy of this code stops working, and you print a new one. "
 "Labels keep opening for guests until you switch that off."
 msgstr ""
 "Alla utskrivna kopior av den här koden slutar fungera och du skriver ut en "
-"ny."
+"ny. Etiketterna går fortfarande att öppna för gäster tills du stänger av det."
 
 #: src/PayOff.tsx
 msgid "Every property"
@@ -8073,13 +8038,11 @@ msgstr "Fälttyp"
 
 #: src/Bambuddy.tsx
 msgid "Filament"
-msgstr ""
+msgstr "Filament"
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "{left} left"
 msgid "Filament left"
-msgstr "{left} kvar"
+msgstr "Filament kvar"
 
 #: src/DocumentViewer.tsx
 msgid "File"
@@ -8419,10 +8382,8 @@ msgid "for insurance"
 msgstr "för försäkring"
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "Fix or remove the link that isn't a web address."
 msgid "For links to Bambuddy, when that isn't the address above."
-msgstr "Rätta eller ta bort länken som inte är en webbadress."
+msgstr "För länkar till Bambuddy när det inte är adressen ovan."
 
 #: src/Usage.tsx
 msgid ""
@@ -8610,7 +8571,7 @@ msgstr "Från ett besök tills det kommer tillbaka"
 
 #: src/lib/origin.ts
 msgid "from Bambuddy"
-msgstr ""
+msgstr "från Bambuddy"
 
 #: src/DeviceSupport.tsx
 msgid "From endoflife.date — check it's the right model before saying yes."
@@ -8759,10 +8720,8 @@ msgstr ""
 "100 andra appar</0>. Bara för dig."
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "Getting started"
 msgid "Getting ready"
-msgstr "Komma igång"
+msgstr "Förbereder"
 
 #: src/Setup.tsx
 msgid "Getting started"
@@ -8997,16 +8956,12 @@ msgid "Guest links leave it out, and what's inside it if it's a box."
 msgstr "Gästlänkar utelämnar den och det som finns inuti om det är en låda."
 
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid "Guests can see this:"
 msgid "Guests also see"
-msgstr "Gäster kan se detta"
+msgstr "Gäster ser också"
 
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid "Guests can see this:"
 msgid "Guests can see this collection:"
-msgstr "Gäster kan se detta"
+msgstr "Gäster kan se den här samlingen"
 
 #: src/GuestLinks.tsx
 msgid "Guests can see this:"
@@ -9444,7 +9399,7 @@ msgstr "Ikon"
 
 #: src/Bambuddy.tsx
 msgid "Idle"
-msgstr ""
+msgstr "Inaktiv"
 
 #: src/App.tsx
 msgid ""
@@ -9663,10 +9618,8 @@ msgid "In {name}"
 msgstr "I {name}"
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "printer"
 msgid "In {printer}"
-msgstr "skrivare"
+msgstr "I {printer}"
 
 #: src/ItemEditor.tsx
 msgid "In a box"
@@ -9690,6 +9643,8 @@ msgstr ""
 msgid ""
 "In Bambuddy: Settings → API keys. A key that can only read status is enough."
 msgstr ""
+"I Bambuddy under Inställningar → API-nycklar. En nyckel med enbart "
+"läsbehörighet för status räcker."
 
 #: src/Settings.tsx
 msgid ""
@@ -10168,10 +10123,8 @@ msgid "It works until {until}, and only for {email}."
 msgstr "Det fungerar till {until} och bara för {email}."
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "Its name"
 msgid "It's {name}"
-msgstr "Dess namn"
+msgstr "Det är {name}"
 
 #: src/Loans.tsx
 msgid ""
@@ -10211,10 +10164,8 @@ msgid "It's back"
 msgstr "Det är tillbaka"
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "Read from {name}"
 msgid "It's from {name}"
-msgstr "Läs från {name}"
+msgstr "Det är från {name}"
 
 #: src/Tracking.tsx
 msgid "It's lost"
@@ -10561,7 +10512,7 @@ msgstr "Etiketter på höjden"
 
 #: src/GuestLinks.tsx
 msgid "Labels open for guests too"
-msgstr ""
+msgstr "Etiketterna går också att öppna för gäster"
 
 #: src/lib/holidays.ts
 msgid "Land of the free, home of the well-organized."
@@ -10671,7 +10622,7 @@ msgstr "gräsklippare"
 #. placeholder {1}: s.layers
 #: src/Bambuddy.tsx
 msgid "Layer {0} of {1}"
-msgstr ""
+msgstr "Lager {0} av {1}"
 
 #: src/Household.tsx
 msgid "Leave"
@@ -10882,13 +10833,11 @@ msgstr "Länken kopierades"
 
 #: src/Bambuddy.tsx
 msgid "Link it after all"
-msgstr ""
+msgstr "Länka den ändå"
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "Remind them"
 msgid "Link them"
-msgstr "Påminn dem"
+msgstr "Länka dem"
 
 #: src/Paperless.tsx
 msgid "Linked only"
@@ -10938,10 +10887,8 @@ msgid "Lists"
 msgstr "Listor"
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "this video"
 msgid "Live video"
-msgstr "den här videon"
+msgstr "Direktvideo"
 
 #: src/DeleteForGood.tsx src/PlanUsage.tsx
 msgid "Loading"
@@ -11208,19 +11155,14 @@ msgid "Maker"
 msgstr "Skapare"
 
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid ""
-#| "Makes a QR code to print. Anyone who scans it sees what's in there: "
-#| "names, photos and where things are. Not values, notes, serial numbers or "
-#| "files, and they can't change anything."
 msgid ""
 "Makes a QR code to print and a link to send. Anyone who opens it sees what's "
 "in there: names, photos and where things are. Not values, notes, serial "
 "numbers or files, and they can't change anything."
 msgstr ""
-"Skapar en QR-kod för utskrift. Alla som skannar den ser namn, bilder och "
-"placeringar för det som finns där. De ser inga värden, anteckningar, "
-"serienummer eller filer och kan inte ändra något."
+"Skapar en QR-kod att skriva ut och en länk att skicka. Alla som öppnar den "
+"ser vad som finns där, med namn, bilder och placeringar. Värden, "
+"anteckningar, serienummer och filer visas inte, och inget kan ändras."
 
 #: src/PlanUsage.tsx
 msgid "Manage billing"
@@ -11704,10 +11646,8 @@ msgid "New password"
 msgstr "Nytt lösenord"
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "New item"
 msgid "New picture"
-msgstr "Ny sak"
+msgstr "Ny bild"
 
 #: src/ImportHomeAssistant.tsx
 msgid "New place: {where} › {newPath}"
@@ -12348,10 +12288,8 @@ msgid "Not in your lists or totals any more."
 msgstr "Finns inte längre i dina listor eller summor."
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "linked to {thing}"
 msgid "Not linked to a thing yet."
-msgstr "länkad till {thing}"
+msgstr "Inte länkad till en sak ännu."
 
 #: src/PayOff.tsx
 msgid "Not mine"
@@ -12836,10 +12774,8 @@ msgid "Off"
 msgstr "Av"
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "Paperless isn't connected"
 msgid "Off or not connected"
-msgstr "Paperless är inte anslutet"
+msgstr "Avstängd eller inte ansluten"
 
 #: src/GuestLinks.tsx
 msgid ""
@@ -13229,10 +13165,8 @@ msgid "Open {title} on YouTube"
 msgstr "Öppna {title} på YouTube"
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "Other thermal printers"
 msgid "Open 3D printers"
-msgstr "Andra termoskrivare"
+msgstr "Öppna 3D-skrivare"
 
 #: src/Labels.tsx
 msgid "Open a box or place to print its label."
@@ -13240,7 +13174,7 @@ msgstr "Öppna en låda eller plats för att skriva ut dess etikett."
 
 #: src/Bambuddy.tsx
 msgid "Open Bambuddy"
-msgstr ""
+msgstr "Öppna Bambuddy"
 
 #: ../server/src/lib/digest.ts
 msgid "Open Ferret"
@@ -13283,10 +13217,8 @@ msgid "Open on YouTube"
 msgstr "Öppna på YouTube"
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "Settings"
 msgid "Open Settings"
-msgstr "Inställningar"
+msgstr "Öppna inställningarna"
 
 #: src/ReadingServers.tsx
 msgid "Open the {format} in {server}"
@@ -13908,10 +13840,8 @@ msgstr ""
 "efterfrågar. Av: bara listan.</0>"
 
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid "its collection"
 msgid "Pick a collection"
-msgstr "dess samling"
+msgstr "Välj en samling"
 
 #: src/Connect.tsx
 msgid "Pick a household first."
@@ -14128,20 +14058,16 @@ msgid "Print or save as PDF"
 msgstr "Skriv ut eller spara som PDF"
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "in progress"
 msgid "Print progress"
-msgstr "pågående"
+msgstr "Utskriftsförlopp"
 
 #: src/Setup.tsx
 msgid "Print QR labels"
 msgstr "Skriv ut QR-etiketter"
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "Center on the page"
 msgid "Print still on the plate"
-msgstr "Centrera på sidan"
+msgstr "Utskriften är kvar på plattan"
 
 #: src/GuestLinks.tsx
 msgid "Print…"
@@ -14156,10 +14082,8 @@ msgid "printer"
 msgstr "skrivare"
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "Print"
 msgid "Printing"
-msgstr "Skriv ut"
+msgstr "Skriver ut"
 
 #: src/Labels.tsx
 msgid "Printing tips and alignment"
@@ -15556,10 +15480,8 @@ msgid "Search everything for “{q}”"
 msgstr "Sök överallt efter ”{q}”"
 
 #: src/Guest.tsx
-#, fuzzy
-#| msgid "everything in {name}"
 msgid "Search everything in {name}"
-msgstr "allt i {name}"
+msgstr "Sök i allt i {name}"
 
 #: src/App.tsx
 msgid "Search everywhere"
@@ -15694,6 +15616,8 @@ msgid ""
 "See what your 3D printers are doing and how much filament is left on each "
 "spool. Ferret only reads Bambuddy."
 msgstr ""
+"Se vad dina 3D-skrivare gör och hur mycket filament som finns kvar på varje "
+"spole. Ferret läser bara från Bambuddy."
 
 #: src/ImportHomeAssistant.tsx
 msgid "seen {times} times in HA"
@@ -16055,10 +15979,8 @@ msgid "Show secret"
 msgstr "Visa hemlighet"
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "Show the menu's names"
 msgid "Show the camera"
-msgstr "Visa menyns namn"
+msgstr "Visa kameran"
 
 #: src/Nav.tsx
 msgid "Show the menu's names"
@@ -16468,6 +16390,9 @@ msgid ""
 "Someone who isn't signed in and scans a QR label here sees what that label "
 "is on and what's inside it, not the rest. For you, labels work as always."
 msgstr ""
+"Den som inte är inloggad och skannar en QR-etikett här ser vad etiketten "
+"sitter på och vad som finns inuti, men inget annat. För dig fungerar "
+"etiketterna som vanligt."
 
 #: src/Loans.tsx
 msgid "Someone's, borrowed by us"
@@ -17194,10 +17119,10 @@ msgid "The browser's"
 msgstr "Webbläsarens"
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "eBay didn't answer just now — try again in a while."
 msgid "The camera didn't answer. It may be off or busy; try again in a moment."
-msgstr "eBay svarade inte just nu – försök igen om en stund."
+msgstr ""
+"Kameran svarade inte. Den kan vara avstängd eller upptagen. Försök igen om "
+"en stund."
 
 #: src/Cards.tsx
 msgid "The card catalog can't be reached right now."
@@ -17216,10 +17141,8 @@ msgid "The code ran out before it was entered. Try again."
 msgstr "Koden löpte ut innan den angavs. Försök igen."
 
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid "Select {name}"
 msgid "The collection {name}"
-msgstr "Välj {name}"
+msgstr "Samlingen {name}"
 
 #: src/Collections.tsx
 msgid ""
@@ -17620,10 +17543,8 @@ msgstr ""
 "var och en till i kitet."
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "Things"
 msgid "Thing"
-msgstr "Saker"
+msgstr "Sak"
 
 #: src/Demo.tsx src/Guest.tsx src/Overview.tsx src/PlanUsage.tsx
 #: src/TidyNames.tsx
@@ -18391,7 +18312,7 @@ msgstr "Okänt nätverk"
 
 #: src/Bambuddy.tsx
 msgid "Unlink"
-msgstr ""
+msgstr "Ta bort länk"
 
 #: src/Settings.tsx
 msgid "Unnamed key"
@@ -19071,10 +18992,8 @@ msgid "What it says now, in {unit}"
 msgstr "Vad den visar nu, i {unit}"
 
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid "Its place or box was removed, so it shows nothing"
 msgid "What it showed was removed, so it shows nothing"
-msgstr "Platsen eller lådan togs bort, så inget visas"
+msgstr "Det som visades har tagits bort, så inget visas."
 
 #: src/GuestLinks.tsx
 msgid "What it shows"
@@ -19361,10 +19280,8 @@ msgid "Where visits came from"
 msgstr "Varifrån besöken kom"
 
 #: src/Guest.tsx
-#, fuzzy
-#| msgid "Where to search"
 msgid "Where you are"
-msgstr "Var du vill söka"
+msgstr "Där du är"
 
 #: src/Offline.tsx
 msgid "Where you are (optional)"
@@ -19429,10 +19346,8 @@ msgid "Which room?"
 msgstr "Vilket rum?"
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "Which thing is it?"
 msgid "Which thing is {name}?"
-msgstr "Vilken sak är det?"
+msgstr "Vilken sak är {name}?"
 
 #: src/App.tsx
 msgid "Which thing is it on?"
