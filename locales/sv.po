@@ -9,7 +9,7 @@ msgstr ""
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/ferret/app/sv/>\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"PO-Revision-Date: 2026-12-28 15:14+0000\n"
+"PO-Revision-Date: 2026-12-28 15:15+0000\n"
 
 #: src/Gone.tsx
 msgid " — for {amount}"
@@ -14817,43 +14817,43 @@ msgstr "Se rapporten"
 #: src/CollectibleScan.tsx
 #: src/MusicScan.tsx
 msgid "See them"
-msgstr ""
+msgstr "Visa dem"
 
 #: src/Overview.tsx
 msgid "See them all"
-msgstr ""
+msgstr "Visa alla"
 
 #: src/MusicScan.tsx
 msgid "See them there"
-msgstr ""
+msgstr "Visa dem där"
 
 #: src/Ebay.tsx
 msgid "See what it's listed for on eBay right now."
-msgstr ""
+msgstr "Se vad den är utlagd för på eBay just nu."
 
 #: src/Ebay.tsx
 msgid "See what others are asking for it on eBay."
-msgstr ""
+msgstr "Se vad andra begär för den på eBay."
 
 #: src/ImportHomeAssistant.tsx
 msgid "seen {times} times in HA"
-msgstr ""
+msgstr "sedd {times} gånger i HA"
 
 #: src/lib/last-scanned.ts
 msgid "Seen {when}"
-msgstr ""
+msgstr "Sedd {when}"
 
 #: src/lib/last-scanned.ts
 msgid "Seen {when} by {person}"
-msgstr ""
+msgstr "Sedd {when} av {person}"
 
 #: src/lib/last-scanned.ts
 msgid "Seen in its box {when}"
-msgstr ""
+msgstr "Sedd i sin låda {when}"
 
 #: src/lib/last-scanned.ts
 msgid "Seen in its box {when} by {person}"
-msgstr ""
+msgstr "Sedd i sin låda {when} av {person}"
 
 #: src/BulkEdit.tsx
 msgid "Select"
@@ -14862,7 +14862,7 @@ msgstr "Välj"
 #: src/Everything.tsx
 #: src/ItemRow.tsx
 msgid "Select {name}"
-msgstr ""
+msgstr "Välj {name}"
 
 #: src/TidyNames.tsx
 msgid "Select all"
@@ -14870,11 +14870,11 @@ msgstr "Markera allt"
 
 #: src/Everything.tsx
 msgid "Select everything on this page"
-msgstr ""
+msgstr "Välj allt på den här sidan"
 
 #: src/TidyNames.tsx
 msgid "Select none"
-msgstr ""
+msgstr "Välj inga"
 
 #: src/BulkEdit.tsx
 msgid "Selected"
@@ -14884,82 +14884,82 @@ msgstr "Markerad"
 #: src/Reminders.tsx
 #: src/Webhooks.tsx
 msgid "Send a test"
-msgstr ""
+msgstr "Skicka ett test"
 
 #: src/Household.tsx
 msgid "Send again"
-msgstr ""
+msgstr "Skicka igen"
 
 #: src/Household.tsx
 msgid "Send invitation"
-msgstr ""
+msgstr "Skicka inbjudan"
 
 #: src/App.tsx
 msgid "Send it again"
-msgstr ""
+msgstr "Skicka den igen"
 
 #: src/PayOff.tsx
 msgid "Send it on"
-msgstr ""
+msgstr "Skicka den vidare"
 
 #: src/App.tsx
 msgid "Send the link again"
-msgstr ""
+msgstr "Skicka länken igen"
 
 #: src/Household.tsx
 msgid "Send this to <0>{email}</0>"
-msgstr ""
+msgstr "Skicka detta till <0>{email}</0>"
 
 #: src/ShareIn.tsx
 msgid "Send to the inbox"
-msgstr ""
+msgstr "Skicka till inkorgen"
 
 #: src/Shares.tsx
 msgid "Send…"
-msgstr ""
+msgstr "Skicka …"
 
 #: src/Household.tsx
 msgid "Sending by email…"
-msgstr ""
+msgstr "Skickar via e-post …"
 
 #: src/ReadLabel.tsx
 msgid "Sending the photo…"
-msgstr ""
+msgstr "Skickar fotot …"
 
 #: src/Notifications.tsx
 msgid "Sent — check that it arrived."
-msgstr ""
+msgstr "Skickat – kontrollera att det kom fram."
 
 #: src/App.tsx
 msgid "Sent again."
-msgstr ""
+msgstr "Skickat igen."
 
 #: src/Household.tsx
 msgid "Sent by email {formatDate}"
-msgstr ""
+msgstr "Skickat via e-post {formatDate}"
 
 #: ../server/src/lib/email.ts
 msgid "Sent by Ferret at {host}"
-msgstr ""
+msgstr "Skickat av Ferret på {host}"
 
 #: ../server/src/lib/loans.ts
 msgid "Sent by Ferret, {who}'s home inventory."
-msgstr ""
+msgstr "Skickat av Ferret, {who}s heminventarium."
 
 #: src/Everything.tsx
 #: src/Suggestions.tsx
 #: src/Walkthrough.tsx
 msgid "Serial"
-msgstr ""
+msgstr "Serie"
 
 #: src/Heirs.tsx
 #: src/QuickAdd.tsx
 msgid "Serial {serial}"
-msgstr ""
+msgstr "Serie {serial}"
 
 #: src/Duplicates.tsx
 msgid "Serial {serialNumber}"
-msgstr ""
+msgstr "Serie {serialNumber}"
 
 #: ../server/src/lib/item-sheet.ts
 #: src/AiFill.tsx
@@ -14969,73 +14969,77 @@ msgstr ""
 #: src/lib/words.ts
 #: src/Offline.tsx
 msgid "Serial number"
-msgstr ""
+msgstr "Serienummer"
 
 #: src/Overview.tsx
 msgid "Serial number (valuable things)"
-msgstr ""
+msgstr "Serienummer (värdefulla saker)"
 
 #: src/ItemPage.tsx
 msgid "Serial: {serialNumber}"
-msgstr ""
+msgstr "Serie: {serialNumber}"
 
 #: src/Reading.tsx
 msgid "Series"
-msgstr ""
+msgstr "Serie"
 
 #: src/CollectibleScan.tsx
 msgid "Series and issue, e.g. Amazing Spider-Man 300"
-msgstr ""
+msgstr "Serie och nummer, t.ex. Amazing Spider-Man 300"
 
 #: src/ReadingServers.tsx
 #: src/Settings.tsx
 msgid "Server"
-msgstr ""
+msgstr "Server"
 
 #: src/Server.tsx
 msgid "Server admin"
-msgstr ""
+msgstr "Serveradministratör"
 
 #: src/Server.tsx
 msgid "Server check"
-msgstr ""
+msgstr "Serverkontroll"
 
 #: src/Server.tsx
 msgid "Server settings"
-msgstr ""
+msgstr "Serverinställningar"
 
 #: src/AttentionBell.tsx
 msgid "Service"
-msgstr ""
+msgstr "Tjänst"
 
 #: src/Server.tsx
 msgid "Service errors"
-msgstr ""
+msgstr "Tjänstefel"
 
 #: src/Providers.tsx
 msgid "Service provider"
-msgstr ""
+msgstr "Tjänsteleverantör"
 
 #: src/Maintenance.tsx
 #: src/Nav.tsx
 msgid "Service providers"
-msgstr ""
+msgstr "Tjänsteleverantörer"
 
 #: src/StarterTasks.tsx
 msgid "Service the air conditioner"
-msgstr ""
+msgstr "Serva luftkonditioneringen"
 
 #: src/StarterTasks.tsx
 msgid "Service the furnace"
-msgstr ""
+msgstr "Serva värmepannan"
 
 #: src/Server.tsx
 msgid "Set <0>BACKUP_DIR</0> in Ferret's <1>.env</1> to a folder on another machine — e.g. an NFS share on the NAS, mounted into the container — and restart Ferret. Keep <2>FILES_KEY</2> in your password manager: a backup can't be opened without it."
 msgstr ""
+"Ange en mapp på en annan dator som <0>BACKUP_DIR</0> i Ferrets <1>.env</1> – "
+"t.ex. en NFS-utdelning på din NAS, monterad i containern – och starta om "
+"Ferret. Spara <2>FILES_KEY</2> i lösenordshanteraren. Utan den kan "
+"säkerhetskopian inte öppnas."
 
 #: src/Server.tsx
 msgid "Set Ferret's address (PUBLIC_URL)"
-msgstr ""
+msgstr "Ange Ferrets adress (PUBLIC_URL)"
 
 #: src/App.tsx
 msgid "Set new password"
@@ -15043,11 +15047,11 @@ msgstr "Ange nytt lösenord"
 
 #: src/CollectibleScan.tsx
 msgid "Set number or name, e.g. 75192"
-msgstr ""
+msgstr "Ange nummer eller namn, t.ex. 75192"
 
 #: src/BulkEdit.tsx
 msgid "Set the category"
-msgstr ""
+msgstr "Ange kategorin"
 
 #: src/Server.tsx
 #: src/Settings.tsx
@@ -15056,190 +15060,202 @@ msgstr "Inställningar"
 
 #: src/Settings.tsx
 msgid "Settings sections"
-msgstr ""
+msgstr "Inställningsavsnitt"
 
 #: src/Pairing.tsx
 msgid "Setup code {join}"
-msgstr ""
+msgstr "Installationskod {join}"
 
 #: src/Household.tsx
 #: src/Install.tsx
 #: src/Shopping.tsx
 msgid "Share"
-msgstr ""
+msgstr "Dela"
 
 #: src/Shares.tsx
 msgid "Share {what}"
-msgstr ""
+msgstr "Dela {what}"
 
 #: src/Install.tsx
 msgid "Share button"
-msgstr ""
+msgstr "Dela-knapp"
 
 #: src/lib/words.ts
 #: src/Shares.tsx
 msgid "Share links"
-msgstr ""
+msgstr "Dela länkar"
 
 #: src/DocumentViewer.tsx
 msgid "Share or save {name}"
-msgstr ""
+msgstr "Dela eller spara {name}"
 
 #: src/ShareIn.tsx
 msgid "Share to Ferret"
-msgstr ""
+msgstr "Dela till Ferret"
 
 #: src/Shares.tsx
 msgid "Share…"
-msgstr ""
+msgstr "Dela …"
 
 #: src/lib/origin.ts
 msgid "Shared from another app"
-msgstr ""
+msgstr "Delat från en annan app"
 
 #: src/Shared.tsx
 msgid "Shared links work for a while, then stop. Ask whoever sent it for a new one."
 msgstr ""
+"Delade länkar fungerar ett tag och slutar sedan fungera. Be den som skickade "
+"länken om en ny."
 
 #: src/ShareIn.tsx
 msgid "Shared to Ferret"
-msgstr ""
+msgstr "Delat till Ferret"
 
 #: src/AuthLayout.tsx
 msgid "Shared with your household, kept on your own server, files encrypted."
 msgstr ""
+"Delas med ditt hushåll, sparas på din egen server och filerna krypteras."
 
 #: src/Labels.tsx
 msgid "Sheets (any printer)"
-msgstr ""
+msgstr "Etikettark (valfri skrivare)"
 
 #: src/lib/holidays.ts
 msgid "Shop smart: Ferret remembers what you already have."
-msgstr ""
+msgstr "Handla smart: Ferret minns vad du redan har."
 
 #: src/Overview.tsx
 msgid "Shopping"
-msgstr ""
+msgstr "Inköp"
 
 #: src/Nav.tsx
 #: src/Overview.tsx
 #: src/Shopping.tsx
 msgid "Shopping list"
-msgstr ""
+msgstr "Inköpslista"
 
 #: src/Collections.tsx
 #: src/Pairing.tsx
 #: src/PayOff.tsx
 #: src/Series.tsx
 msgid "Show"
-msgstr ""
+msgstr "Visa"
 
 #: src/Files.tsx
 #: src/ItemPage.tsx
 msgid "Show {filename} full screen"
-msgstr ""
+msgstr "Visa {filename} i helskärm"
 
 #: src/FileThumb.tsx
 msgid "Show {name}, where this was read"
-msgstr ""
+msgstr "Visa {name}, där detta lästes"
 
 #: src/History.tsx
 msgid "Show all"
-msgstr ""
+msgstr "Visa alla"
 
 #: src/Everything.tsx
 #: src/Maintenance.tsx
 msgid "Show as"
-msgstr ""
+msgstr "Visa som"
 
 #: src/Everything.tsx
 msgid "Show each category with ten or more things as one row"
-msgstr ""
+msgstr "Visa varje kategori med minst tio saker som en rad"
 
 #: src/Overview.tsx
 msgid "Show Ferret's own"
-msgstr ""
+msgstr "Visa Ferrets egna"
 
 #: src/Parts.tsx
 msgid "Show fewer"
-msgstr ""
+msgstr "Visa färre"
 
 #: src/Server.tsx
 msgid "Show it to"
-msgstr ""
+msgstr "Visa den för"
 
 #: src/Install.tsx
 msgid "Show me where"
-msgstr ""
+msgstr "Visa mig var"
 
 #: src/TidyNames.tsx
 msgid "Show more"
-msgstr ""
+msgstr "Visa fler"
 
 #: src/History.tsx
 msgid "Show older"
-msgstr ""
+msgstr "Visa äldre"
 
 #: src/ItemPage.tsx
 msgid "Show photo {number}"
-msgstr ""
+msgstr "Visa foto {number}"
 
 #: src/Webhooks.tsx
 msgid "Show secret"
-msgstr ""
+msgstr "Visa hemlighet"
 
 #: src/Nav.tsx
 msgid "Show the menu's names"
-msgstr ""
+msgstr "Visa menyns namn"
 
 #: src/Life.tsx
 #: src/Walkthrough.tsx
 msgid "Show the photo full screen"
-msgstr ""
+msgstr "Visa fotot i helskärm"
 
 #: src/History.tsx
 msgid "Show the record of changes"
-msgstr ""
+msgstr "Visa ändringshistoriken"
 
 #: src/Suggestions.tsx
 msgid "Show the suggestions from your files"
-msgstr ""
+msgstr "Visa förslagen från dina filer"
 
 #: src/MaintenanceCalendar.tsx
 msgid "Show the whole month"
-msgstr ""
+msgstr "Visa hela månaden"
 
 #: src/Product.tsx
 msgid "Show what the barcode found"
-msgstr ""
+msgstr "Visa vad streckkoden hittade"
 
 #: src/Collections.tsx
 msgid "Show whole photos, not cropped"
-msgstr ""
+msgstr "Visa hela foton, utan beskärning"
 
 #: src/Overview.tsx
 msgid "Show worth"
-msgstr ""
+msgstr "Visa värde"
 
 #: src/Collections.tsx
 msgid "Showing whole photos — tap to crop them square"
-msgstr ""
+msgstr "Visar hela foton – tryck för att beskära dem till kvadrater"
 
 #: src/Collections.tsx
 msgid "Shown as (optional)"
-msgstr ""
+msgstr "Visas som (valfritt)"
 
 #: src/Server.tsx
 msgid "Shows a vehicle's EPA miles per gallon on its page, and what a year's fuel costs, from fueleconomy.gov (free, no key). Someone confirms which of its entries the vehicle is — the one with the VIN's engine comes first. A decoded vehicle's make, model and year are sent; nothing else is."
 msgstr ""
+"Visar ett fordons EPA-förbrukning i miles per gallon på dess sida och vad "
+"ett års bränsle kostar, från fueleconomy.gov (gratis, ingen nyckel). Någon "
+"bekräftar vilken post som gäller fordonet – den med VIN-numrets motor visas "
+"först. Ett avkodat fordons märke, modell och år skickas. Inget annat skickas."
 
 #: src/Server.tsx
 msgid "Shows an appliance's certified energy use on its page — a fridge's, washer's, furnace's or TV's kWh a year and how it compares with the US standard — from ENERGY STAR's list of certified products (data.energystar.gov). Free, no key. A thing's brand and model number (or its barcode) are sent, once for the whole server; nothing else is."
 msgstr ""
+"Visar en apparats certifierade energianvändning på dess sida – kylskåpets, "
+"tvättmaskinens, värmepannans eller TV:ns kWh per år och jämförelsen med "
+"USA:s standard – från ENERGY STAR:s lista över certifierade produkter "
+"(data.energystar.gov). Gratis, ingen nyckel. Sakens märke och modellnummer "
+"(eller streckkod) skickas en gång för hela servern. Inget annat skickas."
 
 #: src/StarterTasks.tsx
 msgid "Shut off and drain outdoor faucets"
-msgstr ""
+msgstr "Stäng av och töm utomhuskranarna"
 
 #: src/App.tsx
 msgid "Sign in"
@@ -15248,47 +15264,51 @@ msgstr "Logga in"
 #: ../server/src/jobs/unlock.ts
 #: src/App.tsx
 msgid "Sign in again"
-msgstr ""
+msgstr "Logga in igen"
 
 #: ../server/src/app.ts
 msgid "Sign in to Ferret"
-msgstr ""
+msgstr "Logga in i Ferret"
 
 #: ../server/src/jobs/unlock.ts
 msgid "Sign in to Ferret again"
-msgstr ""
+msgstr "Logga in i Ferret igen"
 
 #: src/Connect.tsx
 msgid "Sign in to Ferret to connect an app to your inventory."
-msgstr ""
+msgstr "Logga in i Ferret för att ansluta en app till ditt inventarium."
 
 #: src/App.tsx
 msgid "Sign in to find your stuff."
-msgstr ""
+msgstr "Logga in för att hitta dina saker."
 
 #: src/Demo.tsx
 msgid "Sign in to the demo"
-msgstr ""
+msgstr "Logga in i demon"
 
 #: src/App.tsx
 msgid "Sign in with {name}"
-msgstr ""
+msgstr "Logga in med {name}"
 
 #: src/App.tsx
 msgid "Sign in with a passkey"
-msgstr ""
+msgstr "Logga in med en inloggningsnyckel"
 
 #: src/ReadingServers.tsx
 msgid "Sign in with a user name and password instead"
-msgstr ""
+msgstr "Logga i stället in med användarnamn och lösenord"
 
 #: src/Security.tsx
 msgid "Sign in with Face ID, Touch ID, Windows Hello or a security key instead of your password — nothing to type, and nothing a fake site can steal. A passkey counts as both steps of two-step sign-in."
 msgstr ""
+"Logga in med Face ID, Touch ID, Windows Hello eller en säkerhetsnyckel i "
+"stället för lösenordet – inget att skriva in och inget som en falsk "
+"webbplats kan stjäla. En inloggningsnyckel räknas som båda stegen i "
+"tvåstegsinloggningen."
 
 #: src/App.tsx
 msgid "Sign in with the password you chose to confirm your email."
-msgstr ""
+msgstr "Logga in med lösenordet du valde för att bekräfta din e-postadress."
 
 #: src/App.tsx
 #: src/Nav.tsx
@@ -15298,155 +15318,166 @@ msgstr "Logga ut"
 
 #: src/Security.tsx
 msgid "Sign out {label}"
-msgstr ""
+msgstr "Logga ut {label}"
 
 #: src/Invite.tsx
 msgid "Sign out and switch account"
-msgstr ""
+msgstr "Logga ut och byt konto"
 
 #: src/Security.tsx
 msgid "Sign out everywhere else"
-msgstr ""
+msgstr "Logga ut överallt annars"
 
 #: src/Demo.tsx
 msgid "Sign out to make your own"
-msgstr ""
+msgstr "Logga ut för att skapa ett eget"
 
 #: src/Heirs.tsx
 msgid "Signature"
-msgstr ""
+msgstr "Signatur"
 
 #: src/ImportFerret.tsx
 msgid "Signed by another key, not this household's. Nothing has changed since it was signed — import it if you know where it came from."
 msgstr ""
+"Signerat med en annan nyckel än det här hushållets. Inget har ändrats sedan "
+"signeringen – importera det om du vet varifrån det kom."
 
 #: src/ImportFerret.tsx
 msgid "Signed by this household, and nothing has changed since it was exported."
-msgstr ""
+msgstr "Signerat av det här hushållet och inget har ändrats sedan exporten."
 
 #: src/Paperless.tsx
 msgid "Signed in as"
-msgstr ""
+msgstr "Inloggad som"
 
 #: ../server/src/lib/item-pdf.ts
 msgid "Signed with the household's key {fingerprint} — check it with: ferret verify <this file>"
 msgstr ""
+"Signerat med hushållets nyckel {fingerprint} – kontrollera med: ferret "
+"verify <den här filen>"
 
 #: src/Security.tsx
 msgid "Signing in takes your password and a code from your authenticator app. Devices you trust skip the code for 30 days."
 msgstr ""
+"Inloggning kräver lösenordet och en kod från autentiseringsappen. Enheter du "
+"litar på slipper koden i 30 dagar."
 
 #: src/SigningKey.tsx
 msgid "Signing key"
-msgstr ""
+msgstr "Signeringsnyckel"
 
 #: src/Webhooks.tsx
 msgid "Signing secret"
-msgstr ""
+msgstr "Signeringshemlighet"
 
 #: src/Webhooks.tsx
 msgid "Signing secret for {name}"
-msgstr ""
+msgstr "Signeringshemlighet för {name}"
 
 #: src/App.tsx
 msgid "Signing you in…"
-msgstr ""
+msgstr "Loggar in dig …"
 
 #: src/Server.tsx
 msgid "Signs sign-ins, and seals two-step sign-in."
-msgstr ""
+msgstr "Signerar inloggningar och skyddar tvåstegsinloggningen."
 
 #: src/PayOff.tsx
 msgid "Silverware"
-msgstr ""
+msgstr "Bestick"
 
 #: src/Loans.tsx
 msgid "Since"
-msgstr ""
+msgstr "Sedan"
 
 #: ../server/src/lib/attention.ts
 msgid "Since {date} ({device}) — worth replacing"
-msgstr ""
+msgstr "Sedan {date} ({device}) – kan behöva bytas"
 
 #: src/Tracking.tsx
 msgid "since {since}"
-msgstr ""
+msgstr "sedan {since}"
 
 #: src/App.tsx
 msgid "Single sign-on didn't work"
-msgstr ""
+msgstr "Enkel inloggning fungerade inte"
 
 #: src/App.tsx
 msgid "Single sign-on didn't work — try again, or sign in with your password."
 msgstr ""
+"Enkel inloggning fungerade inte – försök igen eller logga in med lösenordet."
 
 #: src/Walkthrough.tsx
 msgid "Skip"
-msgstr ""
+msgstr "Hoppa över"
 
 #: src/Files.tsx
 #: src/ItemPage.tsx
 msgid "Small copy only"
-msgstr ""
+msgstr "Endast liten kopia"
 
 #: src/Server.tsx
 msgid "Small pictures (thumbnails) missing from the file store — those things show no picture in lists."
 msgstr ""
+"Små bilder (miniatyrer) saknas i fillagret – dessa saker visas utan bild i "
+"listorna."
 
 #: src/Automations.tsx
 msgid "Small things Ferret can do by itself after a change. Each is written into the thing's history, like a change you made."
 msgstr ""
+"Små saker som Ferret kan göra på egen hand efter en ändring. Varje åtgärd "
+"skrivs in i sakens historik som en ändring du gjort."
 
 #: src/Product.tsx
 msgid "Smaller"
-msgstr ""
+msgstr "Mindre"
 
 #: src/Server.tsx
 msgid "Smart search"
-msgstr ""
+msgstr "Smart sökning"
 
 #: src/lib/words.ts
 msgid "smartphone"
-msgstr ""
+msgstr "smarttelefon"
 
 #: src/lib/words.ts
 msgid "smoke alarm"
-msgstr ""
+msgstr "brandvarnare"
 
 #: src/lib/words.ts
 msgid "snow blower"
-msgstr ""
+msgstr "snöslunga"
 
 #: src/Setup.tsx
 msgid "So everyone can find things — viewers can only look."
-msgstr ""
+msgstr "Så att alla kan hitta saker – de som har läsbehörighet kan bara titta."
 
 #: src/lib/words.ts
 msgid "sofa"
-msgstr ""
+msgstr "soffa"
 
 #: src/AttentionBell.tsx
 #: src/DeviceSupport.tsx
 msgid "Software updates"
-msgstr ""
+msgstr "Programuppdateringar"
 
 #: ../server/src/lib/item-sheet.ts
 #: src/Gone.tsx
 msgid "Sold"
-msgstr ""
+msgstr "Såld"
 
 #: src/Gone.tsx
 #: src/lib/words.ts
 msgid "Sold for"
-msgstr ""
+msgstr "Såld för"
 
 #: src/Gone.tsx
 msgid "Sold it"
-msgstr ""
+msgstr "Sålde den"
 
 #: src/Ebay.tsx
 msgid "Sold it?"
-msgstr ""
+msgstr "Sålde du den?"
 
 #: src/lib/words.ts
 msgid "Sold on"
