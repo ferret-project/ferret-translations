@@ -277,6 +277,12 @@ msgstr "· ostatnio {when}"
 msgid "“{find}” isn't in this file's text — it may be a scan."
 msgstr "„{find}” nie występuje w tekście tego pliku — to może być skan."
 
+#: src/TidyNames.tsx
+#, fuzzy
+#| msgid "{failed} couldn't be: {reasons}"
+msgid "\"{name}\" wasn't changed: {reason}"
+msgstr "Nie udało się: {failed} ({reasons})"
+
 #: src/lib/holidays.ts
 msgid ""
 "\"Life's most persistent and urgent question is, 'What are you doing for "
@@ -600,6 +606,15 @@ msgid "{0, plural, one {# month} other {# months}}"
 msgstr ""
 "{0, plural, one {# miesiąc} few {# miesiące} many {# miesięcy} other {# "
 "miesiąca}}"
+
+#. placeholder {0}: result.renamed
+#: src/TidyNames.tsx
+#, fuzzy
+#| msgid "{0, plural, one {# scanned} other {# scanned}}"
+msgid "{0, plural, one {# name changed.} other {# names changed.}}"
+msgstr ""
+"{0, plural, one {Zeskanowano #} few {Zeskanowano #} many {Zeskanowano #} "
+"other {Zeskanowano #}}"
 
 #. placeholder {0}: r.categoriesCreated
 #: src/Import.tsx
@@ -1120,6 +1135,18 @@ msgstr ""
 "zapasów — # rzeczy zeszły z listy.} many {Dodano do zapasów — # rzeczy "
 "zeszło z listy.} other {Dodano do zapasów — # rzeczy zeszło z listy.}}"
 
+#. placeholder {0}: result.failed.length - 5
+#: src/TidyNames.tsx
+#, fuzzy
+#| msgid ""
+#| "{0, plural, one {# price has changed:} other {# prices have changed:}}"
+msgid ""
+"{0, plural, one {And # more wasn't changed.} other {And # more weren't "
+"changed.}}"
+msgstr ""
+"{0, plural, one {Zmieniła się # cena:} few {Zmieniły się # ceny:} many "
+"{Zmieniło się # cen:} other {Zmieniło się # ceny:}}"
+
 #. placeholder {0}: things.length - 3
 #: src/PayOff.tsx
 msgid "{0, plural, one {and # more} other {and # more}}"
@@ -1329,6 +1356,15 @@ msgstr ""
 "{0, plural, one {Jest paragon lub dokument} few {Są # paragony lub "
 "dokumenty} many {Jest # paragonów lub dokumentów} other {Jest # paragonu lub "
 "dokumentu}}"
+
+#. placeholder {0}: chosen.length
+#: src/TidyNames.tsx
+#, fuzzy
+#| msgid "{0, plural, one {opened # time} other {opened # times}}"
+msgid "{0, plural, one {Rename #} other {Rename #}}"
+msgstr ""
+"{0, plural, one {otwarto # raz} few {otwarto # razy} many {otwarto # razy} "
+"other {otwarto # razy}}"
 
 #. placeholder {0}: r.blobs.length
 #: src/Offline.tsx
@@ -1915,6 +1951,12 @@ msgstr "Sprawdzono {done} z {total}"
 
 #: src/Setup.tsx
 msgid "{done} of {total} done"
+msgstr "Zrobione: {done} z {total}"
+
+#: src/TidyNames.tsx
+#, fuzzy
+#| msgid "{done} of {total} done"
+msgid "{done} of {total} renamed"
 msgstr "Zrobione: {done} z {total}"
 
 #: src/Maintenance.tsx
@@ -5638,7 +5680,7 @@ msgstr "Kontynuuj przegląd pomieszczenia"
 msgid "Cash & coins"
 msgstr "Gotówka i monety"
 
-#: src/Catalog.tsx src/lib/words.ts src/Setup.tsx
+#: src/Catalog.tsx src/lib/words.ts src/Setup.tsx src/TidyNames.tsx
 msgid "Categories"
 msgstr "Kategorie"
 
@@ -7664,6 +7706,12 @@ msgstr "co miesiąc"
 #: src/Loans.tsx
 msgid "Every month"
 msgstr "Co miesiąc"
+
+#: src/TidyNames.tsx
+#, fuzzy
+#| msgid "{name} is ready"
+msgid "Every name is tidy"
+msgstr "{name} jest gotowy"
 
 #: src/Server.tsx
 msgid ""
@@ -11547,6 +11595,12 @@ msgstr "Nazwa rzeczy {number}"
 msgid "Name your household"
 msgstr "Nadaj nazwę swojemu gospodarstwu domowemu"
 
+#: src/Automations.tsx
+#, fuzzy
+#| msgid "Name"
+msgid "Names"
+msgstr "Nazwa"
+
 #: src/lib/words.ts
 msgid "NAS"
 msgstr "NAS"
@@ -11641,6 +11695,12 @@ msgstr "Nowa etykieta {code}"
 #: src/Maintenance.tsx
 msgid "New maintenance task"
 msgstr "Nowe zadanie konserwacyjne"
+
+#: src/TidyNames.tsx
+#, fuzzy
+#| msgid "Rename or move {name}"
+msgid "New name for {name}"
+msgstr "Zmień nazwę lub przenieś {name}"
 
 #: src/App.tsx
 msgid "New password"
@@ -13820,7 +13880,7 @@ msgid "Place"
 msgstr "Miejsce"
 
 #: src/Browse.tsx src/Nav.tsx src/Overview.tsx src/Places.tsx src/Setup.tsx
-#: src/TabBar.tsx
+#: src/TabBar.tsx src/TidyNames.tsx
 msgid "Places"
 msgstr "Miejsca"
 
@@ -14757,9 +14817,15 @@ msgstr "Usunąć Twoje instrukcje z tego promptu?"
 msgid "Remove…"
 msgstr "Usuń…"
 
-#: src/Household.tsx
+#: src/Household.tsx src/TidyNames.tsx
 msgid "Rename"
 msgstr "Zmień nazwę"
+
+#: src/TidyNames.tsx
+#, fuzzy
+#| msgid "Remove {name}"
+msgid "Rename {name}"
+msgstr "Usuń {name}"
 
 #: src/Household.tsx
 msgid "Rename household"
@@ -15565,9 +15631,21 @@ msgstr "Zaznacz"
 msgid "Select {name}"
 msgstr "Zaznacz {name}"
 
+#: src/TidyNames.tsx
+#, fuzzy
+#| msgid "See all"
+msgid "Select all"
+msgstr "Zobacz wszystko"
+
 #: src/Everything.tsx
 msgid "Select everything on this page"
 msgstr "Zaznacz wszystko na tej stronie"
+
+#: src/TidyNames.tsx
+#, fuzzy
+#| msgid "Select {name}"
+msgid "Select none"
+msgstr "Zaznacz {name}"
 
 #: src/BulkEdit.tsx
 msgid "Selected"
@@ -15856,6 +15934,12 @@ msgstr "Przedstawiaj go"
 #: src/Install.tsx
 msgid "Show me where"
 msgstr "Pokaż mi, gdzie"
+
+#: src/TidyNames.tsx
+#, fuzzy
+#| msgid "Show older"
+msgid "Show more"
+msgstr "Pokaż starsze"
 
 #: src/History.tsx
 msgid "Show older"
@@ -16580,6 +16664,12 @@ msgstr "Magazyn samoobsługowy"
 msgid "Street address"
 msgstr "Ulica i numer"
 
+#: src/Automations.tsx
+#, fuzzy
+#| msgid "Suggestions"
+msgid "Suggest capitals"
+msgstr "Sugestie"
+
 #: src/SuggestedMaintenance.tsx
 msgid "Suggest typical upkeep"
 msgstr "Zaproponuj typową konserwację"
@@ -17095,6 +17185,12 @@ msgstr "Gospodarstwo domowe w tym roku"
 msgid "The household's owner and admins change these."
 msgstr "Zmienia je właściciel i administratorzy gospodarstwa domowego."
 
+#: src/Automations.tsx
+#, fuzzy
+#| msgid "The household's owner and admins change these."
+msgid "The household's owner and admins change this."
+msgstr "Zmienia je właściciel i administratorzy gospodarstwa domowego."
+
 #: src/PlanUsage.tsx
 msgid "The household's owner manages its plan."
 msgstr "Planem gospodarstwa domowego zarządza jego właściciel."
@@ -17352,6 +17448,12 @@ msgstr "Nie udało się dodać tych plików: {files}"
 msgid "These labels run off the page — check the sizes and margins."
 msgstr "Te etykiety wychodzą poza stronę — sprawdź rozmiary i marginesy."
 
+#: src/TidyNames.tsx
+msgid ""
+"These names have words that don't start with a capital. Tick the ones to "
+"change, and correct a new name if you want it another way."
+msgstr ""
+
 #: src/Household.tsx
 msgid "They can…"
 msgstr "Mogą…"
@@ -17372,7 +17474,7 @@ msgstr ""
 "Są też na <0>Liście zakupów</0> — odhaczone tam jako kupione, każda dołącza "
 "do zestawu."
 
-#: src/Demo.tsx src/Overview.tsx src/PlanUsage.tsx
+#: src/Demo.tsx src/Overview.tsx src/PlanUsage.tsx src/TidyNames.tsx
 msgid "Things"
 msgstr "Rzeczy"
 
@@ -17476,6 +17578,12 @@ msgid ""
 msgstr ""
 "Śledzone rzeczy pojawiają się tutaj, gdy się skończą albo spadną do ilości, "
 "którą chcesz mieć co najmniej — ustaw to na karcie Zapas rzeczy."
+
+#: src/TidyNames.tsx
+msgid ""
+"Things, places and categories with words that don't start with a capital "
+"show up here."
+msgstr ""
 
 #: src/PhotoCrop.tsx
 msgid "This browser can't crop photos"
@@ -17738,6 +17846,16 @@ msgid ""
 msgstr ""
 "Zaznaczone zmiany zostaną wprowadzone w Ferret; odznaczone zostaną bez zmian "
 "i nie będą proponowane ponownie."
+
+#: src/Nav.tsx src/TidyNames.tsx
+#, fuzzy
+#| msgid "To name"
+msgid "Tidy names"
+msgstr "Do nazwania"
+
+#: src/Automations.tsx
+msgid "Tidy the names you have…"
+msgstr ""
 
 #: src/lib/holidays.ts
 msgid "Time to check the furnace filter before the cold sets in."
@@ -18012,6 +18130,13 @@ msgstr "Logowanie dwuetapowe"
 msgid "Two-step sign-in is on"
 msgstr "Logowanie dwuetapowe jest włączone"
 
+#: src/Automations.tsx
+msgid ""
+"Type \"drawer 1 left\" and Ferret offers \"Drawer 1 Left\": tap to use it, "
+"or keep what you typed. Phone keyboards start each word with a capital. For "
+"things, places and categories."
+msgstr ""
+
 #: src/CardScan.tsx
 msgid ""
 "Type each card's name, and its number if you like (\"Pikachu 025/165\"). "
@@ -18238,6 +18363,12 @@ msgstr "Użycie"
 #: src/ItemEditor.tsx src/ScanSession.tsx src/ToConfirm.tsx
 msgid "Use"
 msgstr "Zużyj"
+
+#: src/NameField.tsx
+#, fuzzy
+#| msgid "Use one {name}"
+msgid "Use \"{name}\""
+msgstr "Zużyj jedną sztukę: {name}"
 
 #: src/Stock.tsx
 msgid "Use (take out)"

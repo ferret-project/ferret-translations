@@ -263,6 +263,10 @@ msgstr ""
 msgid "“{find}” isn't in this file's text — it may be a scan."
 msgstr ""
 
+#: src/TidyNames.tsx
+msgid "\"{name}\" wasn't changed: {reason}"
+msgstr ""
+
 #: src/lib/holidays.ts
 msgid ""
 "\"Life's most persistent and urgent question is, 'What are you doing for "
@@ -496,6 +500,11 @@ msgstr ""
 #. placeholder {0}: Math.round(d / 30.4)
 #: src/Warranties.tsx
 msgid "{0, plural, one {# month} other {# months}}"
+msgstr ""
+
+#. placeholder {0}: result.renamed
+#: src/TidyNames.tsx
+msgid "{0, plural, one {# name changed.} other {# names changed.}}"
 msgstr ""
 
 #. placeholder {0}: r.categoriesCreated
@@ -875,6 +884,13 @@ msgid ""
 "stock — # things off the list.}}"
 msgstr ""
 
+#. placeholder {0}: result.failed.length - 5
+#: src/TidyNames.tsx
+msgid ""
+"{0, plural, one {And # more wasn't changed.} other {And # more weren't "
+"changed.}}"
+msgstr ""
+
 #. placeholder {0}: things.length - 3
 #: src/PayOff.tsx
 msgid "{0, plural, one {and # more} other {and # more}}"
@@ -1023,6 +1039,11 @@ msgstr ""
 msgid ""
 "{0, plural, one {Receipt or document on file} other {# receipts or documents "
 "on file}}"
+msgstr ""
+
+#. placeholder {0}: chosen.length
+#: src/TidyNames.tsx
+msgid "{0, plural, one {Rename #} other {Rename #}}"
 msgstr ""
 
 #. placeholder {0}: r.blobs.length
@@ -1478,6 +1499,10 @@ msgstr ""
 
 #: src/Setup.tsx
 msgid "{done} of {total} done"
+msgstr ""
+
+#: src/TidyNames.tsx
+msgid "{done} of {total} renamed"
 msgstr ""
 
 #: src/Maintenance.tsx
@@ -4871,7 +4896,7 @@ msgstr ""
 msgid "Cash & coins"
 msgstr ""
 
-#: src/Catalog.tsx src/lib/words.ts src/Setup.tsx
+#: src/Catalog.tsx src/lib/words.ts src/Setup.tsx src/TidyNames.tsx
 msgid "Categories"
 msgstr ""
 
@@ -6801,6 +6826,10 @@ msgstr ""
 
 #: src/Loans.tsx
 msgid "Every month"
+msgstr ""
+
+#: src/TidyNames.tsx
+msgid "Every name is tidy"
 msgstr ""
 
 #: src/Server.tsx
@@ -10378,6 +10407,10 @@ msgstr ""
 msgid "Name your household"
 msgstr ""
 
+#: src/Automations.tsx
+msgid "Names"
+msgstr ""
+
 #: src/lib/words.ts
 msgid "NAS"
 msgstr ""
@@ -10467,6 +10500,10 @@ msgstr ""
 
 #: src/Maintenance.tsx
 msgid "New maintenance task"
+msgstr ""
+
+#: src/TidyNames.tsx
+msgid "New name for {name}"
 msgstr ""
 
 #: src/App.tsx
@@ -12498,7 +12535,7 @@ msgid "Place"
 msgstr ""
 
 #: src/Browse.tsx src/Nav.tsx src/Overview.tsx src/Places.tsx src/Setup.tsx
-#: src/TabBar.tsx
+#: src/TabBar.tsx src/TidyNames.tsx
 msgid "Places"
 msgstr ""
 
@@ -13400,8 +13437,12 @@ msgstr ""
 msgid "Remove…"
 msgstr ""
 
-#: src/Household.tsx
+#: src/Household.tsx src/TidyNames.tsx
 msgid "Rename"
+msgstr ""
+
+#: src/TidyNames.tsx
+msgid "Rename {name}"
 msgstr ""
 
 #: src/Household.tsx
@@ -14169,8 +14210,16 @@ msgstr ""
 msgid "Select {name}"
 msgstr ""
 
+#: src/TidyNames.tsx
+msgid "Select all"
+msgstr ""
+
 #: src/Everything.tsx
 msgid "Select everything on this page"
+msgstr ""
+
+#: src/TidyNames.tsx
+msgid "Select none"
 msgstr ""
 
 #: src/BulkEdit.tsx
@@ -14450,6 +14499,10 @@ msgstr ""
 
 #: src/Install.tsx
 msgid "Show me where"
+msgstr ""
+
+#: src/TidyNames.tsx
+msgid "Show more"
 msgstr ""
 
 #: src/History.tsx
@@ -15119,6 +15172,10 @@ msgstr ""
 msgid "Street address"
 msgstr ""
 
+#: src/Automations.tsx
+msgid "Suggest capitals"
+msgstr ""
+
 #: src/SuggestedMaintenance.tsx
 msgid "Suggest typical upkeep"
 msgstr ""
@@ -15601,6 +15658,10 @@ msgstr ""
 msgid "The household's owner and admins change these."
 msgstr ""
 
+#: src/Automations.tsx
+msgid "The household's owner and admins change this."
+msgstr ""
+
 #: src/PlanUsage.tsx
 msgid "The household's owner manages its plan."
 msgstr ""
@@ -15832,6 +15893,12 @@ msgstr ""
 msgid "These labels run off the page — check the sizes and margins."
 msgstr ""
 
+#: src/TidyNames.tsx
+msgid ""
+"These names have words that don't start with a capital. Tick the ones to "
+"change, and correct a new name if you want it another way."
+msgstr ""
+
 #: src/Household.tsx
 msgid "They can…"
 msgstr ""
@@ -15850,7 +15917,7 @@ msgid ""
 "joins the kit."
 msgstr ""
 
-#: src/Demo.tsx src/Overview.tsx src/PlanUsage.tsx
+#: src/Demo.tsx src/Overview.tsx src/PlanUsage.tsx src/TidyNames.tsx
 msgid "Things"
 msgstr ""
 
@@ -15935,6 +16002,12 @@ msgstr ""
 msgid ""
 "Things you track show up here when they run out, or drop to the number you "
 "keep at least — set it on the item's Stock card."
+msgstr ""
+
+#: src/TidyNames.tsx
+msgid ""
+"Things, places and categories with words that don't start with a capital "
+"show up here."
 msgstr ""
 
 #: src/PhotoCrop.tsx
@@ -16156,6 +16229,14 @@ msgstr ""
 msgid ""
 "Ticked changes are made in Ferret; unticked ones are left as they are, and "
 "not offered again."
+msgstr ""
+
+#: src/Nav.tsx src/TidyNames.tsx
+msgid "Tidy names"
+msgstr ""
+
+#: src/Automations.tsx
+msgid "Tidy the names you have…"
 msgstr ""
 
 #: src/lib/holidays.ts
@@ -16419,6 +16500,13 @@ msgstr ""
 msgid "Two-step sign-in is on"
 msgstr ""
 
+#: src/Automations.tsx
+msgid ""
+"Type \"drawer 1 left\" and Ferret offers \"Drawer 1 Left\": tap to use it, "
+"or keep what you typed. Phone keyboards start each word with a capital. For "
+"things, places and categories."
+msgstr ""
+
 #: src/CardScan.tsx
 msgid ""
 "Type each card's name, and its number if you like (\"Pikachu 025/165\"). "
@@ -16636,6 +16724,10 @@ msgstr ""
 
 #: src/ItemEditor.tsx src/ScanSession.tsx src/ToConfirm.tsx
 msgid "Use"
+msgstr ""
+
+#: src/NameField.tsx
+msgid "Use \"{name}\""
 msgstr ""
 
 #: src/Stock.tsx

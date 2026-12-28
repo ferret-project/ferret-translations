@@ -275,6 +275,12 @@ msgstr ""
 "A(z) „{find}” nem szerepel a fájl szövegében — lehet, hogy szkennelt "
 "dokumentum."
 
+#: src/TidyNames.tsx
+#, fuzzy
+#| msgid "{failed} couldn't be: {reasons}"
+msgid "\"{name}\" wasn't changed: {reason}"
+msgstr "{failed} nem sikerült: {reasons}"
+
 #: src/lib/holidays.ts
 msgid ""
 "\"Life's most persistent and urgent question is, 'What are you doing for "
@@ -535,6 +541,13 @@ msgstr "{0, plural, one {# lekérdezett modell} other {# lekérdezett modell}}"
 #: src/Warranties.tsx
 msgid "{0, plural, one {# month} other {# months}}"
 msgstr "{0, plural, one {# hónap} other {# hónap}}"
+
+#. placeholder {0}: result.renamed
+#: src/TidyNames.tsx
+#, fuzzy
+#| msgid "{0, plural, one {# scanned} other {# scanned}}"
+msgid "{0, plural, one {# name changed.} other {# names changed.}}"
+msgstr "{0, plural, one {# beolvasva} other {# beolvasva}}"
 
 #. placeholder {0}: r.categoriesCreated
 #: src/Import.tsx
@@ -960,6 +973,16 @@ msgstr ""
 "{0, plural, one {Készlethez adva — # tárgy lekerült a listáról.} other "
 "{Készlethez adva — # tárgy lekerült a listáról.}}"
 
+#. placeholder {0}: result.failed.length - 5
+#: src/TidyNames.tsx
+#, fuzzy
+#| msgid ""
+#| "{0, plural, one {# price has changed:} other {# prices have changed:}}"
+msgid ""
+"{0, plural, one {And # more wasn't changed.} other {And # more weren't "
+"changed.}}"
+msgstr "{0, plural, one {# ár változott:} other {# ár változott:}}"
+
 #. placeholder {0}: things.length - 3
 #: src/PayOff.tsx
 msgid "{0, plural, one {and # more} other {and # more}}"
@@ -1128,6 +1151,14 @@ msgid ""
 msgstr ""
 "{0, plural, one {Nyugta vagy dokumentum csatolva} other {# nyugta vagy "
 "dokumentum csatolva}}"
+
+#. placeholder {0}: chosen.length
+#: src/TidyNames.tsx
+#, fuzzy
+#| msgid "{0, plural, one {opened # time} other {opened # times}}"
+msgid "{0, plural, one {Rename #} other {Rename #}}"
+msgstr ""
+"{0, plural, one {# alkalommal megnyitva} other {# alkalommal megnyitva}}"
 
 #. placeholder {0}: r.blobs.length
 #: src/Offline.tsx
@@ -1638,6 +1669,12 @@ msgstr "{done}/{total} ellenőrizve"
 
 #: src/Setup.tsx
 msgid "{done} of {total} done"
+msgstr "{done}/{total} kész"
+
+#: src/TidyNames.tsx
+#, fuzzy
+#| msgid "{done} of {total} done"
+msgid "{done} of {total} renamed"
 msgstr "{done}/{total} kész"
 
 #: src/Maintenance.tsx
@@ -5409,7 +5446,7 @@ msgstr "Szobaellenőrzés folytatása"
 msgid "Cash & coins"
 msgstr "készpénz és érmék"
 
-#: src/Catalog.tsx src/lib/words.ts src/Setup.tsx
+#: src/Catalog.tsx src/lib/words.ts src/Setup.tsx src/TidyNames.tsx
 msgid "Categories"
 msgstr "Kategóriák"
 
@@ -7462,6 +7499,12 @@ msgstr "minden hónapban"
 #: src/Loans.tsx
 msgid "Every month"
 msgstr "Minden hónapban"
+
+#: src/TidyNames.tsx
+#, fuzzy
+#| msgid "{name} is ready"
+msgid "Every name is tidy"
+msgstr "{name} készen áll"
 
 #: src/Server.tsx
 msgid ""
@@ -11410,6 +11453,12 @@ msgstr "A(z) {number}. tárgy neve"
 msgid "Name your household"
 msgstr "Adj nevet a háztartásodnak"
 
+#: src/Automations.tsx
+#, fuzzy
+#| msgid "Name"
+msgid "Names"
+msgstr "Név"
+
 #: src/lib/words.ts
 msgid "NAS"
 msgstr "NAS"
@@ -11504,6 +11553,12 @@ msgstr "Új címke {code}"
 #: src/Maintenance.tsx
 msgid "New maintenance task"
 msgstr "Új karbantartási feladat"
+
+#: src/TidyNames.tsx
+#, fuzzy
+#| msgid "Rename or move {name}"
+msgid "New name for {name}"
+msgstr "{name} átnevezése vagy áthelyezése"
 
 #: src/App.tsx
 msgid "New password"
@@ -13726,7 +13781,7 @@ msgid "Place"
 msgstr "Hely"
 
 #: src/Browse.tsx src/Nav.tsx src/Overview.tsx src/Places.tsx src/Setup.tsx
-#: src/TabBar.tsx
+#: src/TabBar.tsx src/TidyNames.tsx
 msgid "Places"
 msgstr "Helyek"
 
@@ -14695,9 +14750,15 @@ msgstr "Eltávolítod saját utasításaidat ebből a promptból?"
 msgid "Remove…"
 msgstr "Eltávolítás…"
 
-#: src/Household.tsx
+#: src/Household.tsx src/TidyNames.tsx
 msgid "Rename"
 msgstr "Átnevezés"
+
+#: src/TidyNames.tsx
+#, fuzzy
+#| msgid "Remove {name}"
+msgid "Rename {name}"
+msgstr "{name} eltávolítása"
 
 #: src/Household.tsx
 msgid "Rename household"
@@ -15508,9 +15569,21 @@ msgstr "Kiválasztás"
 msgid "Select {name}"
 msgstr "Válaszd a {name} lehetőséget"
 
+#: src/TidyNames.tsx
+#, fuzzy
+#| msgid "See all"
+msgid "Select all"
+msgstr "Az összes megtekintése"
+
 #: src/Everything.tsx
 msgid "Select everything on this page"
 msgstr "Az oldal összes elemének kijelölése"
+
+#: src/TidyNames.tsx
+#, fuzzy
+#| msgid "Select {name}"
+msgid "Select none"
+msgstr "Válaszd a {name} lehetőséget"
 
 #: src/BulkEdit.tsx
 msgid "Selected"
@@ -15796,6 +15869,12 @@ msgstr "Megmutatni neki:"
 #: src/Install.tsx
 msgid "Show me where"
 msgstr "Mutasd meg, hol"
+
+#: src/TidyNames.tsx
+#, fuzzy
+#| msgid "Show older"
+msgid "Show more"
+msgstr "Régebbi megjelenítése"
 
 #: src/History.tsx
 msgid "Show older"
@@ -16553,6 +16632,12 @@ msgstr "Raktár"
 msgid "Street address"
 msgstr "Utca cím"
 
+#: src/Automations.tsx
+#, fuzzy
+#| msgid "Suggestions"
+msgid "Suggest capitals"
+msgstr "Javaslatok"
+
 #: src/SuggestedMaintenance.tsx
 msgid "Suggest typical upkeep"
 msgstr "Jellemző karbantartási feladatok javaslata"
@@ -17078,6 +17163,12 @@ msgstr "Háztartásaik"
 msgid "The household's owner and admins change these."
 msgstr "Az előfizetést a háztartás tulajdonosa kezeli."
 
+#: src/Automations.tsx
+#, fuzzy
+#| msgid "The household's owner manages its plan."
+msgid "The household's owner and admins change this."
+msgstr "Az előfizetést a háztartás tulajdonosa kezeli."
+
 #: src/PlanUsage.tsx
 msgid "The household's owner manages its plan."
 msgstr "Az előfizetést a háztartás tulajdonosa kezeli."
@@ -17341,6 +17432,12 @@ msgid "These labels run off the page — check the sizes and margins."
 msgstr ""
 "Ezek a címkék túllógnak az oldalon – ellenőrizd a méreteket és a margókat."
 
+#: src/TidyNames.tsx
+msgid ""
+"These names have words that don't start with a capital. Tick the ones to "
+"change, and correct a new name if you want it another way."
+msgstr ""
+
 #: src/Household.tsx
 msgid "They can…"
 msgstr "Amit megtehetnek…"
@@ -17361,7 +17458,7 @@ msgstr ""
 "A <0>Bevásárlólistán</0> is szerepelnek – ha ott megvásároltként jelölöd "
 "őket, bekerülnek a készletbe."
 
-#: src/Demo.tsx src/Overview.tsx src/PlanUsage.tsx
+#: src/Demo.tsx src/Overview.tsx src/PlanUsage.tsx src/TidyNames.tsx
 msgid "Things"
 msgstr "Tárgyak"
 
@@ -17463,6 +17560,12 @@ msgstr ""
 "A nyilvántartott tárgyak akkor jelennek meg itt, ha elfogynak, vagy "
 "mennyiségük a megadott minimumra csökken – ezt a tárgy Készlet kártyáján "
 "állíthatod be."
+
+#: src/TidyNames.tsx
+msgid ""
+"Things, places and categories with words that don't start with a capital "
+"show up here."
+msgstr ""
 
 #: src/PhotoCrop.tsx
 msgid "This browser can't crop photos"
@@ -17728,6 +17831,16 @@ msgid ""
 msgstr ""
 "A bejelölt módosításokat a Ferret alkalmazza; a többit változatlanul hagyja, "
 "és nem ajánlja fel újra."
+
+#: src/Nav.tsx src/TidyNames.tsx
+#, fuzzy
+#| msgid "To name"
+msgid "Tidy names"
+msgstr "Elnevezésre vár"
+
+#: src/Automations.tsx
+msgid "Tidy the names you have…"
+msgstr ""
 
 #: src/lib/holidays.ts
 msgid "Time to check the furnace filter before the cold sets in."
@@ -18004,6 +18117,13 @@ msgstr "Kétlépcsős bejelentkezés"
 msgid "Two-step sign-in is on"
 msgstr "A kétlépcsős bejelentkezés be van kapcsolva"
 
+#: src/Automations.tsx
+msgid ""
+"Type \"drawer 1 left\" and Ferret offers \"Drawer 1 Left\": tap to use it, "
+"or keep what you typed. Phone keyboards start each word with a capital. For "
+"things, places and categories."
+msgstr ""
+
 #: src/CardScan.tsx
 msgid ""
 "Type each card's name, and its number if you like (\"Pikachu 025/165\"). "
@@ -18232,6 +18352,12 @@ msgstr "Felhasználás"
 #: src/ItemEditor.tsx src/ScanSession.tsx src/ToConfirm.tsx
 msgid "Use"
 msgstr "Használat"
+
+#: src/NameField.tsx
+#, fuzzy
+#| msgid "Use one {name}"
+msgid "Use \"{name}\""
+msgstr "Használj fel egyet ebből: {name}"
 
 #: src/Stock.tsx
 msgid "Use (take out)"
