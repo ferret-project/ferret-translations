@@ -9,7 +9,7 @@ msgstr ""
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/ferret/app/sv/>\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"PO-Revision-Date: 2026-12-28 14:47+0000\n"
+"PO-Revision-Date: 2026-12-28 14:49+0000\n"
 
 #: src/Gone.tsx
 msgid " — for {amount}"
@@ -2478,23 +2478,23 @@ msgstr "<0>Skriv din e-postadress för att bekräfta</0>"
 
 #: src/Suggestions.tsx
 msgid "<0>Warranty</0>"
-msgstr ""
+msgstr "<0>Garanti</0>"
 
 #: src/PayOff.tsx
 msgid "<0>What to do: </0>{remedy}"
-msgstr ""
+msgstr "<0>Gör så här: </0>{remedy}"
 
 #: src/DeleteForGood.tsx
 msgid "<0>Your password</0>"
-msgstr ""
+msgstr "<0>Ditt lösenord</0>"
 
 #: src/Install.tsx
 msgid "⋯ button"
-msgstr ""
+msgstr "⋯ knapp"
 
 #: src/Install.tsx
 msgid "☰ menu"
-msgstr ""
+msgstr "☰ meny"
 
 #: src/Labels.tsx
 msgid "🐾 Ferret · {householdName}"
@@ -2502,32 +2502,32 @@ msgstr ""
 
 #: src/Gone.tsx
 msgid "🐾 Ferret · Donations"
-msgstr ""
+msgstr "🐾 Ferret · Donationer"
 
 #: src/Report.tsx
 msgid "🐾 Ferret · Home inventory"
-msgstr ""
+msgstr "🐾 Ferret · Heminventering"
 
 #: src/Heirs.tsx
 msgid "🐾 Ferret · Personal property list"
-msgstr ""
+msgstr "🐾 Ferret · Personlig egendomsförteckning"
 
 #: src/Settings.tsx
 #: src/Warranties.tsx
 msgid "1 year"
-msgstr ""
+msgstr "1 år"
 
 #: src/App.tsx
 msgid "10 characters or more"
-msgstr ""
+msgstr "Minst 10 tecken"
 
 #: src/App.tsx
 msgid "10 characters or more."
-msgstr ""
+msgstr "Minst 10 tecken."
 
 #: src/Warranties.tsx
 msgid "10 years"
-msgstr ""
+msgstr "10 år"
 
 #: src/Labels.tsx
 msgid "1½″ × 1″"
@@ -2535,11 +2535,11 @@ msgstr ""
 
 #: src/Labels.tsx
 msgid "1744907 — 4″ × 6″ (5XL shipping)"
-msgstr ""
+msgstr "1744907 — 4″ × 6″ (5XL frakt)"
 
 #: src/Warranties.tsx
 msgid "2 years"
-msgstr ""
+msgstr "2 år"
 
 #: src/Labels.tsx
 msgid "2″ × 1″"
@@ -2551,395 +2551,482 @@ msgstr ""
 
 #: src/Warranties.tsx
 msgid "3 months"
-msgstr ""
+msgstr "3 månader"
 
 #: src/Warranties.tsx
 msgid "3 years"
-msgstr ""
+msgstr "3 år"
 
 #: src/Settings.tsx
 #: src/Shares.tsx
 msgid "30 days"
-msgstr ""
+msgstr "30 dagar"
 
 #: src/Labels.tsx
 msgid "30252 — 1⅛″ × 3½″ (address)"
-msgstr ""
+msgstr "30252 — 1⅛″ × 3½″ (adress)"
 
 #: src/Labels.tsx
 msgid "30256 — 2⁵⁄₁₆″ × 4″ (shipping)"
-msgstr ""
+msgstr "30256 — 2⁵⁄₁₆″ × 4″ (frakt)"
 
 #: src/Labels.tsx
 msgid "30330 — ¾″ × 2″ (return address)"
-msgstr ""
+msgstr "30330 — ¾″ × 2″ (returadress)"
 
 #: src/Labels.tsx
 msgid "30332 — 1″ × 1″ (square)"
-msgstr ""
+msgstr "30332 — 1″ × 1″ (kvadratisk)"
 
 #: src/Labels.tsx
 msgid "30334 — 2¼″ × 1¼″ (multi-purpose)"
-msgstr ""
+msgstr "30334 — 2¼″ × 1¼″ (flerändamål)"
 
 #: src/Labels.tsx
 msgid "30336 — 1″ × 2⅛″ (multi-purpose)"
-msgstr ""
+msgstr "30336 — 1″ × 2⅛″ (flerändamål)"
 
 #: src/Labels.tsx
 msgid "4″ × 6″ (shipping)"
-msgstr ""
+msgstr "4″ × 6″ (frakt)"
 
 #: src/Warranties.tsx
 msgid "5 years"
-msgstr ""
+msgstr "5 år"
 
 #: src/Warranties.tsx
 msgid "6 months"
-msgstr ""
+msgstr "6 månader"
 
 #: src/Shares.tsx
 msgid "7 days"
-msgstr ""
+msgstr "7 dagar"
 
 #: src/Settings.tsx
 #: src/Shares.tsx
 msgid "90 days"
-msgstr ""
+msgstr "90 dagar"
 
 #: src/ScanSession.tsx
 msgid "A {what} — which item is it for?"
-msgstr ""
+msgstr "En {what} – vilket objekt gäller det?"
 
 #: src/Server.tsx
 msgid "A backup opens only with FILES_KEY: keep it, or a key file, somewhere safe — <0>Access → Keys</0>."
 msgstr ""
+"En säkerhetskopia kan bara öppnas med FILES_KEY. Förvara nyckeln eller en "
+"nyckelfil säkert – <0>Åtkomst → Nycklar</0>."
 
 #: src/Server.tsx
 msgid "A barcode the online product database doesn't know — or every barcode, if there isn't one — is asked of Open Food Facts, Open Products Facts and Open Beauty Facts (openfoodfacts.org): groceries, cleaning supplies, batteries, light bulbs, toiletries. Free, with no allowance, and once for the whole server. Only the barcode is sent."
 msgstr ""
+"En streckkod som produktdatabasen på nätet inte känner igen – eller alla "
+"streckkoder om ingen databas finns – slås upp hos Open Food Facts, Open "
+"Products Facts och Open Beauty Facts (openfoodfacts.org) för livsmedel, "
+"rengöringsmedel, batterier, glödlampor och hygienartiklar. Det är gratis, "
+"har ingen kvot och görs en gång för hela servern. Endast streckkoden skickas."
 
 #: src/Bikes.tsx
 msgid "A bike with this serial number is reported stolen on Bike Index."
-msgstr ""
+msgstr "En cykel med detta serienummer har rapporterats stulen på Bike Index."
 
 #: src/Server.tsx
 msgid "A book's barcode is its ISBN: scanned or saved, it's asked of Open Library (openlibrary.org) for the title, author and cover — each once for the whole server, free, and not counted against any lookup allowance. Only the ISBN is sent. It also adds \"Books by title\" to + Add, for older books without a barcode (the words searched for are sent)."
 msgstr ""
+"En boks streckkod är dess ISBN. När den skannas eller sparas slås den upp "
+"hos Open Library (openlibrary.org) för titel, författare och omslag. Varje "
+"uppgift hämtas en gång för hela servern, gratis och utan att räknas mot "
+"sökkvoten. Endast ISBN skickas. Det lägger också till ”Böcker efter titel” "
+"under + Lägg till för äldre böcker utan streckkod (sökorden skickas)."
 
 #: src/PayOff.tsx
 msgid "A category"
-msgstr ""
+msgstr "En kategori"
 
 #: src/AiFill.tsx
 msgid "A category since removed"
-msgstr ""
+msgstr "En kategori som sedan tagits bort"
 
 #: src/Server.tsx
 msgid "A certificate authority's certificate, or a service's own self-signed one, in PEM form (<0>-----BEGIN CERTIFICATE-----</0>). Never its private key."
 msgstr ""
+"Ett certifikat från en certifikatutfärdare eller en tjänsts eget "
+"självsignerade certifikat i PEM-format (<0>-----BEGIN CERTIFICATE-----</0>). "
+"Aldrig dess privata nyckel."
 
 #: src/lib/holidays.ts
 msgid "A clean house welcomes good luck. Ferret's here for the tidying."
-msgstr ""
+msgstr "Ett rent hem välkomnar turen. Ferret hjälper till med städningen."
 
 #: src/Setup.tsx
 msgid "A collection"
-msgstr ""
+msgstr "En samling"
 
 #: src/lib/holidays.ts
 msgid "A day of service. Coats, blankets and canned food you don't use could warm someone else this week."
 msgstr ""
+"En dag för frivilligarbete. Rockar, filtar och konserver som du inte "
+"använder kan hjälpa någon annan den här veckan."
 
 #: src/lib/holidays.ts
 msgid "A day off, well earned. The to-do list can wait until tomorrow."
-msgstr ""
+msgstr "En välförtjänt ledig dag. Att göra-listan kan vänta till i morgon."
 
 #: src/lib/holidays.ts
 msgid "A day to remember, reflect and celebrate together."
-msgstr ""
+msgstr "En dag att minnas, reflektera och fira tillsammans."
 
 #: src/Webhooks.tsx
 msgid "A device's security updates stop within 90 days"
-msgstr ""
+msgstr "En enhets säkerhetsuppdateringar upphör inom 90 dagar"
 
 #: src/Server.tsx
 msgid "A disk Ferret writes to is nearly full — when it fills, uploads, the database and backups stop."
 msgstr ""
+"En disk som Ferret skriver till är nästan full. När den fylls stoppas "
+"uppladdningar, databasen och säkerhetskopiorna."
 
 #: src/Listing.tsx
 msgid "A draft from the AI — check it against the thing itself and change what's wrong. Nothing is saved or posted; copy it into the marketplace you use."
 msgstr ""
+"Ett utkast från AI. Jämför det med själva saken och ändra det som är fel. "
+"Inget sparas eller publiceras. Kopiera det till den marknadsplats du "
+"använder."
 
 #: src/Loans.tsx
 msgid "A friendly email that it's still with them — from the due date if there is one — with a link to say it's back or to stop the reminders."
 msgstr ""
+"Ett vänligt mejl om att saken fortfarande är hos låntagaren, från "
+"förfallodatumet om ett sådant finns, med en länk för att ange att den är "
+"tillbaka eller stoppa påminnelserna."
 
 #: ../server/src/lib/loans.ts
 msgid "A friendly reminder from {who}"
-msgstr ""
+msgstr "En vänlig påminnelse från {who}"
 
 #: src/Webhooks.tsx
 msgid "A header of its own (optional)"
-msgstr ""
+msgstr "En egen rubrik (valfritt)"
 
 #: ../server/src/jobs/security-alert.ts
 msgid "a household"
-msgstr ""
+msgstr "ett hushåll"
 
 #: src/Server.tsx
 msgid "A key file holds these secrets sealed with a passphrase you choose, so it can be kept beside the backups. If they're ever lost, <0>cli.js key recover</0> opens the file with the passphrase and gives them back. On the server, in Ferret's folder (or the container's console):"
 msgstr ""
+"En nyckelfil lagrar dessa hemligheter förseglade med en lösenfras som du "
+"väljer, så att den kan förvaras tillsammans med säkerhetskopiorna. Om de "
+"någonsin går förlorade öppnar <0>cli.js key recover</0> filen med "
+"lösenfrasen och återställer dem. På servern i Ferrets mapp, eller i "
+"containerns konsol."
 
 #: src/Webhooks.tsx
 msgid "A kit is packed (some or all of it)"
-msgstr ""
+msgstr "En uppsättning har packats (helt eller delvis)"
 
 #: src/Kits.tsx
 msgid "A kit is things that go together — camping gear, the emergency kit, the holiday lights — wherever each is kept. Pack it and each thing shows as packed, not in its place; unpack it and Ferret says where each one goes back."
 msgstr ""
+"En uppsättning består av saker som hör ihop, till exempel campingutrustning, "
+"ett nödkit eller julbelysning, oavsett var de förvaras. När du packar den "
+"visas varje sak som packad och inte på sin plats. När du packar upp den "
+"visar Ferret vart varje sak ska tillbaka."
 
 #: src/Webhooks.tsx
 msgid "A kit is unpacked (some or all of it)"
-msgstr ""
+msgstr "En uppsättning har packats upp (helt eller delvis)"
 
 #: src/Walkthrough.tsx
 msgid "A label, a serial number or a receipt? Take it as another photo of the same thing — AI reads them together."
 msgstr ""
+"En etikett, ett serienummer eller ett kvitto? Ta ett foto till av samma sak "
+"så läser AI dem tillsammans."
 
 #: src/PayOff.tsx
 msgid "A limit on a kind of thing counts what's in a category (Electronics) or has a tag (Jewelry) — tag the things it covers. Values come from each thing's value, or what you paid; see the <0>insurance report</0> for the list."
 msgstr ""
+"En gräns för en typ av sak räknar det som finns i en kategori (Elektronik) "
+"eller har en etikett (Smycken). Märk de saker som omfattas. Värdena hämtas "
+"från varje saks värde eller inköpspriset. Se <0>försäkringsrapporten</0> för "
+"listan."
 
 #: src/Heirs.tsx
 msgid "A list of wishes kept in Ferret, not a legal document. Whether it counts, and how to make it count, depends on where you live — ask a lawyer."
 msgstr ""
+"En önskelista i Ferret, utan status som juridiskt dokument. Om den gäller "
+"och hur den kan göras giltig beror på var du bor. Fråga en jurist."
 
 #: src/Listing.tsx
 msgid "A listing for {name}"
-msgstr ""
+msgstr "En annons för {name}"
 
 #: src/lib/holidays.ts
 msgid "A long weekend: a good time to sort the garage. Or not. Ferret won't tell."
 msgstr ""
+"En långhelg är ett bra tillfälle att ordna garaget. Eller inte. Ferret säger "
+"inget."
 
 #: src/Demo.tsx
 msgid "A made-up house, shared by everyone trying Ferret — change anything you like; it starts afresh every night."
 msgstr ""
+"Ett påhittat hus som delas av alla som provar Ferret. Ändra vad du vill, det "
+"återställs varje natt."
 
 #: src/Invite.tsx
 msgid "a member"
-msgstr ""
+msgstr "en medlem"
 
 #: src/App.tsx
 #: src/Household.tsx
 #: src/NewHousehold.tsx
 msgid "A name with at least one letter or number"
-msgstr ""
+msgstr "Ett namn med minst en bokstav eller siffra"
 
 #: src/Nav.tsx
 msgid "A name, and whatever else you know"
-msgstr ""
+msgstr "Ett namn och allt annat du vet"
 
 #: src/Labels.tsx
 msgid "A new box"
-msgstr ""
+msgstr "En ny låda"
 
 #: ../server/src/lib/attention.ts
 msgid "A new item to name"
-msgstr ""
+msgstr "Ett nytt objekt att namnge"
 
 #: src/App.tsx
 msgid "A new link is on its way to {unconfirmed}"
-msgstr ""
+msgstr "En ny länk är på väg till {unconfirmed}"
 
 #: src/Series.tsx
 msgid "A new one is out — Want it, or put it aside."
-msgstr ""
+msgstr "En ny finns ute – vill du ha den eller lägga den åt sidan?"
 
 #: src/ImportHomeAssistant.tsx
 msgid "A new place"
-msgstr ""
+msgstr "En ny plats"
 
 #: src/ShareIn.tsx
 msgid "A new thing"
-msgstr ""
+msgstr "En ny sak"
 
 #: src/ItemEditor.tsx
 msgid "A new thing with the same details. Its serial number, place, notes and labels start empty."
 msgstr ""
+"En ny sak med samma uppgifter. Serienummer, plats, anteckningar och "
+"etiketter är tomma från början."
 
 #: src/NewVersion.tsx
 msgid "A new version of Ferret is ready."
-msgstr ""
+msgstr "En ny version av Ferret är klar."
 
 #: src/Reminders.tsx
 msgid "A notification on this device on days maintenance is due or a warranty is about to end."
 msgstr ""
+"En avisering på den här enheten när underhåll förfaller eller en garanti "
+"snart löper ut."
 
 #: src/Parts.tsx
 msgid "A part for <0>{name}</0>"
-msgstr ""
+msgstr "En del till <0>{name}</0>"
 
 #: src/Labels.tsx
 msgid "A part-used sheet? Skip the first"
-msgstr ""
+msgstr "Delvis använd etikettark? Hoppa över den första"
 
 #: ../server/src/jobs/security-alert.ts
 msgid "A passkey was added to your Ferret account"
-msgstr ""
+msgstr "En säkerhetsnyckel lades till på ditt Ferret-konto"
 
 #: ../server/src/jobs/security-alert.ts
 msgid "A passkey was just added from {device}. It can sign in to your account without a password. If that wasn't you, remove it and sign out everywhere else in Settings → Security."
 msgstr ""
+"En säkerhetsnyckel lades just till från {device}. Den kan logga in på ditt "
+"konto utan lösenord. Om det inte var du, ta bort den och logga ut överallt "
+"annars via Inställningar → Säkerhet."
 
 #: src/Setup.tsx
 msgid "A photo of the receipt or manual on each thing worth claiming."
 msgstr ""
+"Ett foto av kvittot eller handboken för varje sak som är värd att ta med i "
+"ett anspråk."
 
 #: src/Repairs.tsx
 msgid "A photo of the repair"
-msgstr ""
+msgstr "Ett foto av reparationen"
 
 #: src/PhotoAdd.tsx
 msgid "A photo or PDF of a receipt, invoice or order: Ferret reads it, then you add the things on it"
 msgstr ""
+"Ett foto eller en PDF av ett kvitto, en faktura eller en beställning. Ferret "
+"läser det och sedan lägger du till sakerna på det."
 
 #: src/PlanUsage.tsx
 msgid "A photo's suggestions count as 2 AI actions; a question to Ask Ferret or a document read, 1."
 msgstr ""
+"Förslag från ett foto räknas som 2 AI-åtgärder. En fråga till Fråga Ferret "
+"eller läsning av ett dokument räknas som 1."
 
 #: src/Server.tsx
 msgid "A PKCS#12 file (.p12 or .pfx) holding the certificate and its key. It's kept sealed on the server and never shown again."
 msgstr ""
+"En PKCS#12-fil (.p12 eller .pfx) med certifikatet och dess nyckel. Den "
+"förvaras förseglad på servern och visas aldrig igen."
 
 #: src/ImportHomeAssistant.tsx
 msgid "a place"
-msgstr ""
+msgstr "en plats"
 
 #: src/ImportHomeAssistant.tsx
 msgid "A place I have"
-msgstr ""
+msgstr "En plats jag har"
 
 #: src/Boxes.tsx
 msgid "A printed {code} will stop opening {name} (it becomes a blank label you can use somewhere else)."
 msgstr ""
+"En utskriven {code} slutar öppna {name} och blir en tom etikett som du kan "
+"använda någon annanstans."
 
 #: src/Setup.tsx
 msgid "A property — or several: a cabin, a storage unit."
-msgstr ""
+msgstr "En fastighet eller flera, till exempel en stuga eller ett förråd."
 
 #: src/Server.tsx
 msgid "A question reads up to about {reads} characters of your things and documents — {readsHowTo} for a how-to question, which leaves more room for the steps."
 msgstr ""
+"En fråga läser upp till cirka {reads} tecken från dina saker och dokument, "
+"eller {readsHowTo} för en fråga om hur man gör något. Då finns mer plats för "
+"stegen."
 
 #: src/Shares.tsx
 msgid "A read-only link to {what}, for someone without an account — an insurer, an adjuster, an executor. It shows things as they are when it's opened, never your notes, and every opening is logged."
 msgstr ""
+"En skrivskyddad länk till {what} för någon utan konto, exempelvis ett "
+"försäkringsbolag, en skadereglerare eller en boutredare. Den visar sakerna "
+"som de ser ut när länken öppnas, aldrig dina anteckningar, och varje öppning "
+"loggas."
 
 #: src/Webhooks.tsx
 msgid "A recall matches a thing"
-msgstr ""
+msgstr "En återkallelse matchar en sak"
 
 #: src/Automations.tsx
 msgid "A recall may match one of our things"
-msgstr ""
+msgstr "En återkallelse kan matcha en av våra saker"
 
 #: src/Setup.tsx
 msgid "A record for insurance"
-msgstr ""
+msgstr "Ett underlag för försäkring"
 
 #: src/Gone.tsx
 msgid "A record of what was given and what it was worth as entered in Ferret. It isn't a receipt from the organisation, and it says nothing about what's deductible."
 msgstr ""
+"En förteckning över vad som gavs och dess värde enligt uppgifterna i Ferret. "
+"Det är inget kvitto från organisationen och säger inget om vad som är "
+"avdragsgillt."
 
 #: ../server/src/lib/loans.ts
 msgid "A reminder from {who}: {thing}"
-msgstr ""
+msgstr "En påminnelse från {who}: {thing}"
 
 #: src/Webhooks.tsx
 msgid "A return window is closing"
-msgstr ""
+msgstr "En returfrist löper snart ut"
 
 #: src/RoomScan.tsx
 msgid "a room"
-msgstr ""
+msgstr "ett rum"
 
 #: ../server/src/lib/attention.ts
 msgid "A room scan didn't work"
-msgstr ""
+msgstr "Rumsskanningen fungerade inte"
 
 #: src/NewHousehold.tsx
 msgid "A separate inventory — say, a holiday home or your parents' place. You can invite people to it later."
 msgstr ""
+"En separat inventering, till exempel för ett fritidshus eller dina "
+"föräldrars bostad. Du kan bjuda in personer till den senare."
 
 #: src/Series.tsx
 msgid "A series?"
-msgstr ""
+msgstr "En serie?"
 
 #: src/Labels.tsx
 msgid "A shelf or place"
-msgstr ""
+msgstr "En hylla eller plats"
 
 #: src/Offline.tsx
 msgid "a smart-home setup code — open the scanner online to save it on its item."
 msgstr ""
+"en kod för installation av ett smart hem. Öppna skannern på nätet för att "
+"spara den på objektet."
 
 #: src/Import.tsx
 msgid "A spreadsheet (CSV)"
-msgstr ""
+msgstr "Ett kalkylblad (CSV)"
 
 #: src/ImportCsv.tsx
 msgid "A spreadsheet saved as <0>CSV</0>, with a header row. You'll see which column goes where before anything is saved — and an import can be undone."
 msgstr ""
+"Ett kalkylblad sparat som <0>CSV</0>, med en rubrikrad. Du får se vilken "
+"kolumn som går vart innan något sparas, och en import kan ångras."
 
 #: src/Nav.tsx
 msgid "A spreadsheet, or Home Assistant"
-msgstr ""
+msgstr "Ett kalkylblad eller Home Assistant"
 
 #: src/Import.tsx
 msgid "A thing exported from Ferret"
-msgstr ""
+msgstr "En sak exporterad från Ferret"
 
 #: src/Webhooks.tsx
 msgid "A thing is added"
-msgstr ""
+msgstr "En sak läggs till"
 
 #: src/Webhooks.tsx
 msgid "A thing is changed"
-msgstr ""
+msgstr "En sak ändras"
 
 #: src/Webhooks.tsx
 msgid "A thing is deleted"
-msgstr ""
+msgstr "En sak tas bort"
 
 #: src/Webhooks.tsx
 msgid "A thing is gone (sold, given away, lost…)"
-msgstr ""
+msgstr "En sak försvinner (såld, bortgiven, förlorad …)"
 
 #: src/Webhooks.tsx
 msgid "A thing moves to another place or box"
-msgstr ""
+msgstr "En sak flyttas till en annan plats eller låda"
 
 #: src/SigningKey.tsx
 msgid "A thing's signed ZIP (Print or export on its page) is signed with this household's key, so anyone can check nothing in it has changed. Each ZIP carries the key; compare its fingerprint with this one to know it's yours. The key is kept in the server's backups, so old exports still check out after a restore."
 msgstr ""
+"En saks signerade ZIP-fil, från Skriv ut eller exportera på dess sida, "
+"signeras med hushållets nyckel så att alla kan kontrollera att inget har "
+"ändrats. Varje ZIP-fil innehåller nyckeln. Jämför dess fingeravtryck med "
+"detta för att veta att det är ditt. Nyckeln finns i serverns "
+"säkerhetskopior, så äldre exporter kan kontrolleras även efter en "
+"återställning."
 
 #: src/ReadingServers.tsx
 msgid "A user of its own for Ferret, allowed only to read, is best. Ferret keeps it sealed and never shows it again."
 msgstr ""
+"Ett eget konto för Ferret med enbart läsbehörighet är bäst. Ferret förvarar "
+"det förseglat och visar det aldrig igen."
 
 #: src/Invite.tsx
 msgid "a viewer (look and ask, no changes)"
-msgstr ""
+msgstr "en läsare (titta och fråga, inga ändringar)"
 
 #: src/Webhooks.tsx
 msgid "A warranty ends within a month"
-msgstr ""
+msgstr "En garanti löper ut inom en månad"
 
 #: ../server/src/jobs/remind.ts
 msgid "A warranty is ending"
-msgstr ""
+msgstr "En garanti löper snart ut"
 
 #: src/Labels.tsx
 msgid "A4"
@@ -2952,51 +3039,51 @@ msgstr "Om"
 
 #: src/Replacements.tsx
 msgid "about {amount}"
-msgstr ""
+msgstr "cirka {amount}"
 
 #: src/Usage.tsx
 msgid "about {amount} a month"
-msgstr ""
+msgstr "cirka {amount} per månad"
 
 #: src/Usage.tsx
 msgid "about {amount} a year"
-msgstr ""
+msgstr "cirka {amount} per år"
 
 #: src/Energy.tsx
 msgid "About {cost} a year"
-msgstr ""
+msgstr "Cirka {cost} per år"
 
 #: src/FuelEconomy.tsx
 msgid "About {cost} a year in fuel"
-msgstr ""
+msgstr "Cirka {cost} per år i bränsle"
 
 #: src/Overview.tsx
 msgid "About {name}"
-msgstr ""
+msgstr "Om {name}"
 
 #: src/CollectibleScan.tsx
 msgid "About {price}"
-msgstr ""
+msgstr "Cirka {price}"
 
 #: ../server/src/lib/item-sheet.ts
 msgid "about {years} years"
-msgstr ""
+msgstr "cirka {years} år"
 
 #: src/Collections.tsx
 msgid "About it <0>(optional)</0>"
-msgstr ""
+msgstr "Om den <0>(valfritt)</0>"
 
 #: src/Collectibles.tsx
 msgid "About uncirculated (AU)"
-msgstr ""
+msgstr "Nästan cirkulerat (AU)"
 
 #: ../server/src/lib/invitation-email.ts
 msgid "Accept the invitation"
-msgstr ""
+msgstr "Acceptera inbjudan"
 
 #: src/Server.tsx
 msgid "Access"
-msgstr ""
+msgstr "Åtkomst"
 
 #: src/App.tsx
 msgid "Account"
@@ -3004,11 +3091,11 @@ msgstr "Konto"
 
 #: src/App.tsx
 msgid "Account menu"
-msgstr ""
+msgstr "Kontomeny"
 
 #: src/Providers.tsx
 msgid "Account number, hours, who to ask for…"
-msgstr ""
+msgstr "Kontonummer, öppettider, vem du ska fråga …"
 
 #: src/Demo.tsx
 msgid "Accounts"
@@ -3016,7 +3103,7 @@ msgstr "Konton"
 
 #: src/Warranties.tsx
 msgid "Active"
-msgstr ""
+msgstr "Aktiv"
 
 #: src/App.tsx
 #: src/Boxes.tsx
@@ -3046,84 +3133,86 @@ msgstr "Lägg till"
 
 #: src/MusicScan.tsx
 msgid "Add {album}"
-msgstr ""
+msgstr "Lägg till {album}"
 
 #: src/CardScan.tsx
 msgid "Add {card}"
-msgstr ""
+msgstr "Lägg till {card}"
 
 #: src/Shopping.tsx
 msgid "Add {count} {name} to your Amazon cart"
-msgstr ""
+msgstr "Lägg till {count} {name} i din Amazon-kundvagn"
 
 #: src/ReceiptLines.tsx
 #: src/RoomScan.tsx
 msgid "Add {name}"
-msgstr ""
+msgstr "Lägg till {name}"
 
 #: src/Parts.tsx
 msgid "Add {name} as a part"
-msgstr ""
+msgstr "Lägg till {name} som del"
 
 #: src/ScanSession.tsx
 msgid "Add {step}"
-msgstr ""
+msgstr "Lägg till {step}"
 
 #: src/ScanSession.tsx
 msgid "Add {step} (now {after}"
-msgstr ""
+msgstr "Lägg till {step} (nu {after}"
 
 #: src/Offline.tsx
 msgid "Add {step} to {name} (now {after}"
-msgstr ""
+msgstr "Lägg till {step} till {name} (nu {after}"
 
 #: src/ScanSession.tsx
 msgid "Add {step} to which?"
-msgstr ""
+msgstr "Lägg till {step} till vilken?"
 
 #: src/CollectibleScan.tsx
 msgid "Add {thing}"
-msgstr ""
+msgstr "Lägg till {thing}"
 
 #: src/SuggestedMaintenance.tsx
 msgid "Add {title}"
-msgstr ""
+msgstr "Lägg till {title}"
 
 #: src/Catalog.tsx
 msgid "Add a category inside {name}"
-msgstr ""
+msgstr "Lägg till en kategori inuti {name}"
 
 #: src/Server.tsx
 msgid "Add a client certificate"
-msgstr ""
+msgstr "Lägg till ett klientcertifikat"
 
 #: src/Server.tsx
 msgid "Add a client certificate…"
-msgstr ""
+msgstr "Lägg till ett klientcertifikat…"
 
 #: src/ItemPage.tsx
 msgid "Add a document"
-msgstr ""
+msgstr "Lägg till ett dokument"
 
 #: src/Files.tsx
 msgid "Add a document or photo"
-msgstr ""
+msgstr "Lägg till ett dokument eller foto"
 
 #: src/Overview.tsx
 msgid "Add a few things and Ferret will show what each one still needs."
 msgstr ""
+"Lägg till några saker så visar Ferret vad som fortfarande saknas för var och "
+"en."
 
 #: src/Fields.tsx
 msgid "Add a field"
-msgstr ""
+msgstr "Lägg till ett fält"
 
 #: src/PayOff.tsx
 msgid "Add a limit"
-msgstr ""
+msgstr "Lägg till en gräns"
 
 #: src/Links.tsx
 msgid "Add a link"
-msgstr ""
+msgstr "Lägg till en länk"
 
 #: src/ItemMenu.tsx
 #: src/Life.tsx
