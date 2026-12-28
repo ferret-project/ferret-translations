@@ -11558,6 +11558,10 @@ msgstr ""
 msgid "Odometer"
 msgstr ""
 
+#: src/Automations.tsx
+msgid "of, the, mm"
+msgstr ""
+
 #: src/Security.tsx src/Server.tsx
 msgid "Off"
 msgstr ""
@@ -13799,12 +13803,12 @@ msgstr ""
 msgid "Same engine as the VIN"
 msgstr ""
 
-#: src/BulkEdit.tsx src/Catalog.tsx src/Claims.tsx src/Collections.tsx
-#: src/Household.tsx src/ItemEditor.tsx src/Life.tsx src/Loans.tsx
-#: src/Maintenance.tsx src/Overview.tsx src/Paperless.tsx src/PayOff.tsx
-#: src/Places.tsx src/Prompts.tsx src/Providers.tsx src/Reading.tsx
-#: src/ReadingServers.tsx src/Repairs.tsx src/Stock.tsx src/Templates.tsx
-#: src/Webhooks.tsx
+#: src/Automations.tsx src/BulkEdit.tsx src/Catalog.tsx src/Claims.tsx
+#: src/Collections.tsx src/Household.tsx src/ItemEditor.tsx src/Life.tsx
+#: src/Loans.tsx src/Maintenance.tsx src/Overview.tsx src/Paperless.tsx
+#: src/PayOff.tsx src/Places.tsx src/Prompts.tsx src/Providers.tsx
+#: src/Reading.tsx src/ReadingServers.tsx src/Repairs.tsx src/Stock.tsx
+#: src/Templates.tsx src/Webhooks.tsx
 msgid "Save"
 msgstr ""
 
@@ -14288,6 +14292,12 @@ msgstr ""
 
 #: ../server/src/lib/loans.ts
 msgid "Sent by Ferret, {who}'s home inventory."
+msgstr ""
+
+#: src/Automations.tsx
+msgid ""
+"Separate them with commas. Suggestions and Tidy names leave these words "
+"alone; a phone's keyboard may still capitalize them as you type."
 msgstr ""
 
 #: src/Everything.tsx src/Suggestions.tsx src/Walkthrough.tsx
@@ -17703,6 +17713,10 @@ msgstr ""
 
 #: src/Setup.tsx
 msgid "Without a value"
+msgstr ""
+
+#: src/Automations.tsx
+msgid "Words to leave as typed"
 msgstr ""
 
 #: src/Currency.tsx

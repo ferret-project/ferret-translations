@@ -12691,6 +12691,10 @@ msgstr "A Numista nem ad meg árat ehhez az érméhez ilyen minősítéssel."
 msgid "Odometer"
 msgstr "Kilométerszámláló"
 
+#: src/Automations.tsx
+msgid "of, the, mm"
+msgstr ""
+
 #: src/Security.tsx src/Server.tsx
 msgid "Off"
 msgstr "Kikapcsolva"
@@ -15130,12 +15134,12 @@ msgstr "Biztonság és karbantartás"
 msgid "Same engine as the VIN"
 msgstr "Az alvázszám szerinti motorral megegyező"
 
-#: src/BulkEdit.tsx src/Catalog.tsx src/Claims.tsx src/Collections.tsx
-#: src/Household.tsx src/ItemEditor.tsx src/Life.tsx src/Loans.tsx
-#: src/Maintenance.tsx src/Overview.tsx src/Paperless.tsx src/PayOff.tsx
-#: src/Places.tsx src/Prompts.tsx src/Providers.tsx src/Reading.tsx
-#: src/ReadingServers.tsx src/Repairs.tsx src/Stock.tsx src/Templates.tsx
-#: src/Webhooks.tsx
+#: src/Automations.tsx src/BulkEdit.tsx src/Catalog.tsx src/Claims.tsx
+#: src/Collections.tsx src/Household.tsx src/ItemEditor.tsx src/Life.tsx
+#: src/Loans.tsx src/Maintenance.tsx src/Overview.tsx src/Paperless.tsx
+#: src/PayOff.tsx src/Places.tsx src/Prompts.tsx src/Providers.tsx
+#: src/Reading.tsx src/ReadingServers.tsx src/Repairs.tsx src/Stock.tsx
+#: src/Templates.tsx src/Webhooks.tsx
 msgid "Save"
 msgstr "Mentés"
 
@@ -15652,6 +15656,12 @@ msgstr "A Ferret küldte innen: {host}"
 #: ../server/src/lib/loans.ts
 msgid "Sent by Ferret, {who}'s home inventory."
 msgstr "A Ferret küldte, {who} otthoni leltáralkalmazása."
+
+#: src/Automations.tsx
+msgid ""
+"Separate them with commas. Suggestions and Tidy names leave these words "
+"alone; a phone's keyboard may still capitalize them as you type."
+msgstr ""
 
 #: src/Everything.tsx src/Suggestions.tsx src/Walkthrough.tsx
 msgid "Serial"
@@ -19419,6 +19429,10 @@ msgstr "Nyugtákkal"
 #| msgid "Things without a value"
 msgid "Without a value"
 msgstr "Megadott érték nélküli tárgyak"
+
+#: src/Automations.tsx
+msgid "Words to leave as typed"
+msgstr ""
 
 #: src/Currency.tsx
 msgid "Worked out: {store}"
