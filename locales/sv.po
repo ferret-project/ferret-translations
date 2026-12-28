@@ -9,7 +9,7 @@ msgstr ""
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/ferret/app/sv/>\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"PO-Revision-Date: 2026-12-28 14:54+0000\n"
+"PO-Revision-Date: 2026-12-28 14:56+0000\n"
 
 #: src/Gone.tsx
 msgid " — for {amount}"
@@ -5310,31 +5310,31 @@ msgstr "Anspråk"
 
 #: src/Life.tsx
 msgid "Claim closed"
-msgstr ""
+msgstr "Anspråket avslutat"
 
 #: src/Life.tsx
 msgid "Claim closed: {status}"
-msgstr ""
+msgstr "Anspråket avslutat: {status}"
 
 #: ../server/src/lib/item-sheet.ts
 msgid "Claim filed {date}: {problem}"
-msgstr ""
+msgstr "Anspråk anmält {date}: {problem}"
 
 #: ../server/src/lib/attention.ts
 msgid "Claim for {thing}"
-msgstr ""
+msgstr "Anspråk för {thing}"
 
 #: ../server/src/lib/attention.ts
 msgid "Claim for {thing} #{reference}"
-msgstr ""
+msgstr "Anspråk för {thing} #{reference}"
 
 #: src/Claims.tsx
 msgid "Claim number"
-msgstr ""
+msgstr "Anspråksnummer"
 
 #: src/WarrantyList.tsx
 msgid "Claims in progress"
-msgstr ""
+msgstr "Pågående anspråk"
 
 #: src/Overview.tsx
 msgid "Claude"
@@ -5342,39 +5342,39 @@ msgstr ""
 
 #: src/Settings.tsx
 msgid "Claude & API"
-msgstr ""
+msgstr "Claude och API"
 
 #: src/Settings.tsx
 msgid "Claude and the API"
-msgstr ""
+msgstr "Claude och API:t"
 
 #: src/Settings.tsx
 msgid "Claude Code command"
-msgstr ""
+msgstr "Claude Code-kommando"
 
 #: src/StarterTasks.tsx
 msgid "Clean the dishwasher filter"
-msgstr ""
+msgstr "Rengör diskmaskinens filter"
 
 #: src/StarterTasks.tsx
 msgid "Clean the dryer vent"
-msgstr ""
+msgstr "Rengör torktumlarens ventilationskanal"
 
 #: src/StarterTasks.tsx
 msgid "Clean the gutters"
-msgstr ""
+msgstr "Rensa hängrännorna"
 
 #: src/StarterTasks.tsx
 msgid "Clean the range hood filter"
-msgstr ""
+msgstr "Rengör köksfläktens filter"
 
 #: src/StarterTasks.tsx
 msgid "Clean the refrigerator coils"
-msgstr ""
+msgstr "Rengör kylskåpets kondensorslingor"
 
 #: src/Providers.tsx
 msgid "Cleaner"
-msgstr ""
+msgstr "Rengörare"
 
 #: src/BulkEdit.tsx
 #: src/CardScan.tsx
@@ -5387,53 +5387,55 @@ msgstr "Rensa"
 
 #: src/Combobox.tsx
 msgid "Clear {label}"
-msgstr ""
+msgstr "Rensa {label}"
 
 #: src/Server.tsx
 msgid "Clear all"
-msgstr ""
+msgstr "Rensa allt"
 
 #: src/Everything.tsx
 msgid "Clear filters"
-msgstr ""
+msgstr "Rensa filter"
 
 #: ../server/src/jobs/unlock.ts
 msgid "Clear it and sign in"
-msgstr ""
+msgstr "Rensa den och logga in"
 
 #: src/Server.tsx
 msgid "Clear the index and embed all {things} things again? Until it's done, smart search finds only the things already embedded."
 msgstr ""
+"Rensa indexet och skapa inbäddningar för alla {things} saker igen? Tills det "
+"är klart hittar den smarta sökningen bara saker som redan har inbäddningar."
 
 #: src/CardScan.tsx
 #: src/CollectibleScan.tsx
 #: src/MusicScan.tsx
 msgid "Clear the list? Nothing in it has been saved."
-msgstr ""
+msgstr "Rensa listan? Inget i den har sparats."
 
 #: src/Search.tsx
 msgid "Clear the search"
-msgstr ""
+msgstr "Rensa sökningen"
 
 #: src/Server.tsx
 msgid "Clear this {serviceName} error"
-msgstr ""
+msgstr "Rensa detta fel för {serviceName}"
 
 #: src/Server.tsx
 msgid "Client certificates"
-msgstr ""
+msgstr "Klientcertifikat"
 
 #: src/lib/holidays.ts
 msgid "Clocks changed? So should the smoke alarm batteries."
-msgstr ""
+msgstr "Ställdes klockorna om? Byt då också batterierna i brandvarnaren."
 
 #: src/lib/holidays.ts
 msgid "Clocks fell back"
-msgstr ""
+msgstr "Klockorna ställdes tillbaka"
 
 #: src/lib/holidays.ts
 msgid "Clocks sprang forward"
-msgstr ""
+msgstr "Klockorna ställdes fram"
 
 #: src/DocumentViewer.tsx
 #: src/Everything.tsx
@@ -5449,60 +5451,65 @@ msgstr "Stäng"
 
 #: src/Scanner.tsx
 msgid "Close scanner"
-msgstr ""
+msgstr "Stäng skannern"
 
 #: src/ItemSearch.tsx
 msgid "Close search"
-msgstr ""
+msgstr "Stäng sökningen"
 
 #: src/Claims.tsx
 msgid "Closed on"
-msgstr ""
+msgstr "Avslutad den"
 
 #: src/lib/words.ts
 msgid "clothes dryer"
-msgstr ""
+msgstr "torktumlare"
 
 #: src/Security.tsx
 msgid "Code from your authenticator app"
-msgstr ""
+msgstr "Kod från din autentiseringsapp"
 
 #: src/lib/words.ts
 msgid "coffee maker"
-msgstr ""
+msgstr "kaffebryggare"
 
 #: src/Collectibles.tsx
 msgid "Coin"
-msgstr ""
+msgstr "Mynt"
 
 #: src/Collectibles.tsx
 #: src/Nav.tsx
 #: src/Server.tsx
 msgid "Coins"
-msgstr ""
+msgstr "Mynt"
 
 #: src/Setup.tsx
 msgid "Coins, cards, records, LEGO — with the fields that kind of thing needs."
-msgstr ""
+msgstr "Mynt, kort, skivor, Lego – med de fält som behövs för varje sorts sak."
 
 #: src/Collections.tsx
 msgid "Coins, dolls, trading cards, records — keep them together, with the details that matter for each kind (year, grade, edition…), what they're worth, and a want list of the ones you're still looking for."
 msgstr ""
+"Mynt, dockor, samlarkort, skivor – håll ihop dem med uppgifterna som är "
+"viktiga för varje sort (år, skick, utgåva …), deras värde och en önskelista "
+"över dem du fortfarande söker."
 
 #: src/Cards.tsx
 msgid "Coins: Numista's estimates for their year, mint and grade. Records: Discogs' suggested price for their condition, or the lowest for sale now."
 msgstr ""
+"Mynt: Numistas uppskattningar för år, myntort och skick. Skivor: Discogs "
+"föreslagna pris för skicket eller det lägsta priset just nu."
 
 #: src/Nav.tsx
 msgid "Collapse"
-msgstr ""
+msgstr "Fäll ihop"
 
 #: src/CardScan.tsx
 #: src/CollectibleScan.tsx
 #: src/Collections.tsx
 #: src/Overview.tsx
 msgid "Collection"
-msgstr ""
+msgstr "Samling"
 
 #: src/Collections.tsx
 #: src/Nav.tsx
@@ -5510,52 +5517,52 @@ msgstr ""
 #: src/Server.tsx
 #: src/Setup.tsx
 msgid "Collections"
-msgstr ""
+msgstr "Samlingar"
 
 #: src/Server.tsx
 msgid "Collector catalogs"
-msgstr ""
+msgstr "Samlarkataloger"
 
 #: src/ImportCsv.tsx
 msgid "Column {number}"
-msgstr ""
+msgstr "Kolumn {number}"
 
 #: src/Collectibles.tsx
 #: src/ReadingServers.tsx
 msgid "Comic"
-msgstr ""
+msgstr "Serietidning"
 
 #: src/Collectibles.tsx
 #: src/Nav.tsx
 #: src/Server.tsx
 msgid "Comics"
-msgstr ""
+msgstr "Serietidningar"
 
 #: src/Maintenance.tsx
 msgid "Coming up"
-msgstr ""
+msgstr "På gång"
 
 #: src/Nav.tsx
 #: src/Overview.tsx
 #: src/Replacements.tsx
 msgid "Coming up for replacement"
-msgstr ""
+msgstr "Snart dags att ersätta"
 
 #: src/StarterTasks.tsx
 msgid "Common house tasks"
-msgstr ""
+msgstr "Vanliga hushållssysslor"
 
 #: src/StarterTasks.tsx
 msgid "Common tasks for {name}"
-msgstr ""
+msgstr "Vanliga uppgifter för {name}"
 
 #: src/Series.tsx
 msgid "complete"
-msgstr ""
+msgstr "klart"
 
 #: src/Collections.tsx
 msgid "Complete"
-msgstr ""
+msgstr "Slutför"
 
 #: ../server/src/lib/item-sheet.ts
 #: src/Collectibles.tsx
@@ -5564,82 +5571,85 @@ msgstr ""
 #: src/ItemEditor.tsx
 #: src/lib/words.ts
 msgid "Condition"
-msgstr ""
+msgstr "Skick"
 
 #: src/Collectibles.tsx
 msgid "Condition…"
-msgstr ""
+msgstr "Skick…"
 
 #: ../server/src/lib/email-verification.ts
 msgid "Confirm my email"
-msgstr ""
+msgstr "Bekräfta min e-postadress"
 
 #: ../server/src/lib/email-verification.ts
 msgid "Confirm your email"
-msgstr ""
+msgstr "Bekräfta din e-postadress"
 
 #: src/App.tsx
 msgid "Confirm your email first — open the link we sent you."
-msgstr ""
+msgstr "Bekräfta först din e-postadress. Öppna länken vi skickade dig."
 
 #: ../server/src/lib/email-verification.ts
 msgid "Confirm your email for Ferret"
-msgstr ""
+msgstr "Bekräfta din e-postadress för Ferret"
 
 #: src/ImportHomeAssistant.tsx
 #: src/Paperless.tsx
 #: src/ReadingServers.tsx
 msgid "Connect"
-msgstr ""
+msgstr "Anslut"
 
 #: src/Connect.tsx
 msgid "Connect {name}"
-msgstr ""
+msgstr "Anslut {name}"
 
 #: src/Settings.tsx
 msgid "Connect Claude"
-msgstr ""
+msgstr "Anslut Claude"
 
 #: src/Settings.tsx
 msgid "Connect Claude Code with it:"
-msgstr ""
+msgstr "Anslut Claude Code med den:"
 
 #: src/Server.tsx
 msgid "Connect Hardcover"
-msgstr ""
+msgstr "Anslut Hardcover"
 
 #: src/Paperless.tsx
 msgid "Connect in Settings"
-msgstr ""
+msgstr "Anslut i inställningarna"
 
 #: src/ReadingServers.tsx
 msgid "Connect your account…"
-msgstr ""
+msgstr "Anslut ditt konto…"
 
 #: src/Paperless.tsx
 msgid "Connect your Paperless-ngx and tag receipts and manuals there for Ferret: each one comes here, to add as a new thing or put on one you have."
 msgstr ""
+"Anslut ditt Paperless-ngx och märk kvitton och handböcker där för Ferret. "
+"Var och en kommer hit för att läggas till som en ny sak eller fogas till en "
+"du har."
 
 #: src/Paperless.tsx
 #: src/ReadingServers.tsx
 msgid "Connect…"
-msgstr ""
+msgstr "Ansluter…"
 
 #: src/Settings.tsx
 msgid "connected {date}"
-msgstr ""
+msgstr "ansluten {date}"
 
 #: src/Settings.tsx
 msgid "Connected apps"
-msgstr ""
+msgstr "Anslutna appar"
 
 #: src/Providers.tsx
 msgid "Contact person"
-msgstr ""
+msgstr "Kontaktperson"
 
 #: src/Server.tsx
 msgid "Context size"
-msgstr ""
+msgstr "Kontextstorlek"
 
 #: src/Reading.tsx
 #: src/Security.tsx
@@ -5654,15 +5664,15 @@ msgstr "Fortsätt"
 #: src/Shopping.tsx
 #: src/SigningKey.tsx
 msgid "Copied"
-msgstr ""
+msgstr "Kopierat"
 
 #: src/Paperless.tsx
 msgid "Copied into Ferret, with a link back"
-msgstr ""
+msgstr "Kopierat till Ferret med en länk tillbaka"
 
 #: src/Server.tsx
 msgid "Copies kept"
-msgstr ""
+msgstr "Sparade kopior"
 
 #: src/Listing.tsx
 #: src/Reading.tsx
@@ -5672,293 +5682,299 @@ msgstr "Kopiera"
 
 #: src/CopyField.tsx
 msgid "Copy {label}"
-msgstr ""
+msgstr "Kopiera {label}"
 
 #: src/Pairing.tsx
 msgid "Copy code"
-msgstr ""
+msgstr "Kopiera kod"
 
 #: src/Server.tsx
 msgid "Copy details"
-msgstr ""
+msgstr "Kopiera detaljer"
 
 #: src/Paperless.tsx
 msgid "Copy files into Ferret"
-msgstr ""
+msgstr "Kopiera filer till Ferret"
 
 #: src/Listing.tsx
 msgid "Copy it all"
-msgstr ""
+msgstr "Kopiera allt"
 
 #: src/Settings.tsx
 msgid "Copy it now. Ferret only keeps a fingerprint, so it can't show it to you again."
 msgstr ""
+"Kopiera den nu. Ferret sparar bara ett fingeravtryck och kan därför inte "
+"visa den igen."
 
 #: src/ItemPage.tsx
 #: src/Shares.tsx
 msgid "Copy link"
-msgstr ""
+msgstr "Kopiera länk"
 
 #: src/Boxes.tsx
 msgid "Copy link for an NFC tag"
-msgstr ""
+msgstr "Kopiera länk för en NFC-tagg"
 
 #: src/Shopping.tsx
 msgid "Copy list"
-msgstr ""
+msgstr "Kopiera lista"
 
 #: src/SigningKey.tsx
 msgid "Copy public key"
-msgstr ""
+msgstr "Kopiera offentlig nyckel"
 
 #: src/Reminders.tsx
 msgid "Copy the calendar link below."
-msgstr ""
+msgstr "Kopiera kalenderlänken nedan."
 
 #: src/lib/words.ts
 msgid "cordless tool"
-msgstr ""
+msgstr "sladdlöst verktyg"
 
 #: ../server/src/lib/item-sheet.ts
 #: src/Maintenance.tsx
 #: src/Repairs.tsx
 msgid "Cost"
-msgstr ""
+msgstr "Kostnad"
 
 #: src/Repairs.tsx
 msgid "Cost of owning it"
-msgstr ""
+msgstr "Kostnad för att äga den"
 
 #: src/Claims.tsx
 msgid "Cost so far: {amount}"
-msgstr ""
+msgstr "Kostnad hittills: {amount}"
 
 #: src/NewHousehold.tsx
 msgid "Could not create the household"
-msgstr ""
+msgstr "Det gick inte att skapa hushållet"
 
 #: src/FromWeb.tsx
 msgid "Couldn't add from {site}"
-msgstr ""
+msgstr "Det gick inte att lägga till från {site}"
 
 #: src/Security.tsx
 msgid "Couldn't add it"
-msgstr ""
+msgstr "Det gick inte att lägga till den"
 
 #: src/App.tsx
 msgid "Couldn't confirm it just now — try again."
-msgstr ""
+msgstr "Det gick inte att bekräfta den just nu – försök igen."
 
 #: src/Connect.tsx
 msgid "Couldn't connect the app"
-msgstr ""
+msgstr "Det gick inte att ansluta appen"
 
 #: src/ItemPage.tsx
 msgid "Couldn't copy"
-msgstr ""
+msgstr "Det gick inte att kopiera"
 
 #: src/lib/challenge.ts
 msgid "Couldn't finish the check — try again"
-msgstr ""
+msgstr "Det gick inte att slutföra kontrollen – försök igen"
 
 #: src/PhotoCrop.tsx
 msgid "Couldn't load the photo — try again"
-msgstr ""
+msgstr "Det gick inte att läsa in fotot – försök igen"
 
 #: ../server/src/lib/attention.ts
 msgid "Couldn't look at the photos"
-msgstr ""
+msgstr "Det gick inte att granska fotona"
 
 #: src/RoomScan.tsx
 msgid "Couldn't look at the photos."
-msgstr ""
+msgstr "Det gick inte att granska fotona."
 
 #. placeholder {0}: row.code
 #: src/MusicScan.tsx
 msgid "Couldn't look up <0>{0}</0>."
-msgstr ""
+msgstr "Det gick inte att slå upp <0>{0}</0>."
 
 #: src/PhotoCrop.tsx
 msgid "Couldn't make the crop"
-msgstr ""
+msgstr "Det gick inte att beskära"
 
 #: src/DocumentViewer.tsx
 msgid "Couldn't open this file."
-msgstr ""
+msgstr "Det gick inte att öppna den här filen."
 
 #: src/CardScan.tsx
 msgid "Couldn't read a card in that photo."
-msgstr ""
+msgstr "Det gick inte att läsa ett kort i det fotot."
 
 #: src/CollectibleScan.tsx
 msgid "Couldn't read anything to look up in that photo."
-msgstr ""
+msgstr "Det gick inte att läsa något att slå upp i det fotot."
 
 #: src/Scanner.tsx
 msgid "Couldn't read barcodes here: {error}"
-msgstr ""
+msgstr "Det gick inte att läsa streckkoder här: {error}"
 
 #: src/ReadLabel.tsx
 msgid "Couldn't read it this time. The photo is kept with its photos."
-msgstr ""
+msgstr "Det gick inte att läsa den den här gången. Fotot sparas med dess foton."
 
 #: src/CardScan.tsx
 msgid "Couldn't read that card."
-msgstr ""
+msgstr "Det gick inte att läsa det kortet."
 
 #: src/Scanner.tsx
 msgid "Couldn't read that photo: {error}"
-msgstr ""
+msgstr "Det gick inte att läsa det fotot: {error}"
 
 #: src/CollectibleScan.tsx
 msgid "Couldn't read that photo."
-msgstr ""
+msgstr "Det gick inte att läsa det fotot."
 
 #: src/Demo.tsx
 msgid "Couldn’t read the counts: {countsError}"
-msgstr ""
+msgstr "Det gick inte att läsa antalen: {countsError}"
 
 #: src/Walkthrough.tsx
 msgid "Couldn't read this photo — name it yourself."
-msgstr ""
+msgstr "Det gick inte att läsa det här fotot – ge det ett namn själv."
 
 #: src/PhotoCrop.tsx
 msgid "Couldn't save the crop — try again."
-msgstr ""
+msgstr "Det gick inte att spara beskärningen – försök igen."
 
 #: src/App.tsx
 msgid "Couldn't send it — try again in a minute"
-msgstr ""
+msgstr "Det gick inte att skicka den – försök igen om en minut"
 
 #: src/lib/offline.ts
 #: src/ShareIn.tsx
 msgid "Couldn't upload it"
-msgstr ""
+msgstr "Det gick inte att ladda upp den"
 
 #: src/App.tsx
 msgid "Count what manuals and receipts say"
-msgstr ""
+msgstr "Räkna det som handböcker och kvitton anger"
 
 #: src/Stock.tsx
 msgid "Count with {text}"
-msgstr ""
+msgstr "Räkna med {text}"
 
 #: src/CollectibleScan.tsx
 #: src/Places.tsx
 msgid "Country"
-msgstr ""
+msgstr "Land"
 
 #: src/CollectibleScan.tsx
 msgid "Country (any)"
-msgstr ""
+msgstr "Land (valfritt)"
 
 #: src/Demo.tsx
 msgid "Counts of what visitors do — never who they are or what they add. Visitors’ accounts go after {days} days."
 msgstr ""
+"Räknar vad besökare gör, aldrig vilka de är eller vad de lägger till. "
+"Besökarnas uppgifter tas bort efter {days} dagar."
 
 #: src/AttentionBell.tsx
 #: src/PayOff.tsx
 #: src/Setup.tsx
 msgid "Coverage"
-msgstr ""
+msgstr "Täckning"
 
 #: ../server/src/lib/item-sheet.ts
 #: src/WarrantyList.tsx
 msgid "Covered"
-msgstr ""
+msgstr "Täckt"
 
 #: src/PayOff.tsx
 msgid "Covered for"
-msgstr ""
+msgstr "Täckt för"
 
 #: ../server/src/lib/attention.ts
 msgid "Covered for {limit} — {short} short"
-msgstr ""
+msgstr "Täckt för {limit} – {short} saknas"
 
 #: src/PayOff.tsx
 msgid "Covered up to"
-msgstr ""
+msgstr "Täcker upp till"
 
 #: ../server/src/lib/item-sheet.ts
 msgid "Covers"
-msgstr ""
+msgstr "Täcker"
 
 #: src/Product.tsx
 msgid "Covers — tap one to add it"
-msgstr ""
+msgstr "Täcker – tryck på en för att lägga till den"
 
 #: src/Catalog.tsx
 msgid "Create \"{name}\""
-msgstr ""
+msgstr "Skapa ”{name}”"
 
 #: src/App.tsx
 msgid "Create account"
-msgstr ""
+msgstr "Skapa konto"
 
 #: src/App.tsx
 #: src/NewHousehold.tsx
 msgid "Create household"
-msgstr ""
+msgstr "Skapa hushåll"
 
 #: src/Household.tsx
 msgid "Create invitation"
-msgstr ""
+msgstr "Skapa inbjudan"
 
 #: src/Settings.tsx
 msgid "Create key"
-msgstr ""
+msgstr "Skapa nyckel"
 
 #: src/App.tsx
 msgid "Create your account"
-msgstr ""
+msgstr "Skapa ditt konto"
 
 #: src/ItemPage.tsx
 msgid "Crop {filename}"
-msgstr ""
+msgstr "Beskär {filename}"
 
 #: src/ItemPage.tsx
 msgid "Crop {filename}, or make it the main photo"
-msgstr ""
+msgstr "Beskär {filename} eller gör det till huvudfoto"
 
 #: src/PhotoCrop.tsx
 msgid "Crop area — arrows move it, Shift and arrows resize it"
 msgstr ""
+"Beskärningsområde – piltangenterna flyttar det, Skift och pilar ändrar "
+"storleken"
 
 #: src/PhotoCrop.tsx
 msgid "Crop photo"
-msgstr ""
+msgstr "Beskär foto"
 
 #: src/ItemPage.tsx
 msgid "Crop, or make it the main photo"
-msgstr ""
+msgstr "Beskär eller gör det till huvudfoto"
 
 #: src/Currency.tsx
 msgid "Currency"
-msgstr ""
+msgstr "Valuta"
 
 #: src/Labels.tsx
 msgid "Custom sheet — enter your labels' sizes"
-msgstr ""
+msgstr "Anpassat ark – ange etiketternas storlek"
 
 #: src/Overview.tsx
 msgid "Customize this page"
-msgstr ""
+msgstr "Anpassa den här sidan"
 
 #: src/Usage.tsx
 msgid "Cycle count"
-msgstr ""
+msgstr "Antal cykler"
 
 #: src/Usage.tsx
 msgid "Cycles (washes, uses)"
-msgstr ""
+msgstr "Cykler (tvättar, användningar)"
 
 #: src/App.tsx
 msgid "Dark"
-msgstr ""
+msgstr "Mörkt"
 
 #: src/Server.tsx
 msgid "Database"
-msgstr ""
+msgstr "Databas"
 
 #: src/Gone.tsx
 #: src/Heirs.tsx
