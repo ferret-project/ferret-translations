@@ -9,7 +9,7 @@ msgstr ""
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/ferret/app/sv/>\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"PO-Revision-Date: 2026-12-28 14:58+0000\n"
+"PO-Revision-Date: 2026-12-28 15:00+0000\n"
 
 #: src/Gone.tsx
 msgid " — for {amount}"
@@ -6653,147 +6653,157 @@ msgstr "t.ex. Lightning Bolt M10"
 
 #: src/Maintenance.tsx
 msgid "e.g. MERV 11 filter, 16×25×1"
-msgstr ""
+msgstr "t.ex. MERV 11-filter, 16×25×1"
 
 #: src/Collections.tsx
 msgid "e.g. Morgan silver dollars"
-msgstr ""
+msgstr "t.ex. Morgan-silverdollar"
 
 #: src/Claims.tsx
 msgid "e.g. Motor replaced under warranty"
-msgstr ""
+msgstr "t.ex. Motorn byttes på garantin"
 
 #: src/Notifications.tsx
 msgid "e.g. My phone (ntfy)"
-msgstr ""
+msgstr "t.ex. Min telefon (ntfy)"
 
 #: src/Webhooks.tsx
 msgid "e.g. n8n"
-msgstr ""
+msgstr "t.ex. n8n"
 
 #: src/CardScan.tsx
 msgid "e.g. Pikachu 025/165"
-msgstr ""
+msgstr "t.ex. Pikachu 025/165"
 
 #: src/Catalog.tsx
 msgid "e.g. Power tools"
-msgstr ""
+msgstr "t.ex. Elverktyg"
 
 #: src/Repairs.tsx
 msgid "e.g. Pump 00436440"
-msgstr ""
+msgstr "t.ex. Pump 00436440"
 
 #: src/Maintenance.tsx
 msgid "e.g. Replace furnace filter"
-msgstr ""
+msgstr "t.ex. Byt värmepannans filter"
 
 #: src/Repairs.tsx
 msgid "e.g. Replaced the drain pump"
-msgstr ""
+msgstr "t.ex. Bytte tömningspumpen"
 
 #: src/ItemEditor.tsx
 msgid "e.g. Sam"
-msgstr ""
+msgstr "t.ex. Sam"
 
 #: src/Loans.tsx
 msgid "e.g. Sam next door"
-msgstr ""
+msgstr "t.ex. Sam i huset intill"
 
 #: src/Shares.tsx
 msgid "e.g. State Farm claim"
-msgstr ""
+msgstr "t.ex. State Farm-anspråk"
 
 #: src/Pairing.tsx
 msgid "e.g. the bridge, back door"
-msgstr ""
+msgstr "t.ex. bron, bakdörren"
 
 #: src/Gone.tsx
 msgid "e.g. the charity or organisation"
-msgstr ""
+msgstr "t.ex. välgörenhetsorganisationen"
 
 #: src/App.tsx
 msgid "e.g. The Highland House"
-msgstr ""
+msgstr "t.ex. The Highland House"
 
 #: src/NewHousehold.tsx
 msgid "e.g. The Lake House"
-msgstr ""
+msgstr "t.ex. The Lake House"
 
 #: src/PayOff.tsx
 msgid "e.g. theft only; policy HO-3 #12345"
-msgstr ""
+msgstr "t.ex. endast stöld, försäkringsbrev HO-3 #12345"
 
 #: src/Gone.tsx
 msgid "e.g. to a neighbour, on Marketplace"
-msgstr ""
+msgstr "t.ex. till en granne, på Marketplace"
 
 #: src/Places.tsx
 msgid "e.g. Top shelf"
-msgstr ""
+msgstr "t.ex. Översta hyllan"
 
 #: src/Collections.tsx
 msgid "e.g. Vol. 3, Annual 2"
-msgstr ""
+msgstr "t.ex. Vol. 3, årsbilaga 2"
 
 #: src/CollectibleScan.tsx
 msgid "e.g. Washington quarter"
-msgstr ""
+msgstr "t.ex. Washington quarter"
 
 #: src/Repairs.tsx
 msgid "e.g. Wouldn't drain, error E21"
-msgstr ""
+msgstr "t.ex. Tömde inte, fel E21"
 
 #: src/Security.tsx
 msgid "Each browser or phone you've signed in on. Don't recognise one? Sign it out."
 msgstr ""
+"Varje webbläsare eller telefon som du loggat in på. Känner du inte igen en? "
+"Logga ut den."
 
 #: src/ScanSession.tsx
 msgid "Each code does what it's set to"
-msgstr ""
+msgstr "Varje kod gör det den har ställts in för"
 
 #: src/PhotoAdd.tsx
 msgid "Each is a different thing"
-msgstr ""
+msgstr "Var och en är en egen sak"
 
 #: src/Labels.tsx
 msgid "Each label prints on its own label. The printer needs its driver installed on this computer."
 msgstr ""
+"Varje etikett skrivs ut på en egen etikett. Skrivarens drivrutin måste vara "
+"installerad på den här datorn."
 
 #: src/ReceiptLines.tsx
 msgid "Each one ticked becomes a thing of its own, bought the same day, with a copy of the receipt. Check what AI read first."
 msgstr ""
+"Varje markerad post blir en egen sak, köpt samma dag, med en kopia av "
+"kvittot. Kontrollera först vad AI läste av."
 
 #: src/ReceiptLines.tsx
 msgid "Each one ticked becomes a thing, bought the same day, with a copy of the receipt. Check what AI read first."
 msgstr ""
+"Varje markerad post blir en sak, köpt samma dag, med en kopia av kvittot. "
+"Kontrollera först vad AI läste av."
 
 #: src/ReceiptLines.tsx
 msgid "Each one ticked becomes a thing, bought the same day, with the receipt — the first one this \"New item\". Check what AI read first."
 msgstr ""
+"Varje markerad post blir en sak, köpt samma dag, med kvittot. Den första är "
+"detta ”Nytt objekt”. Kontrollera först vad AI läste av."
 
 #: src/Maintenance.tsx
 msgid "each time"
-msgstr ""
+msgstr "varje gång"
 
 #: src/Overview.tsx
 msgid "Earlier ones"
-msgstr ""
+msgstr "Tidigare poster"
 
 #: src/Server.tsx
 msgid "eBay App ID and Cert ID"
-msgstr ""
+msgstr "eBay App ID och Cert ID"
 
 #: src/Ebay.tsx
 msgid "eBay didn't answer about your listing just now."
-msgstr ""
+msgstr "eBay svarade inte om din annons just nu."
 
 #: src/Ebay.tsx
 msgid "eBay didn't answer just now — try again in a while."
-msgstr ""
+msgstr "eBay svarade inte just nu – försök igen om en stund."
 
 #: src/Server.tsx
 msgid "eBay listings"
-msgstr ""
+msgstr "eBay-annonser"
 
 #: src/Collections.tsx
 #: src/ItemPage.tsx
@@ -6806,7 +6816,7 @@ msgstr "Redigera"
 
 #: src/PayOff.tsx
 msgid "Edit {label}"
-msgstr ""
+msgstr "Redigera {label}"
 
 #: src/Catalog.tsx
 #: src/Collections.tsx
@@ -6815,48 +6825,52 @@ msgstr ""
 #: src/Providers.tsx
 #: src/Templates.tsx
 msgid "Edit {name}"
-msgstr ""
+msgstr "Redigera {name}"
 
 #: src/Browse.tsx
 msgid "Edit {name}'s rooms"
-msgstr ""
+msgstr "Redigera rummen för {name}"
 
 #: src/Maintenance.tsx
 msgid "Edit maintenance"
-msgstr ""
+msgstr "Redigera underhåll"
 
 #: src/Browse.tsx
 msgid "Edit places"
-msgstr ""
+msgstr "Redigera platser"
 
 #: src/Repairs.tsx
 msgid "Edit the repair"
-msgstr ""
+msgstr "Redigera reparationen"
 
 #: ../server/src/lib/item-sheet.ts
 #: src/Stock.tsx
 msgid "edited"
-msgstr ""
+msgstr "redigerad"
 
 #: src/Server.tsx
 msgid "EIA API key"
-msgstr ""
+msgstr "EIA API-nyckel"
 
 #: src/lib/holidays.ts
 msgid "Eight nights of light, and Ferret always knows where the candles are."
-msgstr ""
+msgstr "Åtta nätter med ljus, och Ferret vet alltid var ljusen finns."
 
 #: src/Providers.tsx
 msgid "Electrician"
-msgstr ""
+msgstr "Elektriker"
 
 #: src/Server.tsx
 msgid "Electricity prices (optional, US): with a free key from the US Energy Information Administration (eia.gov/opendata), each card also says what that energy costs a year at the average home rate in the thing's state. Prices are fetched once a month; nothing about anyone is sent."
 msgstr ""
+"Elpriser (valfritt, USA): med en gratis nyckel från US Energy Information "
+"Administration (eia.gov/opendata) visar varje kort också vad energin kostar "
+"per år enligt den genomsnittliga hushållstaxan i sakens delstat. Priser "
+"hämtas en gång i månaden. Inget om någon person skickas."
 
 #: src/PayOff.tsx
 msgid "Electronics"
-msgstr ""
+msgstr "Elektronik"
 
 #: src/App.tsx
 #: src/Demo.tsx
@@ -6866,19 +6880,19 @@ msgstr "E-post"
 
 #: src/Providers.tsx
 msgid "Email {name}"
-msgstr ""
+msgstr "Skicka e-post till {name}"
 
 #: src/App.tsx
 msgid "Email me a link"
-msgstr ""
+msgstr "Skicka en länk till mig"
 
 #: src/App.tsx
 msgid "Email me a link to sign in again"
-msgstr ""
+msgstr "Skicka en länk för att logga in igen"
 
 #: src/App.tsx
 msgid "Email me a sign-in link"
-msgstr ""
+msgstr "Skicka en inloggningslänk till mig"
 
 #: src/Server.tsx
 msgid "Embedding everything again, because the index was made by {before}. Until it's done, smart search finds only the things already embedded; keyword search works as usual."
@@ -6887,43 +6901,50 @@ msgstr ""
 #: src/Server.tsx
 msgid "Embedding everything again. Until it's done, smart search finds only the things already embedded; keyword search works as usual."
 msgstr ""
+"Skapar inbäddningar för allt på nytt. Tills det är klart hittar den smarta "
+"sökningen bara saker som redan har inbäddningar. Nyckelordssökningen "
+"fungerar som vanligt."
 
 #: src/Webhooks.tsx
 msgid "Empty the name to stop sending it."
-msgstr ""
+msgstr "Töm namnet för att sluta skicka det."
 
 #: src/Boxes.tsx
 msgid "Empty."
-msgstr ""
+msgstr "Tomt."
 
 #: src/Overview.tsx
 #: src/WarrantyList.tsx
 msgid "Ended"
-msgstr ""
+msgstr "Avslutad"
 
 #: ../server/src/lib/attention.ts
 msgid "Ended {date} — add its replacement in Settings → Server → Certificates."
 msgstr ""
+"Avslutades {date} – lägg till ersättaren under Inställningar → Server → "
+"Certifikat."
 
 #: src/Warranties.tsx
 msgid "ended {time} ago"
-msgstr ""
+msgstr "avslutades för {time} sedan"
 
 #: src/Overview.tsx
 msgid "Ending in 60 days"
-msgstr ""
+msgstr "Upphör om 60 dagar"
 
 #: src/WarrantyList.tsx
 msgid "Ending in the next 60 days"
-msgstr ""
+msgstr "Upphör inom de närmaste 60 dagarna"
 
 #: src/WarrantyList.tsx
 msgid "Ends"
-msgstr ""
+msgstr "Upphör"
 
 #: ../server/src/lib/attention.ts
 msgid "Ends {date} — add its replacement in Settings → Server → Certificates."
 msgstr ""
+"Upphör {date} – lägg till ersättaren under Inställningar → Server → "
+"Certifikat."
 
 #: ../server/src/lib/attention.ts
 msgid "Ends in {days, plural, one {# day} other {# days}} — anything to claim?"
@@ -6931,139 +6952,161 @@ msgstr ""
 
 #: src/Warranties.tsx
 msgid "Ends soon"
-msgstr ""
+msgstr "Upphör snart"
 
 #: ../server/src/lib/attention.ts
 msgid "Ends today"
-msgstr ""
+msgstr "Upphör i dag"
 
 #: src/Server.tsx
 msgid "ENERGY STAR look-ups"
-msgstr ""
+msgstr "ENERGY STAR-sökningar"
 
 #: src/lib/holidays.ts
 msgid "Enjoy the fireworks, and keep the pets (and ferrets) safe and calm inside."
 msgstr ""
+"Njut av fyrverkerierna och håll husdjuren (och illrarna) trygga och lugna "
+"inomhus."
 
 #: src/FuelEconomy.tsx
 msgid "EPA's estimate at US average prices, for {miles} miles a year"
 msgstr ""
+"EPA:s uppskattning med amerikanska genomsnittspriser för {miles} engelska "
+"mil per år"
 
 #: src/FuelEconomy.tsx
 msgid "EPA's figures for the {year} {make} {entry} — what you get depends on how and where you drive."
 msgstr ""
+"EPA:s siffror för {year} {make} {entry} – utfallet beror på hur och var du "
+"kör."
 
 #: src/Replacement.tsx
 msgid "Estimate"
-msgstr ""
+msgstr "Uppskatta"
 
 #: src/Replacement.tsx
 msgid "Estimate again"
-msgstr ""
+msgstr "Uppskatta igen"
 
 #: src/Replacement.tsx
 msgid "Estimate replacement cost"
-msgstr ""
+msgstr "Uppskatta återanskaffningskostnad"
 
 #: src/ToConfirm.tsx
 msgid "Estimate values with AI"
-msgstr ""
+msgstr "Uppskatta värden med AI"
 
 #: src/ToConfirm.tsx
 msgid "Estimated by AI — check before using. Use sets its replacement cost, and its value too if it has none."
 msgstr ""
+"Uppskattat av AI – kontrollera innan du använder värdet. Knappen Använd "
+"anger återanskaffningskostnaden och även värdet om det saknas."
 
 #: src/Collectibles.tsx
 msgid "estimated value today (Numista)"
-msgstr ""
+msgstr "uppskattat värde i dag (Numista)"
 
 #: src/Overview.tsx
 msgid "Estimates from how long things usually last."
-msgstr ""
+msgstr "Uppskattningar utifrån hur länge saker brukar hålla."
 
 #: src/Replacement.tsx
 msgid "Estimating…"
-msgstr ""
+msgstr "Uppskattar…"
 
 #: src/Maintenance.tsx
 msgid "every {use}"
-msgstr ""
+msgstr "var {use}"
 
 #: src/Maintenance.tsx
 msgid "every {use} or {time}"
-msgstr ""
+msgstr "var {use} eller {time}"
 
 #: src/Loans.tsx
 msgid "every 2 weeks"
-msgstr ""
+msgstr "varannan vecka"
 
 #: src/Loans.tsx
 msgid "Every 2 weeks"
-msgstr ""
+msgstr "Varannan vecka"
 
 #: src/Server.tsx
 msgid "Every backup is signed with this key, and the backup folder has a copy of it. With the ferret command-line tool or ssh-keygen, anyone can check a backup is whole and unchanged — without FILES_KEY. Compare the fingerprint with this one."
 msgstr ""
+"Varje säkerhetskopia signeras med denna nyckel och mappen med "
+"säkerhetskopior innehåller en kopia av den. Med Ferrets kommandoradsverktyg "
+"eller ssh-keygen kan vem som helst kontrollera att en säkerhetskopia är hel "
+"och oförändrad, utan FILES_KEY. Jämför fingeravtrycket med detta."
 
 #: src/Webhooks.tsx
 msgid "Every delivery is signed with this secret (the Ferret-Signature header). Give it to the receiver so it can check a delivery really came from this Ferret."
 msgstr ""
+"Varje leverans signeras med denna hemlighet (huvudet Ferret-Signature). Ge "
+"den till mottagaren så att denne kan kontrollera att leveransen verkligen "
+"kom från denna Ferret-installation."
 
 #: src/App.tsx
 msgid "Every device was signed out. Sign in with the new one."
-msgstr ""
+msgstr "Alla enheter loggades ut. Logga in med den nya."
 
 #: src/Overview.tsx
 msgid "Every item has a photo, a value, a place and a receipt."
-msgstr ""
+msgstr "Varje objekt har ett foto, ett värde, en plats och ett kvitto."
 
 #: src/Loans.tsx
 msgid "every month"
-msgstr ""
+msgstr "varje månad"
 
 #: src/Loans.tsx
 msgid "Every month"
-msgstr ""
+msgstr "Varje månad"
 
 #: src/TidyNames.tsx
 msgid "Every name is tidy"
-msgstr ""
+msgstr "Varje namn är i ordning"
 
 #: src/Server.tsx
 msgid "Every night from {hour}:00, the database and every household's files are copied to {where}, then opened again to check they'd restore. The newest {keep} are kept."
 msgstr ""
+"Varje natt från kl. {hour}:00 kopieras databasen och alla hushålls filer "
+"till {where}. Kopiorna öppnas sedan igen för att kontrollera att de går att "
+"återställa. De nyaste {keep} sparas."
 
 #: src/PayOff.tsx
 msgid "Every property"
-msgstr ""
+msgstr "Varje fastighet"
 
 #: src/ToConfirm.tsx
 msgid "Every thing without a value has an estimate already — they're under To confirm."
 msgstr ""
+"Alla saker utan värde har redan en uppskattning. De finns under Att bekräfta."
 
 #: src/Cards.tsx
 msgid "Every value already matches today's price."
-msgstr ""
+msgstr "Varje värde motsvarar redan dagens pris."
 
 #: src/Loans.tsx
 msgid "every week"
-msgstr ""
+msgstr "varje vecka"
 
 #: src/Loans.tsx
 msgid "Every week"
-msgstr ""
+msgstr "Varje vecka"
 
 #: src/Household.tsx
 msgid "Everyone here shares the same inventory."
-msgstr ""
+msgstr "Alla här delar samma inventering."
 
 #: src/Household.tsx
 msgid "Everyone in it sees the new name. Nothing else changes."
-msgstr ""
+msgstr "Alla i den ser det nya namnet. Inget annat ändras."
 
 #: src/Demo.tsx
 msgid "Everyone trying Ferret sees this house, and it starts afresh every night. Account settings are locked here — make your own account to try those too."
 msgstr ""
+"Alla som provar Ferret ser detta hus, och det återställs varje natt. "
+"Kontoinställningarna är låsta här. Skapa ett eget konto för att prova dem "
+"också."
 
 #: src/Everything.tsx
 #: src/ItemSearch.tsx
@@ -7073,193 +7116,216 @@ msgstr ""
 #: src/Settings.tsx
 #: src/TabBar.tsx
 msgid "Everything"
-msgstr ""
+msgstr "Allt"
 
 #: ../server/src/lib/item-pdf.ts
 msgid "Everything about {name}, from Ferret"
-msgstr ""
+msgstr "Allt om {name}, från Ferret"
 
 #: src/ItemSheet.tsx
 msgid "Everything about this thing on one page. Download a signed PDF, or a signed ZIP (Markdown with its photos and documents, and the PDF) — anyone can check either hasn't changed with your household's public key. Or just print it."
 msgstr ""
+"Allt om den här saken på en sida. Hämta en signerad PDF eller en signerad "
+"ZIP-fil med Markdown, foton, dokument och PDF-filen. Vem som helst kan "
+"kontrollera att filerna är oförändrade med hushållets offentliga nyckel. Du "
+"kan också skriva ut sidan."
 
 #: src/ItemPage.tsx
 msgid "Everything added this way"
-msgstr ""
+msgstr "Allt som lagts till på detta sätt"
 
 #: src/Charts.tsx
 msgid "Everything else"
-msgstr ""
+msgstr "Allt annat"
 
 #: src/Tracking.tsx
 msgid "Everything here is checked. Finish the review to mark {name} as reviewed."
 msgstr ""
+"Allt här har kontrollerats. Slutför granskningen för att markera {name} som "
+"granskad."
 
 #. placeholder {0}: kit.name
 #: src/Kits.tsx
 msgid "Everything in {0} is back where it belongs."
-msgstr ""
+msgstr "Allt i {0} är tillbaka där det hör hemma."
 
 #. placeholder {0}: kit.name
 #: src/Kits.tsx
 msgid "Everything in {0} is packed."
-msgstr ""
+msgstr "Allt i {0} är packat."
 
 #: src/DeleteForGood.tsx
 msgid "Everything in {householdName} — things, photos, documents, places, history — is deleted for good, and everyone in it loses access. Download everything first if you might want it."
 msgstr ""
+"Allt i {householdName} – saker, foton, dokument, platser och historik – tas "
+"bort permanent, och alla i hushållet förlorar åtkomsten. Hämta allt först om "
+"du vill behålla det."
 
 #: src/App.tsx
 msgid "everything in {name}"
-msgstr ""
+msgstr "allt i {name}"
 
 #: src/Server.tsx
 msgid "Everything looks right."
-msgstr ""
+msgstr "Allt ser rätt ut."
 
 #: src/ImportCsv.tsx
 msgid "Everything not already in Ferret"
-msgstr ""
+msgstr "Allt som inte redan finns i Ferret"
 
 #: src/ReceiptLines.tsx
 msgid "Everything on this receipt is in Ferret already. If you added it before, you don't need this \"New item\"."
 msgstr ""
+"Allt på detta kvitto finns redan i Ferret. Om du lade till det tidigare "
+"behöver du inte detta ”Nytt objekt”."
 
 #. placeholder {0}: kit.name
 #: src/Kits.tsx
 msgid "Everything tagged {0}"
-msgstr ""
+msgstr "Allt märkt {0}"
 
 #: src/App.tsx
 msgid "everything tagged {tag}"
-msgstr ""
+msgstr "allt märkt {tag}"
 
 #: src/Overview.tsx
 msgid "Everything valued"
-msgstr ""
+msgstr "Allt har ett värde"
 
 #: src/Tracking.tsx
 msgid "Everything you checked now shows when it was last seen. Anything you couldn't find is on the Can't find list."
 msgstr ""
+"För allt du kontrollerade visas nu när det senast sågs. Det du inte hittade "
+"finns på listan Hittar inte."
 
 #: src/PayOff.tsx
 msgid "Everything you own — on your declarations page."
-msgstr ""
+msgstr "Allt du äger på din deklarationssida."
 
 #: src/Report.tsx
 msgid "Everything you own, what it's worth and the proof — for your insurer, or to keep somewhere safe. Save it as a PDF from the print menu (on iPhone: Share → Print, then Share again → Save to Files)."
 msgstr ""
+"Allt du äger, vad det är värt och bevisen för det, till försäkringsbolaget "
+"eller för säker förvaring. Spara som PDF från utskriftsmenyn (på iPhone: "
+"Dela → Skriv ut, sedan Dela igen → Spara i Filer)."
 
 #: src/App.tsx
 msgid "Everything you track lives in a household. You can invite family later."
-msgstr ""
+msgstr "Allt du spårar finns i ett hushåll. Du kan bjuda in familjen senare."
 
 #: src/Heirs.tsx
 msgid "Everything you've said someone should have one day (Edit → \"Goes to (heir)\"), grouped by person, with what identifies each thing. Print it to keep with your other papers. It's a list for your family, not a will — the rules differ from place to place, so ask a lawyer how to make your wishes count."
 msgstr ""
+"Allt du har angett att någon ska få en dag (Redigera → ”Till (arvinge)”), "
+"grupperat per person med uppgifter som identifierar varje sak. Skriv ut för "
+"att spara med dina andra handlingar. Det är en lista för familjen. Reglerna "
+"för testamenten varierar, så fråga en jurist hur du gör dina önskemål "
+"giltiga."
 
 #: src/Household.tsx
 msgid "Everything, including removing the household"
-msgstr ""
+msgstr "Allt, inklusive borttagning av hushållet"
 
 #: src/Overview.tsx
 msgid "Everything, the most recently bought first"
-msgstr ""
+msgstr "Allt, senast köpta först"
 
 #: ../server/src/lib/item-sheet.ts
 #: src/lib/words.ts
 msgid "Excellent"
-msgstr ""
+msgstr "Utmärkt"
 
 #: src/lib/words.ts
 msgid "Excellent condition"
-msgstr ""
+msgstr "Utmärkt skick"
 
 #: src/Server.tsx
 msgid "Exchange rates"
-msgstr ""
+msgstr "Växelkurser"
 
 #: src/Catalog.tsx
 msgid "Existing tags"
-msgstr ""
+msgstr "Befintliga etiketter"
 
 #: src/Nav.tsx
 msgid "Expand"
-msgstr ""
+msgstr "Expandera"
 
 #: ../server/src/lib/item-sheet.ts
 msgid "Expected life"
-msgstr ""
+msgstr "Förväntad livslängd"
 
 #: src/MaintenanceCalendar.tsx
 msgid "Expected repeat"
-msgstr ""
+msgstr "Förväntad upprepning"
 
 #: src/Replacements.tsx
 msgid "Expected to last {years} years"
-msgstr ""
+msgstr "Förväntas hålla i {years} år"
 
 #: src/MaintenanceCalendar.tsx
 msgid "Expected, if the one before is done on time"
-msgstr ""
+msgstr "Förväntat, om föregående blir klart i tid"
 
 #: src/MaintenanceCalendar.tsx
 msgid "Expected, if the one before is done on time · not enough {part} left by then"
 msgstr ""
+"Förväntat, om föregående blir klart i tid · inte tillräckligt av {part} kvar "
+"då"
 
 #: src/Settings.tsx
 #: src/Warranties.tsx
 msgid "Expired"
-msgstr ""
+msgstr "Utgången"
 
 #: src/Server.tsx
 msgid "Expired {formatDate}"
-msgstr ""
+msgstr "Gick ut {formatDate}"
 
 #: src/Settings.tsx
 msgid "Expires"
-msgstr ""
+msgstr "Löper ut"
 
 #: src/Settings.tsx
 msgid "expires {date}"
-msgstr ""
+msgstr "löper ut {date}"
 
 #: src/Server.tsx
 msgid "Expires {formatDate}"
-msgstr ""
+msgstr "Löper ut {formatDate}"
 
 #: src/ImportFerret.tsx
 msgid "Exported"
-msgstr ""
+msgstr "Exporterad"
 
 #: src/Catalog.tsx
 msgid "Extra fields for its items"
-msgstr ""
+msgstr "Extra fält för dess objekt"
 
 #: src/Collectibles.tsx
 msgid "Extremely fine (XF)"
-msgstr ""
+msgstr "Extremt fin (XF)"
 
 #: ../server/src/lib/attention.ts
 msgid "Failed since {date}"
-msgstr ""
+msgstr "Misslyckats sedan {date}"
 
 #: ../server/src/lib/item-sheet.ts
 #: src/lib/words.ts
 msgid "Fair"
-msgstr ""
+msgstr "Hyfsat"
 
 #: src/lib/words.ts
 msgid "Fair condition"
-msgstr ""
+msgstr "Hyfsat skick"
 
 #: src/StarterTasks.tsx
 msgid "fall"
-msgstr ""
+msgstr "höst"
 
 #: src/ItemPage.tsx
 msgid "Favourite"
-msgstr ""
+msgstr "Favorit"
 
 #: ../server/src/lib/item-pdf.ts
 #: src/Ask.tsx
@@ -7273,15 +7339,17 @@ msgstr ""
 #: ../server/src/lib/attention.ts
 #: src/Server.tsx
 msgid "Ferret {version} is out"
-msgstr ""
+msgstr "Ferret {version} har släppts"
 
 #: src/Security.tsx
 msgid "Ferret backup codes ({host}) — each works once"
-msgstr ""
+msgstr "Säkerhetskoder för Ferret ({host}) – varje kod fungerar en gång"
 
 #: src/Connect.tsx
 msgid "Ferret can't check an app's name. Only allow this if you just asked {name} to connect — it sends you back to <0>{host}</0>."
 msgstr ""
+"Ferret kan inte kontrollera en apps namn. Tillåt detta endast om du nyss bad "
+"{name} att ansluta. Den skickar dig tillbaka till <0>{host}</0>."
 
 #: src/Connect.tsx
 msgid "Ferret can't check an app's name. Only allow this if you just asked {name} to connect."
