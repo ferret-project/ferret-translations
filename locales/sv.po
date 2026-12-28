@@ -9,7 +9,7 @@ msgstr ""
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/ferret/app/sv/>\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"PO-Revision-Date: 2026-12-28 14:43+0000\n"
+"PO-Revision-Date: 2026-12-28 14:44+0000\n"
 
 #: src/Gone.tsx
 msgid " — for {amount}"
@@ -896,12 +896,12 @@ msgstr ""
 #. placeholder {0}: s.count
 #: src/StarterTasks.tsx
 msgid "{0, plural, one {Every month} other {Every # months}}"
-msgstr "{0, plural, one {Var månad} other {Var # månader}}"
+msgstr "{0, plural, one {Varje månad} other {Med # månaders mellanrum}}"
 
 #. placeholder {0}: s.count
 #: src/StarterTasks.tsx
 msgid "{0, plural, one {Every year} other {Every # years}}"
-msgstr "{0, plural, one {Var år} other {Var # år}}"
+msgstr "{0, plural, one {Varje år} other {Med # års mellanrum}}"
 
 #. placeholder {0}: fills.length
 #: src/AiFill.tsx
