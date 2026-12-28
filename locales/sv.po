@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-28 22:29+0000\n"
+"PO-Revision-Date: 2026-12-28 23:05+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/ferret/app/sv/>\n"
@@ -1863,7 +1863,7 @@ msgstr "{kwh} kWh per år"
 
 #: src/FuelEconomy.tsx
 msgid "{kwh} kWh per 100 miles"
-msgstr "{kwh} kWh per 100 miles"
+msgstr "{kwh} kWh per 100 mi"
 
 #: src/Install.tsx
 msgid "{label} (tap to hide)"
@@ -6283,7 +6283,8 @@ msgstr "Det gick inte att läsa streckkoder här: {error}"
 #: src/ReadLabel.tsx
 msgid "Couldn't read it this time. The photo is kept with its photos."
 msgstr ""
-"Det gick inte att läsa den den här gången. Fotot sparas med dess foton."
+"Det gick inte att läsa den här gången. Fotot sparas tillsammans med de andra "
+"fotona."
 
 #: src/CardScan.tsx
 msgid "Couldn't read that card."
@@ -11380,7 +11381,7 @@ msgstr "mikrovågsugn"
 
 #: src/Usage.tsx
 msgid "Miles"
-msgstr "Miles"
+msgstr "Engelska mil"
 
 #: src/Labels.tsx
 msgid "Millimetres"
@@ -16842,7 +16843,7 @@ msgstr "Förslag från dina filer"
 
 #: src/lib/words.ts
 msgid "sump pump"
-msgstr "sump pump"
+msgstr "länspump"
 
 #: src/lib/holidays.ts
 msgid "Swap the snow boots for sandals, and tell Ferret where the boots went."
