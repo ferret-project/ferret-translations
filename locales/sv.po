@@ -9,7 +9,7 @@ msgstr ""
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/ferret/app/sv/>\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"PO-Revision-Date: 2026-12-28 15:02+0000\n"
+"PO-Revision-Date: 2026-12-28 15:03+0000\n"
 
 #: src/Gone.tsx
 msgid " — for {amount}"
@@ -8040,223 +8040,236 @@ msgstr "Från ett besök tills det kommer tillbaka"
 #: src/DeviceSupport.tsx
 msgid "From endoflife.date — check it's the right model before saying yes."
 msgstr ""
+"Från endoflife.date – kontrollera att modellen är rätt innan du svarar ja."
 
 #: ../server/src/lib/item-pdf.ts
 #: ../server/src/lib/item-sheet.ts
 #: src/ItemSheet.tsx
 msgid "From Ferret, {date}: {url}"
-msgstr ""
+msgstr "Från Ferret, {date}: {url}"
 
 #: src/lib/origin.ts
 msgid "from Home Assistant"
-msgstr ""
+msgstr "från Home Assistant"
 
 #: src/ImportHomeAssistant.tsx
 msgid "From Home Assistant"
-msgstr ""
+msgstr "Från Home Assistant"
 
 #: src/ImportHomeAssistant.tsx
 msgid "From Home Assistant ({integration})"
-msgstr ""
+msgstr "Från Home Assistant ({integration})"
 
 #: src/SuggestedMaintenance.tsx
 msgid "from its manual"
-msgstr ""
+msgstr "från dess handbok"
 
 #: src/Product.tsx
 msgid "From NHTSA's VIN decoder ({vin}) — check before applying."
-msgstr ""
+msgstr "Från NHTSA:s VIN-avkodare ({vin}) – kontrollera innan du tillämpar."
 
 #: src/Nav.tsx
 #: src/Paperless.tsx
 msgid "From Paperless"
-msgstr ""
+msgstr "Från Paperless"
 
 #: src/Offline.tsx
 msgid "From photos"
-msgstr ""
+msgstr "Från foton"
 
 #: src/Product.tsx
 msgid "From the barcode"
-msgstr ""
+msgstr "Från streckkoden"
 
 #: src/Claims.tsx
 msgid "from the provider"
-msgstr ""
+msgstr "från leverantören"
 
 #: src/Server.tsx
 msgid "From the settings"
-msgstr ""
+msgstr "Från inställningarna"
 
 #: src/Product.tsx
 msgid "From the VIN"
-msgstr ""
+msgstr "Från chassinumret"
 
 #: src/Shopping.tsx
 msgid "From what each cost last time, where it's known."
-msgstr ""
+msgstr "Från vad varje sak kostade senast, där det är känt."
 
 #: src/FuelEconomy.tsx
 #: src/Server.tsx
 msgid "Fuel economy"
-msgstr ""
+msgstr "Bränsleekonomi"
 
 #: src/Server.tsx
 msgid "Fuel is priced at this week's average in the vehicle's state or region (the EIA's, the week of {week}); an electric car at its state's home electricity rate."
 msgstr ""
+"Bränslet prissätts efter veckans genomsnitt i fordonets delstat eller region "
+"(EIA:s uppgifter, veckan {week}). För en elbil används delstatens elpris för "
+"hushåll."
 
 #: src/ItemPage.tsx
 msgid "Full screen"
-msgstr ""
+msgstr "Helskärm"
 
 #: src/Overview.tsx
 msgid "Full width"
-msgstr ""
+msgstr "Full bredd"
 
 #: src/lib/words.ts
 msgid "furnace"
-msgstr ""
+msgstr "värmepanna"
 
 #: src/Setup.tsx
 msgid "Furnace filters, smoke alarms, the gutters — pick the ones your house needs."
-msgstr ""
+msgstr "Pannfilter, brandvarnare, hängrännor – välj dem som ditt hus behöver."
 
 #: src/lib/words.ts
 msgid "game console"
-msgstr ""
+msgstr "spelkonsol"
 
 #: src/Labels.tsx
 msgid "Gap between columns ({unit})"
-msgstr ""
+msgstr "Avstånd mellan kolumner ({unit})"
 
 #: src/Labels.tsx
 msgid "Gap between rows ({unit})"
-msgstr ""
+msgstr "Avstånd mellan rader ({unit})"
 
 #: src/lib/words.ts
 msgid "garage door"
-msgstr ""
+msgstr "garagedörr"
 
 #: src/lib/words.ts
 msgid "garage door opener"
-msgstr ""
+msgstr "garageportsöppnare"
 
 #: src/lib/words.ts
 msgid "garbage disposal"
-msgstr ""
+msgstr "avfallskvarn"
 
 #: src/Gone.tsx
 msgid "Gave it away"
-msgstr ""
+msgstr "Gav bort den"
 
 #: src/Gone.tsx
 msgid "Gave it back"
-msgstr ""
+msgstr "Lämnade tillbaka den"
 
 #: src/lib/words.ts
 msgid "generator"
-msgstr ""
+msgstr "generator"
 
 #: src/lib/holidays.ts
 msgid "George Washington kept careful records of everything at Mount Vernon. Ferret approves."
 msgstr ""
+"George Washington förde noggranna anteckningar om allt på Mount Vernon. "
+"Ferret uppskattar det."
 
 #. placeholder {0}: c.service
 #: src/Server.tsx
 msgid "Get one free at <0>{0}</0> after signing in."
-msgstr ""
+msgstr "Få en gratis på <0>{0}</0> efter inloggning."
 
 #: src/Notifications.tsx
 msgid "Get the same daily reminder in ntfy, Pushover, Telegram, email and <0>100+ other apps</0>. Just for you."
 msgstr ""
+"Få samma dagliga påminnelse i ntfy, Pushover, Telegram, e-post och <0>över "
+"100 andra appar</0>. Bara för dig."
 
 #: src/Setup.tsx
 msgid "Getting started"
-msgstr ""
+msgstr "Komma igång"
 
 #: src/Boxes.tsx
 msgid "Give {name} a QR label"
-msgstr ""
+msgstr "Ge {name} en QR-etikett"
 
 #: ../server/src/lib/attention.ts
 msgid "Give {thing} back to {person}"
-msgstr ""
+msgstr "Lämna tillbaka {thing} till {person}"
 
 #: ../server/src/lib/item-sheet.ts
 #: src/Gone.tsx
 msgid "Given away"
-msgstr ""
+msgstr "Bortgiven"
 
 #: ../server/src/lib/alerts.ts
 msgid "Given away."
-msgstr ""
+msgstr "Bortgiven."
 
 #: ../server/src/lib/item-sheet.ts
 #: src/Loans.tsx
 msgid "Given back"
-msgstr ""
+msgstr "Återlämnad"
 
 #: src/Gone.tsx
 msgctxt "Past things: borrowed, then returned to its owner"
 msgid "Given back"
-msgstr ""
+msgstr "Återlämnad"
 
 #: src/Life.tsx
 msgid "Given back to {person}"
-msgstr ""
+msgstr "Återlämnad till {person}"
 
 #: ../server/src/lib/alerts.ts
 msgid "Given back to its owner."
-msgstr ""
+msgstr "Återlämnad till ägaren."
 
 #: src/Gone.tsx
 msgid "Given to"
-msgstr ""
+msgstr "Gavs till"
 
 #: src/Kits.tsx
 msgid "Go through the kit and check each thing is there. Each one checked shows when it was last seen; anything you can't find goes on the Can't find list."
 msgstr ""
+"Gå igenom uppsättningen och kontrollera att varje sak finns där. Varje "
+"kontrollerad sak visar när den senast sågs. Det du inte hittar hamnar på "
+"listan Hittar inte."
 
 #: src/Tracking.tsx
 msgid "Go through them one by one. A box you can see counts for everything in it. You can stop and carry on later — so can anyone else in your household."
 msgstr ""
+"Gå igenom dem en i taget. En låda som du kan se räknas för allt i den. Du "
+"kan pausa och fortsätta senare, och det kan andra i hushållet också."
 
 #: src/Connect.tsx
 msgid "Go to Ferret"
-msgstr ""
+msgstr "Gå till Ferret"
 
 #: src/Invite.tsx
 msgid "Go to sign in"
-msgstr ""
+msgstr "Gå till inloggningen"
 
 #: src/Deleted.tsx
 msgid "goes for good today"
-msgstr ""
+msgstr "försvinner permanent i dag"
 
 #. placeholder {0}: entry.into.placeName
 #: src/Inbox.tsx
 msgid "Goes in {0}"
-msgstr ""
+msgstr "Placeras i {0}"
 
 #: src/ImportHomeAssistant.tsx
 msgid "Goes in a place you have"
-msgstr ""
+msgstr "Placeras på en plats du har"
 
 #: ../server/src/lib/item-sheet.ts
 msgid "Goes to"
-msgstr ""
+msgstr "Till"
 
 #: src/ItemEditor.tsx
 msgid "Goes to (heir)"
-msgstr ""
+msgstr "Till (arvinge)"
 
 #: src/ItemPage.tsx
 msgid "Goes to {heir}"
-msgstr ""
+msgstr "Till {heir}"
 
 #: src/Tracking.tsx
 msgid "Gone"
-msgstr ""
+msgstr "Borta"
 
 #: src/Automations.tsx
 msgid "Gone things let go of what's open"
@@ -8264,269 +8277,285 @@ msgstr ""
 
 #: src/Tracking.tsx
 msgid "Gone…"
-msgstr ""
+msgstr "Borta…"
 
 #: ../server/src/lib/item-sheet.ts
 #: src/lib/words.ts
 msgid "Good"
-msgstr ""
+msgstr "Bra"
 
 #: src/Collectibles.tsx
 msgid "Good (G)"
-msgstr ""
+msgstr "Bra (G)"
 
 #: src/Overview.tsx
 msgid "Good afternoon"
-msgstr ""
+msgstr "God eftermiddag"
 
 #: src/Overview.tsx
 msgid "Good afternoon, {first}"
-msgstr ""
+msgstr "God eftermiddag, {first}"
 
 #: src/lib/words.ts
 msgid "Good condition"
-msgstr ""
+msgstr "Gott skick"
 
 #: src/Overview.tsx
 msgid "Good evening"
-msgstr ""
+msgstr "God kväll"
 
 #: src/Overview.tsx
 msgid "Good evening, {first}"
-msgstr ""
+msgstr "God kväll, {first}"
 
 #: src/Overview.tsx
 msgid "Good morning"
-msgstr ""
+msgstr "God morgon"
 
 #: src/Overview.tsx
 msgid "Good morning, {first}"
-msgstr ""
+msgstr "God morgon, {first}"
 
 #: src/Server.tsx
 msgid "Google Books (optional): asked together with Open Library, and their answers merged field by field — so a book gets Google's cover and blurb when Open Library has none, and recent and non-English books are found. It needs a free API key from a Google Cloud project with the Books API enabled."
 msgstr ""
+"Google Böcker (valfritt): söks tillsammans med Open Library och svaren slås "
+"ihop fält för fält. En bok kan då få Googles omslag och beskrivning när Open "
+"Library saknar dem."
 
 #: src/Server.tsx
 msgid "Google Books API key"
-msgstr ""
+msgstr "API-nyckel för Google Böcker"
 
 #: src/Reminders.tsx
 msgid "Google Calendar, Outlook or another calendar"
-msgstr ""
+msgstr "Google Kalender, Outlook eller en annan kalender"
 
 #: src/Repairs.tsx
 msgid "got back {amount}"
-msgstr ""
+msgstr "fick tillbaka {amount}"
 
 #: src/Collections.tsx
 msgid "Got it"
-msgstr ""
+msgstr "Jag förstår"
 
 #: src/Collectibles.tsx
 msgid "Grade"
-msgstr ""
+msgstr "Skick"
 
 #: src/Collectibles.tsx
 msgid "Grade…"
-msgstr ""
+msgstr "Bedöm skick…"
 
 #: src/Graded.tsx
 #: src/Overview.tsx
 msgid "Graded"
-msgstr ""
+msgstr "Skickbedömd"
 
 #: src/Graded.tsx
 msgid "Graded by"
-msgstr ""
+msgstr "Bedömd av"
 
 #: src/Overview.tsx
 msgid "Graded by {service}"
-msgstr ""
+msgstr "Bedömd av {service}"
 
 #: src/Server.tsx
 msgid "Graded coins and cards"
-msgstr ""
+msgstr "Skickbedömda mynt och kort"
 
 #: src/lib/holidays.ts
 msgid "Grateful for good company, good pie, and knowing exactly which box the gravy boat is in."
 msgstr ""
+"Tacksam för gott sällskap, god paj och för att veta exakt i vilken låda "
+"såssnipan finns."
 
 #: src/lib/holidays.ts
 msgid "Great deals deserve their receipts. Add them now, thank yourself at return time."
 msgstr ""
+"Bra köp förtjänar sina kvitton. Lägg till dem nu och tacka dig själv när "
+"något ska returneras."
 
 #: src/lib/words.ts
 msgid "grill"
-msgstr ""
+msgstr "grill"
 
 #: src/lib/holidays.ts
 msgid "Grill, cooler, folding chairs: Ferret knows where the whole cookout is."
 msgstr ""
+"Grill, kylväska, hopfällbara stolar: Ferret vet var hela grillutrustningen "
+"finns."
 
 #: src/Server.tsx
 msgid "Groceries and household goods"
-msgstr ""
+msgstr "Livsmedel och hushållsvaror"
 
 #: src/Server.tsx
 msgid "ha.example.lan, *.example.lan"
-msgstr ""
+msgstr "ha.example.lan, *.example.lan"
 
 #: src/lib/words.ts
 msgid "hair dryer"
-msgstr ""
+msgstr "hårfön"
 
 #: src/Server.tsx
 msgid "Hand over"
-msgstr ""
+msgstr "Överlämna"
 
 #: src/Server.tsx
 msgid "Hand over to"
-msgstr ""
+msgstr "Överlämna till"
 
 #: src/Server.tsx
 msgid "Hand over…"
-msgstr ""
+msgstr "Överlämna…"
 
 #: src/Providers.tsx
 msgid "Handyman"
-msgstr ""
+msgstr "Allt-i-allo"
 
 #: src/lib/holidays.ts
 msgid "Happy April Fools' Day!"
-msgstr ""
+msgstr "Glad första april!"
 
 #: src/lib/holidays.ts
 msgid "Happy Black Friday!"
-msgstr ""
+msgstr "Glad Black Friday!"
 
 #: src/lib/holidays.ts
 msgid "Happy Earth Day!"
-msgstr ""
+msgstr "Glad jordens dag!"
 
 #: src/lib/holidays.ts
 msgid "Happy Easter!"
-msgstr ""
+msgstr "Glad påsk!"
 
 #: src/lib/holidays.ts
 msgid "Happy Father's Day!"
-msgstr ""
+msgstr "Grattis på fars dag!"
 
 #: src/lib/holidays.ts
 msgid "Happy first day of fall!"
-msgstr ""
+msgstr "Glad första höstdag!"
 
 #: src/lib/holidays.ts
 msgid "Happy Fourth of July!"
-msgstr ""
+msgstr "Glad fjärde juli!"
 
 #: src/lib/holidays.ts
 msgid "Happy Groundhog Day!"
-msgstr ""
+msgstr "Glad murmeldjursdag!"
 
 #: src/lib/holidays.ts
 msgid "Happy Halloween!"
-msgstr ""
+msgstr "Glad halloween!"
 
 #: src/lib/holidays.ts
 msgid "Happy Hanukkah!"
-msgstr ""
+msgstr "Glad chanukka!"
 
 #: src/lib/holidays.ts
 msgid "Happy Juneteenth!"
-msgstr ""
+msgstr "Glad Juneteenth!"
 
 #: src/lib/holidays.ts
 msgid "Happy Kwanzaa!"
-msgstr ""
+msgstr "Glad Kwanzaa!"
 
 #: src/lib/holidays.ts
 msgid "Happy Labor Day!"
-msgstr ""
+msgstr "Glad arbetarnas dag!"
 
 #: src/lib/holidays.ts
 msgid "Happy Lunar New Year!"
-msgstr ""
+msgstr "Gott nytt månår!"
 
 #: src/lib/holidays.ts
 msgid "Happy Mother's Day!"
-msgstr ""
+msgstr "Grattis på mors dag!"
 
 #: src/lib/holidays.ts
 msgid "Happy New Year!"
-msgstr ""
+msgstr "Gott nytt år!"
 
 #: src/lib/holidays.ts
 msgid "Happy Presidents' Day!"
-msgstr ""
+msgstr "Glad presidenternas dag!"
 
 #: src/lib/holidays.ts
 msgid "Happy St. Patrick's Day!"
-msgstr ""
+msgstr "Glad Sankt Patrick-dag!"
 
 #: src/lib/holidays.ts
 msgid "Happy Thanksgiving!"
-msgstr ""
+msgstr "Glad Thanksgiving!"
 
 #: src/lib/holidays.ts
 msgid "Happy Valentine's Day!"
-msgstr ""
+msgstr "Glad alla hjärtans dag!"
 
 #: src/Server.tsx
 msgid "Hardcover (optional): asked with the others, it often has covers, series and blurbs they don't. Connect a Hardcover account — Ferret only reads its book catalog, never your library or reading — and it's free."
 msgstr ""
+"Hardcover (valfritt): söks tillsammans med de andra och har ofta omslag, "
+"serier och beskrivningar som de saknar. Anslut ett Hardcover-konto. Ferret "
+"läser bara dess bokkatalog och ändrar inget."
 
 #: src/Server.tsx
 msgid "Hardcover connected"
-msgstr ""
+msgstr "Hardcover anslutet"
 
 #: ../server/src/lib/attention.ts
 msgid "Hardcover needs connecting again"
-msgstr ""
+msgstr "Hardcover måste anslutas igen"
 
 #: src/Server.tsx
 msgid "Hardcover stopped taking the connection on {date}. Connect it again."
-msgstr ""
+msgstr "Hardcover slutade ta emot anslutningen {date}. Anslut igen."
 
 #: src/Collections.tsx
 msgid "Have"
-msgstr ""
+msgstr "Har"
 
 #: src/App.tsx
 msgid "Have an account? <0>Sign in</0>"
-msgstr ""
+msgstr "Har du ett konto? <0>Logga in</0>"
 
 #: src/Series.tsx
 msgid "Have it"
-msgstr ""
+msgstr "Har den"
 
 #: src/Collections.tsx
 msgid "Have it or want it"
-msgstr ""
+msgstr "Har den eller vill ha den"
 
 #: src/StarterTasks.tsx
 msgid "Have the chimney inspected"
-msgstr ""
+msgstr "Låt besiktiga skorstenen"
 
 #: src/Webhooks.tsx
 msgid "Header name"
-msgstr ""
+msgstr "HTTP-huvudets namn"
 
 #: src/lib/words.ts
 msgid "headphones"
-msgstr ""
+msgstr "hörlurar"
 
 #: src/Reminders.tsx
 msgid "Hear about filters, servicing and warranties about to end, when it matters. Just for you."
 msgstr ""
+"Få information om filter, service och garantier som snart löper ut när det "
+"behövs. Bara för dig."
 
 #: src/Automations.tsx
 msgid "Hear about what others in the household do as it happens — never what you did yourself. It comes where your reminders do. Just for you."
 msgstr ""
+"Få veta vad andra i hushållet gör när det händer, aldrig vad du själv "
+"gjorde. Det kommer dit dina påminnelser kommer. Bara för dig."
 
 #: src/lib/words.ts
 msgid "heat pump"
-msgstr ""
+msgstr "värmepump"
 
 #: src/HelpLink.tsx
 #: src/Nav.tsx
@@ -8535,43 +8564,44 @@ msgstr "Hjälp"
 
 #: src/HelpLink.tsx
 msgid "Help: {label}"
-msgstr ""
+msgstr "Hjälp: {label}"
 
 #: src/lib/holidays.ts
 msgid "Here's to the fixers, the builders, and the keepers of the toolbox."
-msgstr ""
+msgstr "En skål för dem som lagar, bygger och håller reda på verktygslådan."
 
 #: src/lib/holidays.ts
 msgid "Here's to the people (and things) you'd never want to lose."
-msgstr ""
+msgstr "En skål för människorna och sakerna du aldrig vill förlora."
 
 #: src/Kits.tsx
 msgid "Here's where each thing goes back. Tap Put back as you go."
 msgstr ""
+"Här ser du vart varje sak ska tillbaka. Tryck på Lägg tillbaka efter hand."
 
 #: ../server/src/app.ts
 msgid "Here's your link to sign in to Ferret."
-msgstr ""
+msgstr "Här är din länk för att logga in på Ferret."
 
 #: ../server/src/app.ts
 #: ../server/src/lib/email-verification.ts
 #: ../server/src/lib/loans.ts
 msgid "Hi {name},"
-msgstr ""
+msgstr "Hej {name},"
 
 #: src/Loans.tsx
 msgid "Hi {person} — you have {owner}'s {itemName}"
-msgstr ""
+msgstr "Hej {person} – du har {itemName} som tillhör {owner}"
 
 #: src/Pairing.tsx
 #: src/PayOff.tsx
 #: src/Setup.tsx
 msgid "Hide"
-msgstr ""
+msgstr "Dölj"
 
 #: src/Overview.tsx
 msgid "Hide the details"
-msgstr ""
+msgstr "Dölj detaljerna"
 
 #: ../server/src/lib/item-sheet.ts
 #: src/History.tsx
@@ -8591,79 +8621,81 @@ msgstr "Hem"
 
 #: src/Import.tsx
 msgid "Home Assistant"
-msgstr ""
+msgstr "Home Assistant"
 
 #: src/ImportHomeAssistant.tsx
 msgid "Home Assistant's address"
-msgstr ""
+msgstr "Home Assistants adress"
 
 #: src/lib/device.ts
 msgid "Home network · {ip}"
-msgstr ""
+msgstr "Hemnätverk · {ip}"
 
 #: src/Pairing.tsx
 msgid "HomeKit / Matter code"
-msgstr ""
+msgstr "HomeKit-/Matter-kod"
 
 #: src/lib/holidays.ts
 msgid "Honoring the fallen, and the families who carry their memory."
-msgstr ""
+msgstr "Vi hedrar de stupade och familjerna som bär deras minne."
 
 #: src/lib/holidays.ts
 msgid "Honoring the veterans in our families and communities today."
-msgstr ""
+msgstr "Vi hedrar i dag veteranerna i våra familjer och samhällen."
 
 #: src/lib/holidays.ts
 msgid "Hoppy Easter from Ferret!"
-msgstr ""
+msgstr "Glad påsk från Ferret!"
 
 #: src/Server.tsx
 msgid "Host names or addresses, separated by commas. <0>*.example.lan</0> covers everything under it."
 msgstr ""
+"Värdnamn eller adresser, åtskilda med kommatecken. <0>*.example.lan</0> "
+"täcker allt under den."
 
 #: src/Demo.tsx
 msgid "Hosting this month"
-msgstr ""
+msgstr "Värdskap den här månaden"
 
 #: src/Usage.tsx
 msgid "Hour meter"
-msgstr ""
+msgstr "Timräknare"
 
 #: src/Usage.tsx
 msgid "Hours (engine, run time)"
-msgstr ""
+msgstr "Timmar (motor, drifttid)"
 
 #: src/App.tsx
 #: src/Nav.tsx
 #: src/Settings.tsx
 msgid "Household"
-msgstr ""
+msgstr "Hushåll"
 
 #: src/Nav.tsx
 msgid "Household & settings"
-msgstr ""
+msgstr "Hushåll och inställningar"
 
 #: src/App.tsx
 #: src/Household.tsx
 #: src/NewHousehold.tsx
 msgid "Household name"
-msgstr ""
+msgstr "Hushållets namn"
 
 #: src/ItemSheet.tsx
 msgid "Household signing key: {fingerprint}"
-msgstr ""
+msgstr "Hushållets signeringsnyckel: {fingerprint}"
 
 #: src/Nav.tsx
 msgid "Households"
-msgstr ""
+msgstr "Hushåll"
 
 #: src/Server.tsx
 msgid "Households nobody is a member of — nobody can open them."
-msgstr ""
+msgstr "Hushåll utan medlemmar – ingen kan öppna dem."
 
 #: src/Loans.tsx
 msgid "How"
-msgstr ""
+msgstr "Hur"
 
 #: src/Reading.tsx
 msgid "How far (%)"
