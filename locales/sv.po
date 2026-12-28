@@ -2024,7 +2024,7 @@ msgstr "{saved, plural, one {# tillagt album.} other {# tillagda album.}}"
 
 #: src/CardScan.tsx
 msgid "{saved, plural, one {# card added.} other {# cards added.}}"
-msgstr "{saved, plural, one {# tillagd kort.} other {# tillagda kort.}}"
+msgstr "{saved, plural, one {# tillagt kort.} other {# tillagda kort.}}"
 
 #: src/CollectibleScan.tsx
 msgid "{saved, plural, one {# thing added.} other {# things added.}}"
