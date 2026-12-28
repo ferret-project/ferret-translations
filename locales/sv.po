@@ -9,7 +9,7 @@ msgstr ""
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/ferret/app/sv/>\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"PO-Revision-Date: 2026-12-28 15:13+0000\n"
+"PO-Revision-Date: 2026-12-28 15:14+0000\n"
 
 #: src/Gone.tsx
 msgid " — for {amount}"
@@ -14137,11 +14137,11 @@ msgstr ""
 
 #: src/Bikes.tsx
 msgid "Report it stolen on Bike Index"
-msgstr ""
+msgstr "Anmäl den som stulen på Bike Index"
 
 #: src/Bikes.tsx
 msgid "Reported stolen on Bike Index."
-msgstr ""
+msgstr "Anmäld som stulen på Bike Index."
 
 #: src/Prompts.tsx
 msgid "Reset"
@@ -14149,49 +14149,53 @@ msgstr "Återställ"
 
 #: src/Reminders.tsx
 msgid "Reset link"
-msgstr ""
+msgstr "Återställningslänk"
 
 #: src/Prompts.tsx
 msgid "Reset to default"
-msgstr ""
+msgstr "Återställ till standard"
 
 #: src/lib/holidays.ts
 msgid "Resolution idea: one shelf a week. By December, Ferret knows the whole house."
 msgstr ""
+"Nyårslöfte: en hylla i veckan. I december känner Ferret till hela huset."
 
 #: ../server/src/lib/item-sheet.ts
 #: src/Claims.tsx
 msgid "Resolved"
-msgstr ""
+msgstr "Löst"
 
 #: src/Offline.tsx
 #: src/ScanSession.tsx
 msgid "Restock"
-msgstr ""
+msgstr "Fyll på"
 
 #: src/Stock.tsx
 msgid "Restock (put in)"
-msgstr ""
+msgstr "Fyll på (lägg in)"
 
 #: src/Automations.tsx
 msgid "Restocking is buying"
-msgstr ""
+msgstr "Påfyllning räknas som inköp"
 
 #: src/Automations.tsx
 msgid "Restocking something with a \"keep at least\" that was on the shopping list sets its purchase date to that day — for filters and batteries, not a set of chairs."
 msgstr ""
+"När du fyller på något med ”behåll minst” som fanns på inköpslistan sätts "
+"inköpsdatumet till den dagen – för filter och batterier, inte en uppsättning "
+"stolar."
 
 #: src/Deleted.tsx
 msgid "Restore"
-msgstr ""
+msgstr "Återställ"
 
 #: src/Server.tsx
 msgid "Restore command"
-msgstr ""
+msgstr "Återställningskommando"
 
 #: src/PhotoCrop.tsx
 msgid "Retake"
-msgstr ""
+msgstr "Ta om"
 
 #: src/ItemPage.tsx
 #: src/Webhooks.tsx
@@ -14200,15 +14204,15 @@ msgstr "Försök igen"
 
 #: src/ItemPage.tsx
 msgid "Retry upload"
-msgstr ""
+msgstr "Försök ladda upp igen"
 
 #: src/AttentionBell.tsx
 msgid "Return"
-msgstr ""
+msgstr "Lämna tillbaka"
 
 #: ../server/src/lib/attention.ts
 msgid "Return {thing}?"
-msgstr ""
+msgstr "Lämna tillbaka {thing}?"
 
 #: ../server/src/lib/item-sheet.ts
 #: src/AiFill.tsx
@@ -14216,193 +14220,197 @@ msgstr ""
 #: src/lib/words.ts
 #: src/Suggestions.tsx
 msgid "Return by"
-msgstr ""
+msgstr "Åter senast"
 
 #: src/ImportCsv.tsx
 msgid "return by {date}"
-msgstr ""
+msgstr "åter senast {date}"
 
 #: src/ItemPage.tsx
 msgid "Return by {when} — {left}"
-msgstr ""
+msgstr "Åter senast {when} – {left}"
 
 #: src/lib/words.ts
 msgid "Return-by dates"
-msgstr ""
+msgstr "Återlämningsdatum"
 
 #: ../server/src/lib/digest.ts
 msgid "Returns"
-msgstr ""
+msgstr "Återlämningar"
 
 #: src/Overview.tsx
 #: src/Walkthrough.tsx
 msgid "Review"
-msgstr ""
+msgstr "Granska"
 
 #: src/Tracking.tsx
 msgid "Review {name}"
-msgstr ""
+msgstr "Granska {name}"
 
 #: src/Walkthrough.tsx
 msgid "Review {room}"
-msgstr ""
+msgstr "Granska {room}"
 
 #: ../server/src/lib/attention.ts
 msgid "Review a room to check they're still there"
-msgstr ""
+msgstr "Granska ett rum för att kontrollera att sakerna finns kvar"
 
 #: src/Tracking.tsx
 msgid "Review another place"
-msgstr ""
+msgstr "Granska en annan plats"
 
 #: ../server/src/jobs/security-alert.ts
 msgid "Review connected apps"
-msgstr ""
+msgstr "Granska anslutna appar"
 
 #: src/Tracking.tsx
 msgid "Review this room"
-msgstr ""
+msgstr "Granska det här rummet"
 
 #: ../server/src/jobs/security-alert.ts
 msgid "Review your sign-in security"
-msgstr ""
+msgstr "Granska din inloggningssäkerhet"
 
 #: src/Tracking.tsx
 msgid "Reviewed {when}"
-msgstr ""
+msgstr "Granskad {when}"
 
 #: src/Settings.tsx
 msgid "Revoke"
-msgstr ""
+msgstr "Återkalla"
 
 #: src/Settings.tsx
 msgid "Revoke {name}"
-msgstr ""
+msgstr "Återkalla {name}"
 
 #: src/Settings.tsx
 msgid "Revoke key"
-msgstr ""
+msgstr "Återkalla nyckel"
 
 #: src/lib/words.ts
 msgid "riding mower"
-msgstr ""
+msgstr "åkgräsklippare"
 
 #: src/Labels.tsx
 #: src/Overview.tsx
 msgid "Right"
-msgstr ""
+msgstr "Höger"
 
 #: src/lib/words.ts
 msgid "robot mower"
-msgstr ""
+msgstr "robotgräsklippare"
 
 #: src/Household.tsx
 msgid "Role for {name}"
-msgstr ""
+msgstr "Roll för {name}"
 
 #: src/Providers.tsx
 msgid "Roofer"
-msgstr ""
+msgstr "Takläggare"
 
 #: src/ImportHomeAssistant.tsx
 msgid "Room"
-msgstr ""
+msgstr "Rum"
 
 #: src/Nav.tsx
 #: src/Overview.tsx
 #: src/Tracking.tsx
 msgid "Room review"
-msgstr ""
+msgstr "Rumsgranskning"
 
 #: src/Offline.tsx
 msgid "room scan"
-msgstr ""
+msgstr "rumsskanning"
 
 #: src/AttentionBell.tsx
 msgid "Room scan"
-msgstr ""
+msgstr "Rumsskanning"
 
 #: ../server/src/lib/attention.ts
 msgid "Room scan ready to review"
-msgstr ""
+msgstr "Rumsskanningen är redo att granskas"
 
 #: src/Offline.tsx
 msgid "Room scan saved"
-msgstr ""
+msgstr "Rumsskanningen sparad"
 
 #: src/Offline.tsx
 msgid "Room scan saved — Ferret looks at it once there's signal, and the bell says when it's ready."
 msgstr ""
+"Rumsskanningen är sparad – Ferret tittar på den när det finns signal och "
+"klockan säger till när den är klar."
 
 #: src/Prompts.tsx
 #: src/RoomScan.tsx
 msgid "Room scans"
-msgstr ""
+msgstr "Rumsskanningar"
 
 #: src/RoomScan.tsx
 msgid "Room scans need the vision model, which isn't set up on this server."
 msgstr ""
+"Rumsskanningar kräver bildmodellen, som inte är konfigurerad på den här "
+"servern."
 
 #: src/Server.tsx
 msgid "Room scans that never finished."
-msgstr ""
+msgstr "Rumsskanningar som aldrig slutfördes."
 
 #: src/RoomScan.tsx
 msgid "Room scans use AI, which isn't part of the {name} plan."
-msgstr ""
+msgstr "Rumsskanningar använder AI, som inte ingår i abonnemanget {name}."
 
 #: src/App.tsx
 #: src/ImportHomeAssistant.tsx
 msgid "Rooms"
-msgstr ""
+msgstr "Rum"
 
 #: src/ImportFerret.tsx
 msgid "Rooms and shelves along its path are found by name, or made."
-msgstr ""
+msgstr "Rum och hyllor längs dess sökväg hittas efter namn eller skapas."
 
 #: src/ImportHomeAssistant.tsx
 msgid "Rooms go in"
-msgstr ""
+msgstr "Rum läggs in"
 
 #: src/Places.tsx
 msgid "Rooms, closets, shelves, boxes — as fine as you like"
-msgstr ""
+msgstr "Rum, skåp, hyllor, lådor – så detaljerat du vill"
 
 #: src/lib/holidays.ts
 msgid "Roses are red, boxes are brown, Ferret knows where every last thing can be found."
-msgstr ""
+msgstr "Rosor är röda, lådor är bruna, Ferret vet var varenda sak finns."
 
 #: src/Webhooks.tsx
 msgid "Rotate"
-msgstr ""
+msgstr "Rotera"
 
 #: ../server/src/lib/attention.ts
 msgid "Run out: {list}"
-msgstr ""
+msgstr "Slut: {list}"
 
 #: src/Demo.tsx
 msgid "Run your own Ferret"
-msgstr ""
+msgstr "Kör din egen Ferret"
 
 #: src/Overview.tsx
 msgid "Running low"
-msgstr ""
+msgstr "Börjar ta slut"
 
 #: ../server/src/lib/attention.ts
 msgid "Running low: {list}"
-msgstr ""
+msgstr "Börjar ta slut: {list}"
 
 #: src/Install.tsx
 msgid "Safari's"
-msgstr ""
+msgstr "Safaris"
 
 #: src/Server.tsx
 msgid "Safety and upkeep"
-msgstr ""
+msgstr "Säkerhet och underhåll"
 
 #: src/FuelEconomy.tsx
 msgid "Same engine as the VIN"
-msgstr ""
+msgstr "Samma avkodare som för VIN"
 
 #: src/BulkEdit.tsx
 #: src/Catalog.tsx
@@ -14430,216 +14438,233 @@ msgstr "Spara"
 
 #: src/Walkthrough.tsx
 msgid "Save & next"
-msgstr ""
+msgstr "Spara och nästa"
 
 #: ../server/src/lib/attention.ts
 msgid "Save a copy of Ferret's keys"
-msgstr ""
+msgstr "Spara en kopia av Ferrets nycklar"
 
 #: src/Boxes.tsx
 msgid "Save as its barcode"
-msgstr ""
+msgstr "Spara som dess streckkod"
 
 #: src/Pairing.tsx
 #: src/ScanSession.tsx
 msgid "Save code"
-msgstr ""
+msgstr "Spara kod"
 
 #: src/PhotoCrop.tsx
 msgid "Save crop"
-msgstr ""
+msgstr "Spara beskärning"
 
 #: src/Listing.tsx
 msgid "Save link"
-msgstr ""
+msgstr "Spara länk"
 
 #: src/App.tsx
 msgid "Save the barcode on it"
-msgstr ""
+msgstr "Spara streckkoden på den"
 
 #: src/Security.tsx
 msgid "Save these backup codes. Each one signs you in once if you lose your phone."
 msgstr ""
+"Spara dessa reservkoder. Var och en låter dig logga in en gång om du "
+"förlorar telefonen."
 
 #: src/Warranties.tsx
 msgid "Save warranty"
-msgstr ""
+msgstr "Spara garanti"
 
 #: src/ReadingServers.tsx
 msgid "Saved — leave empty to keep it"
-msgstr ""
+msgstr "Sparat – lämna tomt för att behålla det"
 
 #: src/App.tsx
 msgid "Saved in Ferret before"
-msgstr ""
+msgstr "Tidigare sparat i Ferret"
 
 #: src/Offline.tsx
 msgid "Saved on this device {when}. Changes made since show once Ferret can be reached."
 msgstr ""
+"Sparat på den här enheten {when}. Ändringar sedan dess visas när Ferret kan "
+"nås."
 
 #: src/ScanSession.tsx
 msgid "Saved the pairing code to {name}"
-msgstr ""
+msgstr "Sparade parkopplingskoden till {name}"
 
 #: src/CardScan.tsx
 #: src/CollectibleScan.tsx
 #: src/MusicScan.tsx
 msgid "Saving {done} of {total}…"
-msgstr ""
+msgstr "Sparar {done} av {total} …"
 
 #: src/QuickAdd.tsx
 #: src/SpeakButton.tsx
 msgid "Say it"
-msgstr ""
+msgstr "Säg det"
 
 #: src/Walkthrough.tsx
 msgid "Say what it is"
-msgstr ""
+msgstr "Säg vad det är"
 
 #: src/Setup.tsx
 msgid "Say what's in your boxes"
-msgstr ""
+msgstr "Säg vad som finns i dina lådor"
 
 #: src/Labels.tsx
 msgid "Scale 100% (not \"Fit\"), margins None, no headers or footers."
 msgstr ""
+"Skala 100 % (inte ”Anpassa”), inga marginaler, sidhuvuden eller sidfötter."
 
 #: src/Offline.tsx
 #: src/Overview.tsx
 msgid "Scan"
-msgstr ""
+msgstr "Skanna"
 
 #: src/App.tsx
 #: src/Nav.tsx
 #: src/Scanner.tsx
 msgid "Scan a barcode"
-msgstr ""
+msgstr "Skanna en streckkod"
 
 #: src/Setup.tsx
 msgid "Scan a blank label, choose A new box, and say which room it's in."
-msgstr ""
+msgstr "Skanna en tom etikett, välj En ny låda och ange vilket rum den finns i."
 
 #: src/ItemEditor.tsx
 msgid "Scan a place's or box's label"
-msgstr ""
+msgstr "Skanna en plats eller lådas etikett"
 
 #: src/Nav.tsx
 #: src/RoomScan.tsx
 msgid "Scan a room"
-msgstr ""
+msgstr "Skanna ett rum"
 
 #: src/Setup.tsx
 msgid "Scan barcodes, cards or covers into it, and keep a want list."
 msgstr ""
+"Skanna streckkoder, kort eller omslag till den och behåll en önskelista."
 
 #: src/CardScan.tsx
 #: src/Collections.tsx
 #: src/Nav.tsx
 msgid "Scan cards"
-msgstr ""
+msgstr "Skanna kort"
 
 #: src/ItemPage.tsx
 msgid "Scan document"
-msgstr ""
+msgstr "Skanna dokument"
 
 #: src/MoveHere.tsx
 msgid "Scan each thing's label or barcode."
-msgstr ""
+msgstr "Skanna varje saks etikett eller streckkod."
 
 #: src/Boxes.tsx
 #: src/Stock.tsx
 msgid "Scan it"
-msgstr ""
+msgstr "Skanna den"
 
 #: src/Boxes.tsx
 msgid "Scan it with the camera to open {name}. Printing it again always gives the same code."
 msgstr ""
+"Skanna den med kameran för att öppna {name}. En ny utskrift ger alltid samma "
+"kod."
 
 #: src/Pairing.tsx
 msgid "Scan its QR code"
-msgstr ""
+msgstr "Skanna dess QR-kod"
 
 #: src/MusicScan.tsx
 msgid "Scan more"
-msgstr ""
+msgstr "Skanna fler"
 
 #: src/MusicScan.tsx
 #: src/Nav.tsx
 msgid "Scan music"
-msgstr ""
+msgstr "Skanna musik"
 
 #: src/RoomScan.tsx
 msgid "Scan of {at}"
-msgstr ""
+msgstr "Skanning av {at}"
 
 #: src/ItemEditor.tsx
 msgid "Scan the barcode"
-msgstr ""
+msgstr "Skanna streckkoden"
 
 #: src/MusicScan.tsx
 msgid "Scan the barcode on the back of each CD or record, one after another — the camera keeps going. Ferret looks each one up on MusicBrainz; check the list, then save them all. Nothing is added until you do."
 msgstr ""
+"Skanna streckkoden på baksidan av varje CD eller skiva, en efter en – "
+"kameran fortsätter. Ferret slår upp varje kod på MusicBrainz. Kontrollera "
+"listan och spara sedan alla. Inget läggs till förrän dess."
 
 #: src/Pairing.tsx
 msgid "Scan the QR sticker on the device, its box or its manual — or type the 8-digit (HomeKit) or 11-digit (Matter) code."
 msgstr ""
+"Skanna QR-etiketten på enheten, dess låda eller handbok – eller skriv in den "
+"8-siffriga (HomeKit) eller 11-siffriga (Matter) koden."
 
 #: src/App.tsx
 msgid "Scan this room"
-msgstr ""
+msgstr "Skanna det här rummet"
 
 #: src/Offline.tsx
 msgid "Scan this room (up to 5 photos)"
-msgstr ""
+msgstr "Skanna det här rummet (upp till 5 foton)"
 
 #: src/Security.tsx
 msgid "Scan this with your authenticator app, then type the code it shows."
 msgstr ""
+"Skanna detta med autentiseringsappen och skriv sedan in koden som visas."
 
 #: src/ScanSession.tsx
 msgid "Scan to add"
-msgstr ""
+msgstr "Skanna för att lägga till"
 
 #: src/Boxes.tsx
 msgid "Scan what's inside"
-msgstr ""
+msgstr "Skanna innehållet"
 
 #: ../server/src/lib/item-sheet.ts
 #: src/Stock.tsx
 msgid "scanned"
-msgstr ""
+msgstr "skannad"
 
 #: src/lib/last-scanned.ts
 msgid "Scanned {when}"
-msgstr ""
+msgstr "Skannad {when}"
 
 #: src/Everything.tsx
 msgid "Scanned most recently"
-msgstr ""
+msgstr "Senast skannad"
 
 #: src/ItemPage.tsx
 msgid "Scanned. Is this a different one?"
-msgstr ""
+msgstr "Skannad. Är det här en annan?"
 
 #: src/Boxes.tsx
 msgid "Scanning one of these opens {name} too."
-msgstr ""
+msgstr "Om du skannar en av dessa öppnas även {name}."
 
 #: src/Overview.tsx
 msgid "script"
-msgstr ""
+msgstr "skript"
 
 #: src/Install.tsx
 msgid "Scroll down and tap {ADD} — if it isn't there, tap <0>Edit Actions</0> or <1>More</1> first."
 msgstr ""
+"Rulla ned och tryck på {ADD} – om det saknas, tryck först på <0>Redigera "
+"åtgärder</0> eller <1>Mer</1>."
 
 #: src/StarterTasks.tsx
 msgid "Seal the driveway"
-msgstr ""
+msgstr "Försegla uppfarten"
 
 #: src/Server.tsx
 msgid "Seals every photo, document and pairing code, and the backups."
 msgstr ""
+"Förseglar varje foto, dokument och parkopplingskod samt säkerhetskopiorna."
 
 #: src/Paperless.tsx
 #: src/Videos.tsx
@@ -14648,115 +14673,117 @@ msgstr "Sök"
 
 #: src/ItemSearch.tsx
 msgid "Search {name}"
-msgstr ""
+msgstr "Sök {name}"
 
 #: src/Links.tsx
 #: src/Parts.tsx
 msgid "Search Amazon"
-msgstr ""
+msgstr "Sök på Amazon"
 
 #: src/Shopping.tsx
 msgid "Search Amazon for {name}"
-msgstr ""
+msgstr "Sök efter {name} på Amazon"
 
 #: src/Shopping.tsx
 msgid "Search Amazon for it — add the product's link to the item for an Add to cart button"
 msgstr ""
+"Sök efter den på Amazon – lägg till produktens länk på saken för en knapp "
+"som lägger den i kundvagnen"
 
 #: src/Connect.tsx
 msgid "Search and ask about everything in {household}"
-msgstr ""
+msgstr "Sök och fråga om allt i {household}"
 
 #: src/PlanUsage.tsx
 msgid "Search by words; no AI."
-msgstr ""
+msgstr "Sök med ord, utan AI."
 
 #: src/Ebay.tsx
 msgid "Search eBay"
-msgstr ""
+msgstr "Sök på eBay"
 
 #: src/ItemSearch.tsx
 msgid "Search everything for “{q}”"
-msgstr ""
+msgstr "Sök överallt efter ”{q}”"
 
 #: src/App.tsx
 msgid "Search everywhere"
-msgstr ""
+msgstr "Sök överallt"
 
 #: src/App.tsx
 msgid "Search in {name}…"
-msgstr ""
+msgstr "Sök i {name} …"
 
 #: src/App.tsx
 msgid "Search in {tag}…"
-msgstr ""
+msgstr "Sök i {tag} …"
 
 #: src/Server.tsx
 msgid "Search indexes rebuild themselves on start."
-msgstr ""
+msgstr "Sökindex byggs om automatiskt vid start."
 
 #: src/ItemSearch.tsx
 msgid "Search its documents, warranties and notes…"
-msgstr ""
+msgstr "Sök i dess dokument, garantier och anteckningar …"
 
 #: src/Paperless.tsx
 msgid "Search Paperless"
-msgstr ""
+msgstr "Sök i Paperless"
 
 #: src/ItemSearch.tsx
 #: src/Nav.tsx
 msgid "Search this item"
-msgstr ""
+msgstr "Sök i den här saken"
 
 #: src/Nav.tsx
 msgid "Search this item…"
-msgstr ""
+msgstr "Sök i den här saken …"
 
 #: src/ReadingServers.tsx
 msgid "Search your book servers"
-msgstr ""
+msgstr "Sök på dina bokservrar"
 
 #: src/Nav.tsx
 #: src/Search.tsx
 msgid "Search your stuff"
-msgstr ""
+msgstr "Sök bland dina saker"
 
 #: src/Videos.tsx
 msgid "Search YouTube"
-msgstr ""
+msgstr "Sök på YouTube"
 
 #: src/Settings.tsx
 msgid "Search, ask, add, change and remove things."
-msgstr ""
+msgstr "Sök, fråga, lägg till, ändra och ta bort saker."
 
 #: src/Nav.tsx
 msgid "Search…"
-msgstr ""
+msgstr "Sök …"
 
 #: src/Demo.tsx
 msgid "Searches"
-msgstr ""
+msgstr "Sökningar"
 
 #: src/ItemSearch.tsx
 #: src/Search.tsx
 msgid "Searching"
-msgstr ""
+msgstr "Söker"
 
 #: src/CollectibleScan.tsx
 msgid "Season"
-msgstr ""
+msgstr "Säsong"
 
 #: src/Collectibles.tsx
 msgid "Season {season}"
-msgstr ""
+msgstr "Säsong {season}"
 
 #: src/Webhooks.tsx
 msgid "Secret"
-msgstr ""
+msgstr "Hemlighet"
 
 #: src/Overview.tsx
 msgid "Sections with nothing in them yet stay out of the way until they do."
-msgstr ""
+msgstr "Avsnitt utan innehåll hålls undan tills de har något att visa."
 
 #: src/Settings.tsx
 msgid "Security"
@@ -14764,27 +14791,27 @@ msgstr "Säkerhet"
 
 #: src/DeviceSupport.tsx
 msgid "Security updates stopped on {date}."
-msgstr ""
+msgstr "Säkerhetsuppdateringar upphörde {date}."
 
 #: src/DeviceSupport.tsx
 msgid "Security updates until {date}."
-msgstr ""
+msgstr "Säkerhetsuppdateringar till {date}."
 
 #: src/Overview.tsx
 msgid "See all"
-msgstr ""
+msgstr "Visa alla"
 
 #: src/Overview.tsx
 msgid "See all six"
-msgstr ""
+msgstr "Visa alla sex"
 
 #: src/Series.tsx
 msgid "See it on {source}"
-msgstr ""
+msgstr "Se det på {source}"
 
 #: src/Bikes.tsx
 msgid "See the report"
-msgstr ""
+msgstr "Se rapporten"
 
 #: src/CardScan.tsx
 #: src/CollectibleScan.tsx
