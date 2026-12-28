@@ -9,7 +9,7 @@ msgstr ""
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/ferret/app/sv/>\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"PO-Revision-Date: 2026-12-28 15:07+0000\n"
+"PO-Revision-Date: 2026-12-28 15:08+0000\n"
 
 #: src/Gone.tsx
 msgid " — for {amount}"
@@ -10103,105 +10103,111 @@ msgstr ""
 
 #: src/Connect.tsx
 msgid "Let it add and change things"
-msgstr ""
+msgstr "Låt den lägga till och ändra saker"
 
 #: src/Connect.tsx
 msgid "Let it remove things too"
-msgstr ""
+msgstr "Låt den ta bort saker också"
 
 #: src/Replacements.tsx
 msgid "Lifespan"
-msgstr ""
+msgstr "Livslängd"
 
 #: src/App.tsx
 msgid "Light"
-msgstr ""
+msgstr "Ljus"
 
 #: src/Demo.tsx
 msgid "Like it? <0/> — on a computer at home, so your things never leave it."
 msgstr ""
+"Gillar du det? <0/> – på en dator hemma, så dina saker lämnar den aldrig."
 
 #: src/Replacements.tsx
 msgid "Likely due around {year}"
-msgstr ""
+msgstr "Troligen dags omkring {year}"
 
 #: src/Life.tsx
 msgid "Likely due for replacement (lasts about {years} years)"
-msgstr ""
+msgstr "Troligen dags att byta ut (håller i cirka {years} år)"
 
 #: src/ImportCsv.tsx
 msgid "Line {line}"
-msgstr ""
+msgstr "Rad {line}"
 
 #: src/ImportCsv.tsx
 msgid "Line {line}: {name}"
-msgstr ""
+msgstr "Rad {line}: {name}"
 
 #: src/Household.tsx
 msgid "Link"
-msgstr ""
+msgstr "Länk"
 
 #: src/Links.tsx
 msgid "Link {number} address"
-msgstr ""
+msgstr "Adress för länk {number}"
 
 #: src/Links.tsx
 msgid "Link {number} label"
-msgstr ""
+msgstr "Etikett för länk {number}"
 
 #: src/ReadingServers.tsx
 msgid "Link {title} on {server} to this book"
-msgstr ""
+msgstr "Länka {title} på {server} till den här boken"
 
 #: src/Boxes.tsx
 #: src/ItemPage.tsx
 msgid "Link copied"
-msgstr ""
+msgstr "Länken kopierades"
 
 #: src/Paperless.tsx
 msgid "Linked only"
-msgstr ""
+msgstr "Endast länkade"
 
 #. placeholder {0}: done.item.name
 #: src/Paperless.tsx
 msgid "Linked to {0}."
-msgstr ""
+msgstr "Länkad till {0}."
 
 #: src/ReadingServers.tsx
 msgid "linked to {thing}"
-msgstr ""
+msgstr "länkad till {thing}"
 
 #: ../server/src/lib/item-sheet.ts
 #: src/ItemSheet.tsx
 #: src/Links.tsx
 msgid "Links"
-msgstr ""
+msgstr "Länkar"
 
 #: src/Server.tsx
 msgid "Links a thing to iFixit's page for its exact model — repair guides, parts and troubleshooting — when its brand and model surely match one. To find it, the brand and model are sent to iFixit's search (ifixit.com), each at most once a day; nothing else is. Ferret only links to iFixit and never copies its guides."
 msgstr ""
+"Länkar en sak till iFixits sida för dess exakta modell med "
+"reparationsguider, reservdelar och felsökning när märket och modellen säkert "
+"matchar. För att hitta sidan skickas märket och modellen till iFixits "
+"sökning (ifixit.com), högst en gång per dag vardera. Inget annat skickas. "
+"Ferret länkar bara till iFixit och kopierar aldrig deras guider."
 
 #: src/Everything.tsx
 #: src/Maintenance.tsx
 msgid "List"
-msgstr ""
+msgstr "Lista"
 
 #: src/Reading.tsx
 msgid "Listen in {server}"
-msgstr ""
+msgstr "Lyssna i {server}"
 
 #: src/Reading.tsx
 msgid "Listen to {title} in {server}"
-msgstr ""
+msgstr "Lyssna på {title} i {server}"
 
 #: src/Nav.tsx
 msgid "Lists"
-msgstr ""
+msgstr "Listor"
 
 #: src/DeleteForGood.tsx
 #: src/PlanUsage.tsx
 msgid "Loading"
-msgstr ""
+msgstr "Läser in"
 
 #: src/Collectibles.tsx
 msgid "Loading…"
@@ -10209,157 +10215,169 @@ msgstr "Läser in …"
 
 #: src/ItemSheet.tsx
 msgid "Loans"
-msgstr ""
+msgstr "Lån"
 
 #: src/Providers.tsx
 msgid "Locksmith"
-msgstr ""
+msgstr "Låssmed"
 
 #: src/ItemPage.tsx
 #: src/Repairs.tsx
 msgid "Log a repair"
-msgstr ""
+msgstr "Logga en reparation"
 
 #: src/Repairs.tsx
 #: src/Usage.tsx
 msgid "Log it"
-msgstr ""
+msgstr "Logga det"
 
 #: src/ImportHomeAssistant.tsx
 msgid "Long-lived access token"
-msgstr ""
+msgstr "Långlivad åtkomsttoken"
 
 #: src/Server.tsx
 msgid "look after this server: its backups, and their alerts in the bell. It's one person at a time — you can hand it to someone else with an account here."
 msgstr ""
+"Sköt om den här servern, dess säkerhetskopior och deras aviseringar i "
+"klockan. En person åt gången – du kan överlämna det till någon annan med ett "
+"konto här."
 
 #: src/ReadingServers.tsx
 msgid "Look again now"
-msgstr ""
+msgstr "Sök igen nu"
 
 #: src/ItemMenu.tsx
 msgid "Look for its manual on archive.org"
-msgstr ""
+msgstr "Leta efter dess handbok på archive.org"
 
 #: src/Nav.tsx
 msgid "Look through"
-msgstr ""
+msgstr "Titta igenom"
 
 #: src/ScanSession.tsx
 msgid "Look up"
-msgstr ""
+msgstr "Slå upp"
 
 #: src/Server.tsx
 msgid "Looked for {checked} of {total} files and decrypted {decrypted} · {seconds} s"
 msgstr ""
+"Sökte efter {checked} av {total} filer och dekrypterade {decrypted} · "
+"{seconds} s"
 
 #: src/Setup.tsx
 msgid "Looking after the house"
-msgstr ""
+msgstr "Sköter om huset"
 
 #: src/FuelEconomy.tsx
 msgid "Looking it up on fueleconomy.gov…"
-msgstr ""
+msgstr "Slår upp det på fueleconomy.gov …"
 
 #: src/Ask.tsx
 msgid "Looking through your things…"
-msgstr ""
+msgstr "Går igenom dina saker …"
 
 #: src/App.tsx
 #: src/MusicScan.tsx
 msgid "Looking up"
-msgstr ""
+msgstr "Slår upp"
 
 #: src/Product.tsx
 msgid "Looking up barcode {barcode}…"
-msgstr ""
+msgstr "Slår upp streckkod {barcode} …"
 
 #: src/ReadingServers.tsx
 msgid "Looking…"
-msgstr ""
+msgstr "Söker …"
 
 #: src/Parts.tsx
 msgid "Looks for it on Amazon by its part number — add the product's link to the part for an Add to cart button"
 msgstr ""
+"Söker efter den på Amazon med artikelnumret – lägg till produktens länk på "
+"delen för en knapp för att lägga den i kundvagnen"
 
 #: src/Links.tsx
 msgid "Looks for it on Amazon by its part or model number — add the product's link here for an Add to cart button"
 msgstr ""
+"Söker efter den på Amazon med artikel- eller modellnumret – lägg till "
+"produktens länk här för en knapp för att lägga den i kundvagnen"
 
 #: ../server/src/lib/attention.ts
 msgid "Looks like: {name}"
-msgstr ""
+msgstr "Ser ut som: {name}"
 
 #: src/Server.tsx
 msgid "Looks over the running server: every file the database expects is in the store (and a few decrypt), nothing points at something deleted, no work was left unfinished, and backups are recent. It changes nothing."
 msgstr ""
+"Kontrollerar den körande servern. Alla filer som databasen förväntar sig "
+"finns i lagret (och några dekrypteras), inget pekar på något raderat, inget "
+"arbete blev halvfärdigt och säkerhetskopiorna är aktuella. Ingenting ändras."
 
 #: src/AiFill.tsx
 msgid "Looks right"
-msgstr ""
+msgstr "Ser rätt ut"
 
 #: src/Server.tsx
 msgid "Lookups"
-msgstr ""
+msgstr "Uppslagningar"
 
 #: ../server/src/lib/item-sheet.ts
 #: src/Gone.tsx
 msgid "Lost"
-msgstr ""
+msgstr "Borttappad"
 
 #: src/Server.tsx
 msgid "Lost for good without a copy: nothing uploaded can be opened."
-msgstr ""
+msgstr "Förlorat för alltid utan en kopia: inget uppladdat kan öppnas."
 
 #: src/Gone.tsx
 msgid "Lost it"
-msgstr ""
+msgstr "Tappade bort det"
 
 #: src/App.tsx
 msgid "Lost your phone? Use a backup code"
-msgstr ""
+msgstr "Tappat bort telefonen? Använd en reservkod"
 
 #: ../server/src/lib/alerts.ts
 msgid "Lost."
-msgstr ""
+msgstr "Borta."
 
 #: src/lib/holidays.ts
 msgid "Love is never having to ask \"have you seen my keys?\""
-msgstr ""
+msgstr "Kärlek är att aldrig behöva fråga ”har du sett mina nycklar?”"
 
 #: src/Collectibles.tsx
 msgid "lowest for sale on Discogs now"
-msgstr ""
+msgstr "lägsta pris på Discogs nu"
 
 #: src/Collectibles.tsx
 msgid "lowest of {n} for sale on Discogs now"
-msgstr ""
+msgstr "lägsta av {n} till salu på Discogs nu"
 
 #: src/Settings.tsx
 msgid "made {date}"
-msgstr ""
+msgstr "skapad {date}"
 
 #: src/Overview.tsx
 msgid "Made by"
-msgstr ""
+msgstr "Skapad av"
 
 #: src/Server.tsx
 msgid "Made by Ferret"
-msgstr ""
+msgstr "Skapad av Ferret"
 
 #: src/ItemPage.tsx
 #: src/TabBar.tsx
 msgid "Main"
-msgstr ""
+msgstr "Huvud"
 
 #: src/Nav.tsx
 msgid "Main menu"
-msgstr ""
+msgstr "Huvudmeny"
 
 #: ../server/src/lib/item-sheet.ts
 #: src/Stock.tsx
 msgid "maintenance"
-msgstr ""
+msgstr "underhåll"
 
 #: ../server/src/lib/digest.ts
 #: ../server/src/lib/item-sheet.ts
@@ -10372,233 +10390,243 @@ msgstr ""
 #: src/Setup.tsx
 #: src/TabBar.tsx
 msgid "Maintenance"
-msgstr ""
+msgstr "Underhåll"
 
 #: src/Repairs.tsx
 msgid "maintenance {amount}"
-msgstr ""
+msgstr "underhåll {amount}"
 
 #: src/Usage.tsx
 msgid "Maintenance by use"
-msgstr ""
+msgstr "Underhåll efter användning"
 
 #: ../server/src/jobs/remind.ts
 msgid "Maintenance due today"
-msgstr ""
+msgstr "Underhåll behövs i dag"
 
 #: src/Webhooks.tsx
 msgid "Maintenance is due within a week"
-msgstr ""
+msgstr "Underhåll behövs inom en vecka"
 
 #: src/Webhooks.tsx
 msgid "Maintenance is marked done"
-msgstr ""
+msgstr "Underhåll markerat som klart"
 
 #: src/Webhooks.tsx
 msgid "Maintenance is overdue"
-msgstr ""
+msgstr "Underhållet är försenat"
 
 #: src/Server.tsx
 msgid "Make {trim} the server admin?"
-msgstr ""
+msgstr "Gör {trim} till serveradministratör?"
 
 #: src/Server.tsx
 msgid "Make a key file"
-msgstr ""
+msgstr "Skapa en nyckelfil"
 
 #: src/Kits.tsx
 msgid "Make a kit from a tag"
-msgstr ""
+msgstr "Skapa ett kit från en etikett"
 
 #: src/Boxes.tsx
 msgid "Make a new label"
-msgstr ""
+msgstr "Skapa en ny etikett"
 
 #: src/Reminders.tsx
 msgid "Make a new link? Calendars subscribed to the current one stop updating until you subscribe again."
 msgstr ""
+"Skapa en ny länk? Kalendrar som prenumererar på den nuvarande slutar "
+"uppdateras tills du prenumererar igen."
 
 #: src/Webhooks.tsx
 msgid "Make a new secret? The old one keeps working for a day."
-msgstr ""
+msgstr "Skapa en ny hemlighet? Den gamla fungerar i en dag till."
 
 #: src/PhotoCrop.tsx
 msgid "Make it the main photo"
-msgstr ""
+msgstr "Gör den till huvudbild"
 
 #: src/Security.tsx
 msgid "Make new codes"
-msgstr ""
+msgstr "Skapa nya koder"
 
 #: src/Labels.tsx
 msgid "Make the box"
-msgstr ""
+msgstr "Skapa lådan"
 
 #: src/Shares.tsx
 msgid "Make the link"
-msgstr ""
+msgstr "Skapa länken"
 
 #: src/Setup.tsx
 msgid "Make your first box"
-msgstr ""
+msgstr "Skapa din första låda"
 
 #: src/ImportHomeAssistant.tsx
 msgid "Maker"
-msgstr ""
+msgstr "Skapare"
 
 #: src/PlanUsage.tsx
 msgid "Manage billing"
-msgstr ""
+msgstr "Hantera fakturering"
 
 #: src/Providers.tsx
 msgid "Map"
-msgstr ""
+msgstr "Karta"
 
 #: src/Browse.tsx
 msgid "Map of {addr}"
-msgstr ""
+msgstr "Karta över {addr}"
 
 #: src/Maintenance.tsx
 msgid "Mark {title} done"
-msgstr ""
+msgstr "Markera {title} som klart"
 
 #: src/Providers.tsx
 msgid "Mark a task done and choose them as who did it, and the job shows up here."
 msgstr ""
+"Markera en uppgift som klar och välj dem som utförare, så visas jobbet här."
 
 #: src/Tracking.tsx
 msgid "Mark as away"
-msgstr ""
+msgstr "Markera som utlånad"
 
 #: src/Maintenance.tsx
 msgid "Mark done"
-msgstr ""
+msgstr "Markera som klart"
 
 #: src/ScanSession.tsx
 msgid "Marked as found"
-msgstr ""
+msgstr "Markerad som hittad"
 
 #: ../server/src/lib/alerts.ts
 msgid "Marked by {person}."
-msgstr ""
+msgstr "Markerad av {person}."
 
 #: src/Maintenance.tsx
 msgid "Marked done, but the files couldn't be added ({reason}). Add them from the task's Done before list."
 msgstr ""
+"Markerad som klar, men filerna kunde inte läggas till ({reason}). Lägg till "
+"dem från uppgiftens lista över tidigare utförda."
 
 #: src/Cards.tsx
 msgid "market price today ({source})"
-msgstr ""
+msgstr "marknadspris i dag ({source})"
 
 #: src/Cards.tsx
 msgid "Market prices for ungraded cards (TCGplayer in dollars, Cardmarket in euros)."
 msgstr ""
+"Marknadspriser för ograderade kort (TCGplayer i dollar, Cardmarket i euro)."
 
 #: src/Automations.tsx
 msgid "Marking a thing sold, given away or lost ends its loan and takes it out of its kits."
 msgstr ""
+"Om en sak markeras som såld, bortgiven eller förlorad avslutas lånet och "
+"saken tas bort från sina kit."
 
 #: src/Maintenance.tsx
 msgid "Marks it done."
-msgstr ""
+msgstr "Markerar det som klart."
 
 #: src/lib/holidays.ts
 msgid "Martin Luther King Jr. Day"
-msgstr ""
+msgstr "Martin Luther King Jr.-dagen"
 
 #: src/ItemRow.tsx
 msgid "Matched by meaning"
-msgstr ""
+msgstr "Matchad efter betydelse"
 
 #: src/lib/words.ts
 msgid "mattress"
-msgstr ""
+msgstr "madrass"
 
 #: src/lib/holidays.ts
 msgid "May your keys always be in the first pocket you check."
-msgstr ""
+msgstr "Må dina nycklar alltid finnas i den första fickan du tittar i."
 
 #: src/Settings.tsx
 msgid "MCP server URL"
-msgstr ""
+msgstr "MCP-serverns URL"
 
 #: src/Labels.tsx
 msgid "Measure a sheet with a ruler, or read the sizes off the packet. Kept on this device."
 msgstr ""
+"Mät ett ark med en linjal eller läs måtten på förpackningen. Sparas på "
+"enheten."
 
 #: src/Labels.tsx
 msgid "Measured in"
-msgstr ""
+msgstr "Mätt i"
 
 #: src/Household.tsx
 msgid "Member"
-msgstr ""
+msgstr "Medlem"
 
 #: src/lib/holidays.ts
 msgid "Memorial Day"
-msgstr ""
+msgstr "Minnesdagen"
 
 #: src/Duplicates.tsx
 msgid "Merge"
-msgstr ""
+msgstr "Slå samman"
 
 #: src/Catalog.tsx
 msgid "Merge into {name}"
-msgstr ""
+msgstr "Slå samman med {name}"
 
 #: src/Catalog.tsx
 msgid "Merge into another tag"
-msgstr ""
+msgstr "Slå samman med en annan etikett"
 
 #: src/Duplicates.tsx
 msgid "Merge two things"
-msgstr ""
+msgstr "Slå samman två saker"
 
 #: src/Duplicates.tsx
 #: src/ItemMenu.tsx
 msgid "Merge with…"
-msgstr ""
+msgstr "Slå samman med …"
 
 #: src/Duplicates.tsx
 msgid "Merge…"
-msgstr ""
+msgstr "Slå samman …"
 
 #: src/lib/holidays.ts
 msgid "Merry Christmas!"
-msgstr ""
+msgstr "God jul!"
 
 #: src/lib/words.ts
 msgid "microwave"
-msgstr ""
+msgstr "mikrovågsugn"
 
 #: src/Usage.tsx
 msgid "Miles"
-msgstr ""
+msgstr "Miles"
 
 #: src/Labels.tsx
 msgid "Millimetres"
-msgstr ""
+msgstr "Millimeter"
 
 #: src/Loans.tsx
 msgid "Mine, lent to someone"
-msgstr ""
+msgstr "Min, utlånad till någon"
 
 #: src/Everything.tsx
 #: src/Series.tsx
 msgid "Missing"
-msgstr ""
+msgstr "Saknas"
 
 #: src/Series.tsx
 msgid "Missing ({count})"
-msgstr ""
+msgstr "Saknas ({count})"
 
 #: src/Tracking.tsx
 msgid "missing since {day}"
-msgstr ""
+msgstr "saknas sedan {day}"
 
 #: src/Labels.tsx
 msgid "mm"
-msgstr ""
+msgstr "mm"
 
 #: ../server/src/lib/item-sheet.ts
 #: src/AiFill.tsx
@@ -10613,27 +10641,27 @@ msgstr ""
 #: src/Suggestions.tsx
 #: src/Walkthrough.tsx
 msgid "Model"
-msgstr ""
+msgstr "Modell"
 
 #: src/QuickAdd.tsx
 msgid "Model {model}"
-msgstr ""
+msgstr "Modell {model}"
 
 #: src/lib/holidays.ts
 msgid "Moms were finding lost things long before Ferret came along."
-msgstr ""
+msgstr "Mammor hittade borttappade saker långt innan Ferret kom till."
 
 #: src/lib/words.ts
 msgid "monitor"
-msgstr ""
+msgstr "bildskärm"
 
 #: src/Maintenance.tsx
 msgid "Month"
-msgstr ""
+msgstr "Månad"
 
 #: src/Maintenance.tsx
 msgid "months"
-msgstr ""
+msgstr "månader"
 
 #: src/ItemMenu.tsx
 #: src/Nav.tsx
@@ -10641,106 +10669,106 @@ msgstr ""
 #: src/Product.tsx
 #: src/TabBar.tsx
 msgid "More"
-msgstr ""
+msgstr "Mer"
 
 #: src/Energy.tsx
 msgid "Most efficient"
-msgstr ""
+msgstr "Effektivast"
 
 #: src/Currency.tsx
 msgid "Most used"
-msgstr ""
+msgstr "Mest använda"
 
 #: src/Everything.tsx
 #: src/Overview.tsx
 msgid "Most valuable"
-msgstr ""
+msgstr "Mest värdefulla"
 
 #: src/BulkEdit.tsx
 msgid "Move"
-msgstr ""
+msgstr "Flytta"
 
 #: src/Overview.tsx
 msgid "Move {name} down"
-msgstr ""
+msgstr "Flytta ned {name}"
 
 #: src/Overview.tsx
 msgid "Move {name} up"
-msgstr ""
+msgstr "Flytta upp {name}"
 
 #: src/BulkEdit.tsx
 msgid "Move {things}"
-msgstr ""
+msgstr "Flytta {things}"
 
 #: src/MoveHere.tsx
 msgid "Move here"
-msgstr ""
+msgstr "Flytta hit"
 
 #: src/Tracking.tsx
 msgid "Move it"
-msgstr ""
+msgstr "Flytta det"
 
 #: src/MoveHere.tsx
 msgid "Move things here"
-msgstr ""
+msgstr "Flytta saker hit"
 
 #: src/BulkEdit.tsx
 msgid "Move to…"
-msgstr ""
+msgstr "Flytta till …"
 
 #: src/Tracking.tsx
 msgid "Moved"
-msgstr ""
+msgstr "Flyttad"
 
 #: src/MoveHere.tsx
 msgid "Moved {name} here from {from}."
-msgstr ""
+msgstr "Flyttade {name} hit från {from}."
 
 #: src/MoveHere.tsx
 msgid "Moved {name} here."
-msgstr ""
+msgstr "Flyttade {name} hit."
 
 #: src/lib/last-scanned.ts
 msgid "Moved {when}"
-msgstr ""
+msgstr "Flyttad {when}"
 
 #: src/lib/last-scanned.ts
 msgid "Moved {when} by {person}"
-msgstr ""
+msgstr "Flyttad {when} av {person}"
 
 #: src/MoveHere.tsx
 msgid "Moved here"
-msgstr ""
+msgstr "Flyttad hit"
 
 #: src/MoveHere.tsx
 msgid "Moved here from {from}"
-msgstr ""
+msgstr "Flyttad hit från {from}"
 
 #: src/Life.tsx
 msgid "Moved: {where}"
-msgstr ""
+msgstr "Flyttad: {where}"
 
 #: src/Tracking.tsx
 msgid "Moved…"
-msgstr ""
+msgstr "Flyttad …"
 
 #: src/Collectibles.tsx
 msgid "Movie or show"
-msgstr ""
+msgstr "Film eller serie"
 
 #: src/Collectibles.tsx
 #: src/Nav.tsx
 #: src/Server.tsx
 msgid "Movies & TV"
-msgstr ""
+msgstr "Film och tv"
 
 #: src/Automations.tsx
 msgid "Moving a thing counts as seeing it"
-msgstr ""
+msgstr "Att flytta en sak räknas som att se den"
 
 #: src/MoveHere.tsx
 msgid "Moving things to {name}"
-msgstr ""
+msgstr "Flyttar saker till {name}"
 
 #: src/FuelEconomy.tsx
 msgid "mpg combined"
