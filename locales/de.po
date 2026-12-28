@@ -9675,12 +9675,20 @@ msgstr ""
 msgid "Kept in"
 msgstr ""
 
+#: src/App.tsx
+msgid "Kept in {name}"
+msgstr ""
+
 #: src/Heirs.tsx
 msgid "Kept in {place}"
 msgstr ""
 
 #: src/ItemEditor.tsx
 msgid "Kept in {place}."
+msgstr ""
+
+#: src/App.tsx
+msgid "Kept in <0>{outer}</0> › {name}"
 msgstr ""
 
 #: src/Life.tsx
@@ -16499,10 +16507,6 @@ msgstr ""
 
 #: src/Catalog.tsx
 msgid "Things in it last (years)"
-msgstr ""
-
-#: src/App.tsx
-msgid "Things kept here"
 msgstr ""
 
 #: src/Tracking.tsx

@@ -10489,6 +10489,12 @@ msgstr "Hålla reda på"
 msgid "Kept in"
 msgstr "Förvaras i"
 
+#: src/App.tsx
+#, fuzzy
+#| msgid " in {name}"
+msgid "Kept in {name}"
+msgstr " i {name}"
+
 #: src/Heirs.tsx
 msgid "Kept in {place}"
 msgstr "Förvaras i {place}"
@@ -10496,6 +10502,10 @@ msgstr "Förvaras i {place}"
 #: src/ItemEditor.tsx
 msgid "Kept in {place}."
 msgstr "Förvaras i {place}."
+
+#: src/App.tsx
+msgid "Kept in <0>{outer}</0> › {name}"
+msgstr ""
 
 #: src/Life.tsx
 msgid "Kept it, from {person}"
@@ -17717,10 +17727,6 @@ msgstr ""
 msgid "Things in it last (years)"
 msgstr "Saker i den håller i (år)"
 
-#: src/App.tsx
-msgid "Things kept here"
-msgstr "Saker som förvaras här"
-
 #: src/Tracking.tsx
 msgid ""
 "Things marked \"Can't find it\" — on their page or in a room review — wait "
@@ -20040,6 +20046,9 @@ msgstr "Zooma in"
 #: src/DocumentViewer.tsx src/PhotoViewer.tsx
 msgid "Zoom out"
 msgstr "Zooma ut"
+
+#~ msgid "Things kept here"
+#~ msgstr "Saker som förvaras här"
 
 #~ msgid "{contents} inside"
 #~ msgstr "{contents} inuti"

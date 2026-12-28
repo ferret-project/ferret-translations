@@ -10731,6 +10731,12 @@ msgstr "Nyilvántartás"
 msgid "Kept in"
 msgstr "Helye:"
 
+#: src/App.tsx
+#, fuzzy
+#| msgid " in {name}"
+msgid "Kept in {name}"
+msgstr " itt: {name}"
+
 #: src/Heirs.tsx
 msgid "Kept in {place}"
 msgstr "Helye: {place}"
@@ -10738,6 +10744,10 @@ msgstr "Helye: {place}"
 #: src/ItemEditor.tsx
 msgid "Kept in {place}."
 msgstr "Helye: {place}."
+
+#: src/App.tsx
+msgid "Kept in <0>{outer}</0> › {name}"
+msgstr ""
 
 #: src/Life.tsx
 #, fuzzy
@@ -18210,10 +18220,6 @@ msgstr ""
 msgid "Things in it last (years)"
 msgstr "A benne lévő tárgyak élettartama (év)"
 
-#: src/App.tsx
-msgid "Things kept here"
-msgstr "Itt tárolt tárgyak"
-
 #: src/Tracking.tsx
 msgid ""
 "Things marked \"Can't find it\" — on their page or in a room review — wait "
@@ -20590,6 +20596,9 @@ msgstr "Nagyítás"
 #: src/DocumentViewer.tsx src/PhotoViewer.tsx
 msgid "Zoom out"
 msgstr "Kicsinyítés"
+
+#~ msgid "Things kept here"
+#~ msgstr "Itt tárolt tárgyak"
 
 #~ msgid "{contents} inside"
 #~ msgstr "{contents} benne"

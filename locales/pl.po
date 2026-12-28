@@ -10922,6 +10922,12 @@ msgstr "Pilnowanie porządku"
 msgid "Kept in"
 msgstr "Przechowywane w"
 
+#: src/App.tsx
+#, fuzzy
+#| msgid " in {name}"
+msgid "Kept in {name}"
+msgstr " w {name}"
+
 #: src/Heirs.tsx
 msgid "Kept in {place}"
 msgstr "Przechowywane: {place}"
@@ -10929,6 +10935,10 @@ msgstr "Przechowywane: {place}"
 #: src/ItemEditor.tsx
 msgid "Kept in {place}."
 msgstr "Przechowywane w: {place}."
+
+#: src/App.tsx
+msgid "Kept in <0>{outer}</0> › {name}"
+msgstr ""
 
 #: src/Life.tsx
 msgid "Kept it, from {person}"
@@ -18242,10 +18252,6 @@ msgstr ""
 msgid "Things in it last (years)"
 msgstr "Rzeczy w niej wytrzymują (lata)"
 
-#: src/App.tsx
-msgid "Things kept here"
-msgstr "Rzeczy przechowywane tutaj"
-
 #: src/Tracking.tsx
 msgid ""
 "Things marked \"Can't find it\" — on their page or in a room review — wait "
@@ -20584,6 +20590,9 @@ msgstr "Powiększ"
 #: src/DocumentViewer.tsx src/PhotoViewer.tsx
 msgid "Zoom out"
 msgstr "Pomniejsz"
+
+#~ msgid "Things kept here"
+#~ msgstr "Rzeczy przechowywane tutaj"
 
 #~ msgid "{contents} inside"
 #~ msgstr "W środku: {contents}"
