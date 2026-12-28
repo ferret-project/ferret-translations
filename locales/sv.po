@@ -9,7 +9,7 @@ msgstr ""
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/ferret/app/sv/>\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"PO-Revision-Date: 2026-12-28 15:20+0000\n"
+"PO-Revision-Date: 2026-12-28 15:21+0000\n"
 
 #: src/Gone.tsx
 msgid " — for {amount}"
@@ -18203,318 +18203,327 @@ msgstr "Var"
 
 #: src/ImportCsv.tsx
 msgid "Where {column} goes"
-msgstr ""
+msgstr "Vart {column} hör"
 
 #: src/Overview.tsx
 msgid "Where {name} goes"
-msgstr ""
+msgstr "Vart {name} hör"
 
 #: src/ImportHomeAssistant.tsx
 msgid "Where {name}'s rooms go"
-msgstr ""
+msgstr "Vart {name}s rum hör"
 
 #: src/BulkEdit.tsx
 msgid "Where {things} go"
-msgstr ""
+msgstr "Vart {things} hör"
 
 #: src/CardScan.tsx
 #: src/CollectibleScan.tsx
 #: src/MusicScan.tsx
 #: src/ReceiptLines.tsx
 msgid "Where are they?"
-msgstr ""
+msgstr "Var är de?"
 
 #: src/ImportCsv.tsx
 msgid "Where column {number} goes"
-msgstr ""
+msgstr "Vart kolumn {number} hör"
 
 #: src/Browse.tsx
 msgid "Where do you keep things?"
-msgstr ""
+msgstr "Var förvarar du saker?"
 
 #: src/Places.tsx
 msgid "Where does {householdName} keep things?"
-msgstr ""
+msgstr "Var förvarar {householdName} saker?"
 
 #: src/Everything.tsx
 msgid "Where from"
-msgstr ""
+msgstr "Varifrån"
 
 #: src/Tracking.tsx
 msgid "Where is {name} for now?"
-msgstr ""
+msgstr "Var finns {name} just nu?"
 
 #: src/Tracking.tsx
 msgid "Where is {name} now?"
-msgstr ""
+msgstr "Var finns {name} nu?"
 
 #: src/ItemPage.tsx
 msgid "Where is it kept? Add a place"
-msgstr ""
+msgstr "Var förvaras den? Lägg till en plats"
 
 #: src/Inbox.tsx
 #: src/QuickAdd.tsx
 msgid "Where is it?"
-msgstr ""
+msgstr "Var finns den?"
 
 #: src/ShareIn.tsx
 msgid "Where it goes"
-msgstr ""
+msgstr "Där den hör hemma"
 
 #: src/Labels.tsx
 #: src/lib/words.ts
 #: src/ShareIn.tsx
 #: src/Tracking.tsx
 msgid "Where it is"
-msgstr ""
+msgstr "Där den finns"
 
 #: src/ImportFerret.tsx
 msgid "Where it was"
-msgstr ""
+msgstr "Där den fanns"
 
 #: src/Overview.tsx
 #: src/Paperless.tsx
 msgid "Where it's kept"
-msgstr ""
+msgstr "Där den förvaras"
 
 #: src/Currency.tsx
 msgid "Where Search Amazon looks for parts and supplies on the shopping list. Ferret works it out from the household's time zone and currency; pick one if it's wrong."
 msgstr ""
+"Var Amazon söker efter delar och förbrukningsvaror på inköpslistan. Ferret "
+"utgår från hushållets tidszon och valuta. Välj en annan plats om det blir "
+"fel."
 
 #: src/Notifications.tsx
 msgid "Where should Ferret send your reminders?"
-msgstr ""
+msgstr "Vart ska Ferret skicka dina påminnelser?"
 
 #: src/Duplicates.tsx
 msgid "Where they differ, use:"
-msgstr ""
+msgstr "När de skiljer sig åt, använd:"
 
 #: src/TimeZone.tsx
 msgid "Where this household is"
-msgstr ""
+msgstr "Var det här hushållet finns"
 
 #: src/Browse.tsx
 msgid "Where this is"
-msgstr ""
+msgstr "Var det här finns"
 
 #: src/Parts.tsx
 msgid "Where to buy it (optional)"
-msgstr ""
+msgstr "Var den kan köpas (valfritt)"
 
 #: src/ItemSearch.tsx
 msgid "Where to search"
-msgstr ""
+msgstr "Var du vill söka"
 
 #: src/Demo.tsx
 msgid "Where visits came from"
-msgstr ""
+msgstr "Varifrån besöken kom"
 
 #: src/Offline.tsx
 msgid "Where you are (optional)"
-msgstr ""
+msgstr "Var du är (valfritt)"
 
 #: src/Security.tsx
 msgid "Where you're signed in"
-msgstr ""
+msgstr "Var du är inloggad"
 
 #: src/App.tsx
 msgid "Where's the…?"
-msgstr ""
+msgstr "Var är …?"
 
 #: src/ImportCsv.tsx
 msgid "Which column goes where? Ferret guessed — change anything that's wrong."
-msgstr ""
+msgstr "Vart hör varje kolumn? Ferret gissade – ändra det som är fel."
 
 #: src/CardScan.tsx
 msgid "Which game?"
-msgstr ""
+msgstr "Vilket spel?"
 
 #: src/Connect.tsx
 msgid "Which household can it use?"
-msgstr ""
+msgstr "Vilket hushåll får den använda?"
 
 #: src/ScanSession.tsx
 msgid "Which item is this {what} for?"
-msgstr ""
+msgstr "Vilken sak gäller {what}?"
 
 #: src/lib/words.ts
 msgid "Which of your categories a thing belongs in, from its photos and receipts — only when it has none"
 msgstr ""
+"Vilken av dina kategorier en sak tillhör, utifrån foton och kvitton – bara "
+"när den saknar kategori"
 
 #: src/Labels.tsx
 #: src/ShareIn.tsx
 msgid "Which one"
-msgstr ""
+msgstr "Vilken"
 
 #: src/MoveHere.tsx
 msgid "Which one are you moving?"
-msgstr ""
+msgstr "Vilken flyttar du?"
 
 #: src/FuelEconomy.tsx
 msgid "Which one is it? fueleconomy.gov lists these for a {year} {make} {model}:"
 msgstr ""
+"Vilken är det? fueleconomy.gov listar dessa för en {year} {make} {model}:"
 
 #: src/MoveHere.tsx
 #: src/ScanSession.tsx
 msgid "Which one?"
-msgstr ""
+msgstr "Vilken då?"
 
 #: src/ImportHomeAssistant.tsx
 #: src/Labels.tsx
 msgid "Which place"
-msgstr ""
+msgstr "Vilken plats"
 
 #: src/RoomScan.tsx
 #: src/Walkthrough.tsx
 msgid "Which room?"
-msgstr ""
+msgstr "Vilket rum?"
 
 #: src/App.tsx
 msgid "Which thing is it on?"
-msgstr ""
+msgstr "Vilken sak sitter den på?"
 
 #: src/App.tsx
 msgid "Which thing is it?"
-msgstr ""
+msgstr "Vilken sak är det?"
 
 #: src/Inbox.tsx
 #: src/Paperless.tsx
 msgid "Which thing?"
-msgstr ""
+msgstr "Vilken sak?"
 
 #: src/Webhooks.tsx
 msgid "While it's paused, nothing is kept to send later."
-msgstr ""
+msgstr "Medan det är pausat sparas inget för att skickas senare."
 
 #: src/Maintenance.tsx
 #: src/Repairs.tsx
 msgid "Who did it"
-msgstr ""
+msgstr "Vem gjorde det"
 
 #: src/Maintenance.tsx
 msgid "Who does it"
-msgstr ""
+msgstr "Vem gör det"
 
 #: src/Loans.tsx
 msgid "Who has it"
-msgstr ""
+msgstr "Vem har den"
 
 #: src/Shares.tsx
 msgid "Who it's for (just for you)"
-msgstr ""
+msgstr "Vem den är till (bara för dig)"
 
 #: src/lib/holidays.ts
 msgid "Who needs luck when you know where everything is?"
-msgstr ""
+msgstr "Vem behöver tur när man vet var allt finns?"
 
 #: src/Providers.tsx
 msgid "Who works on your home?"
-msgstr ""
+msgstr "Vem arbetar med ditt hem?"
 
 #: src/Providers.tsx
 msgid "Who you deal with"
-msgstr ""
+msgstr "Vilka du har kontakt med"
 
 #: src/Claims.tsx
 msgid "Who you spoke to, what they asked for…"
-msgstr ""
+msgstr "Vem du pratade med, vad de bad om …"
 
 #: src/PhotoCrop.tsx
 msgid "Whole photo"
-msgstr ""
+msgstr "Hela fotot"
 
 #: src/Collections.tsx
 msgid "Whole photos"
-msgstr ""
+msgstr "Hela foton"
 
 #: src/Collectibles.tsx
 msgid "Whole series"
-msgstr ""
+msgstr "Hela serien"
 
 #: src/lib/words.ts
 msgid "whole-house water filter"
-msgstr ""
+msgstr "vattenfilter för hela huset"
 
 #: src/Loans.tsx
 msgid "Whose it is"
-msgstr ""
+msgstr "Vem den tillhör"
 
 #: src/lib/words.ts
 msgid "Wi-Fi router"
-msgstr ""
+msgstr "Wi-Fi-router"
 
 #: src/lib/words.ts
 msgid "window air conditioner"
-msgstr ""
+msgstr "fönsterluftkonditionering"
 
 #: src/lib/holidays.ts
 msgid "Wishing you a year of good fortune, good health, and nothing lost."
-msgstr ""
+msgstr "Vi önskar dig ett år med lycka, hälsa och inget borttappat."
 
 #: src/lib/holidays.ts
 msgid "Wishing you and yours a joyful Kwanzaa."
-msgstr ""
+msgstr "Vi önskar dig och dina nära en glad Kwanzaa."
 
 #: src/lib/holidays.ts
 msgid "Wishing you warm nights, bright lights and plenty of latkes."
-msgstr ""
+msgstr "Vi önskar dig varma nätter, ljusa lampor och gott om latkes."
 
 #: ../server/src/lib/digest.ts
 #: src/Loans.tsx
 msgid "With {person} since {since}"
-msgstr ""
+msgstr "Hos {person} sedan {since}"
 
 #: src/lib/origin.ts
 msgid "with Add from photos"
-msgstr ""
+msgstr "med Lägg till från foton"
 
 #: src/Server.tsx
 msgid "With an EIA key (in ENERGY STAR look-ups, below), fuel is priced at this week's average in the vehicle's state or region. Without one, the cost is EPA's estimate at US average prices."
 msgstr ""
+"Med en EIA-nyckel (i ENERGY STAR-uppslagningarna nedan) prissätts bränslet "
+"enligt veckans genomsnitt i fordonets delstat eller region. Utan den används "
+"EPA:s uppskattning med USA:s genomsnittspriser."
 
 #: src/ImportFerret.tsx
 msgid "With it"
-msgstr ""
+msgstr "Med den"
 
 #: src/Report.tsx
 msgid "With photos"
-msgstr ""
+msgstr "Med foton"
 
 #: src/Report.tsx
 msgid "With receipts"
-msgstr ""
+msgstr "Med kvitton"
 
 #: src/lib/origin.ts
 msgid "with Scan cards"
-msgstr ""
+msgstr "med Skanna kort"
 
 #: src/Templates.tsx
 msgid "With tags"
-msgstr ""
+msgstr "Med taggar"
 
 #: src/Automations.tsx
 msgid "With this tag"
-msgstr ""
+msgstr "Med den här taggen"
 
 #: src/PayOff.tsx
 msgid "Within the limit ({amount} to spare)."
-msgstr ""
+msgstr "Inom gränsen ({amount} till godo)."
 
 #: src/Setup.tsx
 msgid "Without a receipt"
-msgstr ""
+msgstr "Utan kvitto"
 
 #: src/Setup.tsx
 msgid "Without a value"
-msgstr ""
+msgstr "Utan värde"
 
 #: src/Currency.tsx
 msgid "Worked out: {store}"
-msgstr ""
+msgstr "Uträknat: {store}"
 
 #: src/Shares.tsx
 msgid "Works for"
-msgstr ""
+msgstr "Fungerar för"
 
 #: src/Collections.tsx
 #: src/Gone.tsx
@@ -18525,101 +18534,102 @@ msgstr ""
 #: src/Product.tsx
 #: src/QuickAdd.tsx
 msgid "Worth"
-msgstr ""
+msgstr "Värt"
 
 #: src/Collections.tsx
 msgid "Worth (each)"
-msgstr ""
+msgstr "Värt (per styck)"
 
 #: src/CardScan.tsx
 msgid "worth about {worth}"
-msgstr ""
+msgstr "värt cirka {worth}"
 
 #: src/Charts.tsx
 msgid "Worth at the end of each month"
-msgstr ""
+msgstr "Värt vid slutet av varje månad"
 
 #: src/ItemEditor.tsx
 #: src/Replacements.tsx
 msgid "Worth now"
-msgstr ""
+msgstr "Värde nu"
 
 #: src/PlainWordsFilter.tsx
 msgid "Worth over {amount}"
-msgstr ""
+msgstr "Värt över {amount}"
 
 #: src/PlainWordsFilter.tsx
 msgid "Worth under {amount}"
-msgstr ""
+msgstr "Värt under {amount}"
 
 #: src/Gone.tsx
 msgid "Worth when given"
-msgstr ""
+msgstr "Värde när det gavs bort"
 
 #: src/Listing.tsx
 msgid "Write a listing to sell it"
-msgstr ""
+msgstr "Skriv en annons för att sälja den"
 
 #: src/Listing.tsx
 msgid "Writing a draft…"
-msgstr ""
+msgstr "Skriver ett utkast …"
 
 #: src/ReadingServers.tsx
 msgid "Wrong book?"
-msgstr ""
+msgstr "Fel bok?"
 
 #: src/Pairing.tsx
 msgid "X-HM://…, MT:…, 123-45-678"
-msgstr ""
+msgstr "X-HM://…, MT:…, 123-45-678"
 
 #: src/lib/words.ts
 msgid "yard tool"
-msgstr ""
+msgstr "trädgårdsverktyg"
 
 #: src/CollectibleScan.tsx
 msgid "Year"
-msgstr ""
+msgstr "År"
 
 #: src/Collectibles.tsx
 msgid "Year and mint"
-msgstr ""
+msgstr "År och myntmärke"
 
 #: src/Collectibles.tsx
 msgid "Year and mint…"
-msgstr ""
+msgstr "År och myntmärke …"
 
 #: src/Places.tsx
 msgid "Year built"
-msgstr ""
+msgstr "Tillverkningsår"
 
 #: src/Maintenance.tsx
 msgid "years"
-msgstr ""
+msgstr "år"
 
 #: src/Kits.tsx
 msgid "Yellowstone trip"
-msgstr ""
+msgstr "Resa till Yellowstone"
 
 #: src/DeviceSupport.tsx
 msgid "Yes — remind me before updates stop"
-msgstr ""
+msgstr "Ja – påminn mig innan uppdateringarna upphör"
 
 #: src/Overview.tsx
 msgid "Yesterday"
-msgstr ""
+msgstr "I går"
 
 #: src/Household.tsx
 #: src/Server.tsx
 msgid "You"
-msgstr ""
+msgstr "Du"
 
 #: src/StarterTasks.tsx
 msgid "You already have all of these."
-msgstr ""
+msgstr "Du har redan alla dessa."
 
 #: src/Connect.tsx
 msgid "You can disconnect it any time in Settings → Claude & API."
 msgstr ""
+"Du kan koppla från den när du vill under Inställningar → Claude och API."
 
 #: src/CardScan.tsx
 #: src/CollectibleScan.tsx
@@ -18628,172 +18638,210 @@ msgstr ""
 #: src/RoomScan.tsx
 #: src/Walkthrough.tsx
 msgid "You can look around, but not add things, in this household."
-msgstr ""
+msgstr "Du kan titta runt men inte lägga till saker i det här hushållet."
 
 #: src/ShareIn.tsx
 msgid "You can look but not add things in this household."
-msgstr ""
+msgstr "Du kan titta men inte lägga till saker i det här hushållet."
 
 #: ../server/src/lib/digest.ts
 msgid "You get this summary once a week. Change the day or stop it in Settings → Notifications."
 msgstr ""
+"Du får den här sammanfattningen en gång i veckan. Ändra dagen eller stäng av "
+"den under Inställningar → Aviseringar."
 
 #: src/Series.tsx
 msgid "You have {owned} of {count}"
-msgstr ""
+msgstr "Du har {owned} av {count}"
 
 #: src/ScanSession.tsx
 msgid "You have this"
-msgstr ""
+msgstr "Du har den här"
 
 #: src/ScanSession.tsx
 msgid "You have this — add {step} to which?"
-msgstr ""
+msgstr "Du har den här – till vilken ska {step} läggas?"
 
 #: src/ScanSession.tsx
 msgid "You have this already"
-msgstr ""
+msgstr "Du har redan den här"
 
 #: src/Offline.tsx
 msgid "you have this already."
-msgstr ""
+msgstr "du har redan den här."
 
 #: src/Reading.tsx
 msgid "You set it {when}"
-msgstr ""
+msgstr "Du angav den {when}"
 
 #: src/Reading.tsx
 msgid "You set it {when} · {server} takes over once you read it there"
-msgstr ""
+msgstr "Du angav den {when} · {server} tar över när du läser av den där"
 
 #: src/Household.tsx
 msgid "You'll get a link to send them"
-msgstr ""
+msgstr "Du får en länk att skicka till dem"
 
 #: src/DeleteForGood.tsx
 msgid "You'll need to have signed in within the last 15 minutes."
-msgstr ""
+msgstr "Du måste ha loggat in under de senaste 15 minuterna."
 
 #: src/Server.tsx
 msgid "You'll stop seeing this tab and backup alerts. Only they (or the command on the server) can give it back."
 msgstr ""
+"Du slutar se den här fliken och säkerhetskopieringsaviseringar. Bara de "
+"(eller kommandot på servern) kan ge dig åtkomsten igen."
 
 #: src/Connect.tsx
 msgid "You're a viewer in {household}, so it can only look things up."
-msgstr ""
+msgstr "Du har läsbehörighet i {household}, så du kan bara slå upp saker."
 
 #: src/Demo.tsx
 msgid "You're in the shared demo."
-msgstr ""
+msgstr "Du är i den gemensamma demon."
 
 #: src/Connect.tsx
 msgid "You're not in a household yet. Make one in Ferret first, then connect {name} again."
 msgstr ""
+"Du är inte med i något hushåll ännu. Skapa ett i Ferret först och anslut "
+"sedan {name} igen."
 
 #: src/DeleteForGood.tsx
 msgid "You're this server's admin. Hand that over to someone else first (Settings → Server)."
 msgstr ""
+"Du är administratör för den här servern. Överlämna först rollen till någon "
+"annan (Inställningar → Server)."
 
 #: src/lib/holidays.ts
 msgid "You've worked hard. Today, let Ferret do the remembering."
-msgstr ""
+msgstr "Du har jobbat hårt. Låt Ferret komma ihåg åt dig i dag."
 
 #: src/Links.tsx
 msgid "Your {market} listing"
-msgstr ""
+msgstr "Din annons på {market}"
 
 #: src/DeleteForGood.tsx
 msgid "Your account is deleted for good, with any household only you are in. Households you share stay with the others."
 msgstr ""
+"Ditt konto raderas permanent tillsammans med alla hushåll där bara du är "
+"med. Hushåll du delar stannar hos de andra."
 
 #: src/App.tsx
 msgid "Your account uses two-step sign-in, so a link can't sign you in — use your password and code (or a passkey)."
 msgstr ""
+"Ditt konto använder tvåstegsinloggning, så en länk kan inte logga in dig – "
+"använd lösenord och kod (eller en inloggningsnyckel)."
 
 #: ../server/src/jobs/security-alert.ts
 msgid "Your account was just signed in to from somewhere new: {device} at {address}, {when}. If that was you, there's nothing to do. If not, change your password and sign out everywhere else in Settings → Security."
 msgstr ""
+"Inloggning på ditt konto från en ny plats: {device} på {address}, {when}. Om "
+"det var du behöver du inte göra något. Annars, byt lösenord och logga ut "
+"överallt annars under Inställningar → Säkerhet."
 
 #: ../server/src/jobs/security-alert.ts
 msgid "Your account was just signed in to from somewhere new: {device}, {when}. If that was you, there's nothing to do. If not, change your password and sign out everywhere else in Settings → Security."
 msgstr ""
+"Inloggning på ditt konto från en ny plats: {device}, {when}. Om det var du "
+"behöver du inte göra något. Annars, byt lösenord och logga ut överallt "
+"annars under Inställningar → Säkerhet."
 
 #: src/ReadingServers.tsx
 msgid "Your API key: Kavita → Settings → Account → API Key."
-msgstr ""
+msgstr "Din API-nyckel: Kavita → Inställningar → Konto → API-nyckel."
 
 #: src/ReadingServers.tsx
 msgid "Your e-books, comics and audiobooks on Calibre, Kavita, Komga, Audiobookshelf or another OPDS server show on the books you own here, with a link to read or listen there. Ferret only reads their catalogs."
 msgstr ""
+"Dina e-böcker, serietidningar och ljudböcker på Calibre, Kavita, Komga, "
+"Audiobookshelf eller en annan OPDS-server visas på böckerna du äger här, med "
+"en länk för att läsa eller lyssna där. Ferret läser bara deras kataloger."
 
 #: src/App.tsx
 msgid "Your email is confirmed. Sign in to carry on."
-msgstr ""
+msgstr "Din e-postadress är bekräftad. Logga in för att fortsätta."
 
 #: src/Prompts.tsx
 msgid "Your extra instructions"
-msgstr ""
+msgstr "Dina extra instruktioner"
 
 #: ../server/src/jobs/security-alert.ts
 msgid "Your Ferret password was changed"
-msgstr ""
+msgstr "Ditt Ferret-lösenord ändrades"
 
 #: ../server/src/jobs/security-alert.ts
 msgid "Your Ferret password was just reset with an emailed link, and every session was signed out."
 msgstr ""
+"Ditt Ferret-lösenord återställdes med en länk via e-post och alla sessioner "
+"loggades ut."
 
 #: src/ImportHomeAssistant.tsx
 msgid "Your home's name"
-msgstr ""
+msgstr "Ditt hems namn"
 
 #: src/Labels.tsx
 msgid "Your label sheet"
-msgstr ""
+msgstr "Ditt etikettark"
 
 #: src/Security.tsx
 msgid "Your last dozen, and wrong passwords: when, from which network, and on what. After a few wrong passwords Ferret slows down that address and asks every browser for a quick automatic check."
 msgstr ""
+"Dina senaste tolv inloggningar och felaktiga lösenord: när, från vilket "
+"nätverk och på vilken enhet. Efter några felaktiga lösenord saktar Ferret "
+"ned den adressen och ber varje webbläsare om en snabb automatisk kontroll."
 
 #: src/Ebay.tsx
 #: src/Links.tsx
 msgid "Your listing"
-msgstr ""
+msgstr "Din annons"
 
 #: src/App.tsx
 msgid "Your name"
-msgstr ""
+msgstr "Ditt namn"
 
 #: src/Security.tsx
 msgid "Your old codes no longer work. Save these somewhere safe."
 msgstr ""
+"Dina gamla koder fungerar inte längre. Spara dessa på ett säkert ställe."
 
 #: src/ReadingServers.tsx
 msgid "Your own {server} account brings your progress into your reading, and Finished it marks it read there too."
 msgstr ""
+"Ditt eget {server}-konto för över dina läsframsteg, och Läste ut den "
+"markerar den som läst även där."
 
 #: src/ReadingServers.tsx
 msgid "Your own {server} API key"
-msgstr ""
+msgstr "Din egen {server}-API-nyckel"
 
 #: src/Server.tsx
 msgid "Your own certificate authority, or a service's self-signed certificate."
 msgstr ""
+"Din egen certifikatutfärdare eller en tjänsts självsignerade certifikat."
 
 #: src/Security.tsx
 msgid "Your password alone will sign you in again. Your backup codes stop working."
 msgstr ""
+"Ditt lösenord räcker för att logga in igen. Dina reservkoder slutar fungera."
 
 #: ../server/src/jobs/security-alert.ts
 msgid "Your password was changed"
-msgstr ""
+msgstr "Ditt lösenord ändrades"
 
 #: ../server/src/jobs/security-alert.ts
 msgid "Your password was just reset with an emailed link, and every session was signed out. If that wasn't you, reset it again now and turn on two-step sign-in in Settings → Security."
 msgstr ""
+"Ditt lösenord återställdes med en länk via e-post och alla sessioner "
+"loggades ut. Om det inte var du, återställ det igen nu och aktivera "
+"tvåstegsinloggning under Inställningar → Säkerhet."
 
 #: src/PayOff.tsx
 msgid "Your policy's limits, next to what your things are worth. A homeowner's or renter's policy covers your belongings up to one amount, and often much less for some kinds of things — jewelry, firearms, silverware. The numbers are on your policy's declarations page."
 msgstr ""
+"Försäkringens gränser bredvid värdet på dina saker. En villa- eller "
+"hemförsäkring täcker dina ägodelar upp till ett belopp, och ofta mycket "
+"mindre för vissa slags saker – smycken, skjutvapen, silverbestick. Beloppen "
+"finns i försäkringsbeskedet."
 
 #: src/ReadingServers.tsx
 msgid "Your progress comes from here"
