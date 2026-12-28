@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-28 18:12+0000\n"
+"PO-Revision-Date: 2026-12-28 18:29+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/ferret/app/sv/>\n"
@@ -436,10 +436,8 @@ msgstr "{0, plural, one {# fil} other {# filer}}"
 
 #. placeholder {0}: found.length
 #: src/Guest.tsx
-#, fuzzy
-#| msgid "{0, plural, one {# owned} other {# owned}}"
 msgid "{0, plural, one {# found} other {# found}}"
-msgstr "{0, plural, one {# ägd} other {# ägda}}"
+msgstr "{0, plural, one {# hittad} other {# hittade}}"
 
 #. placeholder {0}: sorted.categorised
 #: src/ImportCsv.tsx
@@ -756,10 +754,8 @@ msgstr ""
 
 #. placeholder {0}: v.things.length
 #: src/Guest.tsx
-#, fuzzy
-#| msgid "{0, plural, one {# thing} other {# things}}"
 msgid "{0, plural, one {# thing here} other {# things here}}"
-msgstr "{0, plural, one {# sak} other {# saker}}"
+msgstr "{0, plural, one {# sak här} other {# saker här}}"
 
 #. placeholder {0}: it.contents
 #: src/Tracking.tsx
@@ -6916,10 +6912,8 @@ msgid "e.g. Garage"
 msgstr "t.ex. Garage"
 
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid "e.g. Garage"
 msgid "e.g. Garage cabinet"
-msgstr "t.ex. Garage"
+msgstr "t.ex. Skåp i garaget"
 
 #: src/Places.tsx
 msgid "e.g. Highland House"
@@ -7502,10 +7496,8 @@ msgid "everything in {name}"
 msgstr "allt i {name}"
 
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid "Everything, including removing the household"
 msgid "Everything in this household"
-msgstr "Allt, inklusive borttagning av hushållet"
+msgstr "Allt i det här hushållet"
 
 #: src/Server.tsx
 msgid "Everything looks right."
@@ -8814,16 +8806,12 @@ msgid "Groceries and household goods"
 msgstr "Livsmedel och hushållsvaror"
 
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid "Reset link"
 msgid "Guest link"
-msgstr "Återställningslänk"
+msgstr "Gästlänk"
 
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid "Reset link"
 msgid "Guest links"
-msgstr "Återställningslänk"
+msgstr "Gästlänkar"
 
 #: src/ItemEditor.tsx
 msgid "Guest links leave it out, and what's inside it if it's a box."
@@ -9050,10 +9038,8 @@ msgid "Hi {person} — you have {owner}'s {itemName}"
 msgstr "Hej {person} – du har {itemName} som tillhör {owner}"
 
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid "Added from Paperless"
 msgid "Hidden from guests"
-msgstr "Tillagd från Paperless"
+msgstr "Dold för gäster"
 
 #: src/GuestLinks.tsx
 msgid "Hidden from guests: it's in <0>{box}</0>"
@@ -9064,10 +9050,8 @@ msgid "Hide"
 msgstr "Dölj"
 
 #: src/GuestLinks.tsx src/ItemEditor.tsx
-#, fuzzy
-#| msgid "Added from Paperless"
 msgid "Hide from guests"
-msgstr "Tillagd från Paperless"
+msgstr "Dölj för gäster"
 
 #: src/Overview.tsx
 msgid "Hide the details"
@@ -9581,10 +9565,8 @@ msgstr ""
 "öppna Ferret i webbläsaren."
 
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid "In {name}"
 msgid "In the box {name}"
-msgstr "I {name}"
+msgstr "I lådan {name}"
 
 #: src/Tracking.tsx
 msgid "In the car"
@@ -10231,10 +10213,8 @@ msgstr ""
 "automatiskt till {householdName} när det finns signal igen."
 
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid "Keep"
 msgid "Keep it"
-msgstr "Behåll"
+msgstr "Behåll den"
 
 #: src/Gone.tsx src/Loans.tsx
 msgid "Keep it in my things"
@@ -10943,10 +10923,8 @@ msgid "Make a kit from a tag"
 msgstr "Skapa ett kit från en etikett"
 
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid "Make new codes"
 msgid "Make a new code"
-msgstr "Skapa nya koder"
+msgstr "Skapa en ny kod"
 
 #: src/Boxes.tsx
 msgid "Make a new label"
@@ -11428,26 +11406,20 @@ msgid "New category"
 msgstr "Ny kategori"
 
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid "New household…"
 msgid "New code…"
-msgstr "Nytt hushåll …"
+msgstr "Ny kod…"
 
 #: src/lib/words.ts
 msgid "New condition"
 msgstr "Nytt skick"
 
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid "Reset link"
 msgid "New guest link"
-msgstr "Återställningslänk"
+msgstr "Ny gästlänk"
 
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid "New thing…"
 msgid "New guest link…"
-msgstr "Ny sak …"
+msgstr "Ny gästlänk…"
 
 #: src/App.tsx
 msgid "New here? <0>Create an account</0>"
@@ -12180,10 +12152,8 @@ msgid "Not sure yet"
 msgstr "Inte säkert ännu"
 
 #: src/Guest.tsx
-#, fuzzy
-#| msgid "at the top right"
 msgid "Not there right now"
-msgstr "längst upp till höger"
+msgstr "Finns inte där just nu"
 
 #: src/ReceiptLines.tsx
 msgid "Not these"
@@ -12309,10 +12279,8 @@ msgid "Nothing here has that code."
 msgstr "Inget här har den koden."
 
 #: src/Guest.tsx
-#, fuzzy
-#| msgid "Nothing matches \"{q}\""
 msgid "Nothing here matches \"{query}\"."
-msgstr "Inget matchar ”{q}”"
+msgstr "Inget matchar ”{query}”."
 
 #: src/App.tsx
 msgid "Nothing here matches that — try Search everywhere."
@@ -12363,10 +12331,8 @@ msgstr ""
 "Inget är begränsat på den här servern – det här är bara månadens siffror."
 
 #: src/Guest.tsx
-#, fuzzy
-#| msgid "Nothing with this barcode is listed on eBay right now."
 msgid "Nothing is listed here right now."
-msgstr "Inget med den här streckkoden finns utlagt på eBay just nu."
+msgstr "Inget finns listat här just nu."
 
 #: src/ShareIn.tsx
 msgid "Nothing is waiting here."
@@ -12918,10 +12884,8 @@ msgid "One photo of a room: Ferret lists what's in it"
 msgstr "Ett foto av ett rum: Ferret listar vad som finns där"
 
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid "In this place (and inside it)"
 msgid "One place, and everything inside it"
-msgstr "På denna plats och dess underplatser"
+msgstr "En plats och allt som finns där"
 
 #: src/Walkthrough.tsx
 msgid "One thing per photo. Keep going — they upload while you work."
@@ -12969,10 +12933,8 @@ msgid "Only people's"
 msgstr "Endast personers"
 
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid "The household's owner and admins change this."
 msgid "Only the household's owner and admins can manage guest links."
-msgstr "Hushållets ägare och administratörer ändrar detta."
+msgstr "Bara hushållets ägare och administratörer kan hantera gästlänkar."
 
 #: src/Heirs.tsx
 msgid "Only the household's owner and admins can see who should have what."
@@ -13854,10 +13816,8 @@ msgid "Print"
 msgstr "Skriv ut"
 
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid "Pairing code"
 msgid "Print a guest code"
-msgstr "Parkopplingskod"
+msgstr "Skriv ut en gästkod"
 
 #: src/Labels.tsx
 msgid ""
@@ -13886,10 +13846,8 @@ msgid "Print QR labels"
 msgstr "Skriv ut QR-etiketter"
 
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid "Print"
 msgid "Print…"
-msgstr "Skriv ut"
+msgstr "Skriv ut…"
 
 #: src/Reading.tsx
 msgid "Printed copy"
@@ -15410,10 +15368,8 @@ msgid "See them there"
 msgstr "Visa dem där"
 
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid "Say what it is"
 msgid "See what guests see"
-msgstr "Säg vad det är"
+msgstr "Se vad gäster ser"
 
 #: src/Ebay.tsx
 msgid "See what it's listed for on eBay right now."
@@ -15767,16 +15723,12 @@ msgid "Show older"
 msgstr "Visa äldre"
 
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid "Share or save {name}"
 msgid "Show or change {name}"
-msgstr "Dela eller spara {name}"
+msgstr "Visa eller ändra {name}"
 
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid "Show the record of changes"
 msgid "Show or change…"
-msgstr "Visa ändringshistoriken"
+msgstr "Visa eller ändra…"
 
 #: src/ItemPage.tsx
 msgid "Show photo {number}"
@@ -15807,10 +15759,8 @@ msgid "Show the whole month"
 msgstr "Visa hela månaden"
 
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid "Show it to"
 msgid "Show to guests"
-msgstr "Visa den för"
+msgstr "Visa för gäster"
 
 #: src/Product.tsx
 msgid "Show what the barcode found"
@@ -18727,10 +18677,8 @@ msgid "What are you adding?"
 msgstr "Vad lägger du till?"
 
 #: src/Guest.tsx
-#, fuzzy
-#| msgid "What are you adding?"
 msgid "What are you looking for?"
-msgstr "Vad lägger du till?"
+msgstr "Vad letar du efter?"
 
 #: src/Labels.tsx
 msgid "What did you stick it on?"
@@ -18772,10 +18720,8 @@ msgid "What it says now, in {unit}"
 msgstr "Vad den visar nu, i {unit}"
 
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid "What it's of"
 msgid "What it shows"
-msgstr "Vad det föreställer"
+msgstr "Vad den visar"
 
 #: src/Collections.tsx
 msgid "What it's of"
