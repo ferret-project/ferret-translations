@@ -405,6 +405,11 @@ msgstr ""
 msgid "{0, plural, one {# file} other {# files}}"
 msgstr ""
 
+#. placeholder {0}: found.length
+#: src/Guest.tsx
+msgid "{0, plural, one {# found} other {# found}}"
+msgstr ""
+
 #. placeholder {0}: sorted.categorised
 #: src/ImportCsv.tsx
 msgid "{0, plural, one {# got a category from yours.} other {# got a category from yours.}}"
@@ -670,6 +675,11 @@ msgstr ""
 #. placeholder {0}: f.unknown
 #: src/Replacements.tsx
 msgid "{0, plural, one {# thing has no typical life Ferret knows. Give its category one, or set it on the thing, to include it.} other {# things have no typical life Ferret knows. Give their categories one, or set it on the things, to include them.}}"
+msgstr ""
+
+#. placeholder {0}: v.things.length
+#: src/Guest.tsx
+msgid "{0, plural, one {# thing here} other {# things here}}"
 msgstr ""
 
 #. placeholder {0}: it.contents
@@ -957,6 +967,7 @@ msgid "{0, plural, one {On # item.} other {On # items.}}"
 msgstr ""
 
 #. placeholder {0}: l.views
+#: src/GuestLinks.tsx
 #: src/Shares.tsx
 msgid "{0, plural, one {opened # time} other {opened # times}}"
 msgstr ""
@@ -2758,6 +2769,10 @@ msgstr ""
 msgid "A property — or several: a cabin, a storage unit."
 msgstr ""
 
+#: src/GuestLinks.tsx
+msgid "A QR code for a cabinet, a box or a room: a guest scans it and sees what's in there, without an account. They see names, photos and where things are, nothing else."
+msgstr ""
+
 #: src/Server.tsx
 msgid "A question reads up to about {reads} characters of your things and documents — {readsHowTo} for a how-to question, which leaves more room for the steps."
 msgstr ""
@@ -4034,6 +4049,10 @@ msgstr ""
 msgid "Ask for a code from an authenticator app (1Password, Google Authenticator, Authy…) as well as your password, so a leaked password isn't enough."
 msgstr ""
 
+#: src/Guest.tsx
+msgid "Ask whoever put it up."
+msgstr ""
+
 #: src/SuggestedMaintenance.tsx
 msgid "Asked — new suggestions appear here"
 msgstr ""
@@ -4613,6 +4632,7 @@ msgstr ""
 #: src/FromWeb.tsx
 #: src/Gone.tsx
 #: src/Graded.tsx
+#: src/GuestLinks.tsx
 #: src/Household.tsx
 #: src/ImportFerret.tsx
 #: src/Inbox.tsx
@@ -5346,6 +5366,7 @@ msgstr ""
 msgid "Continue"
 msgstr ""
 
+#: src/GuestLinks.tsx
 #: src/Listing.tsx
 #: src/Pairing.tsx
 #: src/Security.tsx
@@ -5394,6 +5415,7 @@ msgstr ""
 msgid "Copy it now. Ferret only keeps a fingerprint, so it can't show it to you again."
 msgstr ""
 
+#: src/GuestLinks.tsx
 #: src/ItemPage.tsx
 #: src/Shares.tsx
 msgid "Copy link"
@@ -6291,6 +6313,10 @@ msgstr ""
 msgid "e.g. Garage"
 msgstr ""
 
+#: src/GuestLinks.tsx
+msgid "e.g. Garage cabinet"
+msgstr ""
+
 #: src/Places.tsx
 msgid "e.g. Highland House"
 msgstr ""
@@ -6697,6 +6723,14 @@ msgstr ""
 msgid "Every night from {hour}:00, the database and every household's files are copied to {where}, then opened again to check they'd restore. The newest {keep} are kept."
 msgstr ""
 
+#: src/GuestLinks.tsx
+msgid "Every printed copy of this code stops working for good."
+msgstr ""
+
+#: src/GuestLinks.tsx
+msgid "Every printed copy of this code stops working, and you print a new one."
+msgstr ""
+
 #: src/PayOff.tsx
 msgid "Every property"
 msgstr ""
@@ -6730,6 +6764,7 @@ msgid "Everyone trying Ferret sees this house, and it starts afresh every night.
 msgstr ""
 
 #: src/Everything.tsx
+#: src/GuestLinks.tsx
 #: src/ItemSearch.tsx
 #: src/Nav.tsx
 #: src/NotFound.tsx
@@ -6775,6 +6810,10 @@ msgstr ""
 
 #: src/App.tsx
 msgid "everything in {name}"
+msgstr ""
+
+#: src/GuestLinks.tsx
+msgid "Everything in this household"
 msgstr ""
 
 #: src/Server.tsx
@@ -7364,6 +7403,10 @@ msgstr ""
 msgid "For {things}, the AI reads each photo and document it hasn't read yet, or couldn't read before, one at a time in the background. What it finds waits on each thing's page as suggestions. Each file counts as an AI action."
 msgstr ""
 
+#: src/GuestLinks.tsx
+msgid "For a box, open its page and make the link there."
+msgstr ""
+
 #: src/StarterTasks.tsx
 msgid "For a place (optional)"
 msgstr ""
@@ -7888,6 +7931,30 @@ msgstr ""
 msgid "Groceries and household goods"
 msgstr ""
 
+#: src/GuestLinks.tsx
+msgid "Guest link"
+msgstr ""
+
+#: src/GuestLinks.tsx
+msgid "Guest links"
+msgstr ""
+
+#: src/ItemEditor.tsx
+msgid "Guest links leave it out, and what's inside it if it's a box."
+msgstr ""
+
+#: src/GuestLinks.tsx
+msgid "Guests can see this:"
+msgstr ""
+
+#: src/GuestLinks.tsx
+msgid "Guests can see what's here:"
+msgstr ""
+
+#: src/GuestLinks.tsx
+msgid "Guests: scan to see what's here"
+msgstr ""
+
 #: src/Server.tsx
 msgid "ha.example.lan, *.example.lan"
 msgstr ""
@@ -8083,10 +8150,23 @@ msgstr ""
 msgid "Hi {person} — you have {owner}'s {itemName}"
 msgstr ""
 
+#: src/GuestLinks.tsx
+msgid "Hidden from guests"
+msgstr ""
+
+#: src/GuestLinks.tsx
+msgid "Hidden from guests: it's in <0>{box}</0>"
+msgstr ""
+
 #: src/Pairing.tsx
 #: src/PayOff.tsx
 #: src/Setup.tsx
 msgid "Hide"
+msgstr ""
+
+#: src/GuestLinks.tsx
+#: src/ItemEditor.tsx
+msgid "Hide from guests"
 msgstr ""
 
 #: src/Overview.tsx
@@ -8456,6 +8536,7 @@ msgstr ""
 msgid "In {home}"
 msgstr ""
 
+#: src/GuestLinks.tsx
 #: src/ImportHomeAssistant.tsx
 #: src/ItemPage.tsx
 #: src/ItemRow.tsx
@@ -8525,6 +8606,10 @@ msgstr ""
 
 #: src/Settings.tsx
 msgid "In the app you can change what your sign-in there allows. Your password and security, API keys, Download everything, members and backups need Ferret in your browser."
+msgstr ""
+
+#: src/GuestLinks.tsx
+msgid "In the box {name}"
 msgstr ""
 
 #: src/Tracking.tsx
@@ -8991,6 +9076,10 @@ msgstr ""
 msgid "Its password"
 msgstr ""
 
+#: src/GuestLinks.tsx
+msgid "Its place or box was removed, so it shows nothing"
+msgstr ""
+
 #: src/Pairing.tsx
 msgid "Its QR code, or the code as printed"
 msgstr ""
@@ -9095,6 +9184,10 @@ msgstr ""
 
 #: src/Offline.tsx
 msgid "Keep going: photos and scans wait on this phone and go up to {householdName} by themselves when there's signal again."
+msgstr ""
+
+#: src/GuestLinks.tsx
+msgid "Keep it"
 msgstr ""
 
 #: src/Gone.tsx
@@ -9236,6 +9329,10 @@ msgstr ""
 
 #: src/lib/words.ts
 msgid "laptop"
+msgstr ""
+
+#: src/GuestLinks.tsx
+msgid "Large — 5 in (12.5 cm) wide"
 msgstr ""
 
 #: src/Demo.tsx
@@ -9776,6 +9873,10 @@ msgstr ""
 msgid "Make a kit from a tag"
 msgstr ""
 
+#: src/GuestLinks.tsx
+msgid "Make a new code"
+msgstr ""
+
 #: src/Boxes.tsx
 msgid "Make a new label"
 msgstr ""
@@ -9800,6 +9901,7 @@ msgstr ""
 msgid "Make the box"
 msgstr ""
 
+#: src/GuestLinks.tsx
 #: src/Shares.tsx
 msgid "Make the link"
 msgstr ""
@@ -9810,6 +9912,10 @@ msgstr ""
 
 #: src/ImportHomeAssistant.tsx
 msgid "Maker"
+msgstr ""
+
+#: src/GuestLinks.tsx
+msgid "Makes a QR code to print. Anyone who scans it sees what's in there: names, photos and where things are. Not values, notes, serial numbers or files, and they can't change anything."
 msgstr ""
 
 #: src/PlanUsage.tsx
@@ -9894,6 +10000,10 @@ msgstr ""
 
 #: src/Labels.tsx
 msgid "Measured in"
+msgstr ""
+
+#: src/GuestLinks.tsx
+msgid "Medium — 3 in (7.5 cm) wide"
 msgstr ""
 
 #: src/Household.tsx
@@ -10160,6 +10270,10 @@ msgstr ""
 msgid "Name"
 msgstr ""
 
+#: src/GuestLinks.tsx
+msgid "Name (guests see it)"
+msgstr ""
+
 #: src/ReadingServers.tsx
 msgid "Name (optional)"
 msgstr ""
@@ -10244,8 +10358,20 @@ msgstr ""
 msgid "New category"
 msgstr ""
 
+#: src/GuestLinks.tsx
+msgid "New code…"
+msgstr ""
+
 #: src/lib/words.ts
 msgid "New condition"
+msgstr ""
+
+#: src/GuestLinks.tsx
+msgid "New guest link"
+msgstr ""
+
+#: src/GuestLinks.tsx
+msgid "New guest link…"
 msgstr ""
 
 #: src/App.tsx
@@ -10907,6 +11033,7 @@ msgstr ""
 msgid "Not now"
 msgstr ""
 
+#: src/GuestLinks.tsx
 #: src/Shares.tsx
 msgid "not opened yet"
 msgstr ""
@@ -10946,6 +11073,10 @@ msgstr ""
 
 #: src/Paperless.tsx
 msgid "Not sure yet"
+msgstr ""
+
+#: src/Guest.tsx
+msgid "Not there right now"
 msgstr ""
 
 #: src/ReceiptLines.tsx
@@ -11080,6 +11211,10 @@ msgstr ""
 msgid "Nothing here has that code."
 msgstr ""
 
+#: src/Guest.tsx
+msgid "Nothing here matches \"{query}\"."
+msgstr ""
+
 #: src/App.tsx
 msgid "Nothing here matches that — try Search everywhere."
 msgstr ""
@@ -11123,6 +11258,10 @@ msgstr ""
 
 #: src/PlanUsage.tsx
 msgid "Nothing is limited on this server — these are just this month's numbers."
+msgstr ""
+
+#: src/Guest.tsx
+msgid "Nothing is listed here right now."
 msgstr ""
 
 #: src/ShareIn.tsx
@@ -11333,9 +11472,14 @@ msgstr ""
 msgid "of, the, mm"
 msgstr ""
 
+#: src/GuestLinks.tsx
 #: src/Security.tsx
 #: src/Server.tsx
 msgid "Off"
+msgstr ""
+
+#: src/GuestLinks.tsx
+msgid "Off, the code stops working until you turn it on again. No need to print a new one."
 msgstr ""
 
 #: src/Connect.tsx
@@ -11370,6 +11514,7 @@ msgstr ""
 msgid "Older books without a barcode, by title and author or a photo — from Open Library"
 msgstr ""
 
+#: src/GuestLinks.tsx
 #: src/Life.tsx
 #: src/Security.tsx
 #: src/Server.tsx
@@ -11553,6 +11698,10 @@ msgstr ""
 msgid "One photo of a room: Ferret lists what's in it"
 msgstr ""
 
+#: src/GuestLinks.tsx
+msgid "One place, and everything inside it"
+msgstr ""
+
 #: src/Walkthrough.tsx
 msgid "One thing per photo. Keep going — they upload while you work."
 msgstr ""
@@ -11595,6 +11744,10 @@ msgstr ""
 
 #: src/Overview.tsx
 msgid "Only people's"
+msgstr ""
+
+#: src/GuestLinks.tsx
+msgid "Only the household's owner and admins can manage guest links."
 msgstr ""
 
 #: src/Heirs.tsx
@@ -12244,6 +12397,7 @@ msgstr ""
 msgid "Pick a household first."
 msgstr ""
 
+#: src/GuestLinks.tsx
 #: src/ImportHomeAssistant.tsx
 #: src/Tracking.tsx
 msgid "Pick a place"
@@ -12263,6 +12417,7 @@ msgstr ""
 
 #: src/Duplicates.tsx
 #: src/Everything.tsx
+#: src/GuestLinks.tsx
 msgid "Place"
 msgstr ""
 
@@ -12437,6 +12592,10 @@ msgstr ""
 msgid "Print"
 msgstr ""
 
+#: src/GuestLinks.tsx
+msgid "Print a guest code"
+msgstr ""
+
 #: src/Labels.tsx
 msgid "Print at <0>100% / Actual size</0> (not \"Fit to page\"), with no headers or footers. Try a plain page first and hold it against a label sheet to the light. If it's off, nudge it:"
 msgstr ""
@@ -12450,6 +12609,7 @@ msgid "Print or export"
 msgstr ""
 
 #: src/Gone.tsx
+#: src/GuestLinks.tsx
 #: src/Heirs.tsx
 #: src/Report.tsx
 #: src/Shared.tsx
@@ -12458,6 +12618,10 @@ msgstr ""
 
 #: src/Setup.tsx
 msgid "Print QR labels"
+msgstr ""
+
+#: src/GuestLinks.tsx
+msgid "Print…"
 msgstr ""
 
 #: src/Reading.tsx
@@ -12977,6 +13141,7 @@ msgstr ""
 
 #: src/Claims.tsx
 #: src/Collections.tsx
+#: src/GuestLinks.tsx
 #: src/Household.tsx
 #: src/ItemEditor.tsx
 #: src/Life.tsx
@@ -13201,6 +13366,7 @@ msgstr ""
 msgid "Remove your instructions from this prompt?"
 msgstr ""
 
+#: src/GuestLinks.tsx
 #: src/Server.tsx
 msgid "Remove…"
 msgstr ""
@@ -13576,6 +13742,7 @@ msgstr ""
 #: src/Catalog.tsx
 #: src/Claims.tsx
 #: src/Collections.tsx
+#: src/GuestLinks.tsx
 #: src/Household.tsx
 #: src/ItemEditor.tsx
 #: src/Life.tsx
@@ -13809,6 +13976,7 @@ msgstr ""
 msgid "Seals every photo, document and pairing code, and the backups."
 msgstr ""
 
+#: src/Guest.tsx
 #: src/Paperless.tsx
 #: src/Videos.tsx
 msgid "Search"
@@ -13966,6 +14134,10 @@ msgstr ""
 
 #: src/MusicScan.tsx
 msgid "See them there"
+msgstr ""
+
+#: src/GuestLinks.tsx
+msgid "See what guests see"
 msgstr ""
 
 #: src/Ebay.tsx
@@ -14317,12 +14489,21 @@ msgstr ""
 msgid "Show me where"
 msgstr ""
 
+#: src/Guest.tsx
 #: src/TidyNames.tsx
 msgid "Show more"
 msgstr ""
 
 #: src/History.tsx
 msgid "Show older"
+msgstr ""
+
+#: src/GuestLinks.tsx
+msgid "Show or change {name}"
+msgstr ""
+
+#: src/GuestLinks.tsx
+msgid "Show or change…"
 msgstr ""
 
 #: src/ItemPage.tsx
@@ -14352,6 +14533,10 @@ msgstr ""
 
 #: src/MaintenanceCalendar.tsx
 msgid "Show the whole month"
+msgstr ""
+
+#: src/GuestLinks.tsx
+msgid "Show to guests"
 msgstr ""
 
 #: src/Product.tsx
@@ -14525,8 +14710,16 @@ msgstr ""
 msgid "Single sign-on didn't work — try again, or sign in with your password."
 msgstr ""
 
+#: src/GuestLinks.tsx
+msgid "Size"
+msgstr ""
+
 #: src/Walkthrough.tsx
 msgid "Skip"
+msgstr ""
+
+#: src/GuestLinks.tsx
+msgid "Small — 2 in (5 cm) wide"
 msgstr ""
 
 #: src/Files.tsx
@@ -15245,6 +15438,10 @@ msgstr ""
 msgid "That file is over 20 MB — split it into smaller ones."
 msgstr ""
 
+#: src/GuestLinks.tsx
+msgid "That guest link was removed."
+msgstr ""
+
 #: src/lib/scan-place.ts
 msgid "That isn't a place's or a box's label."
 msgstr ""
@@ -15347,6 +15544,10 @@ msgstr ""
 
 #: src/Cards.tsx
 msgid "The card catalog can't be reached right now."
+msgstr ""
+
+#: src/GuestLinks.tsx
+msgid "The code opens {address}, the address you're using now. A guest's phone has to be able to reach it, so on a home network they need to be on your Wi-Fi."
 msgstr ""
 
 #: src/Server.tsx
@@ -16944,6 +17145,10 @@ msgstr ""
 msgid "What are you adding?"
 msgstr ""
 
+#: src/Guest.tsx
+msgid "What are you looking for?"
+msgstr ""
+
 #: src/Labels.tsx
 msgid "What did you stick it on?"
 msgstr ""
@@ -16979,6 +17184,10 @@ msgstr ""
 
 #: src/Maintenance.tsx
 msgid "What it says now, in {unit}"
+msgstr ""
+
+#: src/GuestLinks.tsx
+msgid "What it shows"
 msgstr ""
 
 #: src/Collections.tsx
