@@ -9,7 +9,7 @@ msgstr ""
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/ferret/app/sv/>\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"PO-Revision-Date: 2026-12-28 15:06+0000\n"
+"PO-Revision-Date: 2026-12-28 15:07+0000\n"
 
 #: src/Gone.tsx
 msgid " — for {amount}"
@@ -9430,104 +9430,110 @@ msgstr "Den avbröts."
 
 #: src/Invite.tsx
 msgid "It was declined."
-msgstr ""
+msgstr "Det avvisades."
 
 #: src/Gone.tsx
 msgid "It was stolen"
-msgstr ""
+msgstr "Det blev stulet"
 
 #: src/Household.tsx
 msgid "It works for two weeks, and only for that email address — copy or share it to send it another way too."
 msgstr ""
+"Det fungerar i två veckor och bara för den e-postadressen – kopiera eller "
+"dela det för att skicka det på annat sätt också."
 
 #: ../server/src/app.ts
 msgid "It works once, for 15 minutes."
-msgstr ""
+msgstr "Det fungerar en gång, i 15 minuter."
 
 #: ../server/src/jobs/unlock.ts
 msgid "It works once, for 30 minutes."
-msgstr ""
+msgstr "Det fungerar en gång, i 30 minuter."
 
 #: ../server/src/lib/invitation-email.ts
 msgid "It works until {until}, and only for {email}."
-msgstr ""
+msgstr "Det fungerar till {until} och bara för {email}."
 
 #: src/Loans.tsx
 msgid "It's {person}'s, so it isn't counted in your totals or the insurance report. Given back, it moves to Past things."
 msgstr ""
+"Det tillhör {person} och räknas därför inte med i dina summor eller "
+"försäkringsrapporten. När det lämnas tillbaka flyttas det till Tidigare "
+"saker."
 
 #: src/TimeZone.tsx
 msgid "It's {timeIn} there now."
-msgstr ""
+msgstr "Det har varit där i {timeIn} nu."
 
 #: src/App.tsx
 msgid "It's a box"
-msgstr ""
+msgstr "Det är en låda"
 
 #: src/QuickAdd.tsx
 msgid "It's a box (other things go in it)"
-msgstr ""
+msgstr "Det är en låda (andra saker läggs i den)"
 
 #: src/App.tsx
 msgid "It's a label — put it on something I have"
-msgstr ""
+msgstr "Det är en etikett – sätt den på något jag har"
 
 #: src/App.tsx
 msgid "It's a thing I have"
-msgstr ""
+msgstr "Det är en sak jag har"
 
 #: src/Invite.tsx
 msgid "It's already been accepted."
-msgstr ""
+msgstr "Det har redan godkänts."
 
 #: src/Loans.tsx
 msgid "It's back"
-msgstr ""
+msgstr "Det är tillbaka"
 
 #: src/Tracking.tsx
 msgid "It's lost"
-msgstr ""
+msgstr "Det är borta"
 
 #: src/Ebay.tsx
 msgid "It's on eBay now — open it there."
-msgstr ""
+msgstr "Det finns på eBay nu – öppna det där."
 
 #: src/Offline.tsx
 msgid "it's on several things — which?"
-msgstr ""
+msgstr "det finns på flera saker – vilka?"
 
 #: ../server/src/lib/alerts.ts
 msgid "It's on the shopping list."
-msgstr ""
+msgstr "Det finns på inköpslistan."
 
 #: src/Loans.tsx
 msgid "It's ours"
-msgstr ""
+msgstr "Det är vårt"
 
 #: src/Gone.tsx
 #: src/Loans.tsx
 msgid "It's ours now…"
-msgstr ""
+msgstr "Det är vårt nu …"
 
 #: src/lib/holidays.ts
 msgid "It's Tax Day"
-msgstr ""
+msgstr "Det är skattedagen"
 
 #: src/Kits.tsx
 msgid "It's there"
-msgstr ""
+msgstr "Det finns där"
 
 #: src/ReadingServers.tsx
 msgid "It's this book"
-msgstr ""
+msgstr "Det är den här boken"
 
 #: src/ItemEditor.tsx
 msgid "It's wherever the box is"
-msgstr ""
+msgstr "Det finns där lådan är"
 
 #: src/DeleteForGood.tsx
 msgid "It's your only household, so <0>your account is deleted too</0>, and you're signed out."
 msgstr ""
+"Det är ditt enda hushåll, så <0>även ditt konto raderas</0> och du loggas ut."
 
 #: src/ItemPage.tsx
 #: src/ItemSheet.tsx
@@ -9535,131 +9541,139 @@ msgstr ""
 #: src/Report.tsx
 #: src/ScanSession.tsx
 msgid "Item"
-msgstr ""
+msgstr "Sak"
 
 #: src/Report.tsx
 msgid "Items"
-msgstr ""
+msgstr "Saker"
 
 #: src/Templates.tsx
 msgid "Its {itemCount} things keep what's filled in."
-msgstr ""
+msgstr "Dess {itemCount} saker behåller ifyllda uppgifter."
 
 #: src/Collections.tsx
 msgid "its collection"
-msgstr ""
+msgstr "dess samling"
 
 #: src/Product.tsx
 msgid "Its cover — tap to add it"
-msgstr ""
+msgstr "Dess omslag – tryck för att lägga till det"
 
 #: ../server/src/lib/attention.ts
 msgid "Its deliveries kept failing — fix the address, then turn it on again"
 msgstr ""
+"Leveranserna misslyckades upprepade gånger – rätta adressen och aktivera dem "
+"igen"
 
 #: ../server/src/lib/attention.ts
 msgid "Its deliveries kept failing ({error}) — fix the address, then turn it on again"
 msgstr ""
+"Leveranserna misslyckades upprepade gånger ({error}) – rätta adressen och "
+"aktivera dem igen"
 
 #: src/ItemSheet.tsx
 msgid "Its details (what it is, where, what it cost) are always included."
 msgstr ""
+"Uppgifterna (vad det är, var det finns och vad det kostade) ingår alltid."
 
 #: src/PhotoAdd.tsx
 msgid "Its front, its label, its receipt — one new thing, read together"
-msgstr ""
+msgstr "Framsidan, etiketten, kvittot – en ny sak, inlästa tillsammans"
 
 #: src/ImportFerret.tsx
 msgid "Its history can only come along from a signed ZIP that hasn't changed."
 msgstr ""
+"Historiken kan bara följa med från en signerad ZIP-fil som inte har ändrats."
 
 #: src/ItemPage.tsx
 #: src/Life.tsx
 msgid "Its life"
-msgstr ""
+msgstr "Dess livslängd"
 
 #: src/Collections.tsx
 msgid "Its name"
-msgstr ""
+msgstr "Dess namn"
 
 #: src/Boxes.tsx
 msgid "Its own labels"
-msgstr ""
+msgstr "Dess egna etiketter"
 
 #: src/ImportHomeAssistant.tsx
 msgid "Its own property, “{name}”"
-msgstr ""
+msgstr "Dess egen egenskap, ”{name}”"
 
 #: src/App.tsx
 msgid "Its page then shows what the barcode finds, to apply what you want."
 msgstr ""
+"Sidan visar sedan vad streckkoden hittar, så att du kan tillämpa det du vill."
 
 #: src/Server.tsx
 msgid "Its password"
-msgstr ""
+msgstr "Dess lösenord"
 
 #: src/Pairing.tsx
 msgid "Its QR code, or the code as printed"
-msgstr ""
+msgstr "Dess QR-kod eller koden som den är tryckt"
 
 #: src/Stock.tsx
 msgid "its QR label ({code})"
-msgstr ""
+msgstr "dess QR-etikett ({code})"
 
 #: src/ImportHomeAssistant.tsx
 msgid "Its settings page"
-msgstr ""
+msgstr "Dess inställningssida"
 
 #: src/Paperless.tsx
 msgid "Its thing was deleted"
-msgstr ""
+msgstr "Dess sak raderades"
 
 #: src/PayOff.tsx
 msgid "Jewelry & watches"
-msgstr ""
+msgstr "Smycken och klockor"
 
 #: src/Setup.tsx
 msgid "Jewelry, electronics, the total — Ferret shows where you're over."
 msgstr ""
+"Smycken, elektronik, totalsumman – Ferret visar var du ligger över gränsen."
 
 #: src/Providers.tsx
 msgid "Jobs"
-msgstr ""
+msgstr "Jobb"
 
 #: ../server/src/lib/invitation-email.ts
 #: src/Household.tsx
 msgid "Join {household} on Ferret"
-msgstr ""
+msgstr "Gå med i {household} på Ferret"
 
 #: src/Household.tsx
 msgid "Join {household} on Ferret:"
-msgstr ""
+msgstr "Gå med i {household} på Ferret:"
 
 #: src/Invite.tsx
 msgid "Join {householdName}"
-msgstr ""
+msgstr "Gå med i {householdName}"
 
 #: src/App.tsx
 msgid "Join your household"
-msgstr ""
+msgstr "Gå med i ditt hushåll"
 
 #: src/ReadingServers.tsx
 msgid "Just added it there?"
-msgstr ""
+msgstr "Lade du just till det där?"
 
 #: src/ImportFerret.tsx
 msgid "Just its details"
-msgstr ""
+msgstr "Bara dess uppgifter"
 
 #: ../server/src/lib/attention.ts
 #: src/lib/last-scanned.ts
 #: src/Server.tsx
 msgid "just now"
-msgstr ""
+msgstr "just nu"
 
 #: src/Stock.tsx
 msgid "Just open it"
-msgstr ""
+msgstr "Öppna det bara"
 
 #: src/Boxes.tsx
 #: src/Collections.tsx
@@ -9685,157 +9699,163 @@ msgstr ""
 #: src/Walkthrough.tsx
 #: src/Webhooks.tsx
 msgid "Keep"
-msgstr ""
+msgstr "Behåll"
 
 #: ../server/src/lib/item-sheet.ts
 #: src/Stock.tsx
 msgid "Keep at least"
-msgstr ""
+msgstr "Behåll minst"
 
 #: src/Stock.tsx
 msgid "Keep at least {min}"
-msgstr ""
+msgstr "Behåll minst {min}"
 
 #: src/Stock.tsx
 msgid "Keep at least {min} — on the shopping list"
-msgstr ""
+msgstr "Behåll minst {min} – på inköpslistan"
 
 #: src/Offline.tsx
 msgid "Keep going: photos and scans wait on this phone and go up to {householdName} by themselves when there's signal again."
 msgstr ""
+"Fortsätt: foton och skanningar väntar på den här telefonen och skickas "
+"automatiskt till {householdName} när det finns signal igen."
 
 #: src/Gone.tsx
 #: src/Loans.tsx
 msgid "Keep it in my things"
-msgstr ""
+msgstr "Behåll den bland mina saker"
 
 #: src/Reminders.tsx
 msgid "Keep it private: anyone with the link can see your maintenance tasks. <0>Trouble adding it?</0>"
 msgstr ""
+"Håll det privat: alla med länken kan se dina underhållsuppgifter. <0>Problem "
+"med att lägga till det?</0>"
 
 #: src/Setup.tsx
 msgid "Keep receipts with them"
-msgstr ""
+msgstr "Behåll kvittona tillsammans med dem"
 
 #: src/Kits.tsx
 msgid "Keep the tag, stop using it as a kit?"
-msgstr ""
+msgstr "Behålla etiketten men sluta använda den som ett kit?"
 
 #: src/Providers.tsx
 msgid "Keep your plumber, electrician and HVAC company here — one tap to call, and a record of every job and what it cost."
 msgstr ""
+"Ha din rörmokare, elektriker och VVS-firma här – ring med ett tryck och "
+"spara en historik över varje jobb och dess kostnad."
 
 #: src/AttentionBell.tsx
 #: src/Overview.tsx
 msgid "Keeping track"
-msgstr ""
+msgstr "Hålla reda på"
 
 #: src/ItemEditor.tsx
 msgid "Kept in"
-msgstr ""
+msgstr "Förvaras i"
 
 #: src/Heirs.tsx
 msgid "Kept in {place}"
-msgstr ""
+msgstr "Förvaras i {place}"
 
 #: src/ItemEditor.tsx
 msgid "Kept in {place}."
-msgstr ""
+msgstr "Förvaras i {place}."
 
 #: src/Life.tsx
 msgid "Kept it, from {person}"
-msgstr ""
+msgstr "Behöll det från {person}"
 
 #: src/Offline.tsx
 msgid "Kept on this device: what you looked at last, as it was then."
-msgstr ""
+msgstr "Sparas på enheten: det du tittade på senast, som det såg ut då."
 
 #: src/Server.tsx
 msgid "Key file command"
-msgstr ""
+msgstr "Kommando för nyckelfil"
 
 #: src/Server.tsx
 msgid "Key file made {formatTime}, in"
-msgstr ""
+msgstr "Nyckelfilen skapades {formatTime}, i"
 
 #: ../server/src/lib/item-sheet.ts
 #: src/ImportFerret.tsx
 msgid "Key fingerprint: {fingerprint}"
-msgstr ""
+msgstr "Nyckelns fingeravtryck: {fingerprint}"
 
 #: src/Server.tsx
 msgid "Keys"
-msgstr ""
+msgstr "Nycklar"
 
 #: src/Usage.tsx
 msgid "Kilometres"
-msgstr ""
+msgstr "Kilometer"
 
 #: src/Places.tsx
 msgid "Kind"
-msgstr ""
+msgstr "Typ"
 
 #: src/Kits.tsx
 msgid "Kit"
-msgstr ""
+msgstr "Kit"
 
 #: src/Setup.tsx
 msgid "Kitchen, garage, shelves and closets inside them."
-msgstr ""
+msgstr "Kök, garage, hyllor och skåp i dem."
 
 #: src/Kits.tsx
 #: src/Nav.tsx
 msgid "Kits"
-msgstr ""
+msgstr "Kit"
 
 #: src/lib/last-scanned.ts
 msgid "Label"
-msgstr ""
+msgstr "Etikett"
 
 #: src/Links.tsx
 msgid "Label (optional)"
-msgstr ""
+msgstr "Etikett (valfritt)"
 
 #: src/Labels.tsx
 msgid "Label {code}"
-msgstr ""
+msgstr "Etikett {code}"
 
 #: src/Boxes.tsx
 msgid "Label {shown} — show, print or change"
-msgstr ""
+msgstr "Etikett {shown} – visa, skriv ut eller ändra"
 
 #: src/Labels.tsx
 msgid "Label height ({unit})"
-msgstr ""
+msgstr "Etiketthöjd ({unit})"
 
 #: src/Labels.tsx
 msgid "Label width ({unit})"
-msgstr ""
+msgstr "Etikettbredd ({unit})"
 
 #: src/Labels.tsx
 #: src/Setup.tsx
 msgid "Labels"
-msgstr ""
+msgstr "Etiketter"
 
 #: src/Boxes.tsx
 msgid "Labels · {name}"
-msgstr ""
+msgstr "Etiketter · {name}"
 
 #: src/Labels.tsx
 msgid "Labels across"
-msgstr ""
+msgstr "Etiketter i bredd"
 
 #: src/Labels.tsx
 msgid "Labels down"
-msgstr ""
+msgstr "Etiketter på höjden"
 
 #: src/lib/holidays.ts
 msgid "Land of the free, home of the well-organized."
-msgstr ""
+msgstr "De frias land, de välorganiserades hem."
 
 #: src/Providers.tsx
 msgid "Landscaper"
-msgstr ""
+msgstr "Trädgårdsskötare"
 
 #: src/Language.tsx
 msgid "Language"
@@ -9843,236 +9863,243 @@ msgstr "Språk"
 
 #: src/lib/words.ts
 msgid "laptop"
-msgstr ""
+msgstr "bärbar dator"
 
 #: src/Demo.tsx
 msgid "Last 30 days"
-msgstr ""
+msgstr "Senaste 30 dagarna"
 
 #: src/Demo.tsx
 msgid "Last 7 days"
-msgstr ""
+msgstr "Senaste 7 dagarna"
 
 #: src/Demo.tsx
 msgid "Last 90 days"
-msgstr ""
+msgstr "Senaste 90 dagarna"
 
 #: src/Server.tsx
 msgid "Last backup {when}"
-msgstr ""
+msgstr "Senaste säkerhetskopian {when}"
 
 #: src/Server.tsx
 msgid "Last backup failed: {when}"
-msgstr ""
+msgstr "Säkerhetskopiering misslyckades senast: {when}"
 
 #: src/Server.tsx
 msgid "Last backup: {when}"
-msgstr ""
+msgstr "Senaste säkerhetskopian: {when}"
 
 #: src/Everything.tsx
 msgid "Last changed"
-msgstr ""
+msgstr "Senast ändrad"
 
 #: src/Paperless.tsx
 msgid "Last checked"
-msgstr ""
+msgstr "Senast kontrollerad"
 
 #: src/Kits.tsx
 msgid "Last checked {when}"
-msgstr ""
+msgstr "Senast kontrollerad {when}"
 
 #: src/ItemPage.tsx
 msgid "last day"
-msgstr ""
+msgstr "sista dagen"
 
 #: ../server/src/lib/attention.ts
 #: src/Life.tsx
 msgid "Last day to return it"
-msgstr ""
+msgstr "Sista dagen att lämna tillbaka den"
 
 #: ../server/src/lib/attention.ts
 msgid "Last day to return it is tomorrow"
-msgstr ""
+msgstr "Sista dagen att lämna tillbaka den är i morgon"
 
 #: ../server/src/lib/item-sheet.ts
 msgid "Last done"
-msgstr ""
+msgstr "Senast utförd"
 
 #: src/Notifications.tsx
 msgid "Last reminder {formatDay}"
-msgstr ""
+msgstr "Senaste påminnelsen {formatDay}"
 
 #: src/Tracking.tsx
 msgid "Last reviewed {when}."
-msgstr ""
+msgstr "Senast granskad {when}."
 
 #: ../server/src/lib/item-sheet.ts
 #: src/Everything.tsx
 msgid "Last seen"
-msgstr ""
+msgstr "Senast sedd"
 
 #: src/Webhooks.tsx
 msgid "Last sent {when}"
-msgstr ""
+msgstr "Senast skickad {when}"
 
 #: src/Settings.tsx
 msgid "last used {date}"
-msgstr ""
+msgstr "senast använd {date}"
 
 #: src/ItemEditor.tsx
 msgid "Lasts (years)"
-msgstr ""
+msgstr "Håller i (år)"
 
 #: src/MaintenanceCalendar.tsx
 msgid "Later"
-msgstr ""
+msgstr "Senare"
 
 #: src/lib/words.ts
 msgid "lawn mower"
-msgstr ""
+msgstr "gräsklippare"
 
 #: src/Household.tsx
 msgid "Leave"
-msgstr ""
+msgstr "Lämna"
 
 #: src/Webhooks.tsx
 msgid "Leave blank to keep {host}"
-msgstr ""
+msgstr "Lämna tomt för att behålla {host}"
 
 #: src/Webhooks.tsx
 msgid "Leave blank to keep it"
-msgstr ""
+msgstr "Lämna tomt för att behålla det"
 
 #: src/Paperless.tsx
 msgid "Leave empty to keep the one saved"
-msgstr ""
+msgstr "Lämna tomt för att behålla det sparade värdet"
 
 #: src/Maintenance.tsx
 msgid "Leave empty:"
-msgstr ""
+msgstr "Lämna tomt:"
 
 #: src/ImportHomeAssistant.tsx
 msgid "Leave it out"
-msgstr ""
+msgstr "Lämna det utanför"
 
 #: src/ImportCsv.tsx
 msgid "Leave out"
-msgstr ""
+msgstr "Utelämna"
 
 #: src/ImportCsv.tsx
 msgid "Leave out things that cost less than"
-msgstr ""
+msgstr "Utelämna saker som kostar mindre än"
 
 #: src/QuickAdd.tsx
 msgid "Leave out: {label}"
-msgstr ""
+msgstr "Utelämna: {label}"
 
 #: src/Household.tsx
 msgid "Leave this household"
-msgstr ""
+msgstr "Lämna det här hushållet"
 
 #: src/Household.tsx
 msgid "Leave?"
-msgstr ""
+msgstr "Lämna?"
 
 #: src/lib/holidays.ts
 msgid "Leaves are falling; your rake is in the garage. Probably. Ask Ferret."
-msgstr ""
+msgstr "Löven faller och räfsan finns i garaget. Förmodligen. Fråga Ferret."
 
 #: src/Overview.tsx
 msgid "Left"
-msgstr ""
+msgstr "Vänster"
 
 #: src/Labels.tsx
 msgid "Left edge to first label ({unit})"
-msgstr ""
+msgstr "Vänster kant till första etiketten ({unit})"
 
 #: src/Collectibles.tsx
 msgid "LEGO set"
-msgstr ""
+msgstr "LEGO-set"
 
 #: src/Collectibles.tsx
 #: src/Nav.tsx
 #: src/Server.tsx
 msgid "LEGO sets"
-msgstr ""
+msgstr "LEGO-set"
 
 #: src/Loans.tsx
 msgid "Lend or borrow {itemName}"
-msgstr ""
+msgstr "Låna ut eller låna {itemName}"
 
 #: src/Loans.tsx
 msgid "Lend or borrow…"
-msgstr ""
+msgstr "Låna ut eller låna …"
 
 #: src/Loans.tsx
 msgid "Lend something from its page (Lend or borrow…) and it's listed here until it's back — with a reminder email to whoever has it, if you like."
 msgstr ""
+"Låna ut något från dess sida (Låna ut eller låna …), så listas det här tills "
+"det är tillbaka – med ett påminnelsemejl till den som har det om du vill."
 
 #: src/Loans.tsx
 msgid "Lending"
-msgstr ""
+msgstr "Utlåning"
 
 #: src/Automations.tsx
 msgid "Lending something without a due date gives it one, so you and the borrower get reminded. You can still clear it."
 msgstr ""
+"Om du lånar ut något utan återlämningsdatum får det ett, så att du och "
+"låntagaren blir påminda. Du kan fortfarande ta bort datumet."
 
 #: src/Everything.tsx
 msgid "Lent"
-msgstr ""
+msgstr "Utlånat"
 
 #: ../server/src/lib/alerts.ts
 msgid "Lent {name} to {person}"
-msgstr ""
+msgstr "Lånade ut {name} till {person}"
 
 #: src/AttentionBell.tsx
 #: src/Loans.tsx
 #: src/Nav.tsx
 msgid "Lent & borrowed"
-msgstr ""
+msgstr "Utlånat och lånat"
 
 #: ../server/src/lib/digest.ts
 #: ../server/src/lib/item-sheet.ts
 msgid "Lent and borrowed"
-msgstr ""
+msgstr "Utlånat och lånat"
 
 #: ../server/src/lib/digest.ts
 #: src/Loans.tsx
 msgid "Lent out"
-msgstr ""
+msgstr "Utlånat"
 
 #: src/Automations.tsx
 msgid "Lent things are due back"
-msgstr ""
+msgstr "Utlånade saker ska lämnas tillbaka"
 
 #: src/Everything.tsx
 #: src/Life.tsx
 msgid "Lent to {person}"
-msgstr ""
+msgstr "Utlånat till {person}"
 
 #: ../server/src/lib/item-sheet.ts
 msgid "Lent to {person} on {date}"
-msgstr ""
+msgstr "Utlånat till {person} den {date}"
 
 #: src/Product.tsx
 msgid "Less"
-msgstr ""
+msgstr "Mindre"
 
 #: ../server/src/lib/loans.ts
 msgid "Let {who} know"
-msgstr ""
+msgstr "Meddela {who}"
 
 #: src/AiFill.tsx
 msgid "Let AI fill in"
-msgstr ""
+msgstr "Låt AI fylla i"
 
 #: src/AiFill.tsx
 msgid "Let AI fill in, by default"
-msgstr ""
+msgstr "Låt AI fylla i som standard"
 
 #: src/Settings.tsx
 msgid "Let Claude (or your own scripts) look things up and keep {householdName}'s inventory up to date. A key only works for this household, and you can revoke it any time."
 msgstr ""
+"Låt Claude (eller dina egna skript) slå upp saker och hålla inventariet för "
+"{householdName} uppdaterat. En nyckel fungerar bara för detta hushåll och du "
+"kan återkalla den när som helst."
 
 #: src/Connect.tsx
 msgid "Let it add and change things"
