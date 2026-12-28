@@ -9,7 +9,7 @@ msgstr ""
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/ferret/app/sv/>\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"PO-Revision-Date: 2026-12-28 14:49+0000\n"
+"PO-Revision-Date: 2026-12-28 14:51+0000\n"
 
 #: src/Gone.tsx
 msgid " — for {amount}"
@@ -3217,141 +3217,143 @@ msgstr "Lägg till en länk"
 #: src/ItemMenu.tsx
 #: src/Life.tsx
 msgid "Add a note"
-msgstr ""
+msgstr "Lägg till en anteckning"
 
 #: src/Parts.tsx
 msgid "Add a part"
-msgstr ""
+msgstr "Lägg till en del"
 
 #: src/Parts.tsx
 msgid "Add a part for {name}"
-msgstr ""
+msgstr "Lägg till en del till {name}"
 
 #: src/Security.tsx
 msgid "Add a passkey"
-msgstr ""
+msgstr "Lägg till en säkerhetsnyckel"
 
 #: src/Places.tsx
 msgid "Add a place in {parentName}"
-msgstr ""
+msgstr "Lägg till en plats i {parentName}"
 
 #: src/Places.tsx
 msgid "Add a place inside {name}"
-msgstr ""
+msgstr "Lägg till en plats inuti {name}"
 
 #: src/Places.tsx
 msgid "Add a property"
-msgstr ""
+msgstr "Lägg till en fastighet"
 
 #: src/Providers.tsx
 msgid "Add a provider"
-msgstr ""
+msgstr "Lägg till en leverantör"
 
 #: src/Places.tsx
 msgid "Add a room"
-msgstr ""
+msgstr "Lägg till ett rum"
 
 #: src/Places.tsx
 msgid "Add a room to {name}"
-msgstr ""
+msgstr "Lägg till ett rum i {name}"
 
 #: src/BulkEdit.tsx
 #: src/ItemPage.tsx
 msgid "Add a tag"
-msgstr ""
+msgstr "Lägg till en etikett"
 
 #: src/Maintenance.tsx
 msgid "Add a task"
-msgstr ""
+msgstr "Lägg till en uppgift"
 
 #: src/Videos.tsx
 msgid "Add a video"
-msgstr ""
+msgstr "Lägg till en video"
 
 #: src/ItemPage.tsx
 msgid "Add a warranty"
-msgstr ""
+msgstr "Lägg till en garanti"
 
 #: src/Webhooks.tsx
 msgid "Add a webhook"
-msgstr ""
+msgstr "Lägg till en webbhook"
 
 #: src/Notifications.tsx
 msgid "Add an app"
-msgstr ""
+msgstr "Lägg till en app"
 
 #: src/App.tsx
 msgid "Add an item…"
-msgstr ""
+msgstr "Lägg till ett objekt…"
 
 #: src/Connect.tsx
 msgid "Add and change things there, but not remove them"
-msgstr ""
+msgstr "Lägg till och ändra saker där, men ta inte bort dem"
 
 #: src/Settings.tsx
 msgid "Add and change, no removing"
-msgstr ""
+msgstr "Lägg till och ändra, utan att ta bort"
 
 #: src/Notifications.tsx
 msgid "Add and send a test"
-msgstr ""
+msgstr "Lägg till och skicka ett test"
 
 #: src/ItemPage.tsx
 msgid "Add another"
-msgstr ""
+msgstr "Lägg till en till"
 
 #: src/ItemEditor.tsx
 msgid "Add another {name}"
-msgstr ""
+msgstr "Lägg till ytterligare en {name}"
 
 #: src/Collections.tsx
 msgid "Add another after this one"
-msgstr ""
+msgstr "Lägg till en till efter denna"
 
 #: src/ItemMenu.tsx
 msgid "Add another like this"
-msgstr ""
+msgstr "Lägg till en till som denna"
 
 #: src/PayOff.tsx
 msgid "Add another limit"
-msgstr ""
+msgstr "Lägg till ytterligare en gräns"
 
 #: src/Offline.tsx
 #: src/ScanSession.tsx
 msgid "Add as a separate item"
-msgstr ""
+msgstr "Lägg till som ett separat objekt"
 
 #: src/Catalog.tsx
 msgid "Add category"
-msgstr ""
+msgstr "Lägg till kategori"
 
 #: src/Setup.tsx
 msgid "Add common house tasks"
-msgstr ""
+msgstr "Lägg till vanliga hushållsuppgifter"
 
 #: src/MusicScan.tsx
 msgid "Add each album's cover as its photo"
-msgstr ""
+msgstr "Lägg till varje albums omslag som dess foto"
 
 #: ../server/src/lib/attention.ts
 msgid "Add each as a new thing, or attach it to one"
-msgstr ""
+msgstr "Lägg till varje som en ny sak eller bifoga den till en befintlig"
 
 #: src/CardScan.tsx
 msgid "Add each card's picture as its photo"
-msgstr ""
+msgstr "Lägg till varje korts bild som dess foto"
 
 #: src/Setup.tsx
 msgid "Add each one — then Read a label in its Edit, with a photo of the rating plate, fills in the model and serial."
 msgstr ""
+"Lägg till varje sak. Läs sedan en etikett under Redigera med ett foto av "
+"märkskylten för att fylla i modell och serienummer."
 
 #: src/FromWeb.tsx
 msgid "Add from a web address"
-msgstr ""
+msgstr "Lägg till från en webbadress"
 
 #: src/PhotoAdd.tsx
 msgid "Add from photos"
-msgstr ""
+msgstr "Lägg till från foton"
 
 #: src/App.tsx
 #: src/Collections.tsx
@@ -3360,363 +3362,397 @@ msgstr ""
 #: src/Server.tsx
 #: src/ShareIn.tsx
 msgid "Add it"
-msgstr ""
+msgstr "Lägg till den"
 
 #: src/Offline.tsx
 msgid "Add it as a new thing"
-msgstr ""
+msgstr "Lägg till den som en ny sak"
 
 #: src/Reminders.tsx
 msgid "Add it to Apple Calendar on this Mac:"
-msgstr ""
+msgstr "Lägg till den i Apple Kalender på denna Mac:"
 
 #: src/Graded.tsx
 msgid "Add its certificate"
-msgstr ""
+msgstr "Lägg till dess certifikat"
 
 #: src/Setup.tsx
 msgid "Add its rooms"
-msgstr ""
+msgstr "Lägg till dess rum"
 
 #: src/Stock.tsx
 msgid "Add one {name}"
-msgstr ""
+msgstr "Lägg till en {name}"
 
 #: src/WarrantyList.tsx
 msgid "Add one from a thing's page, under Warranties. Upload a receipt or warranty card and Ferret suggests the dates for you."
 msgstr ""
+"Lägg till en från en saks sida under Garantier. Ladda upp ett kvitto eller "
+"garantikort så föreslår Ferret datumen."
 
 #: src/ItemPage.tsx
 msgid "Add or remove tags"
-msgstr ""
+msgstr "Lägg till eller ta bort etiketter"
 
 #: src/Parts.tsx
 msgid "Add part"
-msgstr ""
+msgstr "Lägg till del"
 
 #: src/ItemPage.tsx
 msgid "Add photos and documents"
-msgstr ""
+msgstr "Lägg till foton och dokument"
 
 #: src/ItemPage.tsx
 msgid "Add photos or documents"
-msgstr ""
+msgstr "Lägg till foton eller dokument"
 
 #: src/Places.tsx
 msgid "Add property"
-msgstr ""
+msgstr "Lägg till fastighet"
 
 #: src/Providers.tsx
 msgid "Add provider"
-msgstr ""
+msgstr "Lägg till leverantör"
 
 #: src/Nav.tsx
 msgid "Add something"
-msgstr ""
+msgstr "Lägg till något"
 
 #: src/Nav.tsx
 msgid "Add something to {place}"
-msgstr ""
+msgstr "Lägg till något i {place}"
 
 #: src/Catalog.tsx
 msgid "Add starter categories"
-msgstr ""
+msgstr "Lägg till startkategorier"
 
 #: src/Templates.tsx
 msgid "Add starter templates"
-msgstr ""
+msgstr "Lägg till startmallar"
 
 #: src/Catalog.tsx
 msgid "Add tags with the + beside an item's tags, or while editing it. Tap one to see everything with it and what it's worth. (For coins, cards and the like, with a want list, start a <0>collection</0>"
 msgstr ""
+"Lägg till etiketter med + bredvid ett objekts etiketter eller när du "
+"redigerar det. Tryck på en etikett för att se allt som har den och vad det "
+"är värt. (För mynt, kort och liknande med en önskelista, börja med en <0>"
+"samling</0>"
 
 #: src/Maintenance.tsx
 msgid "Add task"
-msgstr ""
+msgstr "Lägg till uppgift"
 
 #: src/Overview.tsx
 #: src/StarterTasks.tsx
 msgid "Add tasks"
-msgstr ""
+msgstr "Lägg till uppgifter"
 
 #: src/Templates.tsx
 msgid "Add template"
-msgstr ""
+msgstr "Lägg till mall"
 
 #: src/Cards.tsx
 msgid "Add the card's picture"
-msgstr ""
+msgstr "Lägg till kortets bild"
 
 #: src/Collectibles.tsx
 msgid "Add the catalog's picture"
-msgstr ""
+msgstr "Lägg till katalogens bild"
 
 #: src/CollectibleScan.tsx
 msgid "Add the catalog's picture as each one's photo"
-msgstr ""
+msgstr "Lägg till katalogens bild som foto för varje sak"
 
 #: src/Files.tsx
 msgid "Add the invoice or photos"
-msgstr ""
+msgstr "Lägg till fakturan eller foton"
 
 #: src/Suggestions.tsx
 msgid "Add the purchase date to work out when it ends."
-msgstr ""
+msgstr "Lägg till inköpsdatumet för att beräkna när det löper ut."
 
 #: src/App.tsx
 msgid "Add them under <0>Places</0>"
-msgstr ""
+msgstr "Lägg till dem under <0>Platser</0>"
 
 #: src/Nav.tsx
 msgid "Add things"
-msgstr ""
+msgstr "Lägg till saker"
 
 #: src/RoomScan.tsx
 msgid "Add this"
-msgstr ""
+msgstr "Lägg till detta"
 
 #: src/Boxes.tsx
 #: src/Collections.tsx
 #: src/ShareIn.tsx
 msgid "Add to {name}"
-msgstr ""
+msgstr "Lägg till i {name}"
 
 #: src/App.tsx
 #: src/Boxes.tsx
 msgid "Add to {name}…"
-msgstr ""
+msgstr "Lägg till i {name}…"
 
 #: src/Nav.tsx
 msgid "Add to {place}"
-msgstr ""
+msgstr "Lägg till i {place}"
 
 #: src/App.tsx
 msgid "Add to {tag}…"
-msgstr ""
+msgstr "Lägg till i {tag}…"
 
 #: src/Links.tsx
 #: src/Parts.tsx
 #: src/Shopping.tsx
 msgid "Add to Amazon cart"
-msgstr ""
+msgstr "Lägg till i Amazon-kundvagnen"
 
 #: src/Reminders.tsx
 msgid "Add to Calendar"
-msgstr ""
+msgstr "Lägg till i Kalender"
 
 #: src/Install.tsx
 msgid "Add to Home Screen"
-msgstr ""
+msgstr "Lägg till på hemskärmen"
 
 #: src/Setup.tsx
 #: src/ShareIn.tsx
 msgid "Add to it"
-msgstr ""
+msgstr "Lägg till i den"
 
 #: src/Collections.tsx
 msgid "Add to the want list"
-msgstr ""
+msgstr "Lägg till på önskelistan"
 
 #: src/Suggestions.tsx
 msgid "Add warranty: {display}"
-msgstr ""
+msgstr "Lägg till garanti: {display}"
 
 #: src/Setup.tsx
 msgid "Add your appliances"
-msgstr ""
+msgstr "Lägg till dina apparater"
 
 #: src/Setup.tsx
 msgid "Add your first things"
-msgstr ""
+msgstr "Lägg till dina första saker"
 
 #: src/Browse.tsx
 #: src/Places.tsx
 #: src/Setup.tsx
 msgid "Add your home"
-msgstr ""
+msgstr "Lägg till ditt hem"
 
 #: src/Browse.tsx
 msgid "Add your home and its rooms, then browse your things room by room."
 msgstr ""
+"Lägg till ditt hem och dess rum och bläddra sedan bland dina saker rum för "
+"rum."
 
 #: src/Places.tsx
 msgid "Add your home first, then its rooms, closets and shelves — so \"where's the drill?\" has an answer."
 msgstr ""
+"Lägg först till ditt hem och sedan dess rum, garderober och hyllor, så får "
+"frågan ”var är borrmaskinen?” ett svar."
 
 #: src/Prompts.tsx
 msgid "Add your own instructions to the end of what Ferret asks its AI models — for example \"For video games, the brand is the publisher\". Ferret's own instructions stay, and improvements to them still arrive with updates. Instructions that fight Ferret's can make AI worse for every household on this server; reset them if answers look odd."
 msgstr ""
+"Lägg till egna instruktioner sist i det Ferret frågar sina AI-modeller, till "
+"exempel ”För videospel är varumärket utgivaren”. Ferrets egna instruktioner "
+"finns kvar och förbättras fortfarande vid uppdateringar. Instruktioner som "
+"motverkar Ferrets kan försämra AI:n för alla hushåll på servern. Återställ "
+"dem om svaren ser konstiga ut."
 
 #: src/PayOff.tsx
 #: src/Setup.tsx
 msgid "Add your policy's limits"
-msgstr ""
+msgstr "Lägg till försäkringens ersättningsgränser"
 
 #: src/Connect.tsx
 msgid "Add, change and remove things there"
-msgstr ""
+msgstr "Lägg till, ändra och ta bort saker där"
 
 #: ../server/src/lib/item-sheet.ts
 #: src/Security.tsx
 #: src/Videos.tsx
 #: src/Walkthrough.tsx
 msgid "Added"
-msgstr ""
+msgstr "Tillagd"
 
 #. placeholder {0}: done[0]!.name
 #: src/Inbox.tsx
 msgid "Added {0}."
-msgstr ""
+msgstr "Tillagd {0}."
 
 #: src/Collections.tsx
 msgid "Added {added}"
-msgstr ""
+msgstr "Tillagd {added}"
 
 #: src/Offline.tsx
 msgid "Added {step}"
-msgstr ""
+msgstr "Tillagd {step}"
 
 #: src/ItemPage.tsx
 msgid "Added {when}"
-msgstr ""
+msgstr "Tillagd {when}"
 
 #: src/Replacements.tsx
 msgid "added {year}"
-msgstr ""
+msgstr "tillagd {year}"
 
 #: src/Prompts.tsx
 msgid "Added after the built-in prompt, in the language you write them in (English works best)."
 msgstr ""
+"Läggs till efter den inbyggda prompten, på språket du skriver dem på "
+"(engelska fungerar bäst)."
 
 #. placeholder {0}: d.item.name
 #: src/Paperless.tsx
 msgid "Added as {0}"
-msgstr ""
+msgstr "Tillagd som {0}"
 
 #: src/lib/origin.ts
 msgid "Added by a script"
-msgstr ""
+msgstr "Tillagd av ett skript"
 
 #: src/lib/origin.ts
 msgid "Added by Claude"
-msgstr ""
+msgstr "Tillagd av Claude"
 
 #: src/lib/origin.ts
 msgid "Added by scanning"
-msgstr ""
+msgstr "Tillagd genom skanning"
 
 #: src/lib/origin.ts
 msgid "Added from a collector catalog"
-msgstr ""
+msgstr "Tillagd från en samlarkatalog"
 
 #: ../server/src/lib/attention.ts
 msgid "Added from a photo — confirm what it is"
-msgstr ""
+msgstr "Tillagd från ett foto – bekräfta vad det är"
 
 #: ../server/src/lib/attention.ts
 msgid "Added from a photo, still being read"
-msgstr ""
+msgstr "Tillagd från ett foto, läses fortfarande in"
 
 #: src/lib/origin.ts
 msgid "Added from a QR label"
-msgstr ""
+msgstr "Tillagd från en QR-etikett"
 
 #: src/lib/origin.ts
 msgid "Added from a receipt"
-msgstr ""
+msgstr "Tillagd från ett kvitto"
 
 #: src/lib/origin.ts
 msgid "Added from Paperless"
-msgstr ""
+msgstr "Tillagd från Paperless"
 
 #: src/lib/origin.ts
 msgid "Added from photos"
-msgstr ""
+msgstr "Tillagd från foton"
 
 #: src/lib/origin.ts
 msgid "Added on a walkthrough"
-msgstr ""
+msgstr "Tillagd vid en genomgång"
 
 #: src/Parts.tsx
 msgid "Added parts start at none on hand, on the shopping list until you buy some."
 msgstr ""
+"Nya delar börjar med noll i lager och finns på inköpslistan tills du köper "
+"några."
 
 #. placeholder {0}: done.item.name
 #: src/Paperless.tsx
 msgid "Added to {0}, with its file."
-msgstr ""
+msgstr "Tillagd i {0} med sin fil."
 
 #: src/Life.tsx
 msgid "Added to Ferret"
-msgstr ""
+msgstr "Tillagd i Ferret"
 
 #: src/Walkthrough.tsx
 msgid "Added to the thing before it"
-msgstr ""
+msgstr "Tillagd till saken före den"
 
 #: src/lib/origin.ts
 msgid "Added with Scan cards"
-msgstr ""
+msgstr "Tillagd med Skanna kort"
 
 #: src/ShareIn.tsx
 msgid "Added, but some files didn't go up:"
-msgstr ""
+msgstr "Tillagd, men vissa filer kunde inte laddas upp:"
 
 #: src/PhotoAdd.tsx
 msgid "Adding {number} of {total}…"
-msgstr ""
+msgstr "Lägger till {number} av {total}…"
 
 #: src/RoomScan.tsx
 msgid "Adding photos ({number} of {total})…"
-msgstr ""
+msgstr "Lägger till foton ({number} av {total})…"
 
 #: src/RoomScan.tsx
 msgid "Adding them…"
-msgstr ""
+msgstr "Lägger till dem…"
 
 #: src/PhotoAdd.tsx
 msgid "Adding…"
-msgstr ""
+msgstr "Lägger till…"
 
 #: src/Paperless.tsx
 #: src/Providers.tsx
 #: src/ReadingServers.tsx
 #: src/Webhooks.tsx
 msgid "Address"
-msgstr ""
+msgstr "Adress"
 
 #: src/FromWeb.tsx
 msgid "Address of a photo or PDF"
-msgstr ""
+msgstr "Adress till ett foto eller en PDF"
 
 #: src/Server.tsx
 msgid "Adds \"Scan cards\" to + Add: Pokémon cards are looked up on TCGdex (tcgdex.dev) and Magic cards on Scryfall (scryfall.com) — the card, its picture and today's market price. Free, with no allowance. Only what's printed on a card (its name, number and set) is sent; reading a photo of one uses this server's vision model and counts as an AI action."
 msgstr ""
+"Lägger till ”Skanna kort” under + Lägg till. Pokémon-kort slås upp hos "
+"TCGdex (tcgdex.dev) och Magic-kort hos Scryfall (scryfall.com), med kortets "
+"bild och dagens marknadspris. Gratis, utan kvot. Endast det som står på "
+"kortet (namn, nummer och utgåva) skickas. Fotoläsning använder serverns "
+"bildmodell och räknas som en AI-åtgärd."
 
 #: src/Server.tsx
 msgid "Adds \"Scan music\" to + Add: scan a shelf of CDs or records one after another, and each barcode is asked of MusicBrainz (musicbrainz.org) for the album, artist, format, year and cover — once for the whole server, free, and not counted against any lookup allowance. Only the barcode is sent."
 msgstr ""
+"Lägger till ”Skanna musik” under + Lägg till. Skanna en hylla med cd-skivor "
+"eller skivor en i taget. Varje streckkod slås upp hos MusicBrainz "
+"(musicbrainz.org) för album, artist, format, år och omslag. Det sker en gång "
+"för hela servern, gratis och utan att räknas mot sökkvoten. Endast "
+"streckkoden skickas."
 
 #: src/Household.tsx
 msgid "Adds and changes things"
-msgstr ""
+msgstr "Lägger till och ändrar saker"
 
 #: src/Household.tsx
 msgid "Adds and changes things, invites and manages people"
-msgstr ""
+msgstr "Lägger till och ändrar saker samt bjuder in och hanterar personer"
 
 #: src/Server.tsx
 msgid "Adds LEGO sets, coins, comics, movies and TV shows, video games, and records to + Add, looked up with their pictures and details — and coins' prices by grade. Each catalog needs a free key from an account there: paste it here and that catalog is on. Only the words people search for are sent; reading a photo uses this server's vision model and counts as an AI action."
 msgstr ""
+"Lägger till Lego-set, mynt, serietidningar, filmer och tv-serier, tv-spel "
+"och skivor under + Lägg till, med bilder och uppgifter samt myntpriser efter "
+"skick. Varje katalog kräver en gratis nyckel från ett konto där. Klistra in "
+"den här för att aktivera katalogen. Endast sökorden skickas. Fotoläsning "
+"använder serverns bildmodell och räknas som en AI-åtgärd."
 
 #: src/Household.tsx
 msgid "Admin"
-msgstr ""
+msgstr "Administration"
 
 #: src/Overview.tsx
 #: src/Prompts.tsx
 msgid "Advanced"
-msgstr ""
+msgstr "Avancerat"
 
 #: src/AiFill.tsx
 #: src/Server.tsx
@@ -3725,125 +3761,138 @@ msgstr ""
 
 #: src/PlanUsage.tsx
 msgid "AI actions"
-msgstr ""
+msgstr "AI-åtgärder"
 
 #: src/Demo.tsx
 msgid "AI calls today"
-msgstr ""
+msgstr "AI-anrop i dag"
 
 #: src/ToConfirm.tsx
 msgid "AI can estimate what each would cost to replace new, from what it is — up to 50 at a time. Each waits here for you to use or not."
 msgstr ""
+"AI kan uppskatta vad varje sak skulle kosta att ersätta med en ny, utifrån "
+"vad den är, upp till 50 åt gången. Varje förslag väntar här på att du ska "
+"välja om du vill använda det."
 
 #: src/ReadLabel.tsx
 msgid "AI fills in what it can read: brand, model, serial number, price…"
 msgstr ""
+"AI fyller i det den kan läsa av, till exempel varumärke, modell, serienummer "
+"och pris."
 
 #: src/Prompts.tsx
 msgid "AI prompts"
-msgstr ""
+msgstr "AI-promptar"
 
 #: src/Server.tsx
 msgid "AI prompts with your own extra instructions (AI prompts, below) — if AI answers look odd, try without them."
 msgstr ""
+"AI-promptar med dina egna extra instruktioner (se AI-promptar nedan). Om AI-"
+"svaren ser konstiga ut, prova utan dem."
 
 #: src/ImportCsv.tsx
 msgid "AI: {category}"
-msgstr ""
+msgstr "AI: {category}"
 
 #: src/ImportCsv.tsx
 msgid "AI: probably a consumable"
-msgstr ""
+msgstr "AI: troligen en förbrukningsvara"
 
 #: src/lib/words.ts
 msgid "air conditioner"
-msgstr ""
+msgstr "luftkonditionering"
 
 #: src/lib/words.ts
 msgid "air purifier"
-msgstr ""
+msgstr "luftrenare"
 
 #: src/MusicScan.tsx
 msgid "Album and artist"
-msgstr ""
+msgstr "Album och artist"
 
 #: src/Series.tsx
 msgid "All ({count})"
-msgstr ""
+msgstr "Alla ({count})"
 
 #: src/Usage.tsx
 msgid "All {count} readings"
-msgstr ""
+msgstr "Alla {count} avläsningar"
 
 #: src/AttentionBell.tsx
 msgid "All caught up"
-msgstr ""
+msgstr "Allt är uppdaterat"
 
 #: src/Overview.tsx
 msgid "All collections"
-msgstr ""
+msgstr "Alla samlingar"
 
 #: src/Currency.tsx
 msgid "All currencies"
-msgstr ""
+msgstr "Alla valutor"
 
 #: src/App.tsx
 #: src/Everything.tsx
 msgid "All done — nothing is missing that."
-msgstr ""
+msgstr "Allt klart – inget saknas."
 
 #: src/MaintenanceCalendar.tsx
 msgid "All of {fmt}"
-msgstr ""
+msgstr "Allt i {fmt}"
 
 #: src/DataExport.tsx
 msgid "All of {householdName}'s data and files in one ZIP that opens without Ferret: every item with its warranties, claims and maintenance history (<0>ferret.json</0>), a spreadsheet (<1>items.csv</1>), and every photo and document."
 msgstr ""
+"Alla data och filer för {householdName} i en ZIP-fil som kan öppnas utan "
+"Ferret. Varje objekt med sina garantier, anspråk och underhållshistorik (<0>"
+"ferret.json</0>), ett kalkylblad (<1>items.csv</1>) samt alla foton och "
+"dokument."
 
 #: src/PhotoAdd.tsx
 msgid "All of one thing"
-msgstr ""
+msgstr "Alla av samma sak"
 
 #: src/Report.tsx
 msgid "All properties"
-msgstr ""
+msgstr "Alla fastigheter"
 
 #: src/Overview.tsx
 msgid "All set"
-msgstr ""
+msgstr "Allt klart"
 
 #: src/Overview.tsx
 msgid "All warranties"
-msgstr ""
+msgstr "Alla garantier"
 
 #: src/Connect.tsx
 msgid "Allow"
-msgstr ""
+msgstr "Tillåt"
 
 #: ../server/src/lib/loans.ts
 msgid "Already given it back, or don't want these reminders? Let {who} know:"
 msgstr ""
+"Har du redan lämnat tillbaka den eller vill du slippa påminnelserna? Meddela "
+"{who} på det."
 
 #: src/ImportCsv.tsx
 msgid "already in Ferret"
-msgstr ""
+msgstr "finns redan i Ferret"
 
 #: src/MoveHere.tsx
 msgid "Already in Ferret"
-msgstr ""
+msgstr "Finns redan i Ferret"
 
 #. placeholder {0}: already(r)!.name
 #: src/ReceiptLines.tsx
 msgid "Already in Ferret: <0>{0}</0>"
-msgstr ""
+msgstr "Finns redan i Ferret: <0>{0}</0>"
 
 #: src/Inbox.tsx
 msgid "Already in Ferret?"
-msgstr ""
+msgstr "Finns redan i Ferret?"
 
 #: src/Listing.tsx
 msgid "Already listed:"
-msgstr ""
+msgstr "Redan listad:"
 
 #: src/ReadingServers.tsx
 msgid "Already on {server} as a comic"
