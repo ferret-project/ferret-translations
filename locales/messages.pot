@@ -11329,6 +11329,10 @@ msgstr ""
 msgid "Odometer"
 msgstr ""
 
+#: src/Automations.tsx
+msgid "of, the, mm"
+msgstr ""
+
 #: src/Security.tsx
 #: src/Server.tsx
 msgid "Off"
@@ -13567,6 +13571,7 @@ msgstr ""
 msgid "Same engine as the VIN"
 msgstr ""
 
+#: src/Automations.tsx
 #: src/BulkEdit.tsx
 #: src/Catalog.tsx
 #: src/Claims.tsx
@@ -14080,6 +14085,10 @@ msgstr ""
 
 #: ../server/src/lib/loans.ts
 msgid "Sent by Ferret, {who}'s home inventory."
+msgstr ""
+
+#: src/Automations.tsx
+msgid "Separate them with commas. Suggestions and Tidy names leave these words alone; a phone's keyboard may still capitalize them as you type."
 msgstr ""
 
 #: src/Everything.tsx
@@ -17399,6 +17408,10 @@ msgstr ""
 
 #: src/Setup.tsx
 msgid "Without a value"
+msgstr ""
+
+#: src/Automations.tsx
+msgid "Words to leave as typed"
 msgstr ""
 
 #: src/Currency.tsx
