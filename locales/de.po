@@ -2741,6 +2741,10 @@ msgstr ""
 msgid "A collection"
 msgstr ""
 
+#: src/GuestLinks.tsx
+msgid "A collection, wherever its things are"
+msgstr ""
+
 #: src/lib/holidays.ts
 msgid ""
 "A day of service. Coats, blankets and canned food you don't use could warm "
@@ -2963,9 +2967,10 @@ msgstr ""
 
 #: src/GuestLinks.tsx
 msgid ""
-"A QR code for a cabinet, a box or a room: a guest scans it and sees what's "
-"in there, without an account. They see names, photos and where things are, "
-"nothing else."
+"A QR code or link for a room, a cabinet, a box or a collection: a guest "
+"opens it and sees what's in there, without an account. They see names, "
+"photos and where things are, and only the other details you pick for a "
+"collection."
 msgstr ""
 
 #: src/Server.tsx
@@ -4687,9 +4692,9 @@ msgid "Boxes and storage"
 msgstr ""
 
 #: ../server/src/lib/item-sheet.ts src/AiFill.tsx src/App.tsx
-#: src/Duplicates.tsx src/Everything.tsx src/Inbox.tsx src/ItemEditor.tsx
-#: src/Offline.tsx src/Product.tsx src/QuickAdd.tsx src/Suggestions.tsx
-#: src/Walkthrough.tsx
+#: src/Duplicates.tsx src/Everything.tsx src/GuestLinks.tsx src/Inbox.tsx
+#: src/ItemEditor.tsx src/Offline.tsx src/Product.tsx src/QuickAdd.tsx
+#: src/Suggestions.tsx src/Walkthrough.tsx
 msgid "Brand"
 msgstr ""
 
@@ -5395,7 +5400,7 @@ msgid "Collapse"
 msgstr ""
 
 #: src/CardScan.tsx src/CollectibleScan.tsx src/Collections.tsx
-#: src/Overview.tsx
+#: src/GuestLinks.tsx src/Overview.tsx
 msgid "Collection"
 msgstr ""
 
@@ -8166,6 +8171,14 @@ msgid "Guest links leave it out, and what's inside it if it's a box."
 msgstr ""
 
 #: src/GuestLinks.tsx
+msgid "Guests also see"
+msgstr ""
+
+#: src/GuestLinks.tsx
+msgid "Guests can see this collection:"
+msgstr ""
+
+#: src/GuestLinks.tsx
 msgid "Guests can see this:"
 msgstr ""
 
@@ -8493,8 +8506,9 @@ msgstr ""
 msgid "How far:"
 msgstr ""
 
-#: src/CardScan.tsx src/CollectibleScan.tsx src/Collections.tsx src/Labels.tsx
-#: src/Maintenance.tsx src/Offline.tsx src/ReceiptLines.tsx src/RoomScan.tsx
+#: src/CardScan.tsx src/CollectibleScan.tsx src/Collections.tsx
+#: src/GuestLinks.tsx src/Labels.tsx src/Maintenance.tsx src/Offline.tsx
+#: src/ReceiptLines.tsx src/RoomScan.tsx
 msgid "How many"
 msgstr ""
 
@@ -9348,10 +9362,6 @@ msgstr ""
 msgid "Its password"
 msgstr ""
 
-#: src/GuestLinks.tsx
-msgid "Its place or box was removed, so it shows nothing"
-msgstr ""
-
 #: src/Pairing.tsx
 msgid "Its QR code, or the code as printed"
 msgstr ""
@@ -10164,9 +10174,9 @@ msgstr ""
 
 #: src/GuestLinks.tsx
 msgid ""
-"Makes a QR code to print. Anyone who scans it sees what's in there: names, "
-"photos and where things are. Not values, notes, serial numbers or files, and "
-"they can't change anything."
+"Makes a QR code to print and a link to send. Anyone who opens it sees what's "
+"in there: names, photos and where things are. Not values, notes, serial "
+"numbers or files, and they can't change anything."
 msgstr ""
 
 #: src/PlanUsage.tsx
@@ -10334,9 +10344,9 @@ msgid "mm"
 msgstr ""
 
 #: ../server/src/lib/item-sheet.ts src/AiFill.tsx src/Duplicates.tsx
-#: src/Everything.tsx src/ImportHomeAssistant.tsx src/Inbox.tsx
-#: src/ItemEditor.tsx src/lib/words.ts src/Offline.tsx src/Product.tsx
-#: src/Suggestions.tsx src/Walkthrough.tsx
+#: src/Everything.tsx src/GuestLinks.tsx src/ImportHomeAssistant.tsx
+#: src/Inbox.tsx src/ItemEditor.tsx src/lib/words.ts src/Offline.tsx
+#: src/Product.tsx src/Suggestions.tsx src/Walkthrough.tsx
 msgid "Model"
 msgstr ""
 
@@ -12665,6 +12675,10 @@ msgstr ""
 msgid ""
 "Photos, receipts and manuals too<0>The proof an insurer asks for. Off: just "
 "the list.</0>"
+msgstr ""
+
+#: src/GuestLinks.tsx
+msgid "Pick a collection"
 msgstr ""
 
 #: src/Connect.tsx
@@ -15773,6 +15787,10 @@ msgstr ""
 msgid "The code ran out before it was entered. Try again."
 msgstr ""
 
+#: src/GuestLinks.tsx
+msgid "The collection {name}"
+msgstr ""
+
 #: src/Collections.tsx
 msgid ""
 "The collection lists its things in this order — a series' volumes, issues, "
@@ -17467,6 +17485,10 @@ msgstr ""
 
 #: src/Maintenance.tsx
 msgid "What it says now, in {unit}"
+msgstr ""
+
+#: src/GuestLinks.tsx
+msgid "What it showed was removed, so it shows nothing"
 msgstr ""
 
 #: src/GuestLinks.tsx

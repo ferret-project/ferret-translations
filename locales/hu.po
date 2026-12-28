@@ -3059,6 +3059,10 @@ msgstr ""
 msgid "A collection"
 msgstr "Minden gyűjtemény"
 
+#: src/GuestLinks.tsx
+msgid "A collection, wherever its things are"
+msgstr ""
+
 #: src/lib/holidays.ts
 msgid ""
 "A day of service. Coats, blankets and canned food you don't use could warm "
@@ -3330,9 +3334,10 @@ msgstr "Egy vagy több ingatlan: nyaraló, bérelt tároló."
 
 #: src/GuestLinks.tsx
 msgid ""
-"A QR code for a cabinet, a box or a room: a guest scans it and sees what's "
-"in there, without an account. They see names, photos and where things are, "
-"nothing else."
+"A QR code or link for a room, a cabinet, a box or a collection: a guest "
+"opens it and sees what's in there, without an account. They see names, "
+"photos and where things are, and only the other details you pick for a "
+"collection."
 msgstr ""
 
 #: src/Server.tsx
@@ -5224,9 +5229,9 @@ msgid "Boxes and storage"
 msgstr ""
 
 #: ../server/src/lib/item-sheet.ts src/AiFill.tsx src/App.tsx
-#: src/Duplicates.tsx src/Everything.tsx src/Inbox.tsx src/ItemEditor.tsx
-#: src/Offline.tsx src/Product.tsx src/QuickAdd.tsx src/Suggestions.tsx
-#: src/Walkthrough.tsx
+#: src/Duplicates.tsx src/Everything.tsx src/GuestLinks.tsx src/Inbox.tsx
+#: src/ItemEditor.tsx src/Offline.tsx src/Product.tsx src/QuickAdd.tsx
+#: src/Suggestions.tsx src/Walkthrough.tsx
 msgid "Brand"
 msgstr "Márka"
 
@@ -5982,7 +5987,7 @@ msgid "Collapse"
 msgstr "Összecsukás"
 
 #: src/CardScan.tsx src/CollectibleScan.tsx src/Collections.tsx
-#: src/Overview.tsx
+#: src/GuestLinks.tsx src/Overview.tsx
 msgid "Collection"
 msgstr "Gyűjtemény"
 
@@ -8992,6 +8997,18 @@ msgid "Guest links leave it out, and what's inside it if it's a box."
 msgstr ""
 
 #: src/GuestLinks.tsx
+#, fuzzy
+#| msgid "Reset link"
+msgid "Guests also see"
+msgstr "Hivatkozás visszaállítása"
+
+#: src/GuestLinks.tsx
+#, fuzzy
+#| msgid "Remove this collection"
+msgid "Guests can see this collection:"
+msgstr "A gyűjtemény eltávolítása"
+
+#: src/GuestLinks.tsx
 msgid "Guests can see this:"
 msgstr ""
 
@@ -9340,8 +9357,9 @@ msgstr "Hol tartasz?"
 msgid "How far:"
 msgstr "Előrehaladás:"
 
-#: src/CardScan.tsx src/CollectibleScan.tsx src/Collections.tsx src/Labels.tsx
-#: src/Maintenance.tsx src/Offline.tsx src/ReceiptLines.tsx src/RoomScan.tsx
+#: src/CardScan.tsx src/CollectibleScan.tsx src/Collections.tsx
+#: src/GuestLinks.tsx src/Labels.tsx src/Maintenance.tsx src/Offline.tsx
+#: src/ReceiptLines.tsx src/RoomScan.tsx
 msgid "How many"
 msgstr "Hány"
 
@@ -10324,10 +10342,6 @@ msgstr ""
 msgid "Its password"
 msgstr "A jelszava"
 
-#: src/GuestLinks.tsx
-msgid "Its place or box was removed, so it shows nothing"
-msgstr ""
-
 #: src/Pairing.tsx
 msgid "Its QR code, or the code as printed"
 msgstr "A QR-kód vagy a nyomtatott kód"
@@ -11205,9 +11219,9 @@ msgstr "készítő"
 
 #: src/GuestLinks.tsx
 msgid ""
-"Makes a QR code to print. Anyone who scans it sees what's in there: names, "
-"photos and where things are. Not values, notes, serial numbers or files, and "
-"they can't change anything."
+"Makes a QR code to print and a link to send. Anyone who opens it sees what's "
+"in there: names, photos and where things are. Not values, notes, serial "
+"numbers or files, and they can't change anything."
 msgstr ""
 
 #: src/PlanUsage.tsx
@@ -11388,9 +11402,9 @@ msgid "mm"
 msgstr "mm"
 
 #: ../server/src/lib/item-sheet.ts src/AiFill.tsx src/Duplicates.tsx
-#: src/Everything.tsx src/ImportHomeAssistant.tsx src/Inbox.tsx
-#: src/ItemEditor.tsx src/lib/words.ts src/Offline.tsx src/Product.tsx
-#: src/Suggestions.tsx src/Walkthrough.tsx
+#: src/Everything.tsx src/GuestLinks.tsx src/ImportHomeAssistant.tsx
+#: src/Inbox.tsx src/ItemEditor.tsx src/lib/words.ts src/Offline.tsx
+#: src/Product.tsx src/Suggestions.tsx src/Walkthrough.tsx
 msgid "Model"
 msgstr "Modell"
 
@@ -13946,6 +13960,12 @@ msgid ""
 msgstr ""
 "Fotók, nyugták és kézikönyvek is<0>A biztosító által kért bizonyítékok. "
 "Kikapcsolva: csak a lista.</0>"
+
+#: src/GuestLinks.tsx
+#, fuzzy
+#| msgid "its collection"
+msgid "Pick a collection"
+msgstr "gyűjteménye"
 
 #: src/Connect.tsx
 msgid "Pick a household first."
@@ -17311,6 +17331,12 @@ msgstr ""
 msgid "The code ran out before it was entered. Try again."
 msgstr "A kód lejárt, mielőtt megadtad volna. Próbáld újra."
 
+#: src/GuestLinks.tsx
+#, fuzzy
+#| msgid "Select {name}"
+msgid "The collection {name}"
+msgstr "Válaszd a {name} lehetőséget"
+
 #: src/Collections.tsx
 msgid ""
 "The collection lists its things in this order — a series' volumes, issues, "
@@ -19184,6 +19210,10 @@ msgstr "Jelenlegi állás ({unit}"
 #: src/Maintenance.tsx
 msgid "What it says now, in {unit}"
 msgstr "Jelenlegi mérőállás, mértékegység: {unit}"
+
+#: src/GuestLinks.tsx
+msgid "What it showed was removed, so it shows nothing"
+msgstr ""
 
 #: src/GuestLinks.tsx
 #, fuzzy

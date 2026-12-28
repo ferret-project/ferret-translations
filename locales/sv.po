@@ -2964,6 +2964,10 @@ msgstr "Ett rent hem välkomnar turen. Ferret hjälper till med städningen."
 msgid "A collection"
 msgstr "En samling"
 
+#: src/GuestLinks.tsx
+msgid "A collection, wherever its things are"
+msgstr ""
+
 #: src/lib/holidays.ts
 msgid ""
 "A day of service. Coats, blankets and canned food you don't use could warm "
@@ -3233,10 +3237,16 @@ msgid "A property — or several: a cabin, a storage unit."
 msgstr "En fastighet eller flera, till exempel en stuga eller ett förråd."
 
 #: src/GuestLinks.tsx
+#, fuzzy
+#| msgid ""
+#| "A QR code for a cabinet, a box or a room: a guest scans it and sees "
+#| "what's in there, without an account. They see names, photos and where "
+#| "things are, nothing else."
 msgid ""
-"A QR code for a cabinet, a box or a room: a guest scans it and sees what's "
-"in there, without an account. They see names, photos and where things are, "
-"nothing else."
+"A QR code or link for a room, a cabinet, a box or a collection: a guest "
+"opens it and sees what's in there, without an account. They see names, "
+"photos and where things are, and only the other details you pick for a "
+"collection."
 msgstr ""
 "En QR-kod för ett skåp, en låda eller ett rum. En gäst skannar den och ser "
 "vad som finns där utan konto. Gästen ser bara namn, bilder och placeringar."
@@ -5101,9 +5111,9 @@ msgid "Boxes and storage"
 msgstr "Lådor och förvaring"
 
 #: ../server/src/lib/item-sheet.ts src/AiFill.tsx src/App.tsx
-#: src/Duplicates.tsx src/Everything.tsx src/Inbox.tsx src/ItemEditor.tsx
-#: src/Offline.tsx src/Product.tsx src/QuickAdd.tsx src/Suggestions.tsx
-#: src/Walkthrough.tsx
+#: src/Duplicates.tsx src/Everything.tsx src/GuestLinks.tsx src/Inbox.tsx
+#: src/ItemEditor.tsx src/Offline.tsx src/Product.tsx src/QuickAdd.tsx
+#: src/Suggestions.tsx src/Walkthrough.tsx
 msgid "Brand"
 msgstr "Varumärke"
 
@@ -5841,7 +5851,7 @@ msgid "Collapse"
 msgstr "Fäll ihop"
 
 #: src/CardScan.tsx src/CollectibleScan.tsx src/Collections.tsx
-#: src/Overview.tsx
+#: src/GuestLinks.tsx src/Overview.tsx
 msgid "Collection"
 msgstr "Samling"
 
@@ -8818,6 +8828,18 @@ msgid "Guest links leave it out, and what's inside it if it's a box."
 msgstr "Gästlänkar utelämnar den och det som finns inuti om det är en låda."
 
 #: src/GuestLinks.tsx
+#, fuzzy
+#| msgid "Guests can see this:"
+msgid "Guests also see"
+msgstr "Gäster kan se detta"
+
+#: src/GuestLinks.tsx
+#, fuzzy
+#| msgid "Guests can see this:"
+msgid "Guests can see this collection:"
+msgstr "Gäster kan se detta"
+
+#: src/GuestLinks.tsx
 msgid "Guests can see this:"
 msgstr "Gäster kan se detta"
 
@@ -9155,8 +9177,9 @@ msgstr "Hur långt har du kommit?"
 msgid "How far:"
 msgstr "Hur långt:"
 
-#: src/CardScan.tsx src/CollectibleScan.tsx src/Collections.tsx src/Labels.tsx
-#: src/Maintenance.tsx src/Offline.tsx src/ReceiptLines.tsx src/RoomScan.tsx
+#: src/CardScan.tsx src/CollectibleScan.tsx src/Collections.tsx
+#: src/GuestLinks.tsx src/Labels.tsx src/Maintenance.tsx src/Offline.tsx
+#: src/ReceiptLines.tsx src/RoomScan.tsx
 msgid "How many"
 msgstr "Hur många"
 
@@ -10118,10 +10141,6 @@ msgstr ""
 msgid "Its password"
 msgstr "Dess lösenord"
 
-#: src/GuestLinks.tsx
-msgid "Its place or box was removed, so it shows nothing"
-msgstr "Platsen eller lådan togs bort, så inget visas"
-
 #: src/Pairing.tsx
 msgid "Its QR code, or the code as printed"
 msgstr "Dess QR-kod eller koden som den är tryckt"
@@ -10967,10 +10986,15 @@ msgid "Maker"
 msgstr "Skapare"
 
 #: src/GuestLinks.tsx
+#, fuzzy
+#| msgid ""
+#| "Makes a QR code to print. Anyone who scans it sees what's in there: "
+#| "names, photos and where things are. Not values, notes, serial numbers or "
+#| "files, and they can't change anything."
 msgid ""
-"Makes a QR code to print. Anyone who scans it sees what's in there: names, "
-"photos and where things are. Not values, notes, serial numbers or files, and "
-"they can't change anything."
+"Makes a QR code to print and a link to send. Anyone who opens it sees what's "
+"in there: names, photos and where things are. Not values, notes, serial "
+"numbers or files, and they can't change anything."
 msgstr ""
 "Skapar en QR-kod för utskrift. Alla som skannar den ser namn, bilder och "
 "placeringar för det som finns där. De ser inga värden, anteckningar, "
@@ -11149,9 +11173,9 @@ msgid "mm"
 msgstr "mm"
 
 #: ../server/src/lib/item-sheet.ts src/AiFill.tsx src/Duplicates.tsx
-#: src/Everything.tsx src/ImportHomeAssistant.tsx src/Inbox.tsx
-#: src/ItemEditor.tsx src/lib/words.ts src/Offline.tsx src/Product.tsx
-#: src/Suggestions.tsx src/Walkthrough.tsx
+#: src/Everything.tsx src/GuestLinks.tsx src/ImportHomeAssistant.tsx
+#: src/Inbox.tsx src/ItemEditor.tsx src/lib/words.ts src/Offline.tsx
+#: src/Product.tsx src/Suggestions.tsx src/Walkthrough.tsx
 msgid "Model"
 msgstr "Modell"
 
@@ -13626,6 +13650,12 @@ msgid ""
 msgstr ""
 "Även foton, kvitton och handböcker<0>Bevisen som ett försäkringsbolag "
 "efterfrågar. Av: bara listan.</0>"
+
+#: src/GuestLinks.tsx
+#, fuzzy
+#| msgid "its collection"
+msgid "Pick a collection"
+msgstr "dess samling"
 
 #: src/Connect.tsx
 msgid "Pick a household first."
@@ -16881,6 +16911,12 @@ msgstr ""
 msgid "The code ran out before it was entered. Try again."
 msgstr "Koden löpte ut innan den angavs. Försök igen."
 
+#: src/GuestLinks.tsx
+#, fuzzy
+#| msgid "Select {name}"
+msgid "The collection {name}"
+msgstr "Välj {name}"
+
 #: src/Collections.tsx
 msgid ""
 "The collection lists its things in this order — a series' volumes, issues, "
@@ -18718,6 +18754,12 @@ msgstr "Vad den visar nu ({unit})"
 #: src/Maintenance.tsx
 msgid "What it says now, in {unit}"
 msgstr "Vad den visar nu, i {unit}"
+
+#: src/GuestLinks.tsx
+#, fuzzy
+#| msgid "Its place or box was removed, so it shows nothing"
+msgid "What it showed was removed, so it shows nothing"
+msgstr "Platsen eller lådan togs bort, så inget visas"
 
 #: src/GuestLinks.tsx
 msgid "What it shows"
