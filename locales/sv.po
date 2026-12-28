@@ -9,7 +9,7 @@ msgstr ""
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/ferret/app/sv/>\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"PO-Revision-Date: 2026-12-28 15:19+0000\n"
+"PO-Revision-Date: 2026-12-28 15:20+0000\n"
 
 #: src/Gone.tsx
 msgid " — for {amount}"
@@ -17515,147 +17515,156 @@ msgstr "Använd {price} som dess värde"
 
 #: src/TimeZone.tsx
 msgid "Use {replace}"
-msgstr ""
+msgstr "Använd {replace}"
 
 #: src/ScanSession.tsx
 msgid "Use {step}"
-msgstr ""
+msgstr "Använd {step}"
 
 #: src/ScanSession.tsx
 msgid "Use {step} from which?"
-msgstr ""
+msgstr "Använd {step} från vilken?"
 
 #: src/Boxes.tsx
 msgid "Use a blank label you've printed — type its code"
-msgstr ""
+msgstr "Använd en tom etikett som du har skrivit ut – skriv in koden"
 
 #: src/Boxes.tsx
 msgid "Use a label you already have — a blank one you've printed, or an asset tag or sticker"
 msgstr ""
+"Använd en etikett du redan har – en tom som du skrivit ut, eller en "
+"inventarieetikett eller ett klistermärke"
 
 #: src/Server.tsx
 msgid "Use a long passphrase — a few unrelated words — and keep it in your password manager: anyone with the file can try passphrases. Then copy the file off this server."
 msgstr ""
+"Använd en lång lösenfras med några orelaterade ord och spara den i "
+"lösenordshanteraren. Den som har filen kan prova lösenfraser. Kopiera sedan "
+"filen från servern."
 
 #: src/ToConfirm.tsx
 msgid "Use all"
-msgstr ""
+msgstr "Använd alla"
 
 #: src/Kits.tsx
 msgid "Use as a kit"
-msgstr ""
+msgstr "Använd som ett kit"
 
 #: src/PhotoCrop.tsx
 msgid "Use as main photo, uncropped"
-msgstr ""
+msgstr "Använd som huvudfoto, obeskuret"
 
 #: src/PhotoCrop.tsx
 msgid "Use crop"
-msgstr ""
+msgstr "Använd beskärningen"
 
 #: src/CollectibleScan.tsx
 msgid "Use Discogs' price as each record's value (for its condition, or the lowest for sale now)"
 msgstr ""
+"Använd Discogs pris som varje skivas värde (för dess skick eller det lägsta "
+"priset till salu nu)"
 
 #: src/Boxes.tsx
 msgid "Use it"
-msgstr ""
+msgstr "Använd den"
 
 #: src/Boxes.tsx
 msgid "Use it as a label anyway"
-msgstr ""
+msgstr "Använd den som etikett ändå"
 
 #: src/CollectibleScan.tsx
 msgid "Use Numista's estimate as each coin's value (once its year and grade are chosen)"
 msgstr ""
+"Använd Numistas uppskattning som varje mynts värde (när år och gradering har "
+"valts)"
 
 #: src/Stock.tsx
 msgid "Use one {name}"
-msgstr ""
+msgstr "Använd en {name}"
 
 #: src/PhotoCrop.tsx
 msgid "Use photo"
-msgstr ""
+msgstr "Använd foto"
 
 #: src/Product.tsx
 msgid "Use product photo {number}"
-msgstr ""
+msgstr "Använd produktfoto {number}"
 
 #: src/App.tsx
 msgid "Use the app instead"
-msgstr ""
+msgstr "Använd appen i stället"
 
 #: src/AiFill.tsx
 msgid "Use the server's default (off)"
-msgstr ""
+msgstr "Använd serverns standard (av)"
 
 #: src/AiFill.tsx
 msgid "Use the server's default (on)"
-msgstr ""
+msgstr "Använd serverns standard (på)"
 
 #: src/PhotoCrop.tsx
 msgid "Use this photo?"
-msgstr ""
+msgstr "Använd det här fotot?"
 
 #: src/CardScan.tsx
 msgid "Use today's market price as each card's value"
-msgstr ""
+msgstr "Använd dagens marknadspris som varje korts värde"
 
 #: src/Offline.tsx
 msgid "Used {step}"
-msgstr ""
+msgstr "Använde {step}"
 
 #: src/Parts.tsx
 msgid "Used by “{task}”"
-msgstr ""
+msgstr "Används av ”{task}”"
 
 #: src/Offline.tsx
 msgid "Used one"
-msgstr ""
+msgstr "Använde en"
 
 #: src/ReadingServers.tsx
 msgid "User name"
-msgstr ""
+msgstr "Användarnamn"
 
 #: ../server/src/lib/item-sheet.ts
 msgid "Uses"
-msgstr ""
+msgstr "Användningar"
 
 #: src/Maintenance.tsx
 msgid "Uses {uses} × {name} · {left} left"
-msgstr ""
+msgstr "Använder {uses} × {name} · {left} kvar"
 
 #: src/Maintenance.tsx
 msgid "Uses {uses} × {name} · none left"
-msgstr ""
+msgstr "Använder {uses} × {name} · inget kvar"
 
 #: src/Maintenance.tsx
 msgid "Uses a part (from stock)"
-msgstr ""
+msgstr "Använder en del (från lagret)"
 
 #: src/Providers.tsx
 msgid "Usually does"
-msgstr ""
+msgstr "Gör vanligtvis"
 
 #: src/Collections.tsx
 msgid "Usually goes for"
-msgstr ""
+msgstr "Säljs vanligtvis för"
 
 #: src/PayOff.tsx
 msgid "Usually need a separate rider."
-msgstr ""
+msgstr "Kräver ofta ett separat tillägg till försäkringen."
 
 #: src/Places.tsx
 msgid "Vacation home"
-msgstr ""
+msgstr "Fritidshus"
 
 #: src/lib/words.ts
 msgid "vacuum cleaner"
-msgstr ""
+msgstr "dammsugare"
 
 #: src/Overview.tsx
 msgid "Valuable, no serial number"
-msgstr ""
+msgstr "Värdefull, utan serienummer"
 
 #: ../server/src/lib/item-sheet.ts
 #: src/Duplicates.tsx
@@ -17664,107 +17673,109 @@ msgstr ""
 #: src/Report.tsx
 #: src/Webhooks.tsx
 msgid "Value"
-msgstr ""
+msgstr "Värde"
 
 #: src/lib/words.ts
 msgid "Value (each)"
-msgstr ""
+msgstr "Värde (per styck)"
 
 #: src/App.tsx
 msgid "Value $"
-msgstr ""
+msgstr "Värde $"
 
 #: src/Overview.tsx
 msgid "Value or price"
-msgstr ""
+msgstr "Värde eller pris"
 
 #: src/Browse.tsx
 #: src/Report.tsx
 msgid "Valued at {amount}"
-msgstr ""
+msgstr "Värderad till {amount}"
 
 #: src/Heirs.tsx
 msgid "Values"
-msgstr ""
+msgstr "Värden"
 
 #: src/Report.tsx
 msgid "Values are the owner's records: the current value where given, otherwise the price paid, times the quantity."
 msgstr ""
+"Värdena kommer från ägarens uppgifter: aktuellt värde om det anges, annars "
+"inköpspriset, gånger antalet."
 
 #: src/Places.tsx
 msgid "Vehicle"
-msgstr ""
+msgstr "Fordon"
 
 #: src/Server.tsx
 msgid "Vehicle look-ups"
-msgstr ""
+msgstr "Fordonsuppslagningar"
 
 #: src/Collectibles.tsx
 msgid "Very fine (VF)"
-msgstr ""
+msgstr "Mycket fin (VF)"
 
 #: src/Collectibles.tsx
 msgid "Very good (VG)"
-msgstr ""
+msgstr "Mycket bra (VG)"
 
 #: src/lib/holidays.ts
 msgid "Veterans Day"
-msgstr ""
+msgstr "Veterandagen"
 
 #: ../server/src/lib/item-sheet.ts
 msgid "Video"
-msgstr ""
+msgstr "Video"
 
 #: src/Collectibles.tsx
 msgid "Video game"
-msgstr ""
+msgstr "Tv-spel"
 
 #: src/Collectibles.tsx
 #: src/Nav.tsx
 #: src/Server.tsx
 msgid "Video games"
-msgstr ""
+msgstr "Tv-spel"
 
 #: ../server/src/lib/item-sheet.ts
 msgid "Video: {title}"
-msgstr ""
+msgstr "Video: {title}"
 
 #: src/Collections.tsx
 msgid "View"
-msgstr ""
+msgstr "Visa"
 
 #: src/Connect.tsx
 #: src/Household.tsx
 msgid "Viewer"
-msgstr ""
+msgstr "Läsbehörig"
 
 #: src/Demo.tsx
 msgid "Visitors’ accounts now"
-msgstr ""
+msgstr "Besökarnas konton nu"
 
 #: src/Demo.tsx
 msgid "Visits"
-msgstr ""
+msgstr "Besök"
 
 #: src/Series.tsx
 msgid "Volumes you have"
-msgstr ""
+msgstr "Volymer du har"
 
 #: src/Walkthrough.tsx
 msgid "Wait for a suggestion, or type it"
-msgstr ""
+msgstr "Vänta på ett förslag eller skriv in det"
 
 #: src/Server.tsx
 msgid "Waiting for it…"
-msgstr ""
+msgstr "Väntar på det …"
 
 #: src/Webhooks.tsx
 msgid "Waiting to be sent"
-msgstr ""
+msgstr "Väntar på att skickas"
 
 #: src/Household.tsx
 msgid "Waiting to join"
-msgstr ""
+msgstr "Väntar på att gå med"
 
 #: src/Offline.tsx
 msgid "Waiting to upload"
@@ -17773,57 +17784,60 @@ msgstr "Väntar på uppladdning"
 #: src/Tracking.tsx
 msgid "Walk a room and check each thing: still here, moved, gone, or can't find it. Your inventory stays something you can trust — and an insurer's questions are easy to answer."
 msgstr ""
+"Gå igenom ett rum och kontrollera varje sak: finns den kvar, har den "
+"flyttats, försvunnit eller hittar du den inte? Då går inventariet att lita "
+"på och försäkringsbolagets frågor blir lätta att besvara."
 
 #: src/Overview.tsx
 #: src/Setup.tsx
 msgid "Walk through"
-msgstr ""
+msgstr "Gå igenom"
 
 #: src/Nav.tsx
 #: src/Walkthrough.tsx
 msgid "Walk through a room"
-msgstr ""
+msgstr "Gå igenom ett rum"
 
 #: src/Setup.tsx
 msgid "Walk through a room with your camera, or import a spreadsheet."
-msgstr ""
+msgstr "Gå igenom ett rum med kameran eller importera ett kalkylblad."
 
 #: src/App.tsx
 msgid "Walk through this room"
-msgstr ""
+msgstr "Gå igenom det här rummet"
 
 #: src/Walkthrough.tsx
 msgid "Walkthrough"
-msgstr ""
+msgstr "Genomgång"
 
 #: src/Walkthrough.tsx
 msgid "Walkthrough steps"
-msgstr ""
+msgstr "Steg i genomgången"
 
 #: src/Series.tsx
 msgid "Want"
-msgstr ""
+msgstr "Vill ha"
 
 #: src/Series.tsx
 msgid "Want {title}"
-msgstr ""
+msgstr "Vill ha {title}"
 
 #: ../server/src/lib/attention.ts
 msgid "Want it, or put it aside"
-msgstr ""
+msgstr "Vill ha den eller lägg den åt sidan"
 
 #: src/Collections.tsx
 msgid "Want list"
-msgstr ""
+msgstr "Önskelista"
 
 #: src/Reading.tsx
 msgid "Want to read"
-msgstr ""
+msgstr "Vill läsa"
 
 #: src/Collections.tsx
 #: src/Series.tsx
 msgid "Wanted"
-msgstr ""
+msgstr "Önskad"
 
 #: ../server/src/lib/item-sheet.ts
 #: src/ItemPage.tsx
@@ -17834,178 +17848,187 @@ msgstr ""
 #: src/Warranties.tsx
 #: src/WarrantyList.tsx
 msgid "Warranties"
-msgstr ""
+msgstr "Garantier"
 
 #: ../server/src/lib/digest.ts
 msgid "Warranties and claims"
-msgstr ""
+msgstr "Garantier och anspråk"
 
 #: src/Overview.tsx
 msgid "Warranties to act on"
-msgstr ""
+msgstr "Garantier som kräver åtgärd"
 
 #: src/AuthLayout.tsx
 msgid "Warranties, manuals and maintenance, with a reminder before they matter."
-msgstr ""
+msgstr "Garantier, handböcker och underhåll med en påminnelse innan de behövs."
 
 #: ../server/src/lib/item-sheet.ts
 #: src/AttentionBell.tsx
 #: src/Warranties.tsx
 #: src/WarrantyList.tsx
 msgid "Warranty"
-msgstr ""
+msgstr "Garanti"
 
 #: src/Claims.tsx
 msgid "Warranty claim"
-msgstr ""
+msgstr "Garantiärende"
 
 #: src/Life.tsx
 msgid "Warranty claim: {problem}"
-msgstr ""
+msgstr "Garantiärende: {problem}"
 
 #: src/Life.tsx
 msgid "Warranty ended"
-msgstr ""
+msgstr "Garantin upphörde"
 
 #: src/Life.tsx
 msgid "Warranty ends"
-msgstr ""
+msgstr "Garantin upphör"
 
 #: src/Life.tsx
 msgid "Warranty from {provider}"
-msgstr ""
+msgstr "Garanti från {provider}"
 
 #: src/Life.tsx
 msgid "Warranty from {provider} ends"
-msgstr ""
+msgstr "Garantin från {provider} upphör"
 
 #: src/Life.tsx
 msgid "Warranty started"
-msgstr ""
+msgstr "Garantin började"
 
 #: src/AiFill.tsx
 #: src/lib/words.ts
 msgid "Warranty until"
-msgstr ""
+msgstr "Garanti till"
 
 #: src/Report.tsx
 msgid "warranty until {date}"
-msgstr ""
+msgstr "garanti till {date}"
 
 #: src/lib/words.ts
 msgid "washing machine"
-msgstr ""
+msgstr "tvättmaskin"
 
 #: src/Videos.tsx
 msgid "Watch {title}"
-msgstr ""
+msgstr "Bevaka {title}"
 
 #: src/Paperless.tsx
 msgid "Watches the tag"
-msgstr ""
+msgstr "Bevakar taggen"
 
 #: src/lib/words.ts
 msgid "water heater"
-msgstr ""
+msgstr "varmvattenberedare"
 
 #: src/lib/words.ts
 msgid "water softener"
-msgstr ""
+msgstr "vattenavhärdare"
 
 #: src/Loans.tsx
 msgid "We bought it"
-msgstr ""
+msgstr "Vi köpte den"
 
 #: src/Maintenance.tsx
 #: src/Repairs.tsx
 msgid "We did"
-msgstr ""
+msgstr "Det gjorde vi"
 
 #: src/Maintenance.tsx
 msgid "We do it ourselves"
-msgstr ""
+msgstr "Vi gör det själva"
 
 #: src/App.tsx
 msgid "We sent a link to <0>{checkEmail}</0>. Open it to confirm it's your address, then sign in. It works for a day."
 msgstr ""
+"Vi skickade en länk till <0>{checkEmail}</0>. Öppna den för att bekräfta att "
+"adressen är din och logga sedan in. Den fungerar i ett dygn."
 
 #: src/lib/words.ts
 msgid "Web link"
-msgstr ""
+msgstr "Webblänk"
 
 #: ../server/src/lib/attention.ts
 msgid "Webhook “{name}” was switched off"
-msgstr ""
+msgstr "Webhooken ”{name}” stängdes av"
 
 #: src/Webhooks.tsx
 msgid "Webhooks"
-msgstr ""
+msgstr "Webhooks"
 
 #: src/Providers.tsx
 msgid "Website"
-msgstr ""
+msgstr "Webbplats"
 
 #: src/PayOff.tsx
 msgid "Weekly summary"
-msgstr ""
+msgstr "Veckosammanfattning"
 
 #: src/Maintenance.tsx
 msgid "weeks"
-msgstr ""
+msgstr "veckor"
 
 #: src/App.tsx
 msgid "Welcome back"
-msgstr ""
+msgstr "Välkommen tillbaka"
 
 #: src/lib/words.ts
 msgid "well pump"
-msgstr ""
+msgstr "brunnspump"
 
 #: src/Gone.tsx
 msgid "What"
-msgstr ""
+msgstr "Vad"
 
 #: src/TimeZone.tsx
 msgid "What \"today\" is for due dates, overdue and ending soon, and when reminders go out — wherever you are when you look."
 msgstr ""
+"Vad ”i dag” betyder för förfallodatum, förseningar och sådant som snart "
+"slutar, och när påminnelser skickas – oavsett var du befinner dig när du "
+"tittar."
 
 #: src/ImportHomeAssistant.tsx
 msgid "What {name} becomes"
-msgstr ""
+msgstr "Vad {name} blir"
 
 #: src/Server.tsx
 msgid "What a barcode is, what it's worth, and what it costs to run."
-msgstr ""
+msgstr "Vad en streckkod är, vad det är värt och vad det kostar att använda."
 
 #: src/Offline.tsx
 #: src/ScanSession.tsx
 msgid "What a scan does"
-msgstr ""
+msgstr "Vad en skanning gör"
 
 #: src/ToConfirm.tsx
 msgid "What AI reads off photos and receipts, and the values it estimates, wait here until someone applies or dismisses them."
 msgstr ""
+"Det AI läser från foton och kvitton och värdena den uppskattar väntar här "
+"tills någon tillämpar eller avfärdar dem."
 
 #: src/CollectibleScan.tsx
 msgid "What are you adding?"
-msgstr ""
+msgstr "Vad lägger du till?"
 
 #: src/Labels.tsx
 msgid "What did you stick it on?"
-msgstr ""
+msgstr "Vad satte du den på?"
 
 #: src/Setup.tsx
 msgid "What do you want Ferret for first? Pick any, and their steps join the list. <0>What people use Ferret for</0>"
 msgstr ""
+"Vad vill du först använda Ferret till? Välj valfritt antal så läggs deras "
+"steg till i listan. <0>Vad folk använder Ferret till</0>"
 
 #: src/Catalog.tsx
 msgid "What each thing is. The insurance report adds value up by the top level."
-msgstr ""
+msgstr "Vad varje sak är. Försäkringsrapporten summerar värdet per högsta nivå."
 
 #: src/Claims.tsx
 #: src/Gone.tsx
 msgid "What happened"
-msgstr ""
+msgstr "Vad hände"
 
 #: src/App.tsx
 #: src/Collections.tsx
@@ -18017,137 +18040,166 @@ msgstr "Vad är det?"
 
 #: src/Settings.tsx
 msgid "What it can do"
-msgstr ""
+msgstr "Vad den kan göra"
 
 #: src/Maintenance.tsx
 msgid "What it says now ({unit}"
-msgstr ""
+msgstr "Vad den visar nu ({unit})"
 
 #: src/Maintenance.tsx
 msgid "What it says now, in {unit}"
-msgstr ""
+msgstr "Vad den visar nu, i {unit}"
 
 #: src/Collections.tsx
 msgid "What it's of"
-msgstr ""
+msgstr "Vad det föreställer"
 
 #: src/Labels.tsx
 msgid "What it's on"
-msgstr ""
+msgstr "Vad det sitter på"
 
 #: src/Catalog.tsx
 msgid "What kind of thing is it?"
-msgstr ""
+msgstr "Vad är det för slags sak?"
 
 #: src/Maintenance.tsx
 msgid "What needs doing"
-msgstr ""
+msgstr "Vad som behöver göras"
 
 #: src/Currency.tsx
 msgid "What prices and values are in — on every screen, the insurance report and spreadsheets. Changing it doesn't convert anything: amounts already entered stay the same numbers."
 msgstr ""
+"Valutan för priser och värden på alla skärmar, i försäkringsrapporten och "
+"kalkylbladen. Ett byte räknar inte om något: redan angivna belopp behåller "
+"samma tal."
 
 #: src/Stock.tsx
 msgid "What scanning {label} does"
-msgstr ""
+msgstr "Vad skanning av {label} gör"
 
 #: src/Demo.tsx
 msgid "What they tried"
-msgstr ""
+msgstr "Vad de försökte"
 
 #: src/ToConfirm.tsx
 msgid "What they'd cost to replace"
-msgstr ""
+msgstr "Vad de skulle kosta att ersätta"
 
 #: src/ImportCsv.tsx
 msgid "What to import"
-msgstr ""
+msgstr "Vad som ska importeras"
 
 #: src/CollectibleScan.tsx
 msgid "What to look up"
-msgstr ""
+msgstr "Vad som ska slås upp"
 
 #: src/Automations.tsx
 msgid "What to tell you about"
-msgstr ""
+msgstr "Vad du ska få veta"
 
 #: src/Repairs.tsx
 msgid "What was done"
-msgstr ""
+msgstr "Vad som gjordes"
 
 #: src/ShareIn.tsx
 msgid "What was shared"
-msgstr ""
+msgstr "Vad som delades"
 
 #: src/Claims.tsx
 #: src/Repairs.tsx
 msgid "What went wrong"
-msgstr ""
+msgstr "Vad som gick fel"
 
 #: src/Gone.tsx
 msgid "What you gave, to whom and what it was worth — to print or download for your records. Whether any of it is tax-deductible is for you or your accountant to decide."
 msgstr ""
+"Vad du gav, till vem och vad det var värt – för utskrift eller nedladdning "
+"till dina handlingar. Om något är avdragsgillt avgör du eller din "
+"skatterådgivare."
 
 #: src/Setup.tsx
 msgid "What you paid, or what it would cost today — the report adds it up."
 msgstr ""
+"Vad du betalade eller vad det skulle kosta i dag – rapporten summerar det."
 
 #: src/RoomScan.tsx
 msgid "what's in the box"
-msgstr ""
+msgstr "vad som finns i lådan"
 
 #: src/Kits.tsx
 msgid "What's it packed for? (optional)"
-msgstr ""
+msgstr "Vad packades det för? (valfritt)"
 
 #: src/Gone.tsx
 #: src/Loans.tsx
 #: src/Repairs.tsx
 msgid "When"
-msgstr ""
+msgstr "När"
 
 #: src/Server.tsx
 msgid "When a call to a service Ferret uses fails — the AI models, the vector store, the document reader, Apprise, push, the barcode and recall databases, maps — it's listed here, and you're told (push, your other apps, email) when one starts failing, at most every 6 hours each. Ferret carries on without them where it can."
 msgstr ""
+"När ett anrop till en tjänst som Ferret använder misslyckas listas det här. "
+"Det gäller AI-modellerna, vektorlagret, dokumentläsaren, Apprise, push, "
+"streckkods- och återkallelsedatabaserna samt kartor. Du meddelas via push, "
+"dina andra appar eller e-post när en tjänst börjar fallera, högst var sjätte "
+"timme per tjänst. Ferret fortsätter utan dem där det går."
 
 #: src/Stock.tsx
 msgid "When it's scanned"
-msgstr ""
+msgstr "När den skannas"
 
 #: src/Maintenance.tsx
 msgid "when its use gets there"
-msgstr ""
+msgstr "när dess användning når dit"
 
 #: src/Server.tsx
 msgid "When phones, tablets, watches, e-readers and the like stop getting security updates, from endoflife.date. A thing that looks like one of its devices is offered on its page to confirm; once confirmed, the bell warns 90 days before its updates stop. Ferret downloads endoflife.date's public device lists once a day — nothing about your things is sent."
 msgstr ""
+"När telefoner, surfplattor, klockor, läsplattor och liknande slutar få "
+"säkerhetsuppdateringar, enligt endoflife.date. En sak som liknar en av "
+"enheterna föreslås på sin sida för bekräftelse. När den bekräftats varnar "
+"klockan 90 dagar innan uppdateringarna upphör. Ferret hämtar "
+"endoflife.date:s offentliga enhetslistor en gång om dagen. Inget om dina "
+"saker skickas."
 
 #: src/Automations.tsx
 msgid "When someone moves a thing to another place or box, \"Last seen\" becomes that moment. Things carried along inside a box don't count."
 msgstr ""
+"När någon flyttar en sak till en annan plats eller låda sätts ”Senast sedd” "
+"till den tidpunkten. Saker som följer med inuti en låda räknas inte."
 
 #: src/Webhooks.tsx
 msgid "When something needs attention (once each)"
-msgstr ""
+msgstr "När något kräver uppmärksamhet (en gång per sak)"
 
 #: src/AiFill.tsx
 msgid "When the household lets AI fill in (Settings → Household), what it fills in waits here until someone says it looks right."
 msgstr ""
+"När hushållet låter AI fylla i (Inställningar → Hushåll) väntar uppgifterna "
+"här tills någon bekräftar att de stämmer."
 
 #: src/Replacements.tsx
 msgid "When things are likely to wear out, from how long each kind usually lasts and when it was bought (or added). These are estimates to plan with — plenty of things last much longer. Set how long something lasts on it, or on its <0>category</0>."
 msgstr ""
+"När saker sannolikt slits ut, utifrån hur länge varje typ brukar hålla och "
+"när den köptes (eller lades till). Det är uppskattningar för planering – "
+"många saker håller mycket längre. Ange livslängden på saken eller dess <0>"
+"kategori</0>."
 
 #: src/Gone.tsx
 msgid "When you sell, give away, donate, throw out, lose or have something stolen, mark it on its page (Edit → No longer have it?). It leaves your lists and totals and comes here."
 msgstr ""
+"När du säljer, ger bort, skänker, slänger eller tappar bort något, eller om "
+"det blir stulet, markerar du det på dess sida (Redigera → Har den inte "
+"längre?). Det lämnar dina listor och summor och hamnar här."
 
 #: ../server/src/lib/item-sheet.ts
 #: src/Everything.tsx
 #: src/Offline.tsx
 #: src/Overview.tsx
 msgid "Where"
-msgstr ""
+msgstr "Var"
 
 #: src/ImportCsv.tsx
 msgid "Where {column} goes"
