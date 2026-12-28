@@ -9,7 +9,7 @@ msgstr ""
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/ferret/app/sv/>\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"PO-Revision-Date: 2026-12-28 15:12+0000\n"
+"PO-Revision-Date: 2026-12-28 15:13+0000\n"
 
 #: src/Gone.tsx
 msgid " — for {amount}"
@@ -13469,24 +13469,26 @@ msgstr ""
 #: src/Shopping.tsx
 msgid "Puts them in your Amazon cart, as many as above (Amazon asks you to sign in if you aren't)"
 msgstr ""
+"Lägger dem i din Amazon-kundvagn, så många som ovan (Amazon ber dig logga in "
+"om du inte är inloggad)"
 
 #: src/Labels.tsx
 msgid "QR code for {text}"
-msgstr ""
+msgstr "QR-kod för {text}"
 
 #: ../server/src/lib/item-sheet.ts
 #: src/Boxes.tsx
 msgid "QR label"
-msgstr ""
+msgstr "QR-etikett"
 
 #: src/Labels.tsx
 #: src/Nav.tsx
 msgid "QR labels"
-msgstr ""
+msgstr "QR-etiketter"
 
 #: src/Collections.tsx
 msgid "Qty"
-msgstr ""
+msgstr "Antal"
 
 #: ../server/src/lib/item-sheet.ts
 #: src/Duplicates.tsx
@@ -13494,250 +13496,262 @@ msgstr ""
 #: src/ItemEditor.tsx
 #: src/lib/words.ts
 msgid "Quantity"
-msgstr ""
+msgstr "Antal"
 
 #: src/Shares.tsx
 msgid "Ran out {longDate}"
-msgstr ""
+msgstr "Tog slut {longDate}"
 
 #: src/lib/words.ts
 msgid "range hood"
-msgstr ""
+msgstr "köksfläkt"
 
 #: src/lib/words.ts
 msgid "range or oven"
-msgstr ""
+msgstr "spis eller ugn"
 
 #: src/Server.tsx
 msgid "Rates from {date}."
-msgstr ""
+msgstr "Kurser från {date}."
 
 #: src/Server.tsx
 msgid "Re-index everything"
-msgstr ""
+msgstr "Indexera om allt"
 
 #: src/Server.tsx
 msgid "Re-index everything…"
-msgstr ""
+msgstr "Indexerar om allt …"
 
 #: src/Life.tsx
 msgid "Reached its typical life (about {years} years)"
-msgstr ""
+msgstr "Nådde sin normala livslängd (cirka {years} år)"
 
 #: src/Files.tsx
 #: src/ItemPage.tsx
 msgid "Read {filename} again"
-msgstr ""
+msgstr "Läs {filename} igen"
 
 #: src/Reading.tsx
 msgid "Read {title} in {server}"
-msgstr ""
+msgstr "Läs {title} i {server}"
 
 #: src/ReadLabel.tsx
 msgid "Read a label or receipt"
-msgstr ""
+msgstr "Läs en etikett eller ett kvitto"
 
 #: src/Suggestions.tsx
 msgid "Read by AI from your photos and documents — check before applying."
 msgstr ""
+"Avläst av AI från dina foton och dokument – kontrollera innan du tillämpar "
+"det."
 
 #: src/ImportHomeAssistant.tsx
 msgid "Read devices"
-msgstr ""
+msgstr "Läs enheter"
 
 #: src/FileThumb.tsx
 msgid "Read from {name}"
-msgstr ""
+msgstr "Läs från {name}"
 
 #: src/Reading.tsx
 msgid "Read in {server}"
-msgstr ""
+msgstr "Läs i {server}"
 
 #: src/Files.tsx
 #: src/ItemPage.tsx
 #: src/Reading.tsx
 msgid "Read it again"
-msgstr ""
+msgstr "Läs den igen"
 
 #: src/ShareIn.tsx
 msgid "Read it first"
-msgstr ""
+msgstr "Läs den först"
 
 #: src/ReadingServers.tsx
 msgid "Read my progress now"
-msgstr ""
+msgstr "Läs av mina framsteg nu"
 
 #: src/Reading.tsx
 msgid "Read your place from {server} now"
-msgstr ""
+msgstr "Läs av din position från {server} nu"
 
 #: src/Reading.tsx
 msgid "Read your place in {title} from {server} now"
-msgstr ""
+msgstr "Läs av din position i {title} från {server} nu"
 
 #: src/Settings.tsx
 msgid "Read-only"
-msgstr ""
+msgstr "Skrivskyddad"
 
 #: src/Nav.tsx
 #: src/Reading.tsx
 msgid "Reading"
-msgstr ""
+msgstr "Läsning"
 
 #: src/ReadLabel.tsx
 msgid "Reading it…"
-msgstr ""
+msgstr "Läser den …"
 
 #: src/ReadingServers.tsx
 msgid "reading its catalog…"
-msgstr ""
+msgstr "läser dess katalog …"
 
 #: src/Ask.tsx
 msgid "Reading its documents…"
-msgstr ""
+msgstr "Läser dess dokument …"
 
 #: src/Reading.tsx
 msgid "Reading now"
-msgstr ""
+msgstr "Läser nu"
 
 #: src/Reading.tsx
 msgid "Reading since {date}"
-msgstr ""
+msgstr "Läser sedan {date}"
 
 #: src/CardScan.tsx
 msgid "Reading the card…"
-msgstr ""
+msgstr "Läser kortet …"
 
 #: src/CollectibleScan.tsx
 #: src/Walkthrough.tsx
 msgid "Reading the photo…"
-msgstr ""
+msgstr "Läser fotot …"
 
 #: src/CollectibleScan.tsx
 msgid "Reading took too long — try another photo, or type it."
-msgstr ""
+msgstr "Avläsningen tog för lång tid – prova ett annat foto eller skriv in det."
 
 #: src/CardScan.tsx
 msgid "Reading took too long — try another photo, or type its name."
-msgstr ""
+msgstr "Avläsningen tog för lång tid – prova ett annat foto eller skriv namnet."
 
 #: src/Product.tsx
 msgid "Reading VIN {vin}…"
-msgstr ""
+msgstr "Läser VIN {vin} …"
 
 #: src/Inbox.tsx
 msgid "Reading…"
-msgstr ""
+msgstr "Läser …"
 
 #: src/Server.tsx
 msgid "Reads a vehicle's VIN — a Vehicles category's VIN field, or a serial number that is one — with the US National Highway Traffic Safety Administration's decoder, and offers its make, model and year on the thing's page. Vehicles are also checked against NHTSA's recalls, which the product recall checks don't cover. To do that, the VIN and the make, model and year are sent to NHTSA (nhtsa.gov); nothing else is."
 msgstr ""
+"Läser ett fordons VIN – VIN-fältet i kategorin Fordon eller ett serienummer "
+"som är ett VIN – med den amerikanska trafiksäkerhetsmyndigheten NHTSA:s "
+"avkodare och föreslår märke, modell och år på sakens sida. Fordon "
+"kontrolleras också mot NHTSA:s återkallelser, som produktkontrollerna inte "
+"omfattar. För detta skickas VIN samt märke, modell och år till NHTSA "
+"(nhtsa.gov). Inget annat skickas."
 
 #: src/Overview.tsx
 msgid "Ready for a claim: {score}%"
-msgstr ""
+msgstr "Redo för ett försäkringsärende: {score} %"
 
 #: src/Overview.tsx
 msgid "Ready for a claim?"
-msgstr ""
+msgstr "Redo för ett försäkringsärende?"
 
 #: src/Server.tsx
 msgid "Rebuild a data folder from the newest copy (or name one from the list above at the end):"
 msgstr ""
+"Återskapa en datamapp från den senaste kopian (eller ange en från listan "
+"ovan sist):"
 
 #: src/AttentionBell.tsx
 msgid "Recall"
-msgstr ""
+msgstr "Återkallelse"
 
 #: src/Server.tsx
 msgid "Recall checks"
-msgstr ""
+msgstr "Återkallelsekontroller"
 
 #: src/PayOff.tsx
 msgid "Recalled"
-msgstr ""
+msgstr "Återkallad"
 
 #: ../server/src/lib/attention.ts
 msgid "Recalled: {thing}"
-msgstr ""
+msgstr "Återkallad: {thing}"
 
 #: ../server/src/lib/digest.ts
 msgid "Recalls"
-msgstr ""
+msgstr "Återkallelser"
 
 #: src/Server.tsx
 msgid "Recalls, vehicles, repair guides and how long things are supported."
-msgstr ""
+msgstr "Återkallelser, fordon, reparationsguider och hur länge saker stöds."
 
 #: src/Gone.tsx
 msgid "Receipt (optional)"
-msgstr ""
+msgstr "Kvitto (valfritt)"
 
 #: src/Overview.tsx
 msgid "Receipt or manual"
-msgstr ""
+msgstr "Kvitto eller handbok"
 
 #: src/Import.tsx
 msgid "Receipts and manuals you tag in Paperless — each becomes a new thing, or goes onto one you have."
 msgstr ""
+"Kvitton och handböcker som du taggar i Paperless blir var och en en ny sak "
+"eller läggs till på en du har."
 
 #: src/lib/holidays.ts
 msgid "Receipts in order? Ferret's been keeping them."
-msgstr ""
+msgstr "Kvittoredan? Ferret har sparat dem."
 
 #: src/ItemPage.tsx
 msgid "Receipts, manuals and warranties go here."
-msgstr ""
+msgstr "Kvitton, handböcker och garantier hamnar här."
 
 #: src/Overview.tsx
 msgid "Recent changes"
-msgstr ""
+msgstr "Senaste ändringar"
 
 #: src/Webhooks.tsx
 msgid "Recent deliveries"
-msgstr ""
+msgstr "Senaste leveranser"
 
 #: src/Import.tsx
 msgid "Recent imports"
-msgstr ""
+msgstr "Senaste importer"
 
 #: src/Security.tsx
 msgid "Recent sign-ins"
-msgstr ""
+msgstr "Senaste inloggningar"
 
 #: src/Overview.tsx
 #: src/Reading.tsx
 msgid "Recently added"
-msgstr ""
+msgstr "Nyligen tillagda"
 
 #: src/Combobox.tsx
 msgid "Recently changed"
-msgstr ""
+msgstr "Nyligen ändrade"
 
 #: src/Deleted.tsx
 #: src/Nav.tsx
 #: src/NotFound.tsx
 msgid "Recently deleted"
-msgstr ""
+msgstr "Nyligen raderade"
 
 #: src/Offline.tsx
 #: src/Overview.tsx
 msgid "Recently viewed"
-msgstr ""
+msgstr "Nyligen visade"
 
 #: src/Collectibles.tsx
 msgid "Record"
-msgstr ""
+msgstr "Skiva"
 
 #: src/Collectibles.tsx
 #: src/Nav.tsx
 #: src/Server.tsx
 msgid "Records & CDs"
-msgstr ""
+msgstr "Skivor och CD"
 
 #: ../server/src/lib/item-sheet.ts
 msgid "ref. {reference}"
-msgstr ""
+msgstr "ref. {reference}"
 
 #: src/Demo.tsx
 msgid "Refresh"
@@ -13745,15 +13759,15 @@ msgstr "Uppdatera"
 
 #: src/lib/words.ts
 msgid "refrigerator"
-msgstr ""
+msgstr "kylskåp"
 
 #: src/Bikes.tsx
 msgid "Register it on Bike Index"
-msgstr ""
+msgstr "Registrera den på Bike Index"
 
 #: src/ItemRow.tsx
 msgid "related"
-msgstr ""
+msgstr "relaterad"
 
 #: src/NewVersion.tsx
 msgid "Reload"
@@ -13761,28 +13775,28 @@ msgstr "Läs in på nytt"
 
 #: src/Server.tsx
 msgid "Remade by Ferret: each device turns push on again."
-msgstr ""
+msgstr "Återskapat av Ferret: varje enhet aktiverar push igen."
 
 #: src/Loans.tsx
 msgid "Remind them"
-msgstr ""
+msgstr "Påminn dem"
 
 #: src/AttentionBell.tsx
 msgid "Reminder settings"
-msgstr ""
+msgstr "Påminnelseinställningar"
 
 #: src/Reminders.tsx
 #: src/Setup.tsx
 msgid "Reminders"
-msgstr ""
+msgstr "Påminnelser"
 
 #: src/Loans.tsx
 msgid "Reminding {email} {every}"
-msgstr ""
+msgstr "Påminner {email} {every}"
 
 #: src/Loans.tsx
 msgid "Reminding {email} {every} · last {date}"
-msgstr ""
+msgstr "Påminner {email} {every} · senast {date}"
 
 #: src/Claims.tsx
 #: src/Collections.tsx
@@ -13805,311 +13819,321 @@ msgstr "Ta bort"
 
 #: src/Loans.tsx
 msgid "Remove — it was a mistake"
-msgstr ""
+msgstr "Ta bort – det var ett misstag"
 
 #: src/Server.tsx
 msgid "Remove “{name}"
-msgstr ""
+msgstr "Ta bort ”{name}"
 
 #: src/Security.tsx
 msgid "Remove “{name}”? It won't sign in to Ferret any more."
-msgstr ""
+msgstr "Ta bort ”{name}”? Den kan inte längre logga in i Ferret."
 
 #: src/MusicScan.tsx
 msgid "Remove {album} from the list"
-msgstr ""
+msgstr "Ta bort {album} från listan"
 
 #: src/CardScan.tsx
 msgid "Remove {card} from the list"
-msgstr ""
+msgstr "Ta bort {card} från listan"
 
 #: src/Files.tsx
 #: src/ItemPage.tsx
 msgid "Remove {filename}"
-msgstr ""
+msgstr "Ta bort {filename}"
 
 #: src/Files.tsx
 #: src/ItemPage.tsx
 msgid "Remove {filename}?"
-msgstr ""
+msgstr "Ta bort {filename}?"
 
 #: src/PlainWordsFilter.tsx
 msgid "Remove {k}"
-msgstr ""
+msgstr "Ta bort {k}"
 
 #: src/Catalog.tsx
 #: src/Household.tsx
 #: src/Notifications.tsx
 #: src/Places.tsx
 msgid "Remove {name}"
-msgstr ""
+msgstr "Ta bort {name}"
 
 #: src/Household.tsx
 #: src/PayOff.tsx
 msgid "Remove {name}?"
-msgstr ""
+msgstr "Ta bort {name}?"
 
 #: src/Catalog.tsx
 msgid "Remove {name}? Its items and subcategories move up a level."
-msgstr ""
+msgstr "Ta bort {name}? Dess saker och underkategorier flyttas upp en nivå."
 
 #: src/Providers.tsx
 msgid "Remove {name}? Their past jobs stay on the tasks."
-msgstr ""
+msgstr "Ta bort {name}? Deras tidigare jobb finns kvar på uppgifterna."
 
 #: src/Warranties.tsx
 msgid "Remove {provider} warranty"
-msgstr ""
+msgstr "Ta bort garantin från {provider}"
 
 #: src/Usage.tsx
 msgid "Remove {reading} on {date}?"
-msgstr ""
+msgstr "Ta bort avläsningen {reading} den {date}?"
 
 #: src/CollectibleScan.tsx
 msgid "Remove {thing} from the list"
-msgstr ""
+msgstr "Ta bort {thing} från listan"
 
 #: src/Videos.tsx
 msgid "Remove {title}"
-msgstr ""
+msgstr "Ta bort {title}"
 
 #: src/BulkEdit.tsx
 msgid "Remove a tag"
-msgstr ""
+msgstr "Ta bort en tagg"
 
 #: src/Fields.tsx
 msgid "Remove field {label}"
-msgstr ""
+msgstr "Ta bort fältet {label}"
 
 #: src/Templates.tsx
 msgid "Remove it?"
-msgstr ""
+msgstr "Ta bort den?"
 
 #: src/Collections.tsx
 msgid "Remove it? The {owned} you have stay in Ferret; the {wanted} on the want list go to Recently deleted."
 msgstr ""
+"Ta bort den? De {owned} du har finns kvar i Ferret. De {wanted} på "
+"önskelistan hamnar i Nyligen raderade."
 
 #: src/Collections.tsx
 msgid "Remove it? The {owned} you have stay in Ferret."
-msgstr ""
+msgstr "Ta bort den? De {owned} du har finns kvar i Ferret."
 
 #: src/ItemEditor.tsx
 msgid "Remove item"
-msgstr ""
+msgstr "Ta bort objekt"
 
 #: src/Links.tsx
 msgid "Remove link {number}"
-msgstr ""
+msgstr "Ta bort länk {number}"
 
 #: src/RoomScan.tsx
 msgid "Remove photo {number}"
-msgstr ""
+msgstr "Ta bort foto {number}"
 
 #: src/Providers.tsx
 msgid "Remove provider"
-msgstr ""
+msgstr "Ta bort leverantör"
 
 #: src/BulkEdit.tsx
 #: src/Catalog.tsx
 msgid "Remove tag"
-msgstr ""
+msgstr "Ta bort tagg"
 
 #: src/Catalog.tsx
 msgid "Remove tag {tag}"
-msgstr ""
+msgstr "Ta bort taggen {tag}"
 
 #: src/Pairing.tsx
 msgid "Remove the {kind} code for {title}"
-msgstr ""
+msgstr "Ta bort koden {kind} för {title}"
 
 #: src/Server.tsx
 msgid "Remove the {service} key? People won't be able to look things up there until a key is saved again."
 msgstr ""
+"Ta bort nyckeln för {service}? Ingen kan slå upp saker där förrän en ny "
+"nyckel sparats."
 
 #: src/Server.tsx
 msgid "Remove the eBay keys? Things' pages won't show eBay listings."
-msgstr ""
+msgstr "Ta bort eBay-nycklarna? Sakernas sidor visar då inga eBay-annonser."
 
 #: src/Server.tsx
 msgid "Remove the EIA key? The cards won't show what energy costs."
-msgstr ""
+msgstr "Ta bort EIA-nyckeln? Korten visar då inte vad energin kostar."
 
 #: src/Server.tsx
 msgid "Remove the Google Books key? Only Open Library will be asked."
-msgstr ""
+msgstr "Ta bort Google Books-nyckeln? Då tillfrågas bara Open Library."
 
 #: src/Server.tsx
 msgid "Remove the iFixit key? Repair guide links stop being looked up."
-msgstr ""
+msgstr "Ta bort iFixit-nyckeln? Då slås inga länkar till reparationsguider upp."
 
 #: src/Server.tsx
 msgid "Remove the PCGS key? Coins' certificates won't be checked."
-msgstr ""
+msgstr "Ta bort PCGS-nyckeln? Myntens certifikat kontrolleras inte."
 
 #: src/Server.tsx
 msgid "Remove the PSA key? Cards' certificates won't be checked."
-msgstr ""
+msgstr "Ta bort PSA-nyckeln? Kortens certifikat kontrolleras inte."
 
 #: src/Usage.tsx
 msgid "Remove the reading of {describeUsage}"
-msgstr ""
+msgstr "Ta bort avläsningen av {describeUsage}"
 
 #: src/Repairs.tsx
 msgid "Remove the repair"
-msgstr ""
+msgstr "Ta bort reparationen"
 
 #: src/Catalog.tsx
 msgid "Remove the tag {name}? The items stay."
-msgstr ""
+msgstr "Ta bort taggen {name}? Sakerna finns kvar."
 
 #: src/Claims.tsx
 msgid "Remove this claim?"
-msgstr ""
+msgstr "Ta bort det här ärendet?"
 
 #: src/Collections.tsx
 msgid "Remove this collection"
-msgstr ""
+msgstr "Ta bort den här samlingen"
 
 #: src/PayOff.tsx
 msgid "Remove this limit"
-msgstr ""
+msgstr "Ta bort den här gränsen"
 
 #: src/Loans.tsx
 msgid "Remove this loan? (Use “It's back” when it's back.)"
 msgstr ""
+"Ta bort det här lånet? (Använd ”Den är tillbaka” när den har återlämnats.)"
 
 #: src/Life.tsx
 msgid "Remove this note?"
-msgstr ""
+msgstr "Ta bort den här anteckningen?"
 
 #: src/Reading.tsx
 msgid "Remove this read"
-msgstr ""
+msgstr "Ta bort den här avläsningen"
 
 #: src/Repairs.tsx
 msgid "Remove this repair? Its photos and warranty stay with the item."
 msgstr ""
+"Ta bort den här reparationen? Dess foton och garanti stannar med objektet."
 
 #: src/Templates.tsx
 msgid "Remove this template"
-msgstr ""
+msgstr "Ta bort den här mallen"
 
 #: src/ItemPage.tsx
 msgid "Remove this warranty?"
-msgstr ""
+msgstr "Ta bort den här garantin?"
 
 #: src/Webhooks.tsx
 msgid "Remove this webhook and its deliveries?"
-msgstr ""
+msgstr "Ta bort den här webhooken och dess leveranser?"
 
 #: src/Webhooks.tsx
 msgid "Remove webhook"
-msgstr ""
+msgstr "Ta bort webhook"
 
 #: src/Prompts.tsx
 msgid "Remove your instructions from this prompt?"
-msgstr ""
+msgstr "Ta bort dina instruktioner från den här uppmaningen?"
 
 #: src/Server.tsx
 msgid "Remove…"
-msgstr ""
+msgstr "Ta bort …"
 
 #: src/Household.tsx
 #: src/TidyNames.tsx
 msgid "Rename"
-msgstr ""
+msgstr "Byt namn"
 
 #: src/TidyNames.tsx
 msgid "Rename {name}"
-msgstr ""
+msgstr "Byt namn på {name}"
 
 #: src/Household.tsx
 msgid "Rename household"
-msgstr ""
+msgstr "Byt namn på hushållet"
 
 #: src/Places.tsx
 msgid "Rename or move {name}"
-msgstr ""
+msgstr "Byt namn på eller flytta {name}"
 
 #: src/Catalog.tsx
 msgid "Rename or remove {name}"
-msgstr ""
+msgstr "Byt namn på eller ta bort {name}"
 
 #: src/Places.tsx
 msgid "Rental"
-msgstr ""
+msgstr "Hyra"
 
 #: ../server/src/lib/item-sheet.ts
 msgid "Repair guide: {title}"
-msgstr ""
+msgstr "Reparationsguide: {title}"
 
 #: src/Server.tsx
 msgid "Repair guides"
-msgstr ""
+msgstr "Reparationsguider"
 
 #: src/ItemPage.tsx
 msgid "Repair guides on iFixit: {device}"
-msgstr ""
+msgstr "Reparationsguider på iFixit: {device}"
 
 #: ../server/src/lib/item-sheet.ts
 msgid "Repair warranty until"
-msgstr ""
+msgstr "Reparationsgaranti till"
 
 #: src/Repairs.tsx
 msgid "Repair warranty until {day}"
-msgstr ""
+msgstr "Reparationsgaranti till {day}"
 
 #: src/Life.tsx
 msgid "Repaired: {work}"
-msgstr ""
+msgstr "Reparerat: {work}"
 
 #: ../server/src/lib/item-sheet.ts
 #: src/ItemPage.tsx
 #: src/ItemSheet.tsx
 #: src/Repairs.tsx
 msgid "Repairs"
-msgstr ""
+msgstr "Reparationer"
 
 #: src/Repairs.tsx
 msgid "repairs {amount}"
-msgstr ""
+msgstr "reparationer {amount}"
 
 #: src/App.tsx
 msgid "Replace it"
-msgstr ""
+msgstr "Byt ut den"
 
 #: src/StarterTasks.tsx
 msgid "Replace smoke and CO alarm batteries"
-msgstr ""
+msgstr "Byt batterier i rök- och kolmonoxidvarnare"
 
 #: src/StarterTasks.tsx
 msgid "Replace the furnace / AC filter"
-msgstr ""
+msgstr "Byt värme-/AC-filtret"
 
 #: src/Gone.tsx
 msgid "Replaced by (optional)"
-msgstr ""
+msgstr "Ersatt av (valfritt)"
 
 #: src/Repairs.tsx
 msgid "Replaced by {name}"
-msgstr ""
+msgstr "Ersatt av {name}"
 
 #: src/ImportHomeAssistant.tsx
 msgid "Replaced, sold, or just taken out of Home Assistant? Open one and use Edit → No longer have it? if it's gone."
 msgstr ""
+"Ersatt, såld eller bara borttagen från Home Assistant? Öppna den och använd "
+"Redigera → Har den inte längre? om den är borta."
 
 #: ../server/src/lib/item-sheet.ts
 #: src/Replacement.tsx
 msgid "Replacement cost"
-msgstr ""
+msgstr "Återanskaffningskostnad"
 
 #: src/Repairs.tsx
 msgid "Replaces {name}"
-msgstr ""
+msgstr "Ersätter {name}"
 
 #: src/Bikes.tsx
 msgid "Report it on Bike Index too: bike shops, police and buyers check it, which is how stolen bikes come back."
 msgstr ""
+"Anmäl den även på Bike Index: cykelbutiker, polis och köpare kontrollerar "
+"registret, och så kommer stulna cyklar tillbaka."
 
 #: src/Bikes.tsx
 msgid "Report it stolen on Bike Index"
