@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-28 19:40+0000\n"
+"PO-Revision-Date: 2026-12-28 22:29+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/ferret/app/sv/>\n"
@@ -1033,16 +1033,12 @@ msgstr ""
 
 #. placeholder {0}: a.links.length
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid ""
-#| "{0, plural, one {A receipt with # thing on it.} other {A receipt with # "
-#| "things on it.}}"
 msgid ""
 "{0, plural, one {Guests can see this with the guest link} other {Guests can "
 "see this with the guest links}}"
 msgstr ""
-"{0, plural, one {Ett kvitto med # sak på.} other {Ett kvitto med # saker "
-"på.}}"
+"{0, plural, one {Gäster kan se detta via gästlänken} other {Gäster kan se "
+"detta via gästlänkarna}}"
 
 #. placeholder {0}: a.links.length
 #: src/GuestLinks.tsx
@@ -1050,6 +1046,8 @@ msgid ""
 "{0, plural, one {Guests can see what's here with the guest link} other "
 "{Guests can see what's here with the guest links}}"
 msgstr ""
+"{0, plural, one {Gäster kan se innehållet via gästlänken} other {Gäster kan "
+"se innehållet via gästlänkarna}}"
 
 #. placeholder {0}: chosen.length
 #: src/ImportCsv.tsx
@@ -1348,11 +1346,10 @@ msgid "{COMMAND_K} or / to search"
 msgstr "{COMMAND_K} eller / för att söka"
 
 #: src/lib/words.ts
-#, fuzzy
-#| msgid "{0, plural, =0 {Empty} one {# thing inside} other {# things inside}}"
 msgid ""
 "{count, plural, =0 {Empty} one {# thing inside} other {# things inside}}"
-msgstr "{0, plural, =0 {Tomt} one {# sak i den} other {# saker i den}}"
+msgstr ""
+"{count, plural, =0 {Tomt} one {# sak här inne} other {# saker här inne}}"
 
 #: ../server/src/lib/attention.ts
 msgid ""
@@ -1771,17 +1768,14 @@ msgid "{from} to {to}"
 msgstr "{from} till {to}"
 
 #: src/PlaceMenu.tsx
-#, fuzzy
-#| msgid ""
-#| "{0, plural, one {# thing changed to match Home Assistant.} other {# "
-#| "things changed to match Home Assistant.}}"
 msgid ""
 "{held, plural, one {# thing is still kept here. Move it somewhere else "
 "first.} other {# things are still kept here. Move them somewhere else "
 "first.}}"
 msgstr ""
-"{0, plural, one {# sak ändrad för att matcha Home Assistant.} other {# saker "
-"ändrade för att matcha Home Assistant.}}"
+"{held, plural, one {# sak förvaras fortfarande här. Flytta den någon "
+"annanstans först.} other {# saker förvaras fortfarande här. Flytta dem någon "
+"annanstans först.}}"
 
 #: src/Life.tsx
 msgid ""
@@ -1813,6 +1807,9 @@ msgid ""
 "photos of theirs.} other {The # places inside it go too, and any documents "
 "and photos of theirs.}}"
 msgstr ""
+"{inside, plural, one {Den # plats som finns inuti följer också med, liksom "
+"dess dokument och foton.} other {De # platser som finns inuti följer också "
+"med, liksom deras dokument och foton.}}"
 
 #: src/Overview.tsx
 msgid "{itemsWithoutValue} without a value"
@@ -2104,10 +2101,8 @@ msgid "{name}, from its camera"
 msgstr "{name}, från dess kamera"
 
 #: src/Arrange.tsx
-#, fuzzy
-#| msgid "{label}: {have} of {total}"
 msgid "{name}: {position} of {total}"
-msgstr "{label}: {have} av {total}"
+msgstr "{name}: {position} av {total}"
 
 #: src/ScanSession.tsx
 msgid "{name}: use, restock or open?"
@@ -3678,10 +3673,8 @@ msgid "Add a place inside {name}"
 msgstr "Lägg till en plats inuti {name}"
 
 #: src/PlaceMenu.tsx
-#, fuzzy
-#| msgid "Add a place inside {name}"
 msgid "Add a place inside…"
-msgstr "Lägg till en plats inuti {name}"
+msgstr "Lägg till en plats inuti…"
 
 #: src/Places.tsx
 msgid "Add a property"
@@ -4619,10 +4612,8 @@ msgid "Any country"
 msgstr "Valfritt land"
 
 #: src/PlaceMenu.tsx
-#, fuzzy
-#| msgid "Another photo of the same thing"
 msgid "Any documents and photos of the place go with it."
-msgstr "Ett annat foto av samma sak"
+msgstr "Platsens dokument och foton följer också med."
 
 #: src/Import.tsx
 msgid ""
@@ -4645,6 +4636,8 @@ msgid ""
 "Anyone who opens a guest link to this can read it. They never see your notes "
 "above."
 msgstr ""
+"Alla som öppnar en gästlänk till detta kan läsa det. De ser aldrig dina "
+"anteckningar ovanför."
 
 #: src/Shares.tsx
 msgid ""
@@ -4754,10 +4747,8 @@ msgid "Around {year}"
 msgstr "Omkring {year}"
 
 #: src/Arrange.tsx
-#, fuzzy
-#| msgid "Change"
 msgid "Arrange"
-msgstr "Ändra"
+msgstr "Ordna"
 
 #: src/PayOff.tsx
 msgid "Art & collectibles"
@@ -5320,10 +5311,8 @@ msgid "by hand"
 msgstr "för hand"
 
 #: src/Browse.tsx
-#, fuzzy
-#| msgid "The same again"
 msgid "By name again"
-msgstr "Samma igen"
+msgstr "Efter namn igen"
 
 #: src/PlanUsage.tsx
 msgid "By person"
@@ -7625,10 +7614,8 @@ msgstr ""
 "också."
 
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid "Everything"
 msgid "everything"
-msgstr "Allt"
+msgstr "allt"
 
 #: src/Everything.tsx src/GuestLinks.tsx src/ItemSearch.tsx src/Nav.tsx
 #: src/NotFound.tsx src/PayOff.tsx src/Settings.tsx src/TabBar.tsx
@@ -8447,7 +8434,7 @@ msgstr ""
 
 #: src/ItemPage.tsx
 msgid "For guests: {note}"
-msgstr ""
+msgstr "För gäster: {note}"
 
 #: src/AiFill.tsx
 msgid ""
@@ -9863,7 +9850,7 @@ msgstr "Inuti {name}"
 
 #: src/Boxes.tsx
 msgid "Inside <0>{outer}</0> › {name}"
-msgstr ""
+msgstr "Inuti <0>{outer}</0> › {name}"
 
 #: src/StarterTasks.tsx
 msgid "Inspect the roof"
@@ -10490,10 +10477,8 @@ msgid "Kept in"
 msgstr "Förvaras i"
 
 #: src/App.tsx
-#, fuzzy
-#| msgid " in {name}"
 msgid "Kept in {name}"
-msgstr " i {name}"
+msgstr "Förvaras i {name}"
 
 #: src/Heirs.tsx
 msgid "Kept in {place}"
@@ -10505,7 +10490,7 @@ msgstr "Förvaras i {place}."
 
 #: src/App.tsx
 msgid "Kept in <0>{outer}</0> › {name}"
-msgstr ""
+msgstr "Förvaras i <0>{outer}</0> › {name}"
 
 #: src/Life.tsx
 msgid "Kept it, from {person}"
@@ -10697,7 +10682,7 @@ msgstr "Senare"
 
 #: src/App.tsx src/Boxes.tsx
 msgid "Latest changes first again"
-msgstr ""
+msgstr "Senaste ändringarna först igen"
 
 #: src/lib/words.ts
 msgid "lawn mower"
@@ -11473,10 +11458,8 @@ msgid "Move {name} down"
 msgstr "Flytta ned {name}"
 
 #: src/Arrange.tsx
-#, fuzzy
-#| msgid "Move {name} up"
 msgid "Move {name} to the top"
-msgstr "Flytta upp {name}"
+msgstr "Flytta {name} överst"
 
 #: src/Arrange.tsx src/Overview.tsx
 msgid "Move {name} up"
@@ -12488,10 +12471,8 @@ msgid "Note (optional)"
 msgstr "Anteckning (valfritt)"
 
 #: src/ItemEditor.tsx
-#, fuzzy
-#| msgid "Hide from guests"
 msgid "Note for guests"
-msgstr "Dölj för gäster"
+msgstr "Anteckning för gäster"
 
 #: ../server/src/lib/item-sheet.ts src/Claims.tsx src/Duplicates.tsx
 #: src/ItemEditor.tsx src/ItemSearch.tsx src/ItemSheet.tsx src/lib/words.ts
@@ -14366,6 +14347,8 @@ msgid ""
 "Put them in the order they're really in, top to bottom. Guests see the same "
 "order."
 msgstr ""
+"Placera dem i den ordning de faktiskt står, uppifrån och ned. Gästerna ser "
+"samma ordning."
 
 #: src/Tracking.tsx
 msgid "Put things in places first — then each place can be reviewed."
@@ -14946,10 +14929,8 @@ msgid "Rename or move {name}"
 msgstr "Byt namn på eller flytta {name}"
 
 #: src/PlaceMenu.tsx
-#, fuzzy
-#| msgid "Rename or move {name}"
 msgid "Rename or move…"
-msgstr "Byt namn på eller flytta {name}"
+msgstr "Byt namn eller flytta…"
 
 #: src/Catalog.tsx
 msgid "Rename or remove {name}"
@@ -15347,10 +15328,8 @@ msgid "Save the barcode on it"
 msgstr "Spara streckkoden på den"
 
 #: src/Arrange.tsx
-#, fuzzy
-#| msgid "See the report"
 msgid "Save the order"
-msgstr "Se rapporten"
+msgstr "Spara ordningen"
 
 #: src/Security.tsx
 msgid ""
@@ -16595,10 +16574,8 @@ msgid "Somewhere else…"
 msgstr "Någon annanstans …"
 
 #: src/Arrange.tsx
-#, fuzzy
-#| msgid " by {name}"
 msgid "Sort by name"
-msgstr " av {name}"
+msgstr "Sortera efter namn"
 
 #: src/ImportCsv.tsx
 msgid "Sort with AI"
@@ -16609,10 +16586,8 @@ msgid "Sorted"
 msgstr "Sorterat"
 
 #: src/Arrange.tsx
-#, fuzzy
-#| msgid "Imported {name}"
 msgid "Sorted by name"
-msgstr "Importerade {name}"
+msgstr "Sorterat efter namn"
 
 #: src/ImportCsv.tsx
 msgid "Sorted with AI"
