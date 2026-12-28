@@ -9,7 +9,7 @@ msgstr ""
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/ferret/app/sv/>\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"PO-Revision-Date: 2026-12-28 15:18+0000\n"
+"PO-Revision-Date: 2026-12-28 15:19+0000\n"
 
 #: src/Gone.tsx
 msgid " — for {amount}"
@@ -16830,140 +16830,164 @@ msgstr "Länken saknar appens uppgifter. Börja ansluta igen från appen."
 #: src/Reminders.tsx
 msgid "This link was made before Ferret kept links, so it can't be shown. Reset it to get one you can see here (subscribe again with it)."
 msgstr ""
+"Länken skapades innan Ferret sparade länkar, så den kan inte visas. "
+"Återställ den för att få en som kan visas här och prenumerera på nytt med "
+"den."
 
 #: src/App.tsx
 msgid "This link was used already or has expired — ask for a new one from the sign-in screen."
 msgstr ""
+"Länken har redan använts eller löpt ut – be om en ny från inloggningsskärmen."
 
 #: src/CollectibleScan.tsx
 #: src/FuelEconomy.tsx
 #: src/Series.tsx
 msgid "This one"
-msgstr ""
+msgstr "Den här"
 
 #: src/Report.tsx
 msgid "this property"
-msgstr ""
+msgstr "den här egenskapen"
 
 #: src/Security.tsx
 msgid "This replaces your old codes. Your password first."
-msgstr ""
+msgstr "Det här ersätter dina gamla koder. Ange lösenordet först."
 
 #: src/App.tsx
 msgid "This screen needs Ferret's sign-in in the app. Go back, sign out under More, and sign in again."
 msgstr ""
+"Den här skärmen kräver att du loggar in i Ferret-appen. Gå tillbaka, logga "
+"ut under Mer och logga in igen."
 
 #: src/lib/device.ts
 msgid "This server"
-msgstr ""
+msgstr "Den här servern"
 
 #: src/Webhooks.tsx
 msgid "This server doesn't send webhooks."
-msgstr ""
+msgstr "Den här servern skickar inga webhooks."
 
 #: ../server/src/lib/attention.ts
 msgid "This server runs {current}. What's new is in Settings → Server → Updates."
 msgstr ""
+"Den här servern kör {current}. Nyheter finns under Inställningar → Server → "
+"Uppdateringar."
 
 #: src/Server.tsx
 msgid "This server runs Ferret {version}. Switched on, Ferret asks GitHub once a day for its newest release and tells you in the bell when there's a newer one, with what's new. GitHub sees this server's address; nothing else is sent."
 msgstr ""
+"Den här servern kör Ferret {version}. Om funktionen aktiveras frågar Ferret "
+"GitHub en gång om dagen efter den senaste versionen och meddelar i klockan "
+"när det finns en ny, med nyheterna. GitHub ser serverns adress. Inget annat "
+"skickas."
 
 #: src/Webhooks.tsx
 msgid "This server's network allowed"
-msgstr ""
+msgstr "Den här serverns nätverk tillåts"
 
 #: src/Videos.tsx
 msgid "this video"
-msgstr ""
+msgstr "den här videon"
 
 #: ../server/src/lib/item-sheet.ts
 msgid "This was exported from Ferret on {date} and signed with your household's key."
 msgstr ""
+"Det här exporterades från Ferret {date} och signerades med ditt hushålls "
+"nyckel."
 
 #: src/ScanSession.tsx
 msgid "This was marked \"Can't find it\". Found it?"
-msgstr ""
+msgstr "Den här markerades ”Hittar den inte”. Har du hittat den?"
 
 #: src/ItemPage.tsx
 msgid "This was merged into another"
-msgstr ""
+msgstr "Den här slogs samman med en annan"
 
 #: src/Gone.tsx
 msgid "Threw it out"
-msgstr ""
+msgstr "Slängde den"
 
 #: src/Offline.tsx
 msgid "Throw this one away?"
-msgstr ""
+msgstr "Slänga den här?"
 
 #: ../server/src/lib/item-sheet.ts
 #: src/Gone.tsx
 msgid "Thrown out"
-msgstr ""
+msgstr "Slängd"
 
 #: ../server/src/lib/alerts.ts
 msgid "Thrown out."
-msgstr ""
+msgstr "Slängd."
 
 #: src/ImportCsv.tsx
 #: src/ImportHomeAssistant.tsx
 #: src/StarterTasks.tsx
 msgid "Tick all"
-msgstr ""
+msgstr "Markera alla"
 
 #: src/Kits.tsx
 msgid "Tick each thing as it goes in. It then shows as packed — on its page, in search and in Ask Ferret — and its place stays where it goes back. A box takes what's in it along."
 msgstr ""
+"Markera varje sak när den läggs i. Då visas den som packad – på sin sida, i "
+"sökningen och i Fråga Ferret – och dess plats är kvar där den ska tillbaka. "
+"En låda tar med sig innehållet."
 
 #: src/ImportHomeAssistant.tsx
 msgid "Tick its room under Rooms to move it there."
-msgstr ""
+msgstr "Markera dess rum under Rum för att flytta den dit."
 
 #: src/App.tsx
 msgid "Tick the \"I'm a person\" check first."
-msgstr ""
+msgstr "Markera först rutan ”Jag är en människa”."
 
 #: src/StarterTasks.tsx
 msgid "Tick what applies to your home. Each becomes a task with a reminder — change how often, or remove it, any time. Seasonal ones start in April or October."
 msgstr ""
+"Markera det som gäller ditt hem. Varje punkt blir en uppgift med en "
+"påminnelse – ändra intervallet eller ta bort den när du vill. Säsongsbundna "
+"uppgifter börjar i april eller oktober."
 
 #: src/Shopping.tsx
 msgid "Tick what you bought"
-msgstr ""
+msgstr "Markera det du köpte"
 
 #: src/Shopping.tsx
 msgid "Ticked"
-msgstr ""
+msgstr "Markerad"
 
 #: src/ImportHomeAssistant.tsx
 msgid "Ticked changes are made in Ferret; unticked ones are left as they are, and not offered again."
 msgstr ""
+"Markerade ändringar görs i Ferret. Omarkerade lämnas som de är och föreslås "
+"inte igen."
 
 #: src/Nav.tsx
 #: src/TidyNames.tsx
 msgid "Tidy names"
-msgstr ""
+msgstr "Rensa upp bland namnen"
 
 #: src/Automations.tsx
 msgid "Tidy the names you have…"
-msgstr ""
+msgstr "Rensa upp bland dina namn …"
 
 #: src/lib/holidays.ts
 msgid "Time to check the furnace filter before the cold sets in."
-msgstr ""
+msgstr "Dags att kontrollera värmepannans filter innan kylan kommer."
 
 #: src/TimeZone.tsx
 msgid "Time zone"
-msgstr ""
+msgstr "Tidszon"
 
 #: src/Labels.tsx
 msgid "Tip: a full sheet of 5163 is 10, of 5160 is 30, of 22806 is 12, of 22805 is 24."
 msgstr ""
+"Tips: ett helt ark 5163 rymmer 10, 5160 rymmer 30, 22806 rymmer 12 och 22805 "
+"rymmer 24."
 
 #: src/lib/words.ts
 msgid "tires"
-msgstr ""
+msgstr "däck"
 
 #: src/Listing.tsx
 msgid "Title"
@@ -16971,319 +16995,335 @@ msgstr "Titel"
 
 #: src/CollectibleScan.tsx
 msgid "Title and author, e.g. The Hobbit Tolkien"
-msgstr ""
+msgstr "Titel och författare, t.ex. The Hobbit Tolkien"
 
 #: src/ReadingServers.tsx
 msgid "Title, author or ISBN"
-msgstr ""
+msgstr "Titel, författare eller ISBN"
 
 #: src/CollectibleScan.tsx
 msgid "Title, e.g. Breaking Bad season 2"
-msgstr ""
+msgstr "Titel, t.ex. Breaking Bad säsong 2"
 
 #: src/CollectibleScan.tsx
 msgid "Title, e.g. Mario Kart 8 Deluxe"
-msgstr ""
+msgstr "Titel, t.ex. Mario Kart 8 Deluxe"
 
 #: src/Everything.tsx
 msgid "To {person} since {since}"
-msgstr ""
+msgstr "Till {person} sedan {since}"
 
 #: ../server/src/lib/digest.ts
 #: src/AttentionBell.tsx
 #: src/Overview.tsx
 #: src/Shopping.tsx
 msgid "To buy"
-msgstr ""
+msgstr "Att köpa"
 
 #: ../server/src/lib/item-sheet.ts
 msgid "To check that nothing has changed since, open a terminal in this folder and run:"
 msgstr ""
+"För att kontrollera att inget har ändrats sedan dess, öppna en terminal i "
+"den här mappen och kör:"
 
 #: src/Nav.tsx
 #: src/ToConfirm.tsx
 msgid "To confirm"
-msgstr ""
+msgstr "Att bekräfta"
 
 #: src/lib/holidays.ts
 msgid "To every dad who has asked \"who borrowed my tape measure?\": Ferret knows."
-msgstr ""
+msgstr "Till alla pappor som frågat ”vem lånade mitt måttband?”: Ferret vet."
 
 #: src/lib/holidays.ts
 msgid "To everyone who has always known where everything is: thank you."
-msgstr ""
+msgstr "Till alla som alltid vetat var allt finns: tack."
 
 #: ../server/src/lib/email-verification.ts
 msgid "To finish setting up your Ferret account, confirm this is your email address. Then sign in."
 msgstr ""
+"För att slutföra ditt Ferret-konto, bekräfta att det här är din e-"
+"postadress. Logga sedan in."
 
 #: src/PhotoCrop.tsx
 msgid "To keep just part of it, drag the corners in."
-msgstr ""
+msgstr "För att behålla bara en del, dra in hörnen."
 
 #: ../server/src/lib/digest.ts
 #: src/AttentionBell.tsx
 msgid "To name"
-msgstr ""
+msgstr "Att namnge"
 
 #: src/Reading.tsx
 msgid "To read"
-msgstr ""
+msgstr "Att läsa"
 
 #: src/ItemEditor.tsx
 #: src/Replacements.tsx
 msgid "To replace new"
-msgstr ""
+msgstr "Att ersätta med nytt"
 
 #: src/Paperless.tsx
 msgid "To sort"
-msgstr ""
+msgstr "Att sortera"
 
 #: src/Nav.tsx
 msgid "To stick on boxes as you pack"
-msgstr ""
+msgstr "Att sätta på lådor när du packar"
 
 #: src/Server.tsx
 msgid "To update a Docker install: pull the new image and start it again (docker compose pull, then docker compose up -d). Unraid, TrueNAS and the other app stores update it from their own screens."
 msgstr ""
+"För att uppdatera en Docker-installation, hämta den nya avbildningen och "
+"starta om den (docker compose pull och sedan docker compose up -d). Unraid, "
+"TrueNAS och andra appbutiker uppdaterar från sina egna skärmar."
 
 #: src/Life.tsx
 #: src/MaintenanceCalendar.tsx
 #: src/Overview.tsx
 msgid "Today"
-msgstr ""
+msgstr "I dag"
 
 #: src/lib/holidays.ts
 msgid "Today we remember those who gave everything."
-msgstr ""
+msgstr "I dag minns vi dem som gav allt."
 
 #: src/lib/holidays.ts
 msgid "Today's to-do list: eat, nap, repeat. Ferret's got the rest."
-msgstr ""
+msgstr "Dagens att göra-lista: ät, sov middag, upprepa. Ferret sköter resten."
 
 #: src/Server.tsx
 msgid "tomorrow at {time}"
-msgstr ""
+msgstr "i morgon kl. {time}"
 
 #: src/App.tsx
 msgid "Too many requests from here — try again in a minute."
-msgstr ""
+msgstr "För många förfrågningar härifrån – försök igen om en minut."
 
 #: src/App.tsx
 msgid "Too many tries from here — wait a minute."
-msgstr ""
+msgstr "För många försök härifrån – vänta en minut."
 
 #: src/Labels.tsx
 msgid "Top edge to first label ({unit})"
-msgstr ""
+msgstr "Övre kant till första etiketten ({unit})"
 
 #: src/Catalog.tsx
 msgid "Top level"
-msgstr ""
+msgstr "Högsta nivå"
 
 #: src/Charts.tsx
 #: src/Gone.tsx
 msgid "Total"
-msgstr ""
+msgstr "Totalt"
 
 #: src/Report.tsx
 msgid "Total value"
-msgstr ""
+msgstr "Totalt värde"
 
 #: src/Maintenance.tsx
 msgid "Track filters, servicing, gutters — anything {householdName} does on a schedule. Upload a manual to an item and Ferret suggests what it needs."
 msgstr ""
+"Följ upp filter, service, hängrännor – allt som {householdName} gör "
+"regelbundet. Ladda upp en handbok till en sak så föreslår Ferret vad som "
+"behövs."
 
 #: src/Usage.tsx
 msgid "Track miles / hours"
-msgstr ""
+msgstr "Följ körsträcka / timmar"
 
 #: src/Stock.tsx
 msgid "Track stock"
-msgstr ""
+msgstr "Följ lagersaldo"
 
 #: src/Usage.tsx
 msgid "Track what {name} counts"
-msgstr ""
+msgstr "Följ vad {name} räknar"
 
 #: src/Providers.tsx
 msgid "Trade"
-msgstr ""
+msgstr "Byt"
 
 #: src/Cards.tsx
 msgid "Trading card"
-msgstr ""
+msgstr "Samlarbild"
 
 #: src/Server.tsx
 msgid "Trading cards"
-msgstr ""
+msgstr "Samlarbilder"
 
 #: src/lib/holidays.ts
 msgid "Trick or treat! Ferret's keeping an eye on the candy stash."
-msgstr ""
+msgstr "Bus eller godis! Ferret håller ett öga på godisförrådet."
 
 #: src/Demo.tsx
 msgid "Tried"
-msgstr ""
+msgstr "Försökt"
 
 #: src/Server.tsx
 msgid "Trust a certificate"
-msgstr ""
+msgstr "Lita på ett certifikat"
 
 #: src/Server.tsx
 msgid "Trust a certificate…"
-msgstr ""
+msgstr "Lita på ett certifikat …"
 
 #: src/Server.tsx
 msgid "Trust it"
-msgstr ""
+msgstr "Lita på det"
 
 #: src/App.tsx
 msgid "Trust this device for 30 days"
-msgstr ""
+msgstr "Lita på den här enheten i 30 dagar"
 
 #: src/Server.tsx
 msgid "Trusted"
-msgstr ""
+msgstr "Betrodd"
 
 #: src/Ask.tsx
 #: src/Listing.tsx
 #: src/MusicScan.tsx
 #: src/Offline.tsx
 msgid "Try again"
-msgstr ""
+msgstr "Försök igen"
 
 #: src/Demo.tsx
 msgid "Try the demo"
-msgstr ""
+msgstr "Prova demon"
 
 #: src/Webhooks.tsx
 msgid "Trying again soon ({error})"
-msgstr ""
+msgstr "Försöker snart igen ({error})"
 
 #: src/Reminders.tsx
 #: src/Security.tsx
 #: src/Shares.tsx
 msgid "Turn off"
-msgstr ""
+msgstr "Stäng av"
 
 #: src/Security.tsx
 msgid "Turn off two-step sign-in?"
-msgstr ""
+msgstr "Stänga av tvåstegsinloggning?"
 
 #: src/Shares.tsx
 msgid "Turn off…"
-msgstr ""
+msgstr "Stäng av …"
 
 #: src/Reminders.tsx
 #: src/Security.tsx
 #: src/Webhooks.tsx
 msgid "Turn on"
-msgstr ""
+msgstr "Aktivera"
 
 #: src/Setup.tsx
 msgid "Turn on reminders"
-msgstr ""
+msgstr "Aktivera påminnelser"
 
 #: src/Security.tsx
 msgid "Turn on two-step sign-in"
-msgstr ""
+msgstr "Aktivera tvåstegsinloggning"
 
 #: src/Shares.tsx
 msgid "Turned off {longDate}"
-msgstr ""
+msgstr "Avstängd {longDate}"
 
 #: src/HumanCheck.tsx
 msgid "Turnstile didn't load"
-msgstr ""
+msgstr "Turnstile kunde inte laddas"
 
 #: src/lib/words.ts
 msgid "TV"
-msgstr ""
+msgstr "TV"
 
 #: src/Collectibles.tsx
 #: src/CollectibleScan.tsx
 msgid "TV show"
-msgstr ""
+msgstr "TV-serie"
 
 #: src/App.tsx
 #: src/Security.tsx
 msgid "Two-step sign-in"
-msgstr ""
+msgstr "Tvåstegsinloggning"
 
 #: src/Security.tsx
 msgid "Two-step sign-in is on"
-msgstr ""
+msgstr "Tvåstegsinloggning är aktiverad"
 
 #: src/Automations.tsx
 msgid "Type \"drawer 1 left\" and Ferret offers \"Drawer 1 Left\": tap to use it, or keep what you typed. Phone keyboards start each word with a capital. For things, places and categories."
 msgstr ""
+"Skriv ”drawer 1 left” så föreslår Ferret ”Drawer 1 Left”: tryck för att "
+"använda det eller behåll det du skrev. Telefonens tangentbord börjar varje "
+"ord med stor bokstav. Gäller saker, platser och kategorier."
 
 #: src/CardScan.tsx
 msgid "Type each card's name, and its number if you like (\"Pikachu 025/165\"). Check the list, then save them all; nothing is added until you do."
 msgstr ""
+"Skriv varje korts namn och gärna dess nummer (”Pikachu 025/165”). "
+"Kontrollera listan och spara sedan alla. Inget läggs till förrän dess."
 
 #: src/Nav.tsx
 msgid "Type it in"
-msgstr ""
+msgstr "Skriv in det"
 
 #: src/App.tsx
 msgid "Type one of your backup codes. Each works once."
-msgstr ""
+msgstr "Skriv in en av dina reservkoder. Varje kod fungerar en gång."
 
 #: src/Stock.tsx
 msgid "Type or scan it"
-msgstr ""
+msgstr "Skriv in eller skanna det"
 
 #: src/Combobox.tsx
 msgid "Type to find a box"
-msgstr ""
+msgstr "Skriv för att hitta en låda"
 
 #: src/Combobox.tsx
 msgid "Type to find an item"
-msgstr ""
+msgstr "Skriv för att hitta en sak"
 
 #: src/App.tsx
 msgid "Type your email and we'll send a link to choose a new one."
 msgstr ""
+"Skriv din e-postadress så skickar vi en länk för att välja ett nytt lösenord."
 
 #: src/lib/origin.ts
 msgid "Typed into the app"
-msgstr ""
+msgstr "Inskrivet i appen"
 
 #: src/Catalog.tsx
 #: src/ItemEditor.tsx
 msgid "Typical"
-msgstr ""
+msgstr "Typisk"
 
 #: src/SuggestedMaintenance.tsx
 msgid "typical for things like it — check its manual"
-msgstr ""
+msgstr "typiskt för liknande saker – kontrollera handboken"
 
 #: src/Replacements.tsx
 msgid "Typical life of a {kind}: about {years} years"
-msgstr ""
+msgstr "Normal livslängd för {kind}: cirka {years} år"
 
 #: src/Labels.tsx
 msgid "TZe 12 mm tape (40 mm long)"
-msgstr ""
+msgstr "TZe 12 mm tejp (40 mm lång)"
 
 #: src/Labels.tsx
 msgid "TZe 18 mm tape (50 mm long)"
-msgstr ""
+msgstr "TZe 18 mm tejp (50 mm lång)"
 
 #: src/Labels.tsx
 msgid "TZe 24 mm tape (60 mm long)"
-msgstr ""
+msgstr "TZe 24 mm tejp (60 mm lång)"
 
 #: src/Collectibles.tsx
 msgid "Uncirculated (UNC)"
-msgstr ""
+msgstr "Ocirkulerat (UNC)"
 
 #: ../server/src/lib/item-sheet.ts
 #: src/Stock.tsx
 msgid "undo"
-msgstr ""
+msgstr "ångra"
 
 #: src/AiFill.tsx
 #: src/Kits.tsx
@@ -17295,179 +17335,183 @@ msgstr "Ångra"
 
 #: src/Import.tsx
 msgid "Undo — remove {items}"
-msgstr ""
+msgstr "Ångra – ta bort {items}"
 
 #: src/AiFill.tsx
 msgid "Undo {field}"
-msgstr ""
+msgstr "Ångra {field}"
 
 #: src/Import.tsx
 msgid "Undo…"
-msgstr ""
+msgstr "Ångra …"
 
 #: src/Import.tsx
 msgid "undone"
-msgstr ""
+msgstr "ångrat"
 
 #: src/ScanSession.tsx
 msgid "Undone — {quantity} left"
-msgstr ""
+msgstr "Ångrat – {quantity} kvar"
 
 #: src/Fields.tsx
 #: src/Maintenance.tsx
 msgid "Unit"
-msgstr ""
+msgstr "Enhet"
 
 #: src/Shares.tsx
 msgid "unknown address"
-msgstr ""
+msgstr "okänd adress"
 
 #: src/lib/device.ts
 msgid "Unknown device"
-msgstr ""
+msgstr "Okänd enhet"
 
 #: src/lib/device.ts
 msgid "Unknown network"
-msgstr ""
+msgstr "Okänt nätverk"
 
 #: src/Settings.tsx
 msgid "Unnamed key"
-msgstr ""
+msgstr "Namnlös nyckel"
 
 #: src/Kits.tsx
 msgid "Unpack"
-msgstr ""
+msgstr "Packa upp"
 
 #: src/ImportCsv.tsx
 #: src/ImportHomeAssistant.tsx
 msgid "Untick all"
-msgstr ""
+msgstr "Avmarkera alla"
 
 #: src/RoomScan.tsx
 msgid "Untick what you don't want and fix anything that's off. Missed something? Tap it on the photo."
 msgstr ""
+"Avmarkera det du inte vill ha och rätta det som är fel. Missade du något? "
+"Tryck på det i fotot."
 
 #: src/Warranties.tsx
 msgid "Until "
-msgstr ""
+msgstr "Till "
 
 #: src/Server.tsx
 msgid "Until {formatDate}"
-msgstr ""
+msgstr "Till {formatDate}"
 
 #: ../server/src/lib/item-sheet.ts
 msgid "until {to}"
-msgstr ""
+msgstr "till {to}"
 
 #: src/Server.tsx
 msgid "Up to date — {version} is the newest release."
-msgstr ""
+msgstr "Uppdaterad – {version} är den senaste versionen."
 
 #: src/Reading.tsx
 msgid "Update"
-msgstr ""
+msgstr "Uppdatera"
 
 #: src/Reading.tsx
 msgid "Update {format} progress"
-msgstr ""
+msgstr "Uppdatera framsteg för {format}"
 
 #: src/Cards.tsx
 #: src/Collectibles.tsx
 #: src/Graded.tsx
 msgid "Update its value to {price}"
-msgstr ""
+msgstr "Uppdatera dess värde till {price}"
 
 #: src/Cards.tsx
 #: src/Collections.tsx
 msgid "Update values"
-msgstr ""
+msgstr "Uppdatera värden"
 
 #: src/Import.tsx
 msgid "Updated from Home Assistant"
-msgstr ""
+msgstr "Uppdaterat från Home Assistant"
 
 #: src/Server.tsx
 msgid "Updates"
-msgstr ""
+msgstr "Uppdateringar"
 
 #: src/Cards.tsx
 msgid "Updating {done} of {total}…"
-msgstr ""
+msgstr "Uppdaterar {done} av {total} …"
 
 #: src/PlanUsage.tsx
 msgid "Upgrade"
-msgstr ""
+msgstr "Uppgradera"
 
 #: src/SuggestedMaintenance.tsx
 msgid "Upkeep read from your manuals shows up here to add. Ferret can also suggest what things like yours usually need."
 msgstr ""
+"Underhåll från dina handböcker visas här och kan läggas till. Ferret kan "
+"också föreslå vad liknande saker brukar behöva."
 
 #: src/lib/api.ts
 msgid "Upload failed ({status})"
-msgstr ""
+msgstr "Uppladdningen misslyckades ({status})"
 
 #: src/Offline.tsx
 #: src/Walkthrough.tsx
 msgid "Uploading"
-msgstr ""
+msgstr "Laddar upp"
 
 #: src/ItemPage.tsx
 msgid "Uploading {name}"
-msgstr ""
+msgstr "Laddar upp {name}"
 
 #: src/Files.tsx
 #: src/Inbox.tsx
 msgid "Uploading…"
-msgstr ""
+msgstr "Laddar upp …"
 
 #: src/lib/words.ts
 msgid "UPS battery backup"
-msgstr ""
+msgstr "UPS-batteribackup"
 
 #: ../server/src/lib/email.ts
 msgid "urgent"
-msgstr ""
+msgstr "brådskande"
 
 #: ../server/src/lib/email.ts
 msgid "Urgent"
-msgstr ""
+msgstr "Brådskande"
 
 #: src/Labels.tsx
 msgid "US Letter"
-msgstr ""
+msgstr "US Letter"
 
 #: src/PlanUsage.tsx
 #: src/Settings.tsx
 msgid "Usage"
-msgstr ""
+msgstr "Användning"
 
 #: src/ItemEditor.tsx
 #: src/ScanSession.tsx
 #: src/ToConfirm.tsx
 msgid "Use"
-msgstr ""
+msgstr "Använd"
 
 #: src/NameField.tsx
 msgid "Use \"{name}\""
-msgstr ""
+msgstr "Använd ”{name}”"
 
 #: src/Stock.tsx
 msgid "Use (take out)"
-msgstr ""
+msgstr "Använd (ta ut)"
 
 #: src/Replacement.tsx
 msgid "Use {amount}"
-msgstr ""
+msgstr "Använd {amount}"
 
 #: src/ToConfirm.tsx
 msgid "Use {amount} for {name}"
-msgstr ""
+msgstr "Använd {amount} för {name}"
 
 #: src/Cards.tsx
 #: src/Collectibles.tsx
 #: src/Graded.tsx
 msgid "Use {price} as its value"
-msgstr ""
+msgstr "Använd {price} som dess värde"
 
 #: src/TimeZone.tsx
 msgid "Use {replace}"
