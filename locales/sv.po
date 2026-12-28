@@ -9,7 +9,7 @@ msgstr ""
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/ferret/app/sv/>\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"PO-Revision-Date: 2026-12-28 15:11+0000\n"
+"PO-Revision-Date: 2026-12-28 15:12+0000\n"
 
 #: src/Gone.tsx
 msgid " — for {amount}"
@@ -12788,172 +12788,194 @@ msgstr "Har passerat sin normala livslängd (sedan omkring {year})"
 
 #: src/Replacements.tsx
 msgid "Past their typical life"
-msgstr ""
+msgstr "Har passerat sin normala livslängd"
 
 #: src/Gone.tsx
 #: src/Nav.tsx
 msgid "Past things"
-msgstr ""
+msgstr "Tidigare saker"
 
 #: src/Replacements.tsx
 msgid "Past typical life"
-msgstr ""
+msgstr "Förbi normal livslängd"
 
 #: src/Reminders.tsx
 msgid "Paste it, then <0>Subscribe</0> and <1>OK</1>"
-msgstr ""
+msgstr "Klistra in den, välj sedan <0>Prenumerera</0> och <1>OK</1>"
 
 #: src/Server.tsx
 msgid "Paste the API key"
-msgstr ""
+msgstr "Klistra in API-nyckeln"
 
 #: src/Webhooks.tsx
 msgid "Pause"
-msgstr ""
+msgstr "Pausa"
 
 #: src/Webhooks.tsx
 msgid "Paused"
-msgstr ""
+msgstr "Pausad"
 
 #: src/Reminders.tsx
 msgid "Paused: nothing new comes through to your calendar until your plan has calendar feeds again."
 msgstr ""
+"Pausad: inget nytt skickas till din kalender förrän din plan har "
+"kalenderflöden igen."
 
 #: src/Server.tsx
 msgid "PCGS (coins): sign in at pcgs.com/publicapi for its API token."
-msgstr ""
+msgstr "PCGS (mynt): logga in på pcgs.com/publicapi för dess API-token."
 
 #: src/Server.tsx
 msgid "PCGS API token"
-msgstr ""
+msgstr "PCGS API-token"
 
 #: src/Graded.tsx
 msgid "PCGS price guide"
-msgstr ""
+msgstr "PCGS prisguide"
 
 #: src/Graded.tsx
 msgid "PCGS price guide ({dollars})"
-msgstr ""
+msgstr "PCGS prisguide ({dollars})"
 
 #: src/ReadingServers.tsx
 msgid "PDF"
-msgstr ""
+msgstr "PDF"
 
 #: src/lib/holidays.ts
 msgid "Peace on earth, and the tape, scissors and spare batteries exactly where you left them."
 msgstr ""
+"Frid på jorden och tejpen, saxen och reservbatterierna precis där du lämnade "
+"dem."
 
 #: src/PlanUsage.tsx
 msgid "People"
-msgstr ""
+msgstr "Personer"
 
 #: src/Demo.tsx
 msgid "Period"
-msgstr ""
+msgstr "Period"
 
 #: src/PayOff.tsx
 msgid "Personal property (Coverage C)"
-msgstr ""
+msgstr "Lösöre (skydd C)"
 
 #: src/Heirs.tsx
 #: src/Nav.tsx
 msgid "Personal property list"
-msgstr ""
+msgstr "Lista över lösöre"
 
 #: src/Providers.tsx
 msgid "Pest control"
-msgstr ""
+msgstr "Skadedjursbekämpning"
 
 #: src/Providers.tsx
 msgid "Phone"
-msgstr ""
+msgstr "Telefon"
 
 #: src/Overview.tsx
 #: src/Report.tsx
 msgid "Photo"
-msgstr ""
+msgstr "Foto"
 
 #: src/PhotoViewer.tsx
 #: src/RoomScan.tsx
 msgid "Photo {number}"
-msgstr ""
+msgstr "Foto {number}"
 
 #: src/RoomScan.tsx
 msgid "Photo {number} of the room"
-msgstr ""
+msgstr "Foto {number} av rummet"
 
 #: src/RoomScan.tsx
 #: src/Walkthrough.tsx
 msgid "Photograph"
-msgstr ""
+msgstr "Fotografera"
 
 #: src/CollectibleScan.tsx
 msgid "Photograph a book"
-msgstr ""
+msgstr "Fotografera en bok"
 
 #: src/CollectibleScan.tsx
 msgid "Photograph a box"
-msgstr ""
+msgstr "Fotografera en låda"
 
 #: src/CardScan.tsx
 msgid "Photograph a card"
-msgstr ""
+msgstr "Fotografera ett kort"
 
 #: src/CollectibleScan.tsx
 msgid "Photograph a case"
-msgstr ""
+msgstr "Fotografera ett fodral"
 
 #: src/CollectibleScan.tsx
 msgid "Photograph a coin"
-msgstr ""
+msgstr "Fotografera ett mynt"
 
 #: src/CollectibleScan.tsx
 msgid "Photograph a cover"
-msgstr ""
+msgstr "Fotografera ett omslag"
 
 #: src/Walkthrough.tsx
 msgid "Photograph a room's things one after another — each photo becomes an item there. Then go through them: Ferret reads each photo and suggests what it is."
 msgstr ""
+"Fotografera rummets saker en efter en – varje foto blir en sak där. Gå sedan "
+"igenom dem: Ferret läser varje foto och föreslår vad det är."
 
 #: src/Nav.tsx
 msgid "Photograph a room's things, then name them"
-msgstr ""
+msgstr "Fotografera rummets saker och namnge dem sedan"
 
 #: src/CollectibleScan.tsx
 msgid "Photograph a sleeve"
-msgstr ""
+msgstr "Fotografera ett omslag"
 
 #: src/CollectibleScan.tsx
 msgid "Photograph each box (or its instructions) so the set number shows, or type the number or name. Sets come from Rebrickable."
 msgstr ""
+"Fotografera varje låda (eller dess instruktioner) så att setnumret syns, "
+"eller skriv numret eller namnet. Seten kommer från Rebrickable."
 
 #: src/CardScan.tsx
 msgid "Photograph each card, front on and filling the photo — Ferret reads its name and number while you take the next. Or type it. Check the list, then save them all; nothing is added until you do."
 msgstr ""
+"Fotografera varje kort rakt framifrån och låt det fylla fotot – Ferret läser "
+"namnet och numret medan du tar nästa. Du kan också skriva in det. "
+"Kontrollera listan och spara sedan alla. Inget läggs till förrän dess."
 
 #: src/CollectibleScan.tsx
 msgid "Photograph each case, or type the title (and the year, or a show's season). Films and shows come from TMDB."
 msgstr ""
+"Fotografera varje fodral eller skriv titeln (och året eller seriens säsong). "
+"Filmer och serier kommer från TMDB."
 
 #: src/CollectibleScan.tsx
 msgid "Photograph each case, or type the title. Games come from IGDB; choose the console each one is for."
 msgstr ""
+"Fotografera varje fodral eller skriv titeln. Spel kommer från IGDB. Välj "
+"vilken konsol varje spel är till."
 
 #: src/CollectibleScan.tsx
 msgid "Photograph each coin, or type its country, year and name. Coins come from Numista, with an estimate for each year and grade."
 msgstr ""
+"Fotografera varje mynt eller skriv land, år och namn. Mynt kommer från "
+"Numista med en uppskattning för varje år och gradering."
 
 #: src/CollectibleScan.tsx
 msgid "Photograph each cover, or type the series and issue number. Comics come from Comic Vine."
 msgstr ""
+"Fotografera varje omslag eller skriv serien och numret. Serietidningar "
+"kommer från Comic Vine."
 
 #: src/CollectibleScan.tsx
 msgid "Photograph each sleeve or case (the back, with its catalogue number, finds the exact pressing best), or type its barcode, or the artist and title. Records come from Discogs."
 msgstr ""
+"Fotografera varje omslag eller fodral (baksidan med katalognumret hittar "
+"bäst den exakta pressningen), eller skriv streckkoden eller artist och "
+"titel. Skivor kommer från Discogs."
 
 #: src/Walkthrough.tsx
 msgid "Photograph more"
-msgstr ""
+msgstr "Fotografera fler"
 
 #: src/Collections.tsx
 #: src/Heirs.tsx
@@ -12961,81 +12983,87 @@ msgstr ""
 #: src/ItemSheet.tsx
 #: src/PhotoViewer.tsx
 msgid "Photos"
-msgstr ""
+msgstr "Foton"
 
 #: ../server/src/lib/attention.ts
 msgid "photos and documents"
-msgstr ""
+msgstr "foton och dokument"
 
 #: src/Server.tsx
 msgid "Photos and documents"
-msgstr ""
+msgstr "Foton och dokument"
 
 #: src/PlanUsage.tsx
 msgid "Photos and files"
-msgstr ""
+msgstr "Foton och filer"
 
 #: ../server/src/lib/item-pdf.ts
 msgid "Photos not shown here: {files}"
-msgstr ""
+msgstr "Foton som inte visas här: {files}"
 
 #: src/Prompts.tsx
 msgid "Photos of things"
-msgstr ""
+msgstr "Foton av saker"
 
 #: src/Server.tsx
 msgid "Photos or documents whose thing is missing or in another household."
-msgstr ""
+msgstr "Foton eller dokument vars sak saknas eller finns i ett annat hushåll."
 
 #: src/Repairs.tsx
 msgid "Photos or the invoice"
-msgstr ""
+msgstr "Foton eller fakturan"
 
 #: src/Walkthrough.tsx
 msgid "Photos so far"
-msgstr ""
+msgstr "Foton hittills"
 
 #: src/Duplicates.tsx
 msgid "Photos, documents, warranties, maintenance, stock, labels, loans, tags and history all move to the one kept. {name} goes to Recently deleted, and its old links lead here."
 msgstr ""
+"Foton, dokument, garantier, underhåll, lager, etiketter, lån, taggar och "
+"historik flyttas alla till den som behålls. {name} hamnar i Nyligen raderade "
+"och dess gamla länkar leder hit."
 
 #: src/Report.tsx
 msgid "Photos, receipts and manuals are kept in Ferret and can be provided on request."
 msgstr ""
+"Foton, kvitton och handböcker sparas i Ferret och kan lämnas ut på begäran."
 
 #: src/Report.tsx
 msgid "Photos, receipts and manuals open from each item's links."
-msgstr ""
+msgstr "Foton, kvitton och handböcker öppnas från varje saks länkar."
 
 #: src/Shares.tsx
 msgid "Photos, receipts and manuals too<0>The proof an insurer asks for. Off: just the list.</0>"
 msgstr ""
+"Även foton, kvitton och handböcker<0>Bevisen som ett försäkringsbolag "
+"efterfrågar. Av: bara listan.</0>"
 
 #: src/Connect.tsx
 msgid "Pick a household first."
-msgstr ""
+msgstr "Välj ett hushåll först."
 
 #: src/ImportHomeAssistant.tsx
 #: src/Tracking.tsx
 msgid "Pick a place"
-msgstr ""
+msgstr "Välj en plats"
 
 #: src/Walkthrough.tsx
 msgid "Pick a room"
-msgstr ""
+msgstr "Välj ett rum"
 
 #: src/App.tsx
 msgid "Pick another"
-msgstr ""
+msgstr "Välj en annan"
 
 #: src/Collectibles.tsx
 msgid "Picture: {by} on Numista"
-msgstr ""
+msgstr "Bild: {by} på Numista"
 
 #: src/Duplicates.tsx
 #: src/Everything.tsx
 msgid "Place"
-msgstr ""
+msgstr "Plats"
 
 #: src/Browse.tsx
 #: src/Nav.tsx
@@ -13045,118 +13073,119 @@ msgstr ""
 #: src/TabBar.tsx
 #: src/TidyNames.tsx
 msgid "Places"
-msgstr ""
+msgstr "Platser"
 
 #: src/Server.tsx
 msgid "Places inside a place that's been deleted — they can't be reached in Places."
-msgstr ""
+msgstr "Platser i en raderad plats – de går inte att nå i Platser."
 
 #: src/Tracking.tsx
 msgid "Places inside, each reviewed on its own"
-msgstr ""
+msgstr "Platser inuti, granskade var för sig"
 
 #: src/ImportCsv.tsx
 msgid "Places named in the file go in"
-msgstr ""
+msgstr "Platser som namnges i filen läggs in"
 
 #: src/Templates.tsx
 msgid "Plain"
-msgstr ""
+msgstr "Vanligt"
 
 #: src/Labels.tsx
 msgid "Plain paper — 6 per page, cut out and tape on"
-msgstr ""
+msgstr "Vanligt papper – 6 per sida, klipp ut och tejpa fast"
 
 #: src/PlanUsage.tsx
 msgid "Plan & usage"
-msgstr ""
+msgstr "Abonnemang och användning"
 
 #: src/CollectibleScan.tsx
 msgid "Platform"
-msgstr ""
+msgstr "Plattform"
 
 #: src/CollectibleScan.tsx
 msgid "Platform…"
-msgstr ""
+msgstr "Plattform …"
 
 #: src/Providers.tsx
 msgid "Plumber"
-msgstr ""
+msgstr "Rörmokare"
 
 #: src/MusicScan.tsx
 msgid "Point the camera at a CD's or record's barcode."
-msgstr ""
+msgstr "Rikta kameran mot en CD-skivas eller grammofonskivas streckkod."
 
 #: src/Scanner.tsx
 msgid "Point the camera at the barcode."
-msgstr ""
+msgstr "Rikta kameran mot streckkoden."
 
 #: src/Nav.tsx
 msgid "Pokémon and Magic cards: photograph or type each one, with today's price"
 msgstr ""
+"Pokémon- och Magickort: fotografera eller skriv in varje kort med dagens pris"
 
 #: src/Places.tsx
 msgid "Policy number, gate code, who has keys…"
-msgstr ""
+msgstr "Försäkringsnummer, portkod, vem som har nycklar …"
 
 #: src/Providers.tsx
 msgid "Pool & spa"
-msgstr ""
+msgstr "Pool och spa"
 
 #: ../server/src/lib/item-sheet.ts
 #: src/lib/words.ts
 msgid "Poor"
-msgstr ""
+msgstr "Dåligt"
 
 #: src/lib/words.ts
 msgid "Poor condition"
-msgstr ""
+msgstr "Dåligt skick"
 
 #: src/Duplicates.tsx
 #: src/Nav.tsx
 msgid "Possible duplicates"
-msgstr ""
+msgstr "Möjliga dubbletter"
 
 #: ../server/src/lib/alerts.ts
 msgid "Possible recall: {name}"
-msgstr ""
+msgstr "Möjlig återkallelse: {name}"
 
 #: ../server/src/lib/attention.ts
 msgid "Possible recall: {thing}"
-msgstr ""
+msgstr "Möjlig återkallelse: {thing}"
 
 #: src/PayOff.tsx
 msgid "Possibly recalled — check the model"
-msgstr ""
+msgstr "Kan ha återkallats – kontrollera modellen"
 
 #: src/Listing.tsx
 msgid "Posted it? Paste your listing's link"
-msgstr ""
+msgstr "Publicerat den? Klistra in länken till annonsen"
 
 #: src/lib/words.ts
 msgid "power tool"
-msgstr ""
+msgstr "elverktyg"
 
 #: src/Gone.tsx
 #: src/Heirs.tsx
 msgid "Prepared {date}"
-msgstr ""
+msgstr "Förberedd {date}"
 
 #: src/Report.tsx
 msgid "Prepared {longDate}"
-msgstr ""
+msgstr "Förberedd {longDate}"
 
 #: src/StarterTasks.tsx
 msgid "Press the test button on each one"
-msgstr ""
+msgstr "Tryck på testknappen på varje"
 
 #: src/lib/words.ts
 msgid "pressure washer"
-msgstr ""
+msgstr "högtryckstvätt"
 
 #: src/Labels.tsx
 msgid "Preview:"
-msgstr ""
+msgstr "Förhandsgranska:"
 
 #: src/Everything.tsx
 msgid "Previous"
@@ -13164,264 +13193,273 @@ msgstr "Föregående"
 
 #: src/MaintenanceCalendar.tsx
 msgid "Previous month"
-msgstr ""
+msgstr "Föregående månad"
 
 #: src/DocumentViewer.tsx
 msgid "Previous page with it"
-msgstr ""
+msgstr "Föregående sida med den"
 
 #: src/ItemPage.tsx
 #: src/PhotoViewer.tsx
 msgid "Previous photo"
-msgstr ""
+msgstr "Föregående foto"
 
 #: src/ReceiptLines.tsx
 msgid "Price each"
-msgstr ""
+msgstr "Pris per styck"
 
 #: src/AiFill.tsx
 #: src/Duplicates.tsx
 #: src/Suggestions.tsx
 #: src/Walkthrough.tsx
 msgid "Price paid"
-msgstr ""
+msgstr "Inköpspris"
 
 #: src/lib/words.ts
 msgid "Price paid (each)"
-msgstr ""
+msgstr "Inköpspris (per styck)"
 
 #: src/lib/words.ts
 msgid "Price paid (total)"
-msgstr ""
+msgstr "Inköpspris (totalt)"
 
 #: src/Listing.tsx
 msgid "Price: {price}"
-msgstr ""
+msgstr "Pris: {price}"
 
 #: src/CardScan.tsx
 msgid "Prices are for ungraded cards in good condition; a graded card can be worth much more."
 msgstr ""
+"Priserna gäller ograderade kort i gott skick. Ett graderat kort kan vara "
+"värt mycket mer."
 
 #: src/Boxes.tsx
 #: src/ItemSheet.tsx
 #: src/Labels.tsx
 msgid "Print"
-msgstr ""
+msgstr "Skriv ut"
 
 #: src/Labels.tsx
 msgid "Print at <0>100% / Actual size</0> (not \"Fit to page\"), with no headers or footers. Try a plain page first and hold it against a label sheet to the light. If it's off, nudge it:"
 msgstr ""
+"Skriv ut i <0>100 % / faktisk storlek</0> (inte ”Anpassa till sida”), utan "
+"sidhuvud eller sidfot. Prova först ett vanligt papper och håll det mot ett "
+"etikettark i ljuset. Justera om det hamnar fel:"
 
 #: src/Labels.tsx
 msgid "Print labels"
-msgstr ""
+msgstr "Skriv ut etiketter"
 
 #: src/ItemMenu.tsx
 msgid "Print or export"
-msgstr ""
+msgstr "Skriv ut eller exportera"
 
 #: src/Gone.tsx
 #: src/Heirs.tsx
 #: src/Report.tsx
 #: src/Shared.tsx
 msgid "Print or save as PDF"
-msgstr ""
+msgstr "Skriv ut eller spara som PDF"
 
 #: src/Setup.tsx
 msgid "Print QR labels"
-msgstr ""
+msgstr "Skriv ut QR-etiketter"
 
 #: src/Reading.tsx
 msgid "Printed copy"
-msgstr ""
+msgstr "Utskriven kopia"
 
 #: src/lib/words.ts
 msgid "printer"
-msgstr ""
+msgstr "skrivare"
 
 #: src/Labels.tsx
 msgid "Printing tips and alignment"
-msgstr ""
+msgstr "Utskriftstips och justering"
 
 #: src/ImportHomeAssistant.tsx
 msgid "Probably not things ({count})"
-msgstr ""
+msgstr "Troligen inte saker ({count})"
 
 #: src/ReceiptLines.tsx
 msgid "Probably this thing"
-msgstr ""
+msgstr "Troligen den här saken"
 
 #: ../server/src/lib/item-sheet.ts
 msgid "Problem"
-msgstr ""
+msgstr "Problem"
 
 #: src/Repairs.tsx
 msgid "Problem: {problem}"
-msgstr ""
+msgstr "Problem: {problem}"
 
 #: src/Product.tsx
 msgid "Product photo {number}, added"
-msgstr ""
+msgstr "Produktfoto {number} tillagt"
 
 #: src/Product.tsx
 msgid "Product photos — tap one to add it"
-msgstr ""
+msgstr "Produktfoton – tryck på ett för att lägga till det"
 
 #: src/Server.tsx
 msgid "Products and prices"
-msgstr ""
+msgstr "Produkter och priser"
 
 #: src/Prompts.tsx
 msgid "Prompt"
-msgstr ""
+msgstr "Instruktion"
 
 #: src/Report.tsx
 msgid "Properties"
-msgstr ""
+msgstr "Egenskaper"
 
 #: src/Places.tsx
 #: src/Report.tsx
 msgid "Property"
-msgstr ""
+msgstr "Egenskap"
 
 #: src/Providers.tsx
 msgid "Provider"
-msgstr ""
+msgstr "Leverantör"
 
 #: src/Warranties.tsx
 msgid "Provider (e.g. KitchenAid, Geek Squad)"
-msgstr ""
+msgstr "Leverantör (t.ex. KitchenAid, Geek Squad)"
 
 #: src/Providers.tsx
 msgid "Providers"
-msgstr ""
+msgstr "Leverantörer"
 
 #: src/Server.tsx
 msgid "PSA (cards): sign in at psacard.com/publicapi for its access token. PSA approves accounts for its API before the token works."
 msgstr ""
+"PSA (kort): logga in på psacard.com/publicapi för dess åtkomsttoken. PSA "
+"godkänner konton för sitt API innan token fungerar."
 
 #: src/Server.tsx
 msgid "PSA access token"
-msgstr ""
+msgstr "PSA-åtkomsttoken"
 
 #: src/SigningKey.tsx
 msgid "Public key"
-msgstr ""
+msgstr "Publik nyckel"
 
 #: src/AiFill.tsx
 #: src/lib/words.ts
 msgid "Purchase date"
-msgstr ""
+msgstr "Inköpsdatum"
 
 #: src/Suggestions.tsx
 #: src/Walkthrough.tsx
 msgid "Purchased"
-msgstr ""
+msgstr "Inköpt"
 
 #: src/Reminders.tsx
 msgid "Push notifications on this device"
-msgstr ""
+msgstr "Pushaviseringar på den här enheten"
 
 #: src/Server.tsx
 msgid "Push notifications: signs what Ferret sends."
-msgstr ""
+msgstr "Pushaviseringar: signerar det Ferret skickar."
 
 #: src/Server.tsx
 msgid "Push notifications: the key browsers subscribe with."
-msgstr ""
+msgstr "Pushaviseringar: nyckeln som webbläsarna prenumererar med."
 
 #: src/Reminders.tsx
 msgid "Push on this device"
-msgstr ""
+msgstr "Push på den här enheten"
 
 #: src/Server.tsx
 msgid "Push public key (public — for tools that send to Ferret's subscribers)"
 msgstr ""
+"Publik pushnyckel (publik – för verktyg som skickar till Ferrets "
+"prenumeranter)"
 
 #: src/Paperless.tsx
 msgid "Put a document on a thing"
-msgstr ""
+msgstr "Lägg ett dokument på en sak"
 
 #: src/Setup.tsx
 msgid "Put a value on your things"
-msgstr ""
+msgstr "Ange ett värde på dina saker"
 
 #: src/Series.tsx
 msgid "Put aside"
-msgstr ""
+msgstr "Lägg åt sidan"
 
 #: src/Kits.tsx
 #: src/MoveHere.tsx
 #: src/Tracking.tsx
 msgid "Put back"
-msgstr ""
+msgstr "Lägg tillbaka"
 
 #: src/Kits.tsx
 msgid "Put everything back"
-msgstr ""
+msgstr "Lägg tillbaka allt"
 
 #: src/Install.tsx
 msgid "Put Ferret on your Home Screen"
-msgstr ""
+msgstr "Lägg Ferret på hemskärmen"
 
 #: src/Paperless.tsx
 msgid "Put it on"
-msgstr ""
+msgstr "Sätt på den"
 
 #: src/Parts.tsx
 msgid "Put it on the shopping list when none are left"
-msgstr ""
+msgstr "Lägg den på inköpslistan när inga finns kvar"
 
 #: src/Inbox.tsx
 msgid "Put it there"
-msgstr ""
+msgstr "Lägg den där"
 
 #: src/ImportFerret.tsx
 msgid "Put its place in"
-msgstr ""
+msgstr "Lägg den på dess plats"
 
 #. placeholder {0}: m.name
 #: src/Inbox.tsx
 msgid "Put on {0}"
-msgstr ""
+msgstr "Sätt på {0}"
 
 #. placeholder {0}: m.name
 #. placeholder {1}: m.place
 #: src/Inbox.tsx
 msgid "Put on {0} ({1})"
-msgstr ""
+msgstr "Sätt på {0} ({1})"
 
 #. placeholder {0}: done[0]!.name
 #: src/Inbox.tsx
 msgid "Put on {0}."
-msgstr ""
+msgstr "Sätt på {0}."
 
 #. placeholder {0}: d.match.name
 #: src/Paperless.tsx
 msgid "Put on {0}…"
-msgstr ""
+msgstr "Sätt på {0} …"
 
 #: src/Inbox.tsx
 msgid "Put on a thing"
-msgstr ""
+msgstr "Sätt på en sak"
 
 #: src/Inbox.tsx
 #: src/Paperless.tsx
 msgid "Put on a thing…"
-msgstr ""
+msgstr "Sätt på en sak …"
 
 #: src/ScanSession.tsx
 msgid "Put some in for each scan"
-msgstr ""
+msgstr "Lägg till några för varje skanning"
 
 #: src/App.tsx
 #: src/Labels.tsx
 msgid "Put the label on it"
-msgstr ""
+msgstr "Sätt etiketten på den"
 
 #: src/Tracking.tsx
 msgid "Put things in places first — then each place can be reviewed."
-msgstr ""
+msgstr "Lägg först saker på platser – sedan kan varje plats granskas."
 
 #: src/Links.tsx
 #: src/Parts.tsx
