@@ -9,7 +9,7 @@ msgstr ""
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/ferret/app/sv/>\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"PO-Revision-Date: 2026-12-28 15:21+0000\n"
+"PO-Revision-Date: 2026-12-28 15:22+0000\n"
 
 #: src/Gone.tsx
 msgid " — for {amount}"
@@ -18845,35 +18845,39 @@ msgstr ""
 
 #: src/ReadingServers.tsx
 msgid "Your progress comes from here"
-msgstr ""
+msgstr "Dina framsteg kommer härifrån"
 
 #: src/Reading.tsx
 msgid "Your rating"
-msgstr ""
+msgstr "Ditt betyg"
 
 #: src/Reading.tsx
 msgid "Your reading"
-msgstr ""
+msgstr "Din läsning"
 
 #: ../server/src/app.ts
 msgid "Your sign-in link"
-msgstr ""
+msgstr "Din inloggningslänk"
 
 #: src/App.tsx
 msgid "Your sign-in provider hasn't confirmed your email address, so Ferret can't tell which account is yours."
 msgstr ""
+"Din inloggningsleverantör har inte bekräftat din e-postadress, så Ferret kan "
+"inte avgöra vilket konto som är ditt."
 
 #: src/ReadingServers.tsx
 msgid "Your user name and password (OPDS must be on: Admin → Edit Basic Configuration → Feature Configuration)."
 msgstr ""
+"Ditt användarnamn och lösenord (OPDS måste vara aktiverat: Admin → Redigera "
+"grundinställningar → Funktionskonfiguration)."
 
 #: src/ReadingServers.tsx
 msgid "Your user name and password."
-msgstr ""
+msgstr "Ditt användarnamn och lösenord."
 
 #: ../server/src/lib/digest.ts
 msgid "Your week in Ferret"
-msgstr ""
+msgstr "Din vecka i Ferret"
 
 #: ../server/src/lib/digest.ts
 msgid "Your week in Ferret: {count, plural, one {# thing} other {# things}} to look at"
@@ -18885,26 +18889,26 @@ msgstr ""
 
 #: src/Videos.tsx
 msgid "YouTube link"
-msgstr ""
+msgstr "YouTube-länk"
 
 #: src/Videos.tsx
 msgid "YouTube video"
-msgstr ""
+msgstr "YouTube-video"
 
 #: src/Places.tsx
 msgid "ZIP / postal code"
-msgstr ""
+msgstr "Postnummer"
 
 #: src/Walkthrough.tsx
 msgid "Zoom"
-msgstr ""
+msgstr "Zooma"
 
 #: src/DocumentViewer.tsx
 #: src/PhotoViewer.tsx
 msgid "Zoom in"
-msgstr ""
+msgstr "Zooma in"
 
 #: src/DocumentViewer.tsx
 #: src/PhotoViewer.tsx
 msgid "Zoom out"
-msgstr ""
+msgstr "Zooma ut"
