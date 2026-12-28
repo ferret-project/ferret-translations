@@ -2587,6 +2587,10 @@ msgstr ""
 msgid "A collection"
 msgstr ""
 
+#: src/GuestLinks.tsx
+msgid "A collection, wherever its things are"
+msgstr ""
+
 #: src/lib/holidays.ts
 msgid "A day of service. Coats, blankets and canned food you don't use could warm someone else this week."
 msgstr ""
@@ -2770,7 +2774,7 @@ msgid "A property — or several: a cabin, a storage unit."
 msgstr ""
 
 #: src/GuestLinks.tsx
-msgid "A QR code for a cabinet, a box or a room: a guest scans it and sees what's in there, without an account. They see names, photos and where things are, nothing else."
+msgid "A QR code or link for a room, a cabinet, a box or a collection: a guest opens it and sees what's in there, without an account. They see names, photos and where things are, and only the other details you pick for a collection."
 msgstr ""
 
 #: src/Server.tsx
@@ -4450,6 +4454,7 @@ msgstr ""
 #: src/App.tsx
 #: src/Duplicates.tsx
 #: src/Everything.tsx
+#: src/GuestLinks.tsx
 #: src/Inbox.tsx
 #: src/ItemEditor.tsx
 #: src/Offline.tsx
@@ -5220,6 +5225,7 @@ msgstr ""
 #: src/CardScan.tsx
 #: src/CollectibleScan.tsx
 #: src/Collections.tsx
+#: src/GuestLinks.tsx
 #: src/Overview.tsx
 msgid "Collection"
 msgstr ""
@@ -7944,6 +7950,14 @@ msgid "Guest links leave it out, and what's inside it if it's a box."
 msgstr ""
 
 #: src/GuestLinks.tsx
+msgid "Guests also see"
+msgstr ""
+
+#: src/GuestLinks.tsx
+msgid "Guests can see this collection:"
+msgstr ""
+
+#: src/GuestLinks.tsx
 msgid "Guests can see this:"
 msgstr ""
 
@@ -8280,6 +8294,7 @@ msgstr ""
 #: src/CardScan.tsx
 #: src/CollectibleScan.tsx
 #: src/Collections.tsx
+#: src/GuestLinks.tsx
 #: src/Labels.tsx
 #: src/Maintenance.tsx
 #: src/Offline.tsx
@@ -9074,10 +9089,6 @@ msgstr ""
 
 #: src/Server.tsx
 msgid "Its password"
-msgstr ""
-
-#: src/GuestLinks.tsx
-msgid "Its place or box was removed, so it shows nothing"
 msgstr ""
 
 #: src/Pairing.tsx
@@ -9915,7 +9926,7 @@ msgid "Maker"
 msgstr ""
 
 #: src/GuestLinks.tsx
-msgid "Makes a QR code to print. Anyone who scans it sees what's in there: names, photos and where things are. Not values, notes, serial numbers or files, and they can't change anything."
+msgid "Makes a QR code to print and a link to send. Anyone who opens it sees what's in there: names, photos and where things are. Not values, notes, serial numbers or files, and they can't change anything."
 msgstr ""
 
 #: src/PlanUsage.tsx
@@ -10080,6 +10091,7 @@ msgstr ""
 #: src/AiFill.tsx
 #: src/Duplicates.tsx
 #: src/Everything.tsx
+#: src/GuestLinks.tsx
 #: src/ImportHomeAssistant.tsx
 #: src/Inbox.tsx
 #: src/ItemEditor.tsx
@@ -12391,6 +12403,10 @@ msgstr ""
 
 #: src/Shares.tsx
 msgid "Photos, receipts and manuals too<0>The proof an insurer asks for. Off: just the list.</0>"
+msgstr ""
+
+#: src/GuestLinks.tsx
+msgid "Pick a collection"
 msgstr ""
 
 #: src/Connect.tsx
@@ -15554,6 +15570,10 @@ msgstr ""
 msgid "The code ran out before it was entered. Try again."
 msgstr ""
 
+#: src/GuestLinks.tsx
+msgid "The collection {name}"
+msgstr ""
+
 #: src/Collections.tsx
 msgid "The collection lists its things in this order — a series' volumes, issues, years."
 msgstr ""
@@ -17184,6 +17204,10 @@ msgstr ""
 
 #: src/Maintenance.tsx
 msgid "What it says now, in {unit}"
+msgstr ""
+
+#: src/GuestLinks.tsx
+msgid "What it showed was removed, so it shows nothing"
 msgstr ""
 
 #: src/GuestLinks.tsx
