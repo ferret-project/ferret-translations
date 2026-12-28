@@ -9,7 +9,7 @@ msgstr ""
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/ferret/app/sv/>\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"PO-Revision-Date: 2026-12-28 15:22+0000\n"
+"PO-Revision-Date: 2026-12-28 15:24+0000\n"
 
 #: src/Gone.tsx
 msgid " — for {amount}"
@@ -276,6 +276,8 @@ msgstr "”{name}” ändrades inte: {reason}"
 #: src/lib/holidays.ts
 msgid "\"Life's most persistent and urgent question is, 'What are you doing for others?'\" — Martin Luther King Jr."
 msgstr ""
+"”Livets mest ihärdiga och angelägna fråga är: Vad gör du för andra?” – "
+"Martin Luther King Jr."
 
 #: src/MusicScan.tsx
 msgid "({found} found)"
@@ -300,7 +302,7 @@ msgstr "(ingår inte i denna plan)"
 #. placeholder {0}: matches.length
 #: src/DocumentViewer.tsx
 msgid "{0, plural, one {“{find}” on page {page}} other {“{find}” on # pages}}"
-msgstr ""
+msgstr "{0, plural, one {”{find}” på sidan {page}} other {”{find}” på # sidor}}"
 
 #. placeholder {0}: p.aiActions
 #: src/PlanUsage.tsx
@@ -315,7 +317,7 @@ msgstr "{0, plural, one {# streckkodssökning} other {# streckkodssökningar}}"
 #. placeholder {0}: l.bids ?? 0
 #: src/Ebay.tsx
 msgid "{0, plural, one {# bid, ends {when}} other {# bids, ends {when}}}"
-msgstr ""
+msgstr "{0, plural, one {# bud, slutar {when}} other {# bud, slutar {when}}}"
 
 #. placeholder {0}: l.bids ?? 0
 #: src/Ebay.tsx
@@ -332,7 +334,7 @@ msgstr "{0, plural, one {# hittad bok} other {# hittade böcker}}"
 #. placeholder {2}: s.readThisYear.year
 #: src/Reading.tsx
 msgid "{0, plural, one {# book read in {1}} other {# books read in {2}}}"
-msgstr ""
+msgstr "{0, plural, one {# bok läst på {1}} other {# böcker lästa på {2}}}"
 
 #. placeholder {0}: p.count
 #: src/Reading.tsx
@@ -342,17 +344,17 @@ msgstr "{0, plural, one {# bok} other {# böcker}}"
 #. placeholder {0}: s.brands
 #: src/Server.tsx
 msgid "{0, plural, one {# brand checked} other {# brands checked}}"
-msgstr ""
+msgstr "{0, plural, one {# märke kontrollerat} other {# märken kontrollerade}}"
 
 #. placeholder {0}: s.cards
 #: src/Server.tsx
 msgid "{0, plural, one {# card looked up} other {# cards looked up}}"
-msgstr ""
+msgstr "{0, plural, one {# kort uppslaget} other {# kort uppslagna}}"
 
 #. placeholder {0}: unused.length
 #: src/ImportCsv.tsx
 msgid "{0, plural, one {# column left out} other {# columns left out}}"
-msgstr ""
+msgstr "{0, plural, one {# kolumn utelämnad} other {# kolumner utelämnade}}"
 
 #. placeholder {0}: -days
 #: src/Maintenance.tsx
@@ -363,11 +365,12 @@ msgstr "{0, plural, one {# försenad dag} other {# försenade dagar}}"
 #: src/ToConfirm.tsx
 msgid "{0, plural, one {# detail AI filled in} other {# details AI filled in}}"
 msgstr ""
+"{0, plural, one {# uppgift ifylld av AI} other {# uppgifter ifyllda av AI}}"
 
 #. placeholder {0}: s.devices
 #: src/Server.tsx
 msgid "{0, plural, one {# device model known} other {# device models known}}"
-msgstr ""
+msgstr "{0, plural, one {# enhetsmodell känd} other {# enhetsmodeller kända}}"
 
 #. placeholder {0}: chosen.length
 #: src/ImportHomeAssistant.tsx
@@ -378,6 +381,8 @@ msgstr "{0, plural, one {# enhet} other {# enheter}}"
 #: src/ToConfirm.tsx
 msgid "{0, plural, one {# document from Paperless} other {# documents from Paperless}}"
 msgstr ""
+"{0, plural, one {# dokument från Paperless} other {# dokument från "
+"Paperless}}"
 
 #. placeholder {0}: c.documents
 #. placeholder {0}: p.documents
@@ -400,16 +405,21 @@ msgstr "{0, plural, one {# händelse} other {# händelser}}"
 #: src/Server.tsx
 msgid "{0, plural, one {# FDA food or medicine recall with a barcode kept.} other {# FDA food and medicine recalls with a barcode kept.}}"
 msgstr ""
+"{0, plural, one {# återkallelse av livsmedel eller läkemedel med sparad "
+"streckkod.} other {# återkallelser av livsmedel och läkemedel med sparad "
+"streckkod.}}"
 
 #. placeholder {0}: result.queued
 #: src/BulkEdit.tsx
 msgid "{0, plural, one {# file queued for the AI to read} other {# files queued for the AI to read}}"
 msgstr ""
+"{0, plural, one {# fil väntar på att läsas av AI} other {# filer väntar på "
+"att läsas av AI}}"
 
 #. placeholder {0}: photos.length
 #: src/Repairs.tsx
 msgid "{0, plural, one {# file to add} other {# files to add}}"
-msgstr ""
+msgstr "{0, plural, one {# fil att lägga till} other {# filer att lägga till}}"
 
 #. placeholder {0}: lastOk.files ?? 0
 #. placeholder {0}: snap.files
@@ -421,11 +431,14 @@ msgstr "{0, plural, one {# fil} other {# filer}}"
 #: src/ImportCsv.tsx
 msgid "{0, plural, one {# got a category from yours.} other {# got a category from yours.}}"
 msgstr ""
+"{0, plural, one {# fick en kategori från dina.} other {# fick en kategori "
+"från dina.}}"
 
 #. placeholder {0}: places.data.unplacedItems
 #: src/Places.tsx
 msgid "{0, plural, one {# item isn't in any place yet} other {# items aren't in any place yet}}"
 msgstr ""
+"{0, plural, one {# sak saknar plats ännu} other {# saker saknar plats ännu}}"
 
 #. placeholder {0}: list.length
 #. placeholder {0}: snap.items
@@ -444,7 +457,7 @@ msgstr "{0, plural, one {# jobb} other {# jobb}}"
 #. placeholder {0}: grid.cols * grid.rows
 #: src/Labels.tsx
 msgid "{0, plural, one {# label a sheet} other {# labels a sheet}}"
-msgstr ""
+msgstr "{0, plural, one {# etikett per ark} other {# etiketter per ark}}"
 
 #. placeholder {0}: labels.length
 #: src/Labels.tsx
@@ -460,16 +473,22 @@ msgstr "{0, plural, one {# etikett} other {# etiketter}}"
 #: src/ImportCsv.tsx
 msgid "{0, plural, one {# line looks like a consumable or not worth a record, so it's unticked;} other {# lines look like consumables or not worth a record, so they're unticked;}}"
 msgstr ""
+"{0, plural, one {# rad verkar vara en förbrukningsvara eller inte värd en "
+"post och är därför avmarkerad;} other {# rader verkar vara förbrukningsvaror "
+"eller inte värda en post och är därför avmarkerade;}}"
 
 #. placeholder {0}: status.kept
 #: src/Server.tsx
 msgid "{0, plural, one {# looked up} other {# looked up}}"
-msgstr ""
+msgstr "{0, plural, one {# uppslagen} other {# uppslagna}}"
 
 #. placeholder {0}: lostOrStolen.length
 #: src/Gone.tsx
 msgid "{0, plural, one {# lost or stolen thing — the list an insurer asks for, with what happened and when.} other {# lost or stolen things — the list an insurer asks for, with what happened and when.}}"
 msgstr ""
+"{0, plural, one {# förlorad eller stulen sak – listan som försäkringsbolaget "
+"begär, med vad som hände och när.} other {# förlorade eller stulna saker – "
+"listan som försäkringsbolaget begär, med vad som hände och när.}}"
 
 #. placeholder {0}: c.maintenance
 #: src/ImportFerret.tsx
@@ -485,6 +504,8 @@ msgstr "{0, plural, one {# träff} other {# träffar}}"
 #: src/Server.tsx
 msgid "{0, plural, one {# model asked about today} other {# models asked about today}}"
 msgstr ""
+"{0, plural, one {# modell efterfrågad i dag} other {# modeller efterfrågade "
+"i dag}}"
 
 #. placeholder {0}: Math.round(d / 30.4)
 #: src/Warranties.tsx
@@ -494,7 +515,7 @@ msgstr "{0, plural, one {# månad} other {# månader}}"
 #. placeholder {0}: result.renamed
 #: src/TidyNames.tsx
 msgid "{0, plural, one {# name changed.} other {# names changed.}}"
-msgstr ""
+msgstr "{0, plural, one {# namn ändrat.} other {# namn ändrade.}}"
 
 #. placeholder {0}: r.categoriesCreated
 #: src/Import.tsx
@@ -519,17 +540,19 @@ msgstr "{0, plural, one {# äldre kopia} other {# äldre kopior}}"
 #. placeholder {0}: s.linked
 #: src/ReadingServers.tsx
 msgid "{0, plural, one {# on your books} other {# on your books}}"
-msgstr ""
+msgstr "{0, plural, one {# i dina böcker} other {# i dina böcker}}"
 
 #. placeholder {0}: c.owned
 #: src/Reading.tsx
 msgid "{0, plural, one {# owned} other {# owned}}"
-msgstr ""
+msgstr "{0, plural, one {# ägd} other {# ägda}}"
 
 #. placeholder {0}: suggested.length
 #: src/Parts.tsx
 msgid "{0, plural, one {# part its manual lists} other {# parts its manual lists}}"
 msgstr ""
+"{0, plural, one {# del som handboken listar} other {# delar som handboken "
+"listar}}"
 
 #. placeholder {0}: result.total
 #: src/ItemSearch.tsx
@@ -575,7 +598,7 @@ msgstr "{0, plural, one {# möjlig dubblett} other {# möjliga dubbletter}}"
 #. placeholder {0}: changes.length
 #: src/Cards.tsx
 msgid "{0, plural, one {# price has changed:} other {# prices have changed:}}"
-msgstr ""
+msgstr "{0, plural, one {# pris har ändrats:} other {# priser har ändrats:}}"
 
 #. placeholder {0}: s.products
 #: src/Server.tsx
@@ -602,6 +625,8 @@ msgstr ""
 #: src/PayOff.tsx
 msgid "{0, plural, one {# recall on your things} other {# recalls on your things}}"
 msgstr ""
+"{0, plural, one {# återkallelse för dina saker} other {# återkallelser för "
+"dina saker}}"
 
 #. placeholder {0}: r.documents
 #: src/Report.tsx
@@ -633,7 +658,7 @@ msgstr "{0, plural, one {# rad} other {# rader}}"
 #. placeholder {0}: rows.length
 #: src/MusicScan.tsx
 msgid "{0, plural, one {# scanned} other {# scanned}}"
-msgstr ""
+msgstr "{0, plural, one {# skannad} other {# skannade}}"
 
 #. placeholder {0}: c.seasonCount
 #: src/Collectibles.tsx
@@ -644,6 +669,8 @@ msgstr "{0, plural, one {# säsong} other {# säsonger}}"
 #: src/Server.tsx
 msgid "{0, plural, one {# serial number checked} other {# serial numbers checked}}"
 msgstr ""
+"{0, plural, one {# serienummer kontrollerat} other {# serienummer "
+"kontrollerade}}"
 
 #. placeholder {0}: sheets.length
 #: src/Labels.tsx
@@ -676,16 +703,24 @@ msgstr "{0, plural, one {# uppgift} other {# uppgifter}}"
 #: src/Import.tsx
 msgid "{0, plural, one {# thing changed to match Home Assistant.} other {# things changed to match Home Assistant.}}"
 msgstr ""
+"{0, plural, one {# sak ändrad för att matcha Home Assistant.} other {# saker "
+"ändrade för att matcha Home Assistant.}}"
 
 #. placeholder {0}: known.data.order.things
 #: src/ReceiptLines.tsx
 msgid "{0, plural, one {# thing from order {number} was already added, on {day}.} other {# things from order {number} were already added, on {day}.}}"
 msgstr ""
+"{0, plural, one {# sak från order {number} lades redan till {day}.} other {# "
+"saker från order {number} lades redan till {day}.}}"
 
 #. placeholder {0}: f.unknown
 #: src/Replacements.tsx
 msgid "{0, plural, one {# thing has no typical life Ferret knows. Give its category one, or set it on the thing, to include it.} other {# things have no typical life Ferret knows. Give their categories one, or set it on the things, to include them.}}"
 msgstr ""
+"{0, plural, one {# sak saknar en känd normal livslängd. Ange en för "
+"kategorin eller saken för att ta med den.} other {# saker saknar en känd "
+"normal livslängd. Ange en för deras kategorier eller för sakerna för att ta "
+"med dem.}}"
 
 #. placeholder {0}: it.contents
 #: src/Tracking.tsx
@@ -722,6 +757,8 @@ msgstr ""
 #: src/Tracking.tsx
 msgid "{0, plural, one {# thing to check here.} other {# things to check here.}}"
 msgstr ""
+"{0, plural, one {# sak att kontrollera här.} other {# saker att kontrollera "
+"här.}}"
 
 #. placeholder {0}: s.tracked
 #: src/Server.tsx
@@ -750,6 +787,8 @@ msgstr "{0, plural, one {# sak} other {# saker}}"
 #: src/Import.tsx
 msgid "{0, plural, one {# thing} other {# things}} moved to <0>Recently deleted</0>."
 msgstr ""
+"{0, plural, one {# sak} other {# saker}} flyttade till <0>Nyligen raderade</"
+"0>."
 
 #. placeholder {0}: e.count
 #: src/Server.tsx
@@ -796,7 +835,7 @@ msgstr "{0, plural, one {# väntar i inkorgen} other {# väntar i inkorgen}}"
 #. placeholder {0}: c.wanted
 #: src/Reading.tsx
 msgid "{0, plural, one {# wanted} other {# wanted}}"
-msgstr ""
+msgstr "{0, plural, one {# önskad} other {# önskade}}"
 
 #. placeholder {0}: c.warranties
 #: src/ImportFerret.tsx
@@ -821,12 +860,14 @@ msgstr "{0, plural, one {# år} other {# år}}"
 #. placeholder {0}: n.fields.length
 #: src/Catalog.tsx
 msgid "{0, plural, one {+# field} other {+# fields}}"
-msgstr ""
+msgstr "{0, plural, one {+# fält} other {+# fält}}"
 
 #. placeholder {0}: entry.receipt.lines.length
 #: src/Inbox.tsx
 msgid "{0, plural, one {A receipt with # thing on it.} other {A receipt with # things on it.}}"
 msgstr ""
+"{0, plural, one {Ett kvitto med # sak på.} other {Ett kvitto med # saker "
+"på.}}"
 
 #. placeholder {0}: ticked.size
 #: src/StarterTasks.tsx
@@ -843,21 +884,29 @@ msgstr "{0, plural, one {Lägg till # sak} other {Lägg till # saker}}"
 #: src/Shopping.tsx
 msgid "{0, plural, one {Add the Amazon one to your cart} other {Add the # from Amazon to your cart}}"
 msgstr ""
+"{0, plural, one {Lägg den från Amazon i kundvagnen} other {Lägg de # från "
+"Amazon i kundvagnen}}"
 
 #. placeholder {0}: entry.receipt.lines.length
 #: src/Inbox.tsx
 msgid "{0, plural, one {Add the thing on it…} other {Add the # things on it…}}"
 msgstr ""
+"{0, plural, one {Lägg till saken på den …} other {Lägg till de # sakerna på "
+"den …}}"
 
 #. placeholder {0}: lines.length
 #: src/ReceiptLines.tsx
 msgid "{0, plural, one {Add the thing on this receipt…} other {Add the # things on this receipt…}}"
 msgstr ""
+"{0, plural, one {Lägg till saken på det här kvittot …} other {Lägg till de # "
+"sakerna på det här kvittot …}}"
 
 #. placeholder {0}: scan.items.length
 #: src/RoomScan.tsx
 msgid "{0, plural, one {Added # thing from this scan} other {Added # things from this scan}}"
 msgstr ""
+"{0, plural, one {# sak tillagd från skanningen} other {# saker tillagda från "
+"skanningen}}"
 
 #. placeholder {0}: done.length
 #: src/Inbox.tsx
@@ -868,36 +917,42 @@ msgstr "{0, plural, one {Lade till # sak.} other {Lade till # saker.}}"
 #: src/Shopping.tsx
 msgid "{0, plural, one {Added to stock — # thing off the list.} other {Added to stock — # things off the list.}}"
 msgstr ""
+"{0, plural, one {Tillagd i lagret – # sak borttagen från listan.} other "
+"{Tillagda i lagret – # saker borttagna från listan.}}"
 
 #. placeholder {0}: result.failed.length - 5
 #: src/TidyNames.tsx
 msgid "{0, plural, one {And # more wasn't changed.} other {And # more weren't changed.}}"
 msgstr ""
+"{0, plural, one {Och # till ändrades inte.} other {Och # till ändrades "
+"inte.}}"
 
 #. placeholder {0}: things.length - 3
 #: src/PayOff.tsx
 msgid "{0, plural, one {and # more} other {and # more}}"
-msgstr ""
+msgstr "{0, plural, one {och # till} other {och # till}}"
 
 #. placeholder {0}: ticked.length
 #: src/Shopping.tsx
 msgid "{0, plural, one {Bought it} other {Bought these #}}"
-msgstr ""
+msgstr "{0, plural, one {Köpte den} other {Köpte dessa #}}"
 
 #. placeholder {0}: copy.documents
 #: src/ItemEditor.tsx
 msgid "{0, plural, one {Bring its document along} other {Bring its # documents along}}"
-msgstr ""
+msgstr "{0, plural, one {Ta med dess dokument} other {Ta med dess # dokument}}"
 
 #. placeholder {0}: copy.photos
 #: src/ItemEditor.tsx
 msgid "{0, plural, one {Bring its photo along} other {Bring its # photos along}}"
-msgstr ""
+msgstr "{0, plural, one {Ta med dess foto} other {Ta med dess # foton}}"
 
 #. placeholder {0}: first.data!.checking ?? 0
 #: src/App.tsx
 msgid "{0, plural, one {Checking one more possible match…} other {Checking # more possible matches…}}"
 msgstr ""
+"{0, plural, one {Kontrollerar en möjlig träff till …} other {Kontrollerar # "
+"möjliga träffar till …}}"
 
 #. placeholder {0}: s.count
 #: src/StarterTasks.tsx
@@ -913,6 +968,8 @@ msgstr "{0, plural, one {Varje år} other {Med # års mellanrum}}"
 #: src/AiFill.tsx
 msgid "{0, plural, one {Filled in by AI — check it} other {Filled in by AI — check these}}"
 msgstr ""
+"{0, plural, one {Ifyllt av AI – kontrollera det} other {Ifyllt av AI – "
+"kontrollera dessa}}"
 
 #. placeholder {0}: chosen.length
 #: src/ImportCsv.tsx
@@ -927,52 +984,61 @@ msgstr "{0, plural, one {Importerade # sak} other {Importerade # saker}}"
 #. placeholder {0}: o.locations
 #: src/Overview.tsx
 msgid "{0, plural, one {In # place} other {In # places}}"
-msgstr ""
+msgstr "{0, plural, one {På # plats} other {På # platser}}"
 
 #. placeholder {0}: seen.counts.history
 #: src/ImportFerret.tsx
 msgid "{0, plural, one {Its history (# line) and stock changes} other {Its history (# lines) and stock changes}}"
 msgstr ""
+"{0, plural, one {Dess historik (# rad) och lagerändringar} other {Dess "
+"historik (# rader) och lagerändringar}}"
 
 #. placeholder {0}: seen.counts.history
 #: src/ImportFerret.tsx
 msgid "{0, plural, one {Its history (# line)} other {Its history (# lines)}}"
 msgstr ""
+"{0, plural, one {Dess historik (# rad)} other {Dess historik (# rader)}}"
 
 #. placeholder {0}: seen.counts.loans
 #: src/ImportFerret.tsx
 msgid "{0, plural, one {Its loan} other {Its # loans}}"
-msgstr ""
+msgstr "{0, plural, one {Dess lån} other {Dess # lån}}"
 
 #. placeholder {0}: scan.photos
 #: src/RoomScan.tsx
 msgid "{0, plural, one {Looking at the photo…} other {Looking at the # photos…}}"
-msgstr ""
+msgstr "{0, plural, one {Granskar fotot …} other {Granskar de # fotona …}}"
 
 #. placeholder {0}: r.placesCreated
 #: src/Import.tsx
 msgid "{0, plural, one {Made # place} other {Made # places}}"
-msgstr ""
+msgstr "{0, plural, one {# plats skapad} other {# platser skapade}}"
 
 #. placeholder {0}: props.tag.items
 #: src/Catalog.tsx
 msgid "{0, plural, one {Move # item from {from} to {into}, and remove {gone}?} other {Move # items from {from} to {into}, and remove {gone}?}}"
 msgstr ""
+"{0, plural, one {Flytta # sak från {from} till {into} och ta bort {gone}?} "
+"other {Flytta # saker från {from} till {into} och ta bort {gone}?}}"
 
 #. placeholder {0}: row.candidates.length - 1
 #: src/CollectibleScan.tsx
 msgid "{0, plural, one {Not this one? # other} other {Not this one? # others}}"
-msgstr ""
+msgstr "{0, plural, one {Inte den här? # annan} other {Inte den här? # andra}}"
 
 #. placeholder {0}: row.candidates.length - 1
 #: src/CardScan.tsx
 msgid "{0, plural, one {Not this printing? # other} other {Not this printing? # others}}"
 msgstr ""
+"{0, plural, one {Inte den här tryckningen? # annan} other {Inte den här "
+"tryckningen? # andra}}"
 
 #. placeholder {0}: scans.length
 #: src/Offline.tsx
 msgid "{0, plural, one {Offline — # scan saved to send later} other {Offline — # scans saved to send later}}"
 msgstr ""
+"{0, plural, one {Offline – # skanning sparad för senare sändning} other "
+"{Offline – # skanningar sparade för senare sändning}}"
 
 #. placeholder {0}: props.tag.items
 #: src/Catalog.tsx
@@ -982,37 +1048,41 @@ msgstr "{0, plural, one {På # objekt.} other {På # objekt.}}"
 #. placeholder {0}: l.views
 #: src/Shares.tsx
 msgid "{0, plural, one {opened # time} other {opened # times}}"
-msgstr ""
+msgstr "{0, plural, one {öppnad # gång} other {öppnad # gånger}}"
 
 #. placeholder {0}: toPack.length
 #: src/Kits.tsx
 msgid "{0, plural, one {Pack the last one} other {Pack all # that are left}}"
-msgstr ""
+msgstr "{0, plural, one {Packa den sista} other {Packa alla # som återstår}}"
 
 #. placeholder {0}: unused.length
 #: src/Labels.tsx
 msgid "{0, plural, one {Print the # unused blank label again} other {Print the # unused blank labels again}}"
 msgstr ""
+"{0, plural, one {Skriv ut den # oanvända tomma etiketten igen} other {Skriv "
+"ut de # oanvända tomma etiketterna igen}}"
 
 #. placeholder {0}: r.timesRead
 #: src/Reading.tsx
 msgid "{0, plural, one {read # time} other {read # times}}"
-msgstr ""
+msgstr "{0, plural, one {läst # gång} other {läst # gånger}}"
 
 #. placeholder {0}: r.documents
 #: src/Gone.tsx
 msgid "{0, plural, one {Receipt or document on file} other {# receipts or documents on file}}"
 msgstr ""
+"{0, plural, one {Kvitto eller dokument sparat} other {# kvitton eller "
+"dokument sparade}}"
 
 #. placeholder {0}: chosen.length
 #: src/TidyNames.tsx
 msgid "{0, plural, one {Rename #} other {Rename #}}"
-msgstr ""
+msgstr "{0, plural, one {Byt namn på #} other {Byt namn på #}}"
 
 #. placeholder {0}: r.blobs.length
 #: src/Offline.tsx
 msgid "{0, plural, one {Room scan · # photo} other {Room scan · # photos}}"
-msgstr ""
+msgstr "{0, plural, one {Rumsskanning · # foto} other {Rumsskanning · # foton}}"
 
 #. placeholder {0}: toSave.length
 #: src/MusicScan.tsx
@@ -1032,32 +1102,36 @@ msgstr "{0, plural, one {Spara # sak} other {Spara # saker}}"
 #. placeholder {0}: s.total ?? 0
 #: src/Ebay.tsx
 msgid "{0, plural, one {See # on eBay} other {See all # on eBay}}"
-msgstr ""
+msgstr "{0, plural, one {Visa # på eBay} other {Visa alla # på eBay}}"
 
 #. placeholder {0}: rows.length
 #: src/BulkEdit.tsx
 msgid "{0, plural, one {Select the # thing on this page} other {Select all # on this page}}"
 msgstr ""
+"{0, plural, one {Markera # sak på den här sidan} other {Markera alla # på "
+"den här sidan}}"
 
 #. placeholder {0}: test.data.sent
 #: src/Reminders.tsx
 msgid "{0, plural, one {Sent to # device.} other {Sent to # devices.}}"
 msgstr ""
+"{0, plural, one {Skickat till # enhet.} other {Skickat till # enheter.}}"
 
 #. placeholder {0}: suggested.length - FIRST_SUGGESTIONS
 #: src/Parts.tsx
 msgid "{0, plural, one {Show # more} other {Show # more}}"
-msgstr ""
+msgstr "{0, plural, one {Visa # till} other {Visa # till}}"
 
 #. placeholder {0}: revokeOthers.data.signedOut
 #: src/Security.tsx
 msgid "{0, plural, one {Signed out # session.} other {Signed out # sessions.}}"
 msgstr ""
+"{0, plural, one {Loggade ut # session.} other {Loggade ut # sessioner.}}"
 
 #. placeholder {0}: r.open.done
 #: src/Tracking.tsx
 msgid "{0, plural, one {Under way: # checked} other {Under way: # checked}}"
-msgstr ""
+msgstr "{0, plural, one {Pågår: # kontrollerad} other {Pågår: # kontrollerade}}"
 
 #. placeholder {0}: changes.length
 #: src/Cards.tsx
@@ -1067,66 +1141,76 @@ msgstr "{0, plural, one {Uppdatera # värde} other {Uppdatera # värden}}"
 #. placeholder {0}: it.contents
 #: src/Kits.tsx
 msgid "{0, plural, one {With # thing inside} other {With # things inside}}"
-msgstr ""
+msgstr "{0, plural, one {Med # sak inuti} other {Med # saker inuti}}"
 
 #. placeholder {0}: row.have.length
 #: src/MusicScan.tsx
 msgid "{0, plural, one {You have this one already} other {You have # of these already}}"
-msgstr ""
+msgstr "{0, plural, one {Du har redan den här} other {Du har redan # av dessa}}"
 
 #. placeholder {0}: r.reads.length
 #: src/Reading.tsx
 msgid "{0, plural, one {Your read} other {Your # reads}}"
-msgstr ""
+msgstr "{0, plural, one {Din läsning} other {Dina # läsningar}}"
 
 #. placeholder {0}: /** * Settings → Server → AI prompts (the server admin): extra instructions added to the end of one of Ferret's built-in * prompts, for people steering their own models. Added to, never replacing (lib/ai-prompts.ts on the server), so the * reply's shape and later fixes to the prompts stay. Advanced on purpose: a bad instruction makes AI worse everywhere. */ import type { PromptKind } from "@ferret/shared"; import { PROMPT_EXTRA_MAX } from "@ferret/shared/utils"; import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query"; import { useEffect, useState } from "react"; import type { MessageDescriptor } from "@lingui/core"; import { msg, t } from "@lingui/core/macro"; import { Trans } from "@lingui/react/macro"; import { api } from "./lib/api"; import { HelpLink } from "./HelpLink"; export const PROMPT_NAMES: Record<PromptKind, MessageDescriptor> = { photo: msg`Photos of things`, document: msg`Documents (receipts, manuals, warranties)`, describe: msg`Describe it (typed or spoken)`, roomScan: msg`Room scans`, ask: msg`Ask Ferret`, }; export function AiPrompts() { const qc = useQueryClient(); const status = useQuery({ queryKey: ["server-prompts"], queryFn: api.promptSettings }); const [kind, setKind] = useState<PromptKind>("photo"); const [draft, setDraft] = useState(""); const [confirming, setConfirming] = useState(false); const prompts = status.data?.data; const current = prompts?.find((p) => p.kind === kind); const save = useMutation({ mutationFn: (extra: string | null) => api.setPromptExtra(kind, extra), onSuccess: (data) => { qc.setQueryData(["server-prompts"], data); setConfirming(false); }, }); // The box shows the chosen prompt's saved instructions — again after switching prompts or saving. useEffect(() => setDraft(current?.extra ?? ""), [current?.kind, current?.extra]); if (!prompts || !current) return null; const dirty = draft.trim() !== (current.extra ?? ""); return ( <section className="card" aria-labelledby="ai-prompts-title"> <div className="card-body gap-3"> <h2 id="ai-prompts-title" className="card-title flex flex-wrap items-center gap-2"> <span className="icon-[tabler--message-cog] size-5 text-primary" /> <Trans>AI prompts</Trans> <span className="badge badge-soft badge-warning badge-sm"><Trans>Advanced</Trans></span> <HelpLink page="hosting/ai.html#ai-prompts" label={t`AI prompts`} /> </h2> <p className="text-sm text-base-content/70"> <Trans>Add your own instructions to the end of what Ferret asks its AI models — for example "For video games, the brand is the publisher". Ferret's own instructions stay, and improvements to them still arrive with updates. Instructions that fight Ferret's can make AI worse for every household on this server; reset them if answers look odd.</Trans> </p> <label className="flex flex-col gap-1"> <span className="text-sm font-medium"><Trans>Prompt</Trans></span> <select className="select" value={kind} onChange={(e) => { setKind(e.target.value as PromptKind); setConfirming(false); save.reset(); }}> {prompts.map((p) => ( <option key={p.kind} value={p.kind}> {p.extra ? t`${t(PROMPT_NAMES[p.kind])} — changed` : t(PROMPT_NAMES[p.kind])} </option> ))} </select> </label> <details className="rounded-box border border-base-content/15"> <summary className="cursor-pointer px-3 py-2 text-sm font-medium"><Trans>Ferret's built-in prompt</Trans></summary> {/* The prompt itself, in English as the model gets it. */} <pre className="max-h-80 overflow-auto whitespace-pre-wrap break-words border-t border-base-content/15 px-3 py-2 text-xs">{current.builtIn}</pre> </details> <label className="flex flex-col gap-1"> <span className="text-sm font-medium"><Trans>Your extra instructions</Trans></span> <textarea className="textarea min-h-28" value={draft} maxLength={PROMPT_EXTRA_MAX} placeholder={t`None — the built-in prompt as it is`} onChange={(e) => setDraft(e.target.value)} /> <span className="text-xs text-base-content/70"><Trans>Added after the built-in prompt, in the language you write them in (English works best).</Trans></span> </label> <div className="flex flex-wrap items-center gap-2"> <button type="button" className="btn btn-primary" disabled={!dirty || save.isPending} onClick={() => save.mutate(draft.trim() || null)}> <Trans>Save</Trans> </button> {current.extra && !confirming && ( <button type="button" className="btn btn-soft" disabled={save.isPending} onClick={() => setConfirming(true)}> <Trans>Reset to default</Trans> </button> )} {confirming && ( <span className="flex flex-wrap items-center gap-2"> <span className="text-sm"><Trans>Remove your instructions from this prompt?</Trans></span> <button type="button" className="btn btn-error btn-soft" disabled={save.isPending} onClick={() => save.mutate(null)}> <Trans>Reset</Trans> </button> <button type="button" className="btn btn-text" onClick={() => setConfirming(false)}> <Trans>Cancel</Trans> </button> </span> )} </div> {save.isError && <div className="alert alert-soft alert-error">{save.error.message}</div>} </div> </section> ); } 
 #: src/Prompts.tsx
 msgid "{0} — changed"
-msgstr ""
+msgstr "{0} – ändrad"
 
 #: src/Energy.tsx
 msgid "{afue}% efficient (AFUE)"
-msgstr ""
+msgstr "{afue} % effektivitet (AFUE)"
 
 #: src/ReceiptLines.tsx
 msgid "{alreadyCount, plural, one {# of them is probably in Ferret already, so it isn't ticked.} other {# of them are probably in Ferret already, so they aren't ticked.}}"
 msgstr ""
+"{alreadyCount, plural, one {# av dem finns troligen redan i Ferret och är "
+"därför inte markerad.} other {# av dem finns troligen redan i Ferret och är "
+"därför inte markerade.}}"
 
 #: src/Charts.tsx
 msgid "{amount} in a year"
-msgstr ""
+msgstr "{amount} per år"
 
 #: src/PayOff.tsx
 msgid "{amount} more than the limit — ask about a rider or a higher limit."
 msgstr ""
+"{amount} över gränsen – fråga om ett försäkringstillägg eller en högre gräns."
 
 #: src/Replacements.tsx
 msgid "{amount} on {date}"
-msgstr ""
+msgstr "{amount} den {date}"
 
 #: src/Report.tsx
 msgid "{amount} to replace"
-msgstr ""
+msgstr "{amount} att ersätta"
 
 #: ../server/src/jobs/security-alert.ts
 msgid "{app} can now look things up in {household} with your account. If that wasn't you, disconnect it in Settings → Claude & API, change your password and sign out everywhere else in Settings → Security."
 msgstr ""
+"{app} kan nu slå upp saker i {household} med ditt konto. Om det inte var du, "
+"koppla från appen under Inställningar → Claude och API, byt lösenord och "
+"logga ut överallt annars under Inställningar → Säkerhet."
 
 #: ../server/src/jobs/security-alert.ts
 msgid "{app} can now look things up in and change {household} with your account. If that wasn't you, disconnect it in Settings → Claude & API, change your password and sign out everywhere else in Settings → Security."
 msgstr ""
+"{app} kan nu slå upp och ändra saker i {household} med ditt konto. Om det "
+"inte var du, koppla från appen under Inställningar → Claude och API, byt "
+"lösenord och logga ut överallt annars under Inställningar → Säkerhet."
 
 #: ../server/src/jobs/security-alert.ts
 msgid "{app} was connected to your Ferret account"
-msgstr ""
+msgstr "{app} anslöts till ditt Ferret-konto"
 
 #: src/Kits.tsx
 msgid "{back} of {started} put back"
-msgstr ""
+msgstr "{back} av {started} återställda"
 
 #: src/Labels.tsx
 msgid "{brand} (label printer)"
-msgstr ""
+msgstr "{brand} (etikettskrivare)"
 
 #: src/CardScan.tsx
 msgid "{cards, plural, one {# card} other {# cards}}"
@@ -1134,23 +1218,25 @@ msgstr "{cards, plural, one {# kort} other {# kort}}"
 
 #: src/ScanSession.tsx
 msgid "{change} · {quantity} left"
-msgstr ""
+msgstr "{change} · {quantity} kvar"
 
 #: src/Cards.tsx
 msgid "{checking, plural, one {Checking # price…} other {Checking # prices…}}"
 msgstr ""
+"{checking, plural, one {Kontrollerar # pris …} other {Kontrollerar # priser "
+"…}}"
 
 #: src/Labels.tsx
 msgid "{children}<0>Back to Ferret</0>"
-msgstr ""
+msgstr "{children}<0>Tillbaka till Ferret</0>"
 
 #: src/FuelEconomy.tsx
 msgid "{city} city"
-msgstr ""
+msgstr "{city} stad"
 
 #: src/Search.tsx
 msgid "{COMMAND_K} or / to search"
-msgstr ""
+msgstr "{COMMAND_K} eller / för att söka"
 
 #: src/Boxes.tsx
 msgid "{contents} inside"
@@ -1158,7 +1244,7 @@ msgstr "{contents} inuti"
 
 #: ../server/src/lib/attention.ts
 msgid "{count, plural, one {# AI suggestion} other {# AI suggestions}} to confirm"
-msgstr ""
+msgstr "{count, plural, one {# AI-förslag} other {# AI-förslag}} att bekräfta"
 
 #: src/CollectibleScan.tsx
 msgid "{count, plural, one {# book} other {# books}}"
@@ -1175,10 +1261,12 @@ msgstr "{count, plural, one {# serietidning} other {# serietidningar}}"
 #: ../server/src/lib/attention.ts
 msgid "{count, plural, one {# document} other {# documents}} from Paperless to sort"
 msgstr ""
+"{count, plural, one {# dokument} other {# dokument}} från Paperless att "
+"sortera"
 
 #: ../server/src/lib/attention.ts
 msgid "{count, plural, one {# error} other {# errors}} today, the last {ago}"
-msgstr ""
+msgstr "{count, plural, one {# fel} other {# fel}} i dag, det senaste {ago}"
 
 #: src/CollectibleScan.tsx
 msgid "{count, plural, one {# film or show} other {# films and shows}}"
@@ -1191,10 +1279,14 @@ msgstr "{count, plural, one {# spel} other {# spel}}"
 #: ../server/src/jobs/remind.ts
 msgid "{count, plural, one {# maintenance task} other {# maintenance tasks}} due"
 msgstr ""
+"{count, plural, one {# underhållsuppgift} other {# underhållsuppgifter}} som "
+"förfaller"
 
 #: ../server/src/jobs/remind.ts
 msgid "{count, plural, one {# maintenance task} other {# maintenance tasks}} overdue"
 msgstr ""
+"{count, plural, one {# underhållsuppgift} other {# underhållsuppgifter}} "
+"försenad"
 
 #: src/MoveHere.tsx
 msgid "{count, plural, one {# moved so far} other {# moved so far}}"
@@ -1206,7 +1298,7 @@ msgstr "{count, plural, one {# möjlig dubblett} other {# möjliga dubbletter}}"
 
 #: src/CollectibleScan.tsx
 msgid "{count, plural, one {# record} other {# records}}"
-msgstr ""
+msgstr "{count, plural, one {# post} other {# poster}}"
 
 #: src/CollectibleScan.tsx
 msgid "{count, plural, one {# set} other {# sets}}"
@@ -1220,19 +1312,24 @@ msgstr ""
 
 #: ../server/src/lib/digest.ts
 msgid "{count, plural, one {# thing is} other {# things are}} lent out."
-msgstr ""
+msgstr "{count, plural, one {# sak är utlånad} other {# saker är utlånade}}."
 
 #: ../server/src/lib/digest.ts
 msgid "{count, plural, one {# thing needs} other {# things need}} a look, {urgent} of them urgent."
 msgstr ""
+"{count, plural, one {# sak behöver granskas} other {# saker behöver "
+"granskas}}, {urgent} av dem brådskande."
 
 #: ../server/src/lib/digest.ts
 msgid "{count, plural, one {# thing needs} other {# things need}} a look."
 msgstr ""
+"{count, plural, one {# sak behöver granskas} other {# saker behöver "
+"granskas}}."
 
 #: ../server/src/jobs/remind.ts
 msgid "{count, plural, one {# thing needs} other {# things need}} attention"
 msgstr ""
+"{count, plural, one {# sak kräver} other {# saker kräver}} uppmärksamhet"
 
 #: ../server/src/lib/alerts.ts
 msgid "{count, plural, one {# thing} other {# things}}"
@@ -1240,51 +1337,59 @@ msgstr "{count, plural, one {# sak} other {# saker}}"
 
 #: ../server/src/lib/attention.ts
 msgid "{count, plural, one {# thing} other {# things}} found"
-msgstr ""
+msgstr "{count, plural, one {# sak hittad} other {# saker hittade}}"
 
 #: ../server/src/lib/attention.ts
 msgid "{count, plural, one {# thing} other {# things}} found in {place}"
-msgstr ""
+msgstr "{count, plural, one {# sak hittad} other {# saker hittade}} i {place}"
 
 #: ../server/src/lib/digest.ts
 msgid "{count, plural, one {# thing} other {# things}} lent out"
-msgstr ""
+msgstr "{count, plural, one {# sak utlånad} other {# saker utlånade}}"
 
 #: ../server/src/lib/attention.ts
 msgid "{count, plural, one {# thing} other {# things}} nobody can find"
 msgstr ""
+"{count, plural, one {# sak som ingen hittar} other {# saker som ingen "
+"hittar}}"
 
 #: ../server/src/lib/attention.ts
 msgid "{count, plural, one {# thing} other {# things}} not seen in a year"
 msgstr ""
+"{count, plural, one {# sak inte sedd på ett år} other {# saker inte sedda på "
+"ett år}}"
 
 #: ../server/src/lib/attention.ts
 msgid "{count, plural, one {# thing} other {# things}} to buy"
-msgstr ""
+msgstr "{count, plural, one {# sak att köpa} other {# saker att köpa}}"
 
 #: ../server/src/lib/attention.ts
 msgid "{count, plural, one {# valuable thing has} other {# valuable things have}} no serial number"
 msgstr ""
+"{count, plural, one {# värdefull sak saknar} other {# värdefulla saker "
+"saknar}} serienummer"
 
 #: src/lib/words.ts
 msgid "{count, plural, one {a day} other {# days}}"
-msgstr ""
+msgstr "{count, plural, one {en dag} other {# dagar}}"
 
 #: src/lib/words.ts
 msgid "{count, plural, one {a month} other {# months}}"
-msgstr ""
+msgstr "{count, plural, one {en månad} other {# månader}}"
 
 #: ../server/src/lib/attention.ts
 msgid "{count, plural, one {A new volume of {name} is out} other {# new volumes of {name} are out}}"
 msgstr ""
+"{count, plural, one {En ny volym av {name} har kommit} other {# nya volymer "
+"av {name} har kommit}}"
 
 #: src/lib/words.ts
 msgid "{count, plural, one {a week} other {# weeks}}"
-msgstr ""
+msgstr "{count, plural, one {en vecka} other {# veckor}}"
 
 #: src/lib/words.ts
 msgid "{count, plural, one {a year} other {# years}}"
-msgstr ""
+msgstr "{count, plural, one {ett år} other {# år}}"
 
 #: ../server/src/lib/item-sheet.ts
 #: src/lib/words.ts
@@ -1309,6 +1414,7 @@ msgstr "{count, plural, one {varje år} other {med # års mellanrum}}"
 #: src/Labels.tsx
 msgid "{count, plural, one {Make # blank label} other {Make # blank labels}}"
 msgstr ""
+"{count, plural, one {Skapa # tom etikett} other {Skapa # tomma etiketter}}"
 
 #: src/Offline.tsx
 msgid "{count} couldn't go up: {error}"
@@ -1398,6 +1504,7 @@ msgstr "{days, plural, one {# dag kvar} other {# dagar kvar}}"
 #: ../server/src/lib/attention.ts
 msgid "{days, plural, one {# day left} other {# days left}} to return it"
 msgstr ""
+"{days, plural, one {# dag kvar} other {# dagar kvar}} att lämna tillbaka den"
 
 #: ../server/src/lib/attention.ts
 msgid "{days, plural, one {# day overdue} other {# days overdue}}"
@@ -1409,7 +1516,7 @@ msgstr "{days, plural, one {# dag} other {# dagar}}"
 
 #: ../server/src/lib/attention.ts
 msgid "{days, plural, one {# day} other {# days}}, since {since}"
-msgstr ""
+msgstr "{days, plural, one {# dag} other {# dagar}}, sedan {since}"
 
 #: src/Maintenance.tsx
 msgid "{days, plural, one {Due in # day} other {Due in # days}}"
@@ -1418,6 +1525,8 @@ msgstr "{days, plural, one {Förfaller om # dag} other {Förfaller om # dagar}}"
 #: src/Deleted.tsx
 msgid "{daysLeft, plural, one {goes for good in # day} other {goes for good in # days}}"
 msgstr ""
+"{daysLeft, plural, one {försvinner för gott om # dag} other {försvinner för "
+"gott om # dagar}}"
 
 #: src/Security.tsx
 msgid "{describeNetwork} · signed in {formatWhen}"
@@ -1467,10 +1576,16 @@ msgstr "{failed} kunde inte ändras: {reasons}"
 #: ../server/src/jobs/security-alert.ts
 msgid "{failures, plural, one {# wrong password} other {# wrong passwords}} for your account since you last signed in, the latest from {address}. If that wasn't you, turn on two-step sign-in in Settings → Security."
 msgstr ""
+"{failures, plural, one {# felaktigt lösenord} other {# felaktiga lösenord}} "
+"för ditt konto sedan du senast loggade in, det senaste från {address}. Om "
+"det inte var du, aktivera tvåstegsinloggning under Inställningar → Säkerhet."
 
 #: ../server/src/jobs/security-alert.ts
 msgid "{failures, plural, one {# wrong password} other {# wrong passwords}} for your account since you last signed in. If that wasn't you, turn on two-step sign-in in Settings → Security."
 msgstr ""
+"{failures, plural, one {# felaktigt lösenord} other {# felaktiga lösenord}} "
+"för ditt konto sedan du senast loggade in. Om det inte var du, aktivera "
+"tvåstegsinloggning under Inställningar → Säkerhet."
 
 #: src/AiFill.tsx
 msgid "{field} looks right"
@@ -1588,6 +1703,9 @@ msgstr "{kit} packades upp"
 #: src/ImportCsv.tsx
 msgid "{knownCount, plural, one {# line is already in Ferret from an earlier import of this file, so it's left out.} other {# lines are already in Ferret from an earlier import of this file, so they're left out.}}"
 msgstr ""
+"{knownCount, plural, one {# rad finns redan i Ferret från en tidigare import "
+"av filen och utelämnas därför.} other {# rader finns redan i Ferret från en "
+"tidigare import av filen och utelämnas därför.}}"
 
 #: src/Energy.tsx
 msgid "{kwh} kWh a year"
@@ -1595,7 +1713,7 @@ msgstr "{kwh} kWh per år"
 
 #: src/FuelEconomy.tsx
 msgid "{kwh} kWh per 100 miles"
-msgstr ""
+msgstr "{kwh} kWh per 100 miles"
 
 #: src/Install.tsx
 msgid "{label} (tap to hide)"
@@ -1665,6 +1783,7 @@ msgstr "för {minutes} min sedan"
 #: src/Overview.tsx
 msgid "{misplaced, plural, one {# nobody can find} other {# nobody can find}}"
 msgstr ""
+"{misplaced, plural, one {# som ingen hittar} other {# som ingen hittar}}"
 
 #: src/Series.tsx
 msgid "{missing} missing"
@@ -1848,14 +1967,21 @@ msgstr "{names} läser"
 #: src/Overview.tsx
 msgid "{notSeenYear, plural, one {# not seen in a year} other {# not seen in a year}}"
 msgstr ""
+"{notSeenYear, plural, one {# inte sedd på ett år} other {# inte sedda på ett "
+"år}}"
 
 #: src/ReceiptLines.tsx
 msgid "{others, plural, one {Add the other thing on this receipt…} other {Add the # other things on this receipt…}}"
 msgstr ""
+"{others, plural, one {Lägg till den andra saken på det här kvittot …} other "
+"{Lägg till de # andra sakerna på det här kvittot …}}"
 
 #: src/Security.tsx
 msgid "{others, plural, one {Sign out your other session? They'll need your password to get back in.} other {Sign out all # other sessions? They'll need your password to get back in.}}"
 msgstr ""
+"{others, plural, one {Logga ut din andra session? Lösenordet behövs för att "
+"logga in igen.} other {Logga ut alla # andra sessioner? Lösenordet behövs "
+"för att logga in igen.}}"
 
 #: src/Overview.tsx
 msgid "{out} run out"
@@ -1905,6 +2031,8 @@ msgstr "{percent}% mindre än den amerikanska standarden"
 #: src/Labels.tsx
 msgid "{perSheet, plural, one {Tip: a full sheet is # label.} other {Tip: a full sheet is # labels.}}"
 msgstr ""
+"{perSheet, plural, one {Tips: ett helt ark rymmer # etikett.} other {Tips: "
+"ett helt ark rymmer # etiketter.}}"
 
 #: ../server/src/lib/alerts.ts
 msgid "{person} added {name}"
@@ -1963,6 +2091,8 @@ msgstr "{photos, plural, one {# foto} other {# foton}}"
 #: src/ShareIn.tsx
 msgid "{photos, plural, one {# photo} other {# photos}} and {documents, plural, one {# document} other {# documents}}"
 msgstr ""
+"{photos, plural, one {# foto} other {# foton}} och {documents, plural, one "
+"{# dokument} other {# dokument}}"
 
 #: src/Collections.tsx
 msgid "{pieces} pieces with duplicates"
@@ -2006,6 +2136,9 @@ msgstr "{quantity} i lager"
 #: src/ToConfirm.tsx
 msgid "{queued, plural, one {Asked about # thing — its estimate appears under To confirm in a minute or two.} other {Asked about # things — their estimates appear under To confirm over the next few minutes.}}"
 msgstr ""
+"{queued, plural, one {Frågade om # sak – uppskattningen visas under Att "
+"bekräfta om en minut eller två.} other {Frågade om # saker – "
+"uppskattningarna visas under Att bekräfta inom några minuter.}}"
 
 #: src/FuelEconomy.tsx
 msgid "{range} miles of range"
@@ -2157,6 +2290,9 @@ msgstr "{totalCount} ({itemCount} här)"
 #: src/Report.tsx
 msgid "{unvalued, plural, one {# item has no value or price recorded and isn't in the total.} other {# items have no value or price recorded and aren't in the total.}}"
 msgstr ""
+"{unvalued, plural, one {# objekt saknar registrerat värde eller pris och "
+"räknas inte med i summan.} other {# objekt saknar registrerat värde eller "
+"pris och räknas inte med i summan.}}"
 
 #: src/Demo.tsx
 msgid "{used} of {included}"
@@ -2354,6 +2490,9 @@ msgstr ""
 #: src/Reminders.tsx
 msgid "<0>Google Calendar</0> can't use it: Google fetches calendars from its own servers, and they can't reach a Ferret at home ({hostname}). Use Apple Calendar or Outlook on your own devices instead."
 msgstr ""
+"<0>Google Kalender</0> kan inte använda den: Google hämtar kalendrar från "
+"sina egna servrar, och de når inte en Ferret-installation hemma ({hostname})"
+". Använd Apple Kalender eller Outlook på dina egna enheter i stället."
 
 #: src/ImportCsv.tsx
 msgid "<0>Leave out under {currencySymbol}</0>"
@@ -2498,7 +2637,7 @@ msgstr "☰ meny"
 
 #: src/Labels.tsx
 msgid "🐾 Ferret · {householdName}"
-msgstr ""
+msgstr "🐾 Ferret · {householdName}"
 
 #: src/Gone.tsx
 msgid "🐾 Ferret · Donations"
@@ -2531,7 +2670,7 @@ msgstr "10 år"
 
 #: src/Labels.tsx
 msgid "1½″ × 1″"
-msgstr ""
+msgstr "1½″ × 1″"
 
 #: src/Labels.tsx
 msgid "1744907 — 4″ × 6″ (5XL shipping)"
@@ -2543,11 +2682,11 @@ msgstr "2 år"
 
 #: src/Labels.tsx
 msgid "2″ × 1″"
-msgstr ""
+msgstr "2″ × 1″"
 
 #: src/Labels.tsx
 msgid "2¼″ × 1¼″"
-msgstr ""
+msgstr "2¼″ × 1¼″"
 
 #: src/Warranties.tsx
 msgid "3 months"
@@ -3030,7 +3169,7 @@ msgstr "En garanti löper snart ut"
 
 #: src/Labels.tsx
 msgid "A4"
-msgstr ""
+msgstr "A4"
 
 #: src/Product.tsx
 #: src/Shopping.tsx
@@ -3757,7 +3896,7 @@ msgstr "Avancerat"
 #: src/AiFill.tsx
 #: src/Server.tsx
 msgid "AI"
-msgstr ""
+msgstr "AI"
 
 #: src/PlanUsage.tsx
 msgid "AI actions"
@@ -5338,7 +5477,7 @@ msgstr "Pågående anspråk"
 
 #: src/Overview.tsx
 msgid "Claude"
-msgstr ""
+msgstr "Claude"
 
 #: src/Settings.tsx
 msgid "Claude & API"
@@ -6475,7 +6614,7 @@ msgstr ""
 
 #: src/Parts.tsx
 msgid "Drum collection bags (5-pack)"
-msgstr ""
+msgstr "Dammsugarpåsar (5-pack)"
 
 #: src/Maintenance.tsx
 msgid "Due {date}"
@@ -6507,7 +6646,7 @@ msgstr "Ska återlämnas efter"
 
 #: ../server/src/lib/attention.ts
 msgid "Due back in {days, plural, one {# day} other {# days}}"
-msgstr ""
+msgstr "Ska åter om {days, plural, one {# dag} other {# dagar}}"
 
 #: ../server/src/lib/attention.ts
 msgid "Due back today"
@@ -6515,7 +6654,7 @@ msgstr "Ska återlämnas i dag"
 
 #: ../server/src/lib/attention.ts
 msgid "Due in {days, plural, one {# day} other {# days}}"
-msgstr ""
+msgstr "Om {days, plural, one {# dag} other {# dagar}}"
 
 #: src/Overview.tsx
 msgid "Due in 2 weeks"
@@ -6897,6 +7036,9 @@ msgstr "Skicka en inloggningslänk till mig"
 #: src/Server.tsx
 msgid "Embedding everything again, because the index was made by {before}. Until it's done, smart search finds only the things already embedded; keyword search works as usual."
 msgstr ""
+"Allt bäddas in på nytt eftersom indexet skapades av {before}. Tills det är "
+"klart hittar den smarta sökningen bara saker som redan har bäddats in. "
+"Nyckelordssökningen fungerar som vanligt."
 
 #: src/Server.tsx
 msgid "Embedding everything again. Until it's done, smart search finds only the things already embedded; keyword search works as usual."
@@ -6949,6 +7091,8 @@ msgstr ""
 #: ../server/src/lib/attention.ts
 msgid "Ends in {days, plural, one {# day} other {# days}} — anything to claim?"
 msgstr ""
+"Slutar om {days, plural, one {# dag} other {# dagar}} – något att göra "
+"anspråk på?"
 
 #: src/Warranties.tsx
 msgid "Ends soon"
@@ -7334,7 +7478,7 @@ msgstr "Favorit"
 #: src/ItemSheet.tsx
 #: src/Overview.tsx
 msgid "Ferret"
-msgstr ""
+msgstr "Ferret"
 
 #: ../server/src/lib/attention.ts
 #: src/Server.tsx
@@ -7591,6 +7735,8 @@ msgstr "Anmält {date}"
 #: ../server/src/lib/attention.ts
 msgid "Filed {days, plural, one {# day ago} other {# days ago}}, still {status} — follow up?"
 msgstr ""
+"Registrerat för {days, plural, one {# dag sedan} other {# dagar sedan}}, "
+"fortfarande {status} – följ upp?"
 
 #: src/Claims.tsx
 msgid "Filed on"
@@ -8273,7 +8419,7 @@ msgstr "Borta"
 
 #: src/Automations.tsx
 msgid "Gone things let go of what's open"
-msgstr ""
+msgstr "Saker som försvunnit frigör det som är öppet"
 
 #: src/Tracking.tsx
 msgid "Gone…"
@@ -13465,6 +13611,8 @@ msgstr "Lägg först saker på platser – sedan kan varje plats granskas."
 #: src/Parts.tsx
 msgid "Puts one in your Amazon cart (Amazon asks you to sign in if you aren't)"
 msgstr ""
+"Lägger en i din Amazon-kundvagn (Amazon ber dig logga in om du inte är "
+"inloggad)"
 
 #: src/Shopping.tsx
 msgid "Puts them in your Amazon cart, as many as above (Amazon asks you to sign in if you aren't)"
@@ -18882,10 +19030,13 @@ msgstr "Din vecka i Ferret"
 #: ../server/src/lib/digest.ts
 msgid "Your week in Ferret: {count, plural, one {# thing} other {# things}} to look at"
 msgstr ""
+"Din vecka i Ferret: {count, plural, one {# sak} other {# saker}} att titta på"
 
 #: ../server/src/lib/digest.ts
 msgid "Your week in Ferret: {count, plural, one {# thing} other {# things}} to look at ({urgent} urgent)"
 msgstr ""
+"Din vecka i Ferret: {count, plural, one {# sak} other {# saker}} att titta "
+"på ({urgent} brådskande)"
 
 #: src/Videos.tsx
 msgid "YouTube link"
