@@ -9,7 +9,7 @@ msgstr ""
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/ferret/app/sv/>\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"PO-Revision-Date: 2026-12-28 14:56+0000\n"
+"PO-Revision-Date: 2026-12-28 14:58+0000\n"
 
 #: src/Gone.tsx
 msgid " — for {amount}"
@@ -5983,31 +5983,33 @@ msgstr "Datum"
 
 #: src/Demo.tsx
 msgid "Day (UTC)"
-msgstr ""
+msgstr "Dag (UTC)"
 
 #: src/Maintenance.tsx
 msgid "days"
-msgstr ""
+msgstr "dagar"
 
 #: src/PayOff.tsx
 msgid "Dealt with it"
-msgstr ""
+msgstr "Tog hand om det"
 
 #: src/Claims.tsx
 msgid "deductible, shipping…"
-msgstr ""
+msgstr "avdragsgillt, frakt…"
 
 #: src/lib/holidays.ts
 msgid "Deep breaths. Next year, add receipts as you go and today is easy."
 msgstr ""
+"Ta ett djupt andetag. Nästa år kan du lägga in kvitton efter hand, så blir "
+"det lätt i dag."
 
 #: src/Server.tsx
 msgid "Default ({size})"
-msgstr ""
+msgstr "Standard ({size})"
 
 #: src/lib/words.ts
 msgid "dehumidifier"
-msgstr ""
+msgstr "avfuktare"
 
 #: src/BulkEdit.tsx
 #: src/Deleted.tsx
@@ -6017,31 +6019,31 @@ msgstr "Ta bort"
 
 #: src/BulkEdit.tsx
 msgid "Delete {things}"
-msgstr ""
+msgstr "Ta bort {things}"
 
 #: src/DeleteForGood.tsx
 msgid "Delete account"
-msgstr ""
+msgstr "Ta bort konto"
 
 #: src/DeleteForGood.tsx
 msgid "Delete account…"
-msgstr ""
+msgstr "Ta bort konto…"
 
 #: src/DeleteForGood.tsx
 msgid "Delete for good"
-msgstr ""
+msgstr "Ta bort permanent"
 
 #: src/DeleteForGood.tsx
 msgid "Delete household"
-msgstr ""
+msgstr "Ta bort hushåll"
 
 #: src/DeleteForGood.tsx
 msgid "Delete household…"
-msgstr ""
+msgstr "Ta bort hushåll…"
 
 #: src/ReceiptLines.tsx
 msgid "Delete it and this copy of the receipt"
-msgstr ""
+msgstr "Ta bort den och denna kopia av kvittot"
 
 #: src/App.tsx
 msgid "Delete my account"
@@ -6049,19 +6051,19 @@ msgstr "Ta bort mitt konto"
 
 #: src/Deleted.tsx
 msgid "Delete now"
-msgstr ""
+msgstr "Ta bort nu"
 
 #: src/BulkEdit.tsx
 msgid "Delete these?"
-msgstr ""
+msgstr "Ta bort dessa?"
 
 #: src/DeleteForGood.tsx
 msgid "Delete this household"
-msgstr ""
+msgstr "Ta bort detta hushåll"
 
 #: src/ReceiptLines.tsx
 msgid "Delete this New item"
-msgstr ""
+msgstr "Ta bort detta nya objekt"
 
 #: src/DeleteForGood.tsx
 msgid "Delete your account"
@@ -6069,56 +6071,58 @@ msgstr "Ta bort ditt konto"
 
 #: src/Deleted.tsx
 msgid "Deleted {date}"
-msgstr ""
+msgstr "Borttagen {date}"
 
 #: src/Deleted.tsx
 msgid "Deleted {date} by {person}"
-msgstr ""
+msgstr "Borttagen {date} av {person}"
 
 #: src/Deleted.tsx
 msgid "Deleted things stay here for {TRASH_DAYS} days, with their photos, documents, warranties and maintenance, then go for good."
 msgstr ""
+"Borttagna saker stannar här i {TRASH_DAYS} dagar med sina foton, dokument, "
+"garantier och underhållsuppgifter. Sedan tas de bort permanent."
 
 #: src/Webhooks.tsx
 msgid "Delivered"
-msgstr ""
+msgstr "Levererat"
 
 #: src/Webhooks.tsx
 msgid "Delivered — answered {status}"
-msgstr ""
+msgstr "Levererat – besvarat {status}"
 
 #: src/Demo.tsx
 msgid "Demo"
-msgstr ""
+msgstr "Demonstration"
 
 #: ../server/src/lib/attention.ts
 msgid "denied"
-msgstr ""
+msgstr "nekad"
 
 #: ../server/src/lib/item-sheet.ts
 #: src/Claims.tsx
 msgid "Denied"
-msgstr ""
+msgstr "Nekad"
 
 #: src/Prompts.tsx
 msgid "Describe it (typed or spoken)"
-msgstr ""
+msgstr "Beskriv den (skriv eller tala)"
 
 #: src/QuickAdd.tsx
 msgid "Describe it, and AI fills in the rest"
-msgstr ""
+msgstr "Beskriv den så fyller AI i resten"
 
 #: src/PlainWordsFilter.tsx
 msgid "Describe it: tools bought last year over $100"
-msgstr ""
+msgstr "Beskriv den: verktyg köpta förra året för över 100 dollar"
 
 #: src/PlainWordsFilter.tsx
 msgid "Describe what you're looking for"
-msgstr ""
+msgstr "Beskriv det du söker"
 
 #: src/lib/origin.ts
 msgid "Described in words"
-msgstr ""
+msgstr "Beskrivet med ord"
 
 #: ../server/src/lib/item-sheet.ts
 #: src/Duplicates.tsx
@@ -6132,7 +6136,7 @@ msgstr "Beskrivning"
 
 #: src/lib/words.ts
 msgid "desktop computer"
-msgstr ""
+msgstr "stationär dator"
 
 #: ../server/src/lib/item-sheet.ts
 msgid "Details"
@@ -6140,90 +6144,93 @@ msgstr "Detaljer"
 
 #: src/lib/words.ts
 msgid "Details from photos and receipts"
-msgstr ""
+msgstr "Detaljer från foton och kvitton"
 
 #: src/Templates.tsx
 msgid "Details to fill in"
-msgstr ""
+msgstr "Uppgifter att fylla i"
 
 #: src/Server.tsx
 msgid "Device support"
-msgstr ""
+msgstr "Enhetsstöd"
 
 #: src/ImportHomeAssistant.tsx
 msgid "Devices"
-msgstr ""
+msgstr "Enheter"
 
 #: src/App.tsx
 msgid "Did you mean <0>{suggestion}</0>?"
-msgstr ""
+msgstr "Menade du <0>{suggestion}</0>?"
 
 #: src/SpeakButton.tsx
 msgid "Didn't catch that — try again"
-msgstr ""
+msgstr "Uppfattade inte det – försök igen"
 
 #: src/Reading.tsx
 msgid "Didn't finish"
-msgstr ""
+msgstr "Blev inte klar"
 
 #: src/Inbox.tsx
 #: src/Offline.tsx
 #: src/RoomScan.tsx
 #: src/ShareIn.tsx
 msgid "Discard"
-msgstr ""
+msgstr "Kasta"
 
 #: src/RoomScan.tsx
 msgid "Discard it and add nothing?"
-msgstr ""
+msgstr "Kasta den och lägg inte till något?"
 
 #: src/Inbox.tsx
 msgid "Discard it and its files"
-msgstr ""
+msgstr "Kasta den och dess filer"
 
 #: src/RoomScan.tsx
 msgid "Discard scan"
-msgstr ""
+msgstr "Kasta skanningen"
 
 #: src/Server.tsx
 msgid "Discogs: generate a personal access token. Prices for each condition also need the account's seller settings saved once."
 msgstr ""
+"Discogs: skapa en personlig åtkomsttoken. För priser per skick måste du "
+"också spara kontots säljarinställningar en gång."
 
 #: src/Paperless.tsx
 #: src/ReadingServers.tsx
 #: src/Server.tsx
 #: src/Settings.tsx
 msgid "Disconnect"
-msgstr ""
+msgstr "Koppla från"
 
 #: src/Settings.tsx
 msgid "Disconnect {name}"
-msgstr ""
+msgstr "Koppla från {name}"
 
 #: src/Server.tsx
 msgid "Disconnect Hardcover? Books won't be asked of it any more."
-msgstr ""
+msgstr "Koppla från Hardcover? Böcker kommer inte längre att slås upp där."
 
 #: src/Paperless.tsx
 msgid "Disconnect? Files already copied stay on their things."
-msgstr ""
+msgstr "Koppla från? Filer som redan kopierats finns kvar på sina saker."
 
 #: src/ReadingServers.tsx
 msgid "Disconnect? Its titles go from your books; your reading stays."
 msgstr ""
+"Koppla från? Dess titlar tas bort från dina böcker. Din läsning finns kvar."
 
 #: src/Paperless.tsx
 #: src/ReadingServers.tsx
 msgid "Disconnect…"
-msgstr ""
+msgstr "Kopplar från…"
 
 #: src/lib/words.ts
 msgid "dishwasher"
-msgstr ""
+msgstr "diskmaskin"
 
 #: src/Server.tsx
 msgid "Disk space"
-msgstr ""
+msgstr "Diskutrymme"
 
 #: src/BulkEdit.tsx
 #: src/FromWeb.tsx
@@ -6235,120 +6242,125 @@ msgstr ""
 #: src/RoomScan.tsx
 #: src/Suggestions.tsx
 msgid "Dismiss"
-msgstr ""
+msgstr "Avfärda"
 
 #: src/Paperless.tsx
 msgid "Dismissed"
-msgstr ""
+msgstr "Avfärdad"
 
 #: src/Labels.tsx
 msgid "DK-11204 — 17 × 54 mm (multi-purpose)"
-msgstr ""
+msgstr "DK-11204 — 17 × 54 mm (flerändamål)"
 
 #: src/Labels.tsx
 msgid "DK-11221 — 23 × 23 mm (square)"
-msgstr ""
+msgstr "DK-11221 — 23 × 23 mm (kvadratisk)"
 
 #: src/Labels.tsx
 msgid "DK-1201 — 29 × 90 mm (address)"
-msgstr ""
+msgstr "DK-1201 — 29 × 90 mm (adress)"
 
 #: src/Labels.tsx
 msgid "DK-1202 — 62 × 100 mm (shipping)"
-msgstr ""
+msgstr "DK-1202 — 62 × 100 mm (frakt)"
 
 #: src/Labels.tsx
 msgid "DK-1208 — 38 × 90 mm (large address)"
-msgstr ""
+msgstr "DK-1208 — 38 × 90 mm (stor adress)"
 
 #: src/Labels.tsx
 msgid "DK-1209 — 29 × 62 mm (small address)"
-msgstr ""
+msgstr "DK-1209 — 29 × 62 mm (liten adress)"
 
 #: src/Labels.tsx
 msgid "DK-2205 — 62 mm continuous (cut at 40 mm)"
-msgstr ""
+msgstr "DK-2205 — 62 mm kontinuerlig (klipps vid 40 mm)"
 
 #: src/Labels.tsx
 msgid "DK-2210 — 29 mm continuous (cut at 50 mm)"
-msgstr ""
+msgstr "DK-2210 — 29 mm kontinuerlig (klipps vid 50 mm)"
 
 #: src/Automations.tsx
 msgid "Do it for us"
-msgstr ""
+msgstr "Gör det åt oss"
 
 #: ../server/src/lib/item-pdf.ts
 #: ../server/src/lib/item-sheet.ts
 #: src/ItemPage.tsx
 #: src/ItemSheet.tsx
 msgid "Documents"
-msgstr ""
+msgstr "Dokument"
 
 #: src/Prompts.tsx
 msgid "Documents (receipts, manuals, warranties)"
-msgstr ""
+msgstr "Dokument (kvitton, handböcker, garantier)"
 
 #: src/App.tsx
 #: src/Maintenance.tsx
 msgid "Documents & photos"
-msgstr ""
+msgstr "Dokument och foton"
 
 #: src/Paperless.tsx
 msgid "Documents with this tag in Paperless come to Ferret's inbox. Make the tag in Paperless first."
 msgstr ""
+"Dokument med denna etikett i Paperless hamnar i Ferrets inkorg. Skapa först "
+"etiketten i Paperless."
 
 #: src/Paperless.tsx
 msgid "Documents you tag in your Paperless come to Ferret, to add as new things or put on ones you have. Ferret only reads Paperless."
 msgstr ""
+"Dokument som du märker i Paperless kommer till Ferret för att läggas till "
+"som nya saker eller fogas till befintliga. Ferret läser bara från Paperless."
 
 #: src/Loans.tsx
 msgid "Don't"
-msgstr ""
+msgstr "Gör inte"
 
 #: src/PayOff.tsx
 msgid "Don't send one"
-msgstr ""
+msgstr "Skicka ingen"
 
 #: ../server/src/lib/item-sheet.ts
 msgid "Don't take this file's word for it: work the fingerprint out from the key itself,"
 msgstr ""
+"Lita inte på filens uppgift: beräkna fingeravtrycket från själva nyckeln,"
 
 #: src/Offline.tsx
 msgid "Don't upload this photo"
-msgstr ""
+msgstr "Ladda inte upp det här fotot"
 
 #: src/Offline.tsx
 msgid "Don't upload this photo?"
-msgstr ""
+msgstr "Inte ladda upp det här fotot?"
 
 #: src/Offline.tsx
 msgid "Don't upload this room scan?"
-msgstr ""
+msgstr "Inte ladda upp den här rumsskanningen?"
 
 #: ../server/src/lib/item-sheet.ts
 #: src/Gone.tsx
 msgid "Donated"
-msgstr ""
+msgstr "Donerad"
 
 #: src/Gone.tsx
 msgid "Donated it"
-msgstr ""
+msgstr "Donerade den"
 
 #: ../server/src/lib/alerts.ts
 msgid "Donated."
-msgstr ""
+msgstr "Donerad."
 
 #: src/Gone.tsx
 msgid "Donations"
-msgstr ""
+msgstr "Donationer"
 
 #: src/Gone.tsx
 msgid "Donations by year"
-msgstr ""
+msgstr "Donationer per år"
 
 #: src/Gone.tsx
 msgid "Donations in {year}"
-msgstr ""
+msgstr "Donationer under {year}"
 
 #: src/BulkEdit.tsx
 #: src/Collections.tsx
@@ -6363,46 +6375,46 @@ msgstr ""
 #: src/Shares.tsx
 #: src/Webhooks.tsx
 msgid "Done"
-msgstr ""
+msgstr "Klart"
 
 #: src/App.tsx
 msgid "Done — you can sign in again straight away."
-msgstr ""
+msgstr "Klart – du kan logga in igen direkt."
 
 #: ../server/src/lib/item-sheet.ts
 #: src/Maintenance.tsx
 msgid "Done {date}"
-msgstr ""
+msgstr "Klart {date}"
 
 #: src/Videos.tsx
 msgid "Done adding"
-msgstr ""
+msgstr "Klart med tilläggen"
 
 #: src/Maintenance.tsx
 msgid "Done before"
-msgstr ""
+msgstr "Klart före"
 
 #: ../server/src/lib/item-sheet.ts
 msgid "Done by"
-msgstr ""
+msgstr "Utfört av"
 
 #: src/CardScan.tsx
 #: src/CollectibleScan.tsx
 msgid "Done choosing"
-msgstr ""
+msgstr "Valet är klart"
 
 #: src/Maintenance.tsx
 msgid "Done on"
-msgstr ""
+msgstr "Utfört den"
 
 #: ../server/src/lib/alerts.ts
 #: src/Life.tsx
 msgid "Done: {task}"
-msgstr ""
+msgstr "Klart: {task}"
 
 #: src/Labels.tsx
 msgid "Down"
-msgstr ""
+msgstr "Ned"
 
 #: src/DataExport.tsx
 #: src/Security.tsx
@@ -6411,53 +6423,55 @@ msgstr "Hämta"
 
 #: src/SigningKey.tsx
 msgid "Download allowed_signers"
-msgstr ""
+msgstr "Hämta allowed_signers"
 
 #: src/DataExport.tsx
 msgid "Download everything"
-msgstr ""
+msgstr "Hämta allt"
 
 #: src/DeleteForGood.tsx
 msgid "Download everything first if you might want it."
-msgstr ""
+msgstr "Hämta allt först om du kan behöva det."
 
 #: src/DataExport.tsx
 msgid "Download everything?"
-msgstr ""
+msgstr "Hämta allt?"
 
 #: src/DataExport.tsx
 msgid "Download everything…"
-msgstr ""
+msgstr "Hämtar allt…"
 
 #: src/ItemSheet.tsx
 msgid "Download signed PDF"
-msgstr ""
+msgstr "Hämta signerad PDF"
 
 #: src/ItemSheet.tsx
 msgid "Download signed ZIP"
-msgstr ""
+msgstr "Hämta signerad ZIP-fil"
 
 #: src/Gone.tsx
 #: src/Report.tsx
 #: src/Shared.tsx
 msgid "Download spreadsheet (CSV)"
-msgstr ""
+msgstr "Hämta kalkylblad (CSV)"
 
 #: src/FromWeb.tsx
 msgid "Downloading from {site}"
-msgstr ""
+msgstr "Hämtar från {site}"
 
 #: src/FromWeb.tsx
 msgid "Downloads"
-msgstr ""
+msgstr "Hämtningar"
 
 #: src/Server.tsx
 msgid "Downloads from a web address still waiting after a day."
-msgstr ""
+msgstr "Hämtningar från en webbadress som fortfarande väntar efter en dag."
 
 #: src/PhotoCrop.tsx
 msgid "Drag the box onto the thing, and its corners to fit. The crop is saved as a new photo — the original stays."
 msgstr ""
+"Dra rutan till saken och anpassa hörnen. Beskärningen sparas som ett nytt "
+"foto. Originalet finns kvar."
 
 #: src/Parts.tsx
 msgid "Drum collection bags (5-pack)"
@@ -6465,31 +6479,31 @@ msgstr ""
 
 #: src/Maintenance.tsx
 msgid "Due {date}"
-msgstr ""
+msgstr "Förfaller {date}"
 
 #: src/Maintenance.tsx
 msgid "Due around {date}"
-msgstr ""
+msgstr "Förfaller omkring {date}"
 
 #: src/Loans.tsx
 msgid "Due back"
-msgstr ""
+msgstr "Ska återlämnas"
 
 #: ../server/src/lib/item-sheet.ts
 msgid "due back {date}"
-msgstr ""
+msgstr "ska återlämnas {date}"
 
 #: ../server/src/lib/alerts.ts
 msgid "Due back {date}."
-msgstr ""
+msgstr "Ska återlämnas {date}."
 
 #: ../server/src/lib/attention.ts
 msgid "Due back {due} (since {since})"
-msgstr ""
+msgstr "Ska återlämnas {due} (sedan {since})"
 
 #: src/Automations.tsx
 msgid "Due back after"
-msgstr ""
+msgstr "Ska återlämnas efter"
 
 #: ../server/src/lib/attention.ts
 msgid "Due back in {days, plural, one {# day} other {# days}}"
@@ -6497,7 +6511,7 @@ msgstr ""
 
 #: ../server/src/lib/attention.ts
 msgid "Due back today"
-msgstr ""
+msgstr "Ska återlämnas i dag"
 
 #: ../server/src/lib/attention.ts
 msgid "Due in {days, plural, one {# day} other {# days}}"
@@ -6505,131 +6519,137 @@ msgstr ""
 
 #: src/Overview.tsx
 msgid "Due in 2 weeks"
-msgstr ""
+msgstr "Förfaller om 2 veckor"
 
 #: src/Maintenance.tsx
 msgid "Due in the next two weeks"
-msgstr ""
+msgstr "Förfaller under de kommande två veckorna"
 
 #: src/Reminders.tsx
 msgid "Due maintenance in your calendar app, kept up to date, with an alert at 9:00 on the day."
 msgstr ""
+"Underhåll som förfaller visas i din kalenderapp och hålls uppdaterat, med en "
+"avisering kl. 9 den aktuella dagen."
 
 #: src/MaintenanceCalendar.tsx
 msgid "Due soon"
-msgstr ""
+msgstr "Förfaller snart"
 
 #: ../server/src/lib/attention.ts
 #: src/Maintenance.tsx
 msgid "Due today"
-msgstr ""
+msgstr "Förfaller i dag"
 
 #: src/Maintenance.tsx
 msgid "Due tomorrow"
-msgstr ""
+msgstr "Förfaller i morgon"
 
 #: src/Life.tsx
 msgid "Due: {task}"
-msgstr ""
+msgstr "Förfaller: {task}"
 
 #: src/Nav.tsx
 msgid "DVDs, Blu-rays and box sets, by title or a photo of the case — from TMDB"
-msgstr ""
+msgstr "Dvd, Blu-ray och boxar, efter titel eller foto av fodralet – från TMDB"
 
 #: src/Reading.tsx
 #: src/ReadingServers.tsx
 msgid "E-book"
-msgstr ""
+msgstr "E-bok"
 
 #: src/Collections.tsx
 msgid "e.g. 1881-S Morgan dollar"
-msgstr ""
+msgstr "t.ex. Morgan-dollar 1881-S"
 
 #: src/Collections.tsx
 msgid "e.g. 3"
-msgstr ""
+msgstr "t.ex. 3"
 
 #: src/Boxes.tsx
 msgid "e.g. 7HQ2MX"
-msgstr ""
+msgstr "t.ex. 7HQ2MX"
 
 #: src/Boxes.tsx
 msgid "e.g. 7HQ2MX or ASSET-0042"
-msgstr ""
+msgstr "t.ex. 7HQ2MX eller ASSET-0042"
 
 #: src/Templates.tsx
 msgid "e.g. a coin's year, mint mark and grade. They show on each thing made from it, beside its category's."
 msgstr ""
+"t.ex. ett mynts år, myntort och skick. De visas på varje sak som skapats "
+"från det, bredvid kategorins uppgifter."
 
 #: src/Catalog.tsx
 msgid "e.g. a TV's screen size, a painting's artist. Subcategories get these too."
 msgstr ""
+"t.ex. en tv:s skärmstorlek, en målnings konstnär. Underkategorier får också "
+"dessa."
 
 #: src/Life.tsx
 msgid "e.g. Anode rod looked worn — replace it at the next flush"
-msgstr ""
+msgstr "t.ex. Anodstaven såg sliten ut – byt den vid nästa spolning"
 
 #: src/Catalog.tsx
 msgid "e.g. camping, Christmas"
-msgstr ""
+msgstr "t.ex. camping, jul"
 
 #: src/Settings.tsx
 msgid "e.g. Claude Code on my Mac"
-msgstr ""
+msgstr "t.ex. Claude Code på min Mac"
 
 #: src/Templates.tsx
 msgid "e.g. Coin"
-msgstr ""
+msgstr "t.ex. Mynt"
 
 #: src/Providers.tsx
 msgid "e.g. Cool Air Co"
-msgstr ""
+msgstr "t.ex. Cool Air Co"
 
 #: src/App.tsx
 #: src/QuickAdd.tsx
 #: src/Walkthrough.tsx
 msgid "e.g. Cordless drill"
-msgstr ""
+msgstr "t.ex. Sladdlös borrmaskin"
 
 #: src/QuickAdd.tsx
 msgid "e.g. DeWalt drill, garage top shelf, bought last March for $129"
-msgstr ""
+msgstr "t.ex. DeWalt-borrmaskin, översta hyllan i garaget, köpt i mars för $129"
 
 #: src/Server.tsx
 msgid "e.g. Ferret for Home Assistant"
-msgstr ""
+msgstr "t.ex. Ferret för Home Assistant"
 
 #: src/Gone.tsx
 msgid "e.g. from the garage — police report 26-1234"
-msgstr ""
+msgstr "t.ex. från garaget – polisanmälan 26-1234"
 
 #: src/Places.tsx
 msgid "e.g. Garage"
-msgstr ""
+msgstr "t.ex. Garage"
 
 #: src/Places.tsx
 msgid "e.g. Highland House"
-msgstr ""
+msgstr "t.ex. Highland House"
 
 #: src/Server.tsx
 msgid "e.g. Home CA"
-msgstr ""
+msgstr "t.ex. Home CA"
 
 #: src/Providers.tsx
 msgid "e.g. HVAC"
-msgstr ""
+msgstr "t.ex. värme, ventilation och luftkonditionering (HVAC)"
 
 #: src/PayOff.tsx
 msgid "e.g. Jewelry & watches"
-msgstr ""
+msgstr "t.ex. Smycken och klockor"
 
 #: src/Labels.tsx
 msgid "e.g. Kitchen — plates (or leave as \"Box {code}\")"
-msgstr ""
+msgstr "t.ex. Kök – tallrikar (eller låt det stå ”Låda {code}”)"
 
 #: src/CardScan.tsx
 msgid "e.g. Lightning Bolt M10 146"
-msgstr ""
+msgstr "t.ex. Lightning Bolt M10"
 
 #: src/Maintenance.tsx
 msgid "e.g. MERV 11 filter, 16×25×1"
