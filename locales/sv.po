@@ -9,263 +9,269 @@ msgstr ""
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/ferret/app/sv/>\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"PO-Revision-Date: 2026-12-28 14:44+0000\n"
+"PO-Revision-Date: 2026-12-28 14:47+0000\n"
 
 #: src/Gone.tsx
 msgid " — for {amount}"
-msgstr ""
+msgstr " — för {amount}"
 
 #: src/Gone.tsx
 msgid " — insurance paid {amount}"
-msgstr ""
+msgstr " — försäkringen betalade {amount}"
 
 #: src/Import.tsx
 msgid " — the first {done} went in; see Recent imports to undo them."
-msgstr ""
+msgstr " — de första {done} lades in. Se Senaste importer för att ångra dem."
 
 #: src/Offline.tsx
 msgid " — when there's signal"
-msgstr ""
+msgstr " — när det finns signal"
 
 #: src/Gone.tsx
 msgid " — worth {amount}"
-msgstr ""
+msgstr " — värd {amount}"
 
 #: src/Catalog.tsx
 msgid " · {count} inside"
-msgstr ""
+msgstr " · {count} inuti"
 
 #: src/PhotoViewer.tsx
 msgid " · {number} of {count}"
-msgstr ""
+msgstr " · {number} av {count}"
 
 #: src/Loans.tsx
 msgid " · {person} says it's back"
-msgstr ""
+msgstr " · {person} säger att den är tillbaka"
 
 #: src/Walkthrough.tsx
 msgid " · {saved} done"
-msgstr ""
+msgstr " · {saved} klara"
 
 #: src/History.tsx
 msgid " · {times} times"
-msgstr ""
+msgstr " · {times} gånger"
 
 #: src/Collections.tsx
 msgid " · {wanted} wanted"
-msgstr ""
+msgstr " · {wanted} önskade"
 
 #: src/ItemPage.tsx
 msgid " · <0>see the room photo</0>"
-msgstr ""
+msgstr " · <0>se rumsfotot</0>"
 
 #: src/Security.tsx
 msgid " · active {formatWhen}"
-msgstr ""
+msgstr " · aktiv {formatWhen}"
 
 #: src/Maintenance.tsx
 msgid " · buy more before {date}"
-msgstr ""
+msgstr " · köp mer före {date}"
 
 #: src/Server.tsx
 msgid " · checking now"
-msgstr ""
+msgstr " · kontrollerar nu"
 
 #: src/Files.tsx
 #: src/ItemPage.tsx
 msgid " · Couldn't read it"
-msgstr ""
+msgstr " · Det gick inte att läsa"
 
 #: src/Server.tsx
 msgid " · first {when}"
-msgstr ""
+msgstr " · först {when}"
 
 #: src/Server.tsx
 msgid " · from {issuer}"
-msgstr ""
+msgstr " · från {issuer}"
 
 #: src/History.tsx
 msgid " · from the export"
-msgstr ""
+msgstr " · från exporten"
 
 #: src/Shopping.tsx
 msgid " · keep at least {minQuantity}"
-msgstr ""
+msgstr " · behåll minst {minQuantity}"
 
 #: src/Server.tsx
 msgid " · last asked {when}"
-msgstr ""
+msgstr " · senast efterfrågad {when}"
 
 #: src/ImportCsv.tsx
 msgid " · looks like {preset}"
-msgstr ""
+msgstr " · ser ut som {preset}"
 
 #: src/Loans.tsx
 msgid " · overdue"
-msgstr ""
+msgstr " · försenad"
 
 #: src/Parts.tsx
 msgid " · pack of {packSize}"
-msgstr ""
+msgstr " · förpackning med {packSize}"
 
 #: src/Files.tsx
 #: src/ItemPage.tsx
 msgid " · Reading…"
-msgstr ""
+msgstr " Läser in…"
 
 #: src/Security.tsx
 msgid " · synced (iCloud, Google…)"
-msgstr ""
+msgstr " · synkroniserad (iCloud, Google…)"
 
 #: src/Security.tsx
 msgid " · this device only"
-msgstr ""
+msgstr " · endast på denna enhet"
 
 #: src/MaintenanceCalendar.tsx
 msgid " · Today"
-msgstr ""
+msgstr " · I dag"
 
 #: src/App.tsx
 msgid " · usually {amount}"
-msgstr ""
+msgstr " · vanligtvis {amount}"
 
 #: src/Shares.tsx
 msgid " · with files"
-msgstr ""
+msgstr " · med filer"
 
 #: src/Pairing.tsx
 msgid " · with its QR code"
-msgstr ""
+msgstr " · med sin QR-kod"
 
 #: src/PayOff.tsx
 msgid " ({unvalued} with no value)"
-msgstr ""
+msgstr " ({unvalued} utan värde)"
 
 #: src/ImportHomeAssistant.tsx
 msgid " (and {hidden} that are probably software or services)"
-msgstr ""
+msgstr " (och {hidden} som troligen är programvara eller tjänster)"
 
 #: src/Setup.tsx
 msgid " (done)"
-msgstr ""
+msgstr " (klart)"
 
 #: src/TimeZone.tsx
 msgid " (the server's — the household's owner can choose one)"
-msgstr ""
+msgstr " (serverns – hushållets ägare kan välja en)"
 
 #: src/Shopping.tsx
 msgid " (ticked)"
-msgstr ""
+msgstr " (markerad)"
 
 #: src/Collections.tsx
 msgid " Add templates under Categories & tags."
-msgstr ""
+msgstr " Lägg till mallar under Kategorier och etiketter."
 
 #: src/PayOff.tsx
 msgid " at {property}"
-msgstr ""
+msgstr " på {property}"
 
 #: src/ItemPage.tsx
 msgid " by {addedBy}"
-msgstr ""
+msgstr " av {addedBy}"
 
 #: src/Stock.tsx
 msgid " by {by}"
-msgstr ""
+msgstr " av {by}"
 
 #: src/Gone.tsx
 #: src/Heirs.tsx
 msgid " by {name}"
-msgstr ""
+msgstr " av {name}"
 
 #: src/Report.tsx
 msgid " by {preparedBy}"
-msgstr ""
+msgstr " av {preparedBy}"
 
 #: src/DeleteForGood.tsx
 msgid " If it's on a plan, the plan ends now."
-msgstr ""
+msgstr " Om den ingår i en plan avslutas planen nu."
 
 #: src/DeleteForGood.tsx
 msgid " If one is on a plan, the plan ends now."
-msgstr ""
+msgstr " Om någon av dem ingår i en plan avslutas planen nu."
 
 #: src/App.tsx
 msgid " in {name}"
-msgstr ""
+msgstr " i {name}"
 
 #: src/Server.tsx
 msgid " Make a new one if Ferret ever makes new keys (it says so in its log)."
 msgstr ""
+" Skapa en ny om Ferret någon gång skapar nya nycklar (det står i loggen)."
 
 #: src/Overview.tsx
 msgid " of {total}"
-msgstr ""
+msgstr " av {total}"
 
 #: src/Gone.tsx
 msgid " on {formatDate}"
-msgstr ""
+msgstr " den {formatDate}"
 
 #: src/App.tsx
 msgid " tagged {tag}"
-msgstr ""
+msgstr " märkt {tag}"
 
 #: src/DeleteForGood.tsx
 msgid " These households, which only you are in, are deleted with it:"
-msgstr ""
+msgstr " Dessa hushåll, som endast du tillhör, tas bort tillsammans med den:"
 
 #: src/PlanUsage.tsx
 msgid " This month's AI actions and lookups start again on {toLocaleDateString}."
 msgstr ""
+" Den här månadens AI-åtgärder och sökningar börjar om den "
+"{toLocaleDateString}."
 
 #: src/Gone.tsx
 msgid " to {to}"
-msgstr ""
+msgstr " till {to}"
 
 #: src/History.tsx
 #: src/Overview.tsx
 msgid " via {label}"
-msgstr ""
+msgstr " via {label}"
 
 #: src/Boxes.tsx
 msgid "— <0>open {name}</0>"
-msgstr ""
+msgstr "— <0>öppna {name}</0>"
 
 #: src/Collections.tsx
 msgid "— not one of your things yet."
-msgstr ""
+msgstr "— ännu inte en av dina saker."
 
 #: src/RoomScan.tsx
 msgid "— one wide photo, or up to {MAX_PHOTOS} for a big room. Ferret lists what it sees for you to check; nothing is added until you say."
 msgstr ""
+"— ett foto i vidvinkel, eller upp till {MAX_PHOTOS} för ett stort rum. "
+"Ferret listar vad det ser så att du kan kontrollera det. Inget läggs till "
+"förrän du godkänner det."
 
 #: src/Places.tsx
 msgid "— set it from the item's Edit."
-msgstr ""
+msgstr "— ange det under Redigera för objektet."
 
 #: src/Stock.tsx
 msgid ", {step} at a time"
-msgstr ""
+msgstr ", {step} åt gången"
 
 #: ../server/src/jobs/remind.ts
 msgid "…and {count} more"
-msgstr ""
+msgstr "…och {count} till"
 
 #: src/Repairs.tsx
 msgid "· about {perYear} a year over {years} years"
-msgstr ""
+msgstr "· cirka {perYear} per år under {years} år"
 
 #: src/Server.tsx
 msgid "· last {when}"
-msgstr ""
+msgstr "· senast {when}"
 
 #: src/DocumentViewer.tsx
 msgid "“{find}” isn't in this file's text — it may be a scan."
-msgstr ""
+msgstr "”{find}” finns inte i filens text – den kan vara inskannad."
 
 #: src/TidyNames.tsx
 msgid "\"{name}\" wasn't changed: {reason}"
-msgstr ""
+msgstr "”{name}” ändrades inte: {reason}"
 
 #: src/lib/holidays.ts
 msgid "\"Life's most persistent and urgent question is, 'What are you doing for others?'\" — Martin Luther King Jr."
@@ -273,23 +279,23 @@ msgstr ""
 
 #: src/MusicScan.tsx
 msgid "({found} found)"
-msgstr ""
+msgstr "({found} hittade)"
 
 #: src/Replacements.tsx
 msgid "(an estimate)"
-msgstr ""
+msgstr "(en uppskattning)"
 
 #: src/Steps.tsx
 msgid "(current step)"
-msgstr ""
+msgstr "(aktuellt steg)"
 
 #: src/Steps.tsx
 msgid "(done)"
-msgstr ""
+msgstr "(klart)"
 
 #: src/PlanUsage.tsx
 msgid "(not in this plan)"
-msgstr ""
+msgstr "(ingår inte i denna plan)"
 
 #. placeholder {0}: matches.length
 #: src/DocumentViewer.tsx
@@ -1148,7 +1154,7 @@ msgstr ""
 
 #: src/Boxes.tsx
 msgid "{contents} inside"
-msgstr ""
+msgstr "{contents} inuti"
 
 #: ../server/src/lib/attention.ts
 msgid "{count, plural, one {# AI suggestion} other {# AI suggestions}} to confirm"
@@ -1306,68 +1312,68 @@ msgstr ""
 
 #: src/Offline.tsx
 msgid "{count} couldn't go up: {error}"
-msgstr ""
+msgstr "{count} kunde inte laddas upp: {error}"
 
 #: src/Series.tsx
 msgid "{count} in it"
-msgstr ""
+msgstr "{count} i den"
 
 #: ../server/src/lib/alerts.ts
 msgid "{count} left — it's on the shopping list."
-msgstr ""
+msgstr "{count} kvar – finns på inköpslistan."
 
 #: src/Series.tsx
 msgid "{count} new ones are out — Want them, or put them aside."
-msgstr ""
+msgstr "{count} nya finns ute – vill du ha dem eller lägga dem åt sidan?"
 
 #: src/PhotoAdd.tsx
 msgid "{count} new things, one photo each"
-msgstr ""
+msgstr "{count} nya saker, ett foto per sak"
 
 #: src/Import.tsx
 msgid "{count} not imported"
-msgstr ""
+msgstr "{count} inte importerade"
 
 #: src/QuickAdd.tsx
 msgid "{count} of them"
-msgstr ""
+msgstr "{count} av dem"
 
 #: src/Series.tsx
 msgid "{count} on {source}"
-msgstr ""
+msgstr "{count} på {source}"
 
 #: src/Walkthrough.tsx
 msgid "{count} photographed"
-msgstr ""
+msgstr "{count} fotograferade"
 
 #: src/Walkthrough.tsx
 msgid "{count} photographed · uploading {uploading}…"
-msgstr ""
+msgstr "{count} fotograferade · laddar upp {uploading}…"
 
 #: src/PhotoAdd.tsx
 #: src/Walkthrough.tsx
 msgid "{count} photos"
-msgstr ""
+msgstr "{count} foton"
 
 #: src/ImportHomeAssistant.tsx
 msgid "{count} rooms and {count2} devices in Home Assistant"
-msgstr ""
+msgstr "{count} rum och {count2} enheter i Home Assistant"
 
 #: ../server/src/lib/attention.ts
 msgid "{count} run out: {list}"
-msgstr ""
+msgstr "{count} har tagit slut: {list}"
 
 #: src/Walkthrough.tsx
 msgid "{count} skipped — they wait in the bell as \"New item\"."
-msgstr ""
+msgstr "{count} överhoppade – de väntar i klockan som ”Nytt objekt”."
 
 #: src/Walkthrough.tsx
 msgid "{count} to go"
-msgstr ""
+msgstr "{count} kvar"
 
 #: src/Offline.tsx
 msgid "{count} waiting to upload"
-msgstr ""
+msgstr "{count} väntar på uppladdning"
 
 #: src/Warranties.tsx
 msgid "{d, plural, one {# day} other {# days}}"
@@ -1375,15 +1381,15 @@ msgstr "{d, plural, one {# dag} other {# dagar}}"
 
 #: src/MaintenanceCalendar.tsx
 msgid "{date}, today"
-msgstr ""
+msgstr "{date}, i dag"
 
 #: src/Server.tsx
 msgid "{day} at {time}"
-msgstr ""
+msgstr "{day} kl. {time}"
 
 #: src/MaintenanceCalendar.tsx
 msgid "{day}: {tasks}"
-msgstr ""
+msgstr "{day}: {tasks}"
 
 #: src/ItemPage.tsx
 msgid "{days, plural, one {# day left} other {# days left}}"
@@ -1415,7 +1421,7 @@ msgstr ""
 
 #: src/Security.tsx
 msgid "{describeNetwork} · signed in {formatWhen}"
-msgstr ""
+msgstr "{describeNetwork} · inloggad {formatWhen}"
 
 #: src/ShareIn.tsx
 msgid "{documents, plural, one {# document} other {# documents}}"
@@ -1423,40 +1429,40 @@ msgstr "{documents, plural, one {# dokument} other {# dokument}}"
 
 #: src/BulkEdit.tsx
 msgid "{done} changed"
-msgstr ""
+msgstr "{done} ändrade"
 
 #: src/BulkEdit.tsx
 msgid "{done} changed · {failed} couldn't be: {reasons}"
-msgstr ""
+msgstr "{done} ändrade · {failed} kunde inte ändras: {reasons}"
 
 #: src/Kits.tsx
 #: src/Tracking.tsx
 msgid "{done} of {total} checked"
-msgstr ""
+msgstr "{done} av {total} kontrollerade"
 
 #: src/Setup.tsx
 msgid "{done} of {total} done"
-msgstr ""
+msgstr "{done} av {total} klara"
 
 #: src/TidyNames.tsx
 msgid "{done} of {total} renamed"
-msgstr ""
+msgstr "{done} av {total} omdöpta"
 
 #: src/Maintenance.tsx
 msgid "{due} · at {reading}"
-msgstr ""
+msgstr "{due} · vid {reading}"
 
 #: src/Overview.tsx
 msgid "{due} due in 2 weeks"
-msgstr ""
+msgstr "{due} förfaller om 2 veckor"
 
 #: src/StarterTasks.tsx
 msgid "{every}, first in {season}"
-msgstr ""
+msgstr "{every}, först under {season}"
 
 #: src/BulkEdit.tsx
 msgid "{failed} couldn't be: {reasons}"
-msgstr ""
+msgstr "{failed} kunde inte ändras: {reasons}"
 
 #: ../server/src/jobs/security-alert.ts
 msgid "{failures, plural, one {# wrong password} other {# wrong passwords}} for your account since you last signed in, the latest from {address}. If that wasn't you, turn on two-step sign-in in Settings → Security."
@@ -1468,55 +1474,57 @@ msgstr ""
 
 #: src/AiFill.tsx
 msgid "{field} looks right"
-msgstr ""
+msgstr "{field} ser rätt ut"
 
 #: ../server/src/lib/item-import.ts
 msgid "{file} has changed"
-msgstr ""
+msgstr "{file} har ändrats"
 
 #: ../server/src/lib/item-import.ts
 msgid "{file} is missing"
-msgstr ""
+msgstr "{file} saknas"
 
 #: ../server/src/lib/item-import.ts
 msgid "{file} was added"
-msgstr ""
+msgstr "{file} har lagts till"
 
 #: src/Server.tsx
 msgid "{files} ({size}, {copied} new) and the database ({dbSize})"
-msgstr ""
+msgstr "{files} ({size}, {copied} nya) och databasen ({dbSize})"
 
 #: src/Server.tsx
 msgid "{files} ({size}) and the database ({dbSize})"
-msgstr ""
+msgstr "{files} ({size}) och databasen ({dbSize})"
 
 #: src/ImportHomeAssistant.tsx
 msgid "{floor} (new property)"
-msgstr ""
+msgstr "{floor} (ny fastighet)"
 
 #: src/PlanUsage.tsx
 msgid "{format} of {format2}"
-msgstr ""
+msgstr "{format} av {format2}"
 
 #: src/ReadingServers.tsx
 msgid "{format} on {server}"
-msgstr ""
+msgstr "{format} på {server}"
 
 #: src/Reading.tsx
 msgid "{format} progress"
-msgstr ""
+msgstr "{format} förlopp"
 
 #: src/Server.tsx
 msgid "{free} free of {total}"
-msgstr ""
+msgstr "{free} ledigt av {total}"
 
 #: ../server/src/lib/attention.ts
 msgid "{free} free of {total} on the disk with {holds} — free some space, or move them to a bigger disk."
 msgstr ""
+"{free} ledigt av {total} på disken med {holds} – frigör utrymme eller flytta "
+"dem till en större disk."
 
 #: ../server/src/lib/item-sheet.ts
 msgid "{from} to {to}"
-msgstr ""
+msgstr "{from} till {to}"
 
 #: src/Life.tsx
 msgid "{hiddenCount, plural, one {Show # earlier moment} other {Show # earlier moments}}"
@@ -1526,56 +1534,56 @@ msgstr ""
 
 #: src/FuelEconomy.tsx
 msgid "{highway} highway"
-msgstr ""
+msgstr "{highway} motorväg"
 
 #: ../server/src/lib/attention.ts
 #: src/Server.tsx
 msgid "{hours} h ago"
-msgstr ""
+msgstr "för {hours} tim sedan"
 
 #: src/Gone.tsx
 msgid "{householdName} — donations in {year}"
-msgstr ""
+msgstr "{householdName} – donationer under {year}"
 
 #: src/Server.tsx
 msgid "{indexed} of {things} things embedded."
-msgstr ""
+msgstr "{indexed} av {things} saker har fått inbäddningar."
 
 #: src/Overview.tsx
 msgid "{itemsWithoutValue} without a value"
-msgstr ""
+msgstr "{itemsWithoutValue} utan värde"
 
 #: src/Providers.tsx
 msgid "{jobs} · last {date}"
-msgstr ""
+msgstr "{jobs} · senast {date}"
 
 #: src/Providers.tsx
 msgid "{jobs} · last {date} · {spent}"
-msgstr ""
+msgstr "{jobs} · senast {date} · {spent}"
 
 #: src/Providers.tsx
 msgid "{jobs}, {amount} in all"
-msgstr ""
+msgstr "{jobs}, {amount} totalt"
 
 #: src/Browse.tsx
 msgid "{kind} · {things}, {amount} in contents"
-msgstr ""
+msgstr "{kind} · {things}, {amount} i innehållet"
 
 #: src/ScanSession.tsx
 msgid "{kind} code"
-msgstr ""
+msgstr "{kind}-kod"
 
 #: src/ScanSession.tsx
 msgid "{kind} code ({category})"
-msgstr ""
+msgstr "{kind}-kod ({category})"
 
 #: ../server/src/lib/alerts.ts
 msgid "{kit} was packed"
-msgstr ""
+msgstr "{kit} packades"
 
 #: ../server/src/lib/alerts.ts
 msgid "{kit} was unpacked"
-msgstr ""
+msgstr "{kit} packades upp"
 
 #: src/ImportCsv.tsx
 msgid "{knownCount, plural, one {# line is already in Ferret from an earlier import of this file, so it's left out.} other {# lines are already in Ferret from an earlier import of this file, so they're left out.}}"
@@ -1583,7 +1591,7 @@ msgstr ""
 
 #: src/Energy.tsx
 msgid "{kwh} kWh a year"
-msgstr ""
+msgstr "{kwh} kWh per år"
 
 #: src/FuelEconomy.tsx
 msgid "{kwh} kWh per 100 miles"
@@ -1591,68 +1599,68 @@ msgstr ""
 
 #: src/Install.tsx
 msgid "{label} (tap to hide)"
-msgstr ""
+msgstr "{label} (tryck för att dölja)"
 
 #: src/PlanUsage.tsx
 msgid "{label}: {format} of {format2}"
-msgstr ""
+msgstr "{label}: {format} av {format2}"
 
 #: src/Overview.tsx
 msgid "{label}: {have} of {total}"
-msgstr ""
+msgstr "{label}: {have} av {total}"
 
 #: ../server/src/lib/attention.ts
 msgid "{label}: worth {value}"
-msgstr ""
+msgstr "{label}: värd {value}"
 
 #: src/Labels.tsx
 msgid "{labels} on {sheets}."
-msgstr ""
+msgstr "{labels} på {sheets}."
 
 #: src/Maintenance.tsx
 msgid "{left} → {after} left"
-msgstr ""
+msgstr "{left} → {after} kvar"
 
 #: ../server/src/lib/item-sheet.ts
 msgid "{left} left"
-msgstr ""
+msgstr "{left} kvar"
 
 #: src/Stock.tsx
 msgid "{left} left · {reason}"
-msgstr ""
+msgstr "{left} kvar · {reason}"
 
 #: src/Suggestions.tsx
 msgid "{length} — until {endsOn}"
-msgstr ""
+msgstr "{length} – till {endsOn}"
 
 #: src/Suggestions.tsx
 msgid "{length} ({provider}) — until {endsOn}"
-msgstr ""
+msgstr "{length} ({provider}) – till {endsOn}"
 
 #: src/Loans.tsx
 msgid "{line} · due back {date}"
-msgstr ""
+msgstr "{line} · ska återlämnas {date}"
 
 #: src/FuelEconomy.tsx
 msgid "{litres} L/100 km"
-msgstr ""
+msgstr "{litres} L/100 km"
 
 #: src/Overview.tsx
 msgid "{low} running low"
-msgstr ""
+msgstr "{low} börjar ta slut"
 
 #: src/Server.tsx
 msgid "{m} min ago"
-msgstr ""
+msgstr "för {m} min sedan"
 
 #: src/Collectibles.tsx
 #: src/CollectibleScan.tsx
 msgid "{minutes} min"
-msgstr ""
+msgstr "{minutes} min"
 
 #: ../server/src/lib/attention.ts
 msgid "{minutes} min ago"
-msgstr ""
+msgstr "för {minutes} min sedan"
 
 #: src/Overview.tsx
 msgid "{misplaced, plural, one {# nobody can find} other {# nobody can find}}"
@@ -1660,7 +1668,7 @@ msgstr ""
 
 #: src/Series.tsx
 msgid "{missing} missing"
-msgstr ""
+msgstr "{missing} saknas"
 
 #: src/Suggestions.tsx
 msgid "{months, plural, one {# month} other {# months}}"
@@ -1701,139 +1709,141 @@ msgstr "{n, plural, one {# sak} other {# saker}}"
 
 #: src/Graded.tsx
 msgid "{n} graded the same"
-msgstr ""
+msgstr "{n} fick samma betyg"
 
 #: src/Graded.tsx
 msgid "{n} graded the same, {higher} higher"
-msgstr ""
+msgstr "{n} fick samma betyg, {higher} högre"
 
 #: src/Language.tsx
 msgid "{name} ({percent}% translated)"
-msgstr ""
+msgstr "{name} ({percent}% översatt)"
 
 #: src/Duplicates.tsx
 msgid "{name} <0>(added {toLocaleDateString})</0>"
-msgstr ""
+msgstr "{name} <0>(tillagd {toLocaleDateString})</0>"
 
 #: src/App.tsx
 msgid "{name} already has barcode <0>{replacing}</0>. Replace it with <1>{code}</1>?"
 msgstr ""
+"{name} har redan streckkoden <0>{replacing}</0>. Ersätt den med <1>{code}</1>"
+"?"
 
 #: src/Everything.tsx
 msgid "{name} at a glance"
-msgstr ""
+msgstr "{name} i korthet"
 
 #: src/Collections.tsx
 msgid "{name} collection"
-msgstr ""
+msgstr "Samling för {name}"
 
 #: src/Reading.tsx
 msgid "{name} didn't finish it"
-msgstr ""
+msgstr "{name} blev inte klar med den"
 
 #: src/Reading.tsx
 msgid "{name} finished it on {date}"
-msgstr ""
+msgstr "{name} blev klar med den {date}"
 
 #: src/Reading.tsx
 msgid "{name} has read it"
-msgstr ""
+msgstr "{name} har läst den"
 
 #: ../server/src/lib/alerts.ts
 msgid "{name} has run out"
-msgstr ""
+msgstr "{name} har tagit slut"
 
 #: src/Browse.tsx
 msgid "{name} in Apple Maps"
-msgstr ""
+msgstr "{name} i Apple Kartor"
 
 #: src/MoveHere.tsx
 msgid "{name} is already here."
-msgstr ""
+msgstr "{name} finns redan här."
 
 #: ../server/src/lib/alerts.ts
 msgid "{name} is back from {person}"
-msgstr ""
+msgstr "{name} är tillbaka från {person}"
 
 #: src/MoveHere.tsx
 msgid "{name} is back where it was."
-msgstr ""
+msgstr "{name} är tillbaka där den var."
 
 #: src/Shopping.tsx
 msgid "{name} is in the trolley"
-msgstr ""
+msgstr "{name} finns i kundvagnen"
 
 #: ../server/src/lib/alerts.ts
 msgid "{name} is ours now"
-msgstr ""
+msgstr "{name} tillhör oss nu"
 
 #: src/Reading.tsx
 msgid "{name} is reading it"
-msgstr ""
+msgstr "{name} läser den"
 
 #: src/Settings.tsx
 msgid "{name} is ready"
-msgstr ""
+msgstr "{name} är klar"
 
 #: src/Tracking.tsx
 msgid "{name} is reviewed"
-msgstr ""
+msgstr "{name} är granskad"
 
 #: ../server/src/lib/alerts.ts
 msgid "{name} is running low"
-msgstr ""
+msgstr "{name} börjar ta slut"
 
 #: ../server/src/lib/alerts.ts
 msgid "{name} is stocked up again"
-msgstr ""
+msgstr "{name} har fyllts på igen"
 
 #: src/Parts.tsx
 msgid "{name} isn't a part of this"
-msgstr ""
+msgstr "{name} ingår inte i detta"
 
 #: src/Parts.tsx
 msgid "{name} isn't needed"
-msgstr ""
+msgstr "{name} behövs inte"
 
 #: src/Loans.tsx
 msgid "{name} moved to Past things, as given back."
-msgstr ""
+msgstr "{name} flyttades till Tidigare saker eftersom den lämnades tillbaka."
 
 #: ../server/src/lib/alerts.ts
 msgid "{name} was added"
-msgstr ""
+msgstr "{name} lades till"
 
 #: ../server/src/lib/alerts.ts
 msgid "{name} was moved"
-msgstr ""
+msgstr "{name} flyttades"
 
 #: ../server/src/lib/alerts.ts
 msgid "{name} went back to {person}"
-msgstr ""
+msgstr "{name} lämnades tillbaka till {person}"
 
 #: ../server/src/lib/alerts.ts
 msgid "{name} went to Past things"
-msgstr ""
+msgstr "{name} flyttades till Tidigare saker"
 
 #: src/ScanSession.tsx
 msgid "{name}: use, restock or open?"
-msgstr ""
+msgstr "{name}: använda, fylla på eller öppna?"
 
 #: src/Offline.tsx
 msgid "{name}: what did you do?"
-msgstr ""
+msgstr "{name}: vad gjorde du?"
 
 #: src/Providers.tsx
 msgid "{name}'s website"
-msgstr ""
+msgstr "Webbplats för {name}"
 
 #: ../server/src/lib/attention.ts
 msgid "{names} and {count} more"
-msgstr ""
+msgstr "{names} och {count} till"
 
 #: src/Reading.tsx
 msgid "{names} reading"
-msgstr ""
+msgstr "{names} läser"
 
 #: src/Overview.tsx
 msgid "{notSeenYear, plural, one {# not seen in a year} other {# not seen in a year}}"
@@ -1849,27 +1859,28 @@ msgstr ""
 
 #: src/Overview.tsx
 msgid "{out} run out"
-msgstr ""
+msgstr "{out} har tagit slut"
 
 #: src/Overview.tsx
 msgid "{overdue} overdue"
-msgstr ""
+msgstr "{overdue} försenade"
 
 #: src/Reading.tsx
 msgid "{owned} of {total}"
-msgstr ""
+msgstr "{owned} av {total}"
 
 #: src/Loans.tsx
 msgid "{owner} lent it to you on {since}, to bring back by {due}."
 msgstr ""
+"{owner} lånade ut den till dig {since}. Den ska lämnas tillbaka senast {due}."
 
 #: src/Loans.tsx
 msgid "{owner} lent it to you on {since}."
-msgstr ""
+msgstr "{owner} lånade ut den till dig {since}."
 
 #: src/Kits.tsx
 msgid "{packed} of {things} packed"
-msgstr ""
+msgstr "{packed} av {things} packade"
 
 #: src/DocumentViewer.tsx
 msgid "{pages, plural, one {# page} other {# pages}}"
@@ -1877,19 +1888,19 @@ msgstr "{pages, plural, one {# sida} other {# sidor}}"
 
 #: src/PayOff.tsx
 msgid "{pct}% of the limit"
-msgstr ""
+msgstr "{pct}% av gränsen"
 
 #: src/Reading.tsx
 msgid "{percent}% · {format}"
-msgstr ""
+msgstr "{percent}% · {format}"
 
 #: src/Collections.tsx
 msgid "{percent}% complete"
-msgstr ""
+msgstr "{percent}% klart"
 
 #: src/Energy.tsx
 msgid "{percent}% less than the US standard"
-msgstr ""
+msgstr "{percent}% mindre än den amerikanska standarden"
 
 #: src/Labels.tsx
 msgid "{perSheet, plural, one {Tip: a full sheet is # label.} other {Tip: a full sheet is # labels.}}"
@@ -1897,51 +1908,53 @@ msgstr ""
 
 #: ../server/src/lib/alerts.ts
 msgid "{person} added {name}"
-msgstr ""
+msgstr "{person} lade till {name}"
 
 #: src/Loans.tsx
 msgid "{person} asked for no more reminders"
-msgstr ""
+msgstr "{person} bad om att slippa fler påminnelser"
 
 #: ../server/src/lib/alerts.ts
 msgid "{person} did: {task}"
-msgstr ""
+msgstr "{person} gjorde: {task}"
 
 #: src/Loans.tsx
 msgid "{person} gave it to us"
-msgstr ""
+msgstr "{person} gav den till oss"
 
 #: ../server/src/lib/invitation-email.ts
 msgid "{person} invited you to {household} on Ferret"
-msgstr ""
+msgstr "{person} bjöd in dig till {household} på Ferret"
 
 #: ../server/src/lib/invitation-email.ts
 msgid "{person} invited you to join “{household}” on Ferret, where they keep track of the things in their home."
 msgstr ""
+"{person} bjöd in dig till ”{household}” på Ferret, där de håller reda på "
+"sakerna i sitt hem."
 
 #: ../server/src/lib/alerts.ts
 msgid "{person} moved {name}"
-msgstr ""
+msgstr "{person} flyttade {name}"
 
 #: ../server/src/lib/alerts.ts
 msgid "{person} moved {name} to Past things"
-msgstr ""
+msgstr "{person} flyttade {name} till Tidigare saker"
 
 #: ../server/src/lib/alerts.ts
 msgid "{person} packed {kit}"
-msgstr ""
+msgstr "{person} packade {kit}"
 
 #: ../server/src/lib/attention.ts
 msgid "{person} says {thing} is back"
-msgstr ""
+msgstr "{person} säger att {thing} är tillbaka"
 
 #: src/Loans.tsx
 msgid "{person} says it's back."
-msgstr ""
+msgstr "{person} säger att den är tillbaka."
 
 #: ../server/src/lib/alerts.ts
 msgid "{person} unpacked {kit}"
-msgstr ""
+msgstr "{person} packade upp {kit}"
 
 #: src/ShareIn.tsx
 msgid "{photos, plural, one {# photo} other {# photos}}"
@@ -1953,42 +1966,42 @@ msgstr ""
 
 #: src/Collections.tsx
 msgid "{pieces} pieces with duplicates"
-msgstr ""
+msgstr "{pieces} delar med dubbletter"
 
 #: src/PlanUsage.tsx
 msgid "{plan} plan"
-msgstr ""
+msgstr "{plan} – abonnemang"
 
 #: src/Product.tsx
 msgid "{price} (typical price)"
-msgstr ""
+msgstr "{price} (typiskt pris)"
 
 #: src/Report.tsx
 msgid "{price} each"
-msgstr ""
+msgstr "{price} styck"
 
 #: src/Places.tsx
 msgid "{property} (a room)"
-msgstr ""
+msgstr "{property} (ett rum)"
 
 #: src/Overview.tsx
 #: src/ScanSession.tsx
 #: src/Shopping.tsx
 #: src/Stock.tsx
 msgid "{quantity} left"
-msgstr ""
+msgstr "{quantity} kvar"
 
 #: src/Parts.tsx
 msgid "{quantity} left — on the shopping list"
-msgstr ""
+msgstr "{quantity} kvar – finns på inköpslistan"
 
 #: src/ItemPage.tsx
 msgid "{quantity} of them"
-msgstr ""
+msgstr "{quantity} av dem"
 
 #: src/Parts.tsx
 msgid "{quantity} on hand"
-msgstr ""
+msgstr "{quantity} i lager"
 
 #: src/ToConfirm.tsx
 msgid "{queued, plural, one {Asked about # thing — its estimate appears under To confirm in a minute or two.} other {Asked about # things — their estimates appear under To confirm over the next few minutes.}}"
@@ -1996,27 +2009,29 @@ msgstr ""
 
 #: src/FuelEconomy.tsx
 msgid "{range} miles of range"
-msgstr ""
+msgstr "Räckvidd på {range} engelska mil"
 
 #: ../server/src/lib/attention.ts
 msgid "{recall} — check the model"
-msgstr ""
+msgstr "{recall} – kontrollera modellen"
 
 #: src/Server.tsx
 msgid "{remaining} of {limit} barcode lookups left"
-msgstr ""
+msgstr "{remaining} av {limit} streckkodssökningar kvar"
 
 #: ../server/src/lib/attention.ts
 msgid "{remaining} of {limit} left; it fills up again at {at}. Scans still match the barcode books."
 msgstr ""
+"{remaining} av {limit} kvar. Gränsen återställs {at}. Skanningar matchas "
+"fortfarande mot streckkodsböckerna."
 
 #: src/Household.tsx
 msgid "{role} · link works until {date}"
-msgstr ""
+msgstr "{role} · länken fungerar till {date}"
 
 #: src/PhotoCrop.tsx
 msgid "{round}% wide, {round2}% high"
-msgstr ""
+msgstr "{round}% bred, {round2}% hög"
 
 #: src/MusicScan.tsx
 msgid "{saved, plural, one {# album added.} other {# albums added.}}"
@@ -2036,31 +2051,33 @@ msgstr "{saved, plural, one {# namngiven sak} other {# namngivna saker}}"
 
 #: src/Offline.tsx
 msgid "{saved} — each will be a \"New item\" to name."
-msgstr ""
+msgstr "{saved} – varje post får namnet ”Nytt objekt” tills du döper om den."
 
 #: src/Reading.tsx
 msgid "{server} keeps your place in this one: once you read on there, its number takes over again."
 msgstr ""
+"{server} sparar din läsposition här. När du läser vidare där tar dess "
+"sidnummer över igen."
 
 #: src/Server.tsx
 msgid "{service} API key"
-msgstr ""
+msgstr "API-nyckel för {service}"
 
 #: src/Collectibles.tsx
 msgid "{service} can't be reached right now."
-msgstr ""
+msgstr "Det går inte att nå {service} just nu."
 
 #: src/Graded.tsx
 msgid "{service} certificate {cert} — its details can't be fetched right now."
-msgstr ""
+msgstr "{service}-certifikat {cert} – uppgifterna kan inte hämtas just nu."
 
 #: ../server/src/lib/attention.ts
 msgid "{service} is failing"
-msgstr ""
+msgstr "{service} fungerar inte"
 
 #: src/Server.tsx
 msgid "{size} tokens"
-msgstr ""
+msgstr "{size} token"
 
 #: src/Labels.tsx
 msgid "{skip, plural, one {label} other {labels}}"
@@ -2073,7 +2090,7 @@ msgstr ""
 
 #: src/Series.tsx
 msgid "{source} has no series by that name."
-msgstr ""
+msgstr "{source} har ingen serie med det namnet."
 
 #: src/ImportHomeAssistant.tsx
 msgid "{takenCount, plural, one {# change} other {# changes}}"
@@ -2081,47 +2098,49 @@ msgstr "{takenCount, plural, one {# ändring} other {# ändringar}}"
 
 #: ../server/src/lib/attention.ts
 msgid "{thing} is still with {person}"
-msgstr ""
+msgstr "{thing} är fortfarande hos {person}"
 
 #: ../server/src/lib/attention.ts
 msgid "{thing} no longer gets security updates"
-msgstr ""
+msgstr "{thing} får inte längre säkerhetsuppdateringar"
 
 #: ../server/src/lib/attention.ts
 msgid "{thing} stops getting security updates"
-msgstr ""
+msgstr "{thing} slutar få säkerhetsuppdateringar"
 
 #: ../server/src/lib/attention.ts
 msgid "{thing} warranty"
-msgstr ""
+msgstr "Garanti för {thing}"
 
 #: ../server/src/lib/attention.ts
 msgid "{thing} warranty ({provider})"
-msgstr ""
+msgstr "Garanti för {thing} ({provider})"
 
 #: src/BulkEdit.tsx
 msgid "{things} go to <0>Recently deleted</0>, where they can be brought back for 30 days."
 msgstr ""
+"{things} flyttas till <0>Nyligen borttagna</0>, där de kan återställas i 30 "
+"dagar."
 
 #: src/Browse.tsx
 msgid "{things} not in a place yet →"
-msgstr ""
+msgstr "{things} har ännu ingen plats →"
 
 #: src/ImportCsv.tsx
 msgid "{ticked} of {total} ticked"
-msgstr ""
+msgstr "{ticked} av {total} markerade"
 
 #: src/Warranties.tsx
 msgid "{time} left"
-msgstr ""
+msgstr "{time} kvar"
 
 #: src/PhotoViewer.tsx
 msgid "{title} — photo {number} of {count}"
-msgstr ""
+msgstr "{title} – foto {number} av {count}"
 
 #: src/SuggestedMaintenance.tsx
 msgid "{title} isn't needed"
-msgstr ""
+msgstr "{title} behövs inte"
 
 #: src/Walkthrough.tsx
 msgid "{toReview, plural, one {Review # thing} other {Review # things}}"
@@ -2133,7 +2152,7 @@ msgstr "{total, plural, one {# sak} other {# saker}}"
 
 #: src/Places.tsx
 msgid "{totalCount} ({itemCount} here)"
-msgstr ""
+msgstr "{totalCount} ({itemCount} här)"
 
 #: src/Report.tsx
 msgid "{unvalued, plural, one {# item has no value or price recorded and isn't in the total.} other {# items have no value or price recorded and aren't in the total.}}"
@@ -2141,11 +2160,11 @@ msgstr ""
 
 #: src/Demo.tsx
 msgid "{used} of {included}"
-msgstr ""
+msgstr "{used} av {included}"
 
 #: src/Server.tsx
 msgid "{used}% used"
-msgstr ""
+msgstr "{used}% använt"
 
 #: src/Automations.tsx
 msgid "{w, plural, one {# week} other {# weeks}}"
@@ -2153,159 +2172,184 @@ msgstr "{w, plural, one {# vecka} other {# veckor}}"
 
 #: src/lib/last-scanned.ts
 msgid "{what} last scanned {when}"
-msgstr ""
+msgstr "{what} skannades senast {when}"
 
 #: src/lib/last-scanned.ts
 msgid "{what} last scanned {when} by {person}"
-msgstr ""
+msgstr "{what} skannades senast {when} av {person}"
 
 #: ../server/src/lib/loans.ts
 msgid "{who} lent you {thing} on {since}, to bring back by {due}. This is a friendly reminder that it's still with you."
 msgstr ""
+"{who} lånade dig {thing} {since}. Den ska lämnas tillbaka senast {due}. "
+"Detta är en vänlig påminnelse om att du fortfarande har den."
 
 #: ../server/src/lib/loans.ts
 msgid "{who} lent you {thing} on {since}. This is a friendly reminder that it's still with you."
 msgstr ""
+"{who} lånade dig {thing} {since}. Detta är en vänlig påminnelse om att du "
+"fortfarande har den."
 
 #: src/Install.tsx
 msgid "{whose} {button} is just above here"
-msgstr ""
+msgstr "{whose} {button} finns precis ovanför här"
 
 #: src/Install.tsx
 msgid "{whose} {button} is just below here"
-msgstr ""
+msgstr "{whose} {button} finns precis nedanför här"
 
 #: src/Invite.tsx
 msgid "{why} Ask {inviter} for a new link if you still need one."
-msgstr ""
+msgstr "{why} Be {inviter} om en ny länk om du fortfarande behöver en."
 
 #: src/ItemEditor.tsx
 msgid "{years} (typical)"
-msgstr ""
+msgstr "{years} (typiskt)"
 
 #: src/Ebay.tsx
 msgid "+ {amount} postage"
-msgstr ""
+msgstr "+ {amount} porto"
 
 #: src/Providers.tsx
 msgid "+ Add \"{name}\" as a provider"
-msgstr ""
+msgstr "+ Lägg till ”{name}” som leverantör"
 
 #: src/Providers.tsx
 msgid "+ Add a provider"
-msgstr ""
+msgstr "+ Lägg till en leverantör"
 
 #: src/Overview.tsx
 msgid "+{amount} this month"
-msgstr ""
+msgstr "+{amount} denna månad"
 
 #: src/MaintenanceCalendar.tsx
 msgid "+{more} more"
-msgstr ""
+msgstr "+{more} till"
 
 #: src/Warranties.tsx
 msgid "<0>…or the exact end date</0>"
-msgstr ""
+msgstr "<0>…eller exakt slutdatum</0>"
 
 #: src/Shared.tsx
 msgid "<0>{by}</0> shared this from {household}'s home inventory — {label}. It's read-only, and the link works until {until}."
 msgstr ""
+"<0>{by}</0> delade detta från heminventeringen i {household} – {label}. Det "
+"är skrivskyddat och länken fungerar till {until}."
 
 #: src/Shared.tsx
 msgid "<0>{by}</0> shared this from {household}'s home inventory. It's read-only, and the link works until {until}."
 msgstr ""
+"<0>{by}</0> delade detta från heminventeringen i {household}. Det är "
+"skrivskyddat och länken fungerar till {until}."
 
 #: src/Boxes.tsx
 msgid "<0>{digits}</0> is already {name}'s barcode — scanning it opens {name}. A label is only needed for a code that belongs to this one thing, like an asset tag."
 msgstr ""
+"<0>{digits}</0> är redan streckkoden för {name} – en skanning öppnar {name}. "
+"En etikett behövs bara för en kod som tillhör just den här saken, som en "
+"inventarieetikett."
 
 #: src/Boxes.tsx
 msgid "<0>{digits}</0> looks like a product barcode, the one printed on every box of it. Saved as {name}'s barcode, Ferret can look the product up with it, and scanning it opens {name}."
 msgstr ""
+"<0>{digits}</0> ser ut som en produktstreckkod, den som trycks på varje "
+"förpackning. Om den sparas som streckkod för {name} kan Ferret slå upp "
+"produkten med den, och en skanning öppnar {name}."
 
 #: src/PlanUsage.tsx
 msgid "<0>{features} aren't part of the {planName} plan. Anything you made before is kept — paused — and works again on a plan that has them.</0><1>See plans</1>"
 msgstr ""
+"<0>{features} ingår inte i abonnemanget {planName}. Det du redan har skapat "
+"sparas pausat och fungerar igen med ett abonnemang som omfattar "
+"funktionerna.</0><1>Visa abonnemang</1>"
 
 #: src/Everything.tsx
 msgid "<0>{from}–{to} of {total}</0>"
-msgstr ""
+msgstr "<0>{from}–{to} av {total}</0>"
 
 #: src/Overview.tsx
 msgid "<0>{have} of {total}</0>"
-msgstr ""
+msgstr "<0>{have} av {total}</0>"
 
 #: src/Invite.tsx
 msgid "<0>{inviter}</0> invited you to <1>{household}</1> as {role}."
-msgstr ""
+msgstr "<0>{inviter}</0> bjöd in dig till <1>{household}</1> som {role}."
 
 #: src/Overview.tsx
 msgid "<0>{itemName}: claim</0>"
-msgstr ""
+msgstr "<0>{itemName}: gör anspråk</0>"
 
 #: src/Server.tsx
 msgid "<0>{left} of {limit} left</0><1>fills up again {when} · as of {time}</1>"
-msgstr ""
+msgstr "<0>{left} av {limit} kvar</0><1>återställs {when} · per {time}</1>"
 
 #: src/BulkEdit.tsx
 msgid "<0>{n} selected</0>"
-msgstr ""
+msgstr "<0>{n} markerade</0>"
 
 #: src/Deleted.tsx
 msgid "<0>{name} is back.</0><1>Open</1>"
-msgstr ""
+msgstr "<0>{name} är tillbaka.</0><1>Öppna</1>"
 
 #: src/ImportFerret.tsx
 msgid "<0>{name}</0> here has the same serial number — importing adds a second one."
 msgstr ""
+"<0>{name}</0> här har samma serienummer – en import lägger till en till."
 
 #: src/Connect.tsx
 msgid "<0>{name}</0> wants to use Ferret with your account, {email}."
-msgstr ""
+msgstr "<0>{name}</0> vill använda Ferret med ditt konto, {email}."
 
 #: src/Duplicates.tsx
 msgid "<0>Added {toLocaleDateString}</0>"
-msgstr ""
+msgstr "<0>Tillagd {toLocaleDateString}</0>"
 
 #: src/Replacement.tsx
 msgid "<0>AI estimate</0>about"
-msgstr ""
+msgstr "<0>AI-uppskattning</0> cirka"
 
 #: src/Reminders.tsx
 msgid "<0>An iPhone or iPad</0>: open these settings there and press <1>Add to Calendar</1>"
 msgstr ""
+"<0>En iPhone eller iPad</0>: öppna dessa inställningar där och tryck på <1>"
+"Lägg till i kalendern</1>"
 
 #: src/Walkthrough.tsx
 msgid "<0>Delete this one? (Kept 30 days in Recently deleted.)</0>"
-msgstr ""
+msgstr "<0>Ta bort den här? (Sparas i 30 dagar i Nyligen borttagna.)</0>"
 
 #: src/Gone.tsx
 msgid "<0>Download for a claim (CSV)</0>"
-msgstr ""
+msgstr "<0>Hämta för ett anspråk (CSV)</0>"
 
 #: src/ItemPage.tsx
 msgid "<0>Drag & drop or </0>choose files"
-msgstr ""
+msgstr "<0>Dra och släpp eller </0>välj filer"
 
 #: src/Maintenance.tsx
 msgid "<0>Every</0>"
-msgstr ""
+msgstr "<0>Varje</0>"
 
 #: src/ItemEditor.tsx
 msgid "<0>Favourite</0>"
-msgstr ""
+msgstr "<0>Favorit</0>"
 
 #: src/Server.tsx
 msgid "<0>FILES_KEY</0>'s fingerprint is <1>{keyId}</1> (<2>cli.js key fingerprint</2> prints a key's, to check a saved copy)."
 msgstr ""
+"<0>FILES_KEY</0> har fingeravtrycket <1>{keyId}</1> (<2>cli.js key "
+"fingerprint</2> skriver ut en nyckels fingeravtryck för kontroll av en "
+"sparad kopia)."
 
 #: src/Deleted.tsx
 msgid "<0>Gone for good — no undo.</0>"
-msgstr ""
+msgstr "<0>Borta för gott – kan inte ångras.</0>"
 
 #: src/Reminders.tsx
 msgid "<0>Google Calendar</0> (on a computer): <1>Other calendars → + → From URL</1>, paste the link, <2>Add calendar</2>"
 msgstr ""
+"<0>Google Kalender</0> (på en dator): <1>Andra kalendrar → + → Från "
+"webbadress</1>, klistra in länken och välj <2>Lägg till kalender</2>"
 
 #: src/Reminders.tsx
 msgid "<0>Google Calendar</0> can't use it: Google fetches calendars from its own servers, and they can't reach a Ferret at home ({hostname}). Use Apple Calendar or Outlook on your own devices instead."
@@ -2313,120 +2357,124 @@ msgstr ""
 
 #: src/ImportCsv.tsx
 msgid "<0>Leave out under {currencySymbol}</0>"
-msgstr ""
+msgstr "<0>Uteslut under {currencySymbol}</0>"
 
 #: src/Warranties.tsx
 msgid "<0>Length</0>"
-msgstr ""
+msgstr "<0>Längd</0>"
 
 #: src/Install.tsx
 msgid "<0>More about phones</0>"
-msgstr ""
+msgstr "<0>Mer om telefoner</0>"
 
 #: src/ImportHomeAssistant.tsx
 msgid "<0>New rooms go under their floor</0>"
-msgstr ""
+msgstr "<0>Nya rum placeras under sitt våningsplan</0>"
 
 #: src/ScanSession.tsx
 msgid "<0>now {after}</0>"
-msgstr ""
+msgstr "<0>nu {after}</0>"
 
 #: src/Charts.tsx
 msgid "<0>Now</0>"
-msgstr ""
+msgstr "<0>Nu</0>"
 
 #: src/ItemPage.tsx
 #: src/Offline.tsx
 msgid "<0>Open it</0>"
-msgstr ""
+msgstr "<0>Öppna den</0>"
 
 #: src/Reminders.tsx
 msgid "<0>Outlook</0>: <1>Add calendar → Subscribe from web</1>, and paste the link."
 msgstr ""
+"<0>Outlook</0>: <1>Lägg till kalender → Prenumerera från webben</1> och "
+"klistra in länken."
 
 #: src/ItemPage.tsx
 msgid "<0>Photos (JPEG, PNG, WebP) or PDF documents</0>"
-msgstr ""
+msgstr "<0>Foton (JPEG, PNG, WebP) eller PDF-dokument</0>"
 
 #: src/Report.tsx
 msgid "<0>Photos</0>"
-msgstr ""
+msgstr "<0>Foton</0>"
 
 #: src/PayOff.tsx
 msgid "<0>Possible recalls — check the model:</0>"
-msgstr ""
+msgstr "<0>Möjliga återkallelser – kontrollera modellen:</0>"
 
 #: src/Search.tsx
 msgid "<0>Recent searches</0>"
-msgstr ""
+msgstr "<0>Senaste sökningarna</0>"
 
 #: src/ItemEditor.tsx
 msgid "<0>Remove it? (Kept 30 days in Recently deleted.)</0>"
-msgstr ""
+msgstr "<0>Ta bort den? (Sparas i 30 dagar i Nyligen borttagna.)</0>"
 
 #: src/Maintenance.tsx
 msgid "<0>Repeats</0>"
-msgstr ""
+msgstr "<0>Upprepas</0>"
 
 #: src/Overview.tsx
 msgid "<0>Report</0>"
-msgstr ""
+msgstr "<0>Rapportera</0>"
 
 #: src/Scanner.tsx
 msgid "<0>Scan a barcode</0>"
-msgstr ""
+msgstr "<0>Skanna en streckkod</0>"
 
 #: src/Walkthrough.tsx
 msgid "<0>See {roomName}</0>"
-msgstr ""
+msgstr "<0>Se {roomName}</0>"
 
 #: src/Import.tsx
 msgid "<0>See everything</0><1>Done</1>"
-msgstr ""
+msgstr "<0>Visa allt</0><1>Klar</1>"
 
 #: src/AiFill.tsx
 msgid "<0>Settings</0>"
-msgstr ""
+msgstr "<0>Inställningar</0>"
 
 #: src/App.tsx
 msgid "<0>Sign in</0>"
-msgstr ""
+msgstr "<0>Logga in</0>"
 
 #: src/Warranties.tsx
 msgid "<0>Starts</0>"
-msgstr ""
+msgstr "<0>Börjar</0>"
 
 #: src/Maintenance.tsx
 msgid "<0>Stop tracking it?</0>"
-msgstr ""
+msgstr "<0>Sluta spåra den?</0>"
 
 #: src/TimeZone.tsx
 msgid "<0>This device is in {replace}.</0>"
-msgstr ""
+msgstr "<0>Den här enheten finns i {replace}.</0>"
 
 #: src/ItemEditor.tsx
 msgid "<0>This is a box, bin or case</0><1>Other things can go in it, and it can have a QR label.</1>"
 msgstr ""
+"<0>Det här är en låda, behållare eller väska</0><1>Andra saker kan läggas i "
+"den, och den kan ha en QR-etikett.</1>"
 
 #: src/Replacement.tsx
 msgid "<0>to replace it new</0>"
-msgstr ""
+msgstr "<0>ersätt den med en ny</0>"
 
 #: src/Maintenance.tsx
 msgid "<0>Took {uses} {name} from stock</0>"
-msgstr ""
+msgstr "<0>Tog {uses} av {name} från lagret</0>"
 
 #: src/RoomScan.tsx
 msgid "<0>Try again</0>"
-msgstr ""
+msgstr "<0>Försök igen</0>"
 
 #: src/DeleteForGood.tsx
 msgid "<0>Type the household's name to confirm</0>"
-msgstr ""
+msgstr "<0>Skriv hushållets namn för att bekräfta</0>"
 
 #: src/DeleteForGood.tsx
 msgid "<0>Type your email address to confirm</0>"
-msgstr ""
+msgstr "<0>Skriv din e-postadress för att bekräfta</0>"
 
 #: src/Suggestions.tsx
 msgid "<0>Warranty</0>"
