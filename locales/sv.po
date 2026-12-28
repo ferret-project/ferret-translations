@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-28 15:24+0000\n"
+"PO-Revision-Date: 2026-12-28 18:12+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/ferret/app/sv/>\n"
@@ -3242,6 +3242,8 @@ msgid ""
 "in there, without an account. They see names, photos and where things are, "
 "nothing else."
 msgstr ""
+"En QR-kod för ett skåp, en låda eller ett rum. En gäst skannar den och ser "
+"vad som finns där utan konto. Gästen ser bara namn, bilder och placeringar."
 
 #: src/Server.tsx
 msgid ""
@@ -4669,7 +4671,7 @@ msgstr ""
 
 #: src/Guest.tsx
 msgid "Ask whoever put it up."
-msgstr ""
+msgstr "Fråga den som satte upp den."
 
 #: src/SuggestedMaintenance.tsx
 msgid "Asked — new suggestions appear here"
@@ -7392,11 +7394,13 @@ msgstr ""
 
 #: src/GuestLinks.tsx
 msgid "Every printed copy of this code stops working for good."
-msgstr ""
+msgstr "Alla utskrivna kopior av den här koden slutar fungera permanent."
 
 #: src/GuestLinks.tsx
 msgid "Every printed copy of this code stops working, and you print a new one."
 msgstr ""
+"Alla utskrivna kopior av den här koden slutar fungera och du skriver ut en "
+"ny."
 
 #: src/PayOff.tsx
 msgid "Every property"
@@ -8202,7 +8206,7 @@ msgstr ""
 
 #: src/GuestLinks.tsx
 msgid "For a box, open its page and make the link there."
-msgstr ""
+msgstr "För en låda öppnar du dess sida och skapar länken där."
 
 #: src/StarterTasks.tsx
 msgid "For a place (optional)"
@@ -8823,19 +8827,19 @@ msgstr "Återställningslänk"
 
 #: src/ItemEditor.tsx
 msgid "Guest links leave it out, and what's inside it if it's a box."
-msgstr ""
+msgstr "Gästlänkar utelämnar den och det som finns inuti om det är en låda."
 
 #: src/GuestLinks.tsx
 msgid "Guests can see this:"
-msgstr ""
+msgstr "Gäster kan se detta"
 
 #: src/GuestLinks.tsx
 msgid "Guests can see what's here:"
-msgstr ""
+msgstr "Gäster kan se vad som finns här"
 
 #: src/GuestLinks.tsx
 msgid "Guests: scan to see what's here"
-msgstr ""
+msgstr "Gäster kan skanna för att se vad som finns här"
 
 #: src/Server.tsx
 msgid "ha.example.lan, *.example.lan"
@@ -9053,7 +9057,7 @@ msgstr "Tillagd från Paperless"
 
 #: src/GuestLinks.tsx
 msgid "Hidden from guests: it's in <0>{box}</0>"
-msgstr ""
+msgstr "Dold för gäster eftersom den finns i <0>{box}</0>"
 
 #: src/Pairing.tsx src/PayOff.tsx src/Setup.tsx
 msgid "Hide"
@@ -10134,7 +10138,7 @@ msgstr "Dess lösenord"
 
 #: src/GuestLinks.tsx
 msgid "Its place or box was removed, so it shows nothing"
-msgstr ""
+msgstr "Platsen eller lådan togs bort, så inget visas"
 
 #: src/Pairing.tsx
 msgid "Its QR code, or the code as printed"
@@ -10378,7 +10382,7 @@ msgstr "bärbar dator"
 
 #: src/GuestLinks.tsx
 msgid "Large — 5 in (12.5 cm) wide"
-msgstr ""
+msgstr "Stor – 5 tum (12,5 cm) bred"
 
 #: src/Demo.tsx
 msgid "Last 30 days"
@@ -10990,6 +10994,9 @@ msgid ""
 "photos and where things are. Not values, notes, serial numbers or files, and "
 "they can't change anything."
 msgstr ""
+"Skapar en QR-kod för utskrift. Alla som skannar den ser namn, bilder och "
+"placeringar för det som finns där. De ser inga värden, anteckningar, "
+"serienummer eller filer och kan inte ändra något."
 
 #: src/PlanUsage.tsx
 msgid "Manage billing"
@@ -11093,7 +11100,7 @@ msgstr "Mätt i"
 
 #: src/GuestLinks.tsx
 msgid "Medium — 3 in (7.5 cm) wide"
-msgstr ""
+msgstr "Medium – 3 tum (7,5 cm) bred"
 
 #: src/Household.tsx
 msgid "Member"
@@ -11331,7 +11338,7 @@ msgstr "Namn"
 
 #: src/GuestLinks.tsx
 msgid "Name (guests see it)"
-msgstr ""
+msgstr "Namn (visas för gäster)"
 
 #: src/ReadingServers.tsx
 msgid "Name (optional)"
@@ -12598,7 +12605,7 @@ msgstr "Mätarställning"
 
 #: src/Automations.tsx
 msgid "of, the, mm"
-msgstr ""
+msgstr "av, den, mm"
 
 #: src/GuestLinks.tsx src/Security.tsx src/Server.tsx
 msgid "Off"
@@ -12609,6 +12616,8 @@ msgid ""
 "Off, the code stops working until you turn it on again. No need to print a "
 "new one."
 msgstr ""
+"När du stänger av slutar koden fungera tills du slår på den igen. Du behöver "
+"inte skriva ut en ny."
 
 #: src/Connect.tsx
 msgid ""
@@ -15527,6 +15536,9 @@ msgid ""
 "Separate them with commas. Suggestions and Tidy names leave these words "
 "alone; a phone's keyboard may still capitalize them as you type."
 msgstr ""
+"Separera dem med kommatecken. Förslag och namnordning lämnar dessa ord "
+"oförändrade. Mobilens tangentbord kan ändå ändra till stor begynnelsebokstav "
+"när du skriver."
 
 #: src/Everything.tsx src/Suggestions.tsx src/Walkthrough.tsx
 msgid "Serial"
@@ -16009,7 +16021,7 @@ msgstr ""
 
 #: src/GuestLinks.tsx
 msgid "Size"
-msgstr ""
+msgstr "Storlek"
 
 #: src/Walkthrough.tsx
 msgid "Skip"
@@ -16017,7 +16029,7 @@ msgstr "Hoppa över"
 
 #: src/GuestLinks.tsx
 msgid "Small — 2 in (5 cm) wide"
-msgstr ""
+msgstr "Liten – 2 tum (5 cm) bred"
 
 #: src/Files.tsx src/ItemPage.tsx
 msgid "Small copy only"
@@ -16779,7 +16791,7 @@ msgstr "Filen är större än 20 MB – dela upp den i mindre filer."
 
 #: src/GuestLinks.tsx
 msgid "That guest link was removed."
-msgstr ""
+msgstr "Gästlänken togs bort."
 
 #: src/lib/scan-place.ts
 msgid "That isn't a place's or a box's label."
@@ -16912,6 +16924,8 @@ msgid ""
 "The code opens {address}, the address you're using now. A guest's phone has "
 "to be able to reach it, so on a home network they need to be on your Wi-Fi."
 msgstr ""
+"Koden öppnar {address}, adressen du använder nu. Gästens telefon måste kunna "
+"nå den, så i ett hemnätverk behöver gästen vara ansluten till ditt wifi."
 
 #: src/Server.tsx
 msgid "The code ran out before it was entered. Try again."
@@ -19249,7 +19263,7 @@ msgstr "Utan värde"
 
 #: src/Automations.tsx
 msgid "Words to leave as typed"
-msgstr ""
+msgstr "Ord som ska lämnas som de skrivits"
 
 #: src/Currency.tsx
 msgid "Worked out: {store}"
