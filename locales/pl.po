@@ -311,15 +311,6 @@ msgstr "(zrobione)"
 msgid "(not in this plan)"
 msgstr "(nie w tym planie)"
 
-#. placeholder {0}: count(id)
-#: src/Guest.tsx
-#, fuzzy
-#| msgid "{0, plural, one {With # thing inside} other {With # things inside}}"
-msgid "{0, plural, =0 {Empty} one {# thing inside} other {# things inside}}"
-msgstr ""
-"{0, plural, one {Z # rzeczą w środku} few {Z # rzeczami w środku} many {Z # "
-"rzeczami w środku} other {Z # rzeczy w środku}}"
-
 #. placeholder {0}: matches.length
 #: src/DocumentViewer.tsx
 msgid "{0, plural, one {“{find}” on page {page}} other {“{find}” on # pages}}"
@@ -1251,6 +1242,26 @@ msgstr ""
 "AI — sprawdź je} many {Uzupełnione przez AI — sprawdź je} other {Uzupełnione "
 "przez AI — sprawdź je}}"
 
+#. placeholder {0}: a.links.length
+#: src/GuestLinks.tsx
+#, fuzzy
+#| msgid ""
+#| "{0, plural, one {A receipt with # thing on it.} other {A receipt with # "
+#| "things on it.}}"
+msgid ""
+"{0, plural, one {Guests can see this with the guest link} other {Guests can "
+"see this with the guest links}}"
+msgstr ""
+"{0, plural, one {Paragon z # rzeczą.} few {Paragon z # rzeczami.} many "
+"{Paragon z # rzeczami.} other {Paragon z # rzeczami.}}"
+
+#. placeholder {0}: a.links.length
+#: src/GuestLinks.tsx
+msgid ""
+"{0, plural, one {Guests can see what's here with the guest link} other "
+"{Guests can see what's here with the guest links}}"
+msgstr ""
+
 #. placeholder {0}: chosen.length
 #: src/ImportCsv.tsx
 msgid "{0, plural, one {Import # thing} other {Import # things}}"
@@ -1606,9 +1617,14 @@ msgstr "{city} w mieście"
 msgid "{COMMAND_K} or / to search"
 msgstr "{COMMAND_K} lub /, aby szukać"
 
-#: src/Boxes.tsx
-msgid "{contents} inside"
-msgstr "W środku: {contents}"
+#: src/lib/words.ts
+#, fuzzy
+#| msgid "{0, plural, one {With # thing inside} other {With # things inside}}"
+msgid ""
+"{count, plural, =0 {Empty} one {# thing inside} other {# things inside}}"
+msgstr ""
+"{0, plural, one {Z # rzeczą w środku} few {Z # rzeczami w środku} many {Z # "
+"rzeczami w środku} other {Z # rzeczy w środku}}"
 
 #: ../server/src/lib/attention.ts
 msgid ""
@@ -2093,6 +2109,21 @@ msgstr ""
 msgid "{from} to {to}"
 msgstr "{from} – {to}"
 
+#: src/PlaceMenu.tsx
+#, fuzzy
+#| msgid ""
+#| "{0, plural, one {# thing changed to match Home Assistant.} other {# "
+#| "things changed to match Home Assistant.}}"
+msgid ""
+"{held, plural, one {# thing is still kept here. Move it somewhere else "
+"first.} other {# things are still kept here. Move them somewhere else "
+"first.}}"
+msgstr ""
+"{0, plural, one {# rzecz zmieniono, by zgadzała się z Home Assistant.} few "
+"{# rzeczy zmieniono, by zgadzały się z Home Assistant.} many {# rzeczy "
+"zmieniono, by zgadzały się z Home Assistant.} other {# rzeczy zmieniono, by "
+"zgadzały się z Home Assistant.}}"
+
 #: src/Life.tsx
 msgid ""
 "{hiddenCount, plural, one {Show # earlier moment} other {Show # earlier "
@@ -2117,6 +2148,13 @@ msgstr "{householdName} — darowizny w {year}"
 #: src/Server.tsx
 msgid "{indexed} of {things} things embedded."
 msgstr "Osadzono {indexed} z {things} rzeczy."
+
+#: src/PlaceMenu.tsx
+msgid ""
+"{inside, plural, one {The # place inside it goes too, and any documents and "
+"photos of theirs.} other {The # places inside it go too, and any documents "
+"and photos of theirs.}}"
+msgstr ""
 
 #: src/Overview.tsx
 msgid "{itemsWithoutValue} without a value"
@@ -2422,6 +2460,12 @@ msgstr "{name}: przeniesiono do Dawnych rzeczy"
 #| msgid "{name} is ready"
 msgid "{name}, from its camera"
 msgstr "{name} jest gotowy"
+
+#: src/Arrange.tsx
+#, fuzzy
+#| msgid "{label}: {have} of {total}"
+msgid "{name}: {position} of {total}"
+msgstr "{label}: {have} z {total}"
 
 #: src/ScanSession.tsx
 msgid "{name}: use, restock or open?"
@@ -3982,7 +4026,7 @@ msgstr "Dodaj certyfikat klienta…"
 msgid "Add a document"
 msgstr "Dodaj dokument"
 
-#: src/Files.tsx
+#: src/Files.tsx src/PlaceMenu.tsx
 msgid "Add a document or photo"
 msgstr "Dodaj dokument lub zdjęcie"
 
@@ -4024,6 +4068,12 @@ msgstr "Dodaj miejsce w {parentName}"
 
 #: src/Places.tsx
 msgid "Add a place inside {name}"
+msgstr "Dodaj miejsce w {name}"
+
+#: src/PlaceMenu.tsx
+#, fuzzy
+#| msgid "Add a place inside {name}"
+msgid "Add a place inside…"
 msgstr "Dodaj miejsce w {name}"
 
 #: src/Places.tsx
@@ -4960,6 +5010,12 @@ msgstr "Dowolna kategoria"
 msgid "Any country"
 msgstr "Dowolny kraj"
 
+#: src/PlaceMenu.tsx
+#, fuzzy
+#| msgid "Another photo of the same thing"
+msgid "Any documents and photos of the place go with it."
+msgstr "Kolejne zdjęcie tej samej rzeczy"
+
 #: src/Import.tsx
 msgid ""
 "Any list of things — you say which column is which. Ferret's own export and "
@@ -4975,6 +5031,12 @@ msgstr "Dowolny tag"
 #: src/Everything.tsx
 msgid "Any time"
 msgstr "Kiedykolwiek"
+
+#: src/ItemEditor.tsx
+msgid ""
+"Anyone who opens a guest link to this can read it. They never see your notes "
+"above."
+msgstr ""
 
 #: src/Shares.tsx
 msgid ""
@@ -5082,6 +5144,12 @@ msgstr ""
 #: src/Life.tsx
 msgid "Around {year}"
 msgstr "Około {year}"
+
+#: src/Arrange.tsx
+#, fuzzy
+#| msgid "Change"
+msgid "Arrange"
+msgstr "Zmień"
 
 #: src/PayOff.tsx
 msgid "Art & collectibles"
@@ -5556,10 +5624,6 @@ msgstr "Data zakupu"
 msgid "Bought until {date}"
 msgstr "Kupione do {date}"
 
-#: src/Everything.tsx src/ItemRow.tsx
-msgid "Box · {contents} inside"
-msgstr "Pudełko · w środku: {contents}"
-
 #: src/Labels.tsx
 msgid "Box {code}"
 msgstr "Pudełko {code}"
@@ -5649,6 +5713,12 @@ msgstr "przez opisanie jej słowami"
 #: ../server/src/lib/item-sheet.ts src/Stock.tsx
 msgid "by hand"
 msgstr "ręcznie"
+
+#: src/Browse.tsx
+#, fuzzy
+#| msgid "The same again"
+msgid "By name again"
+msgstr "Jeszcze raz to samo"
 
 #: src/PlanUsage.tsx
 msgid "By person"
@@ -5759,19 +5829,19 @@ msgstr "Nie można połączyć się z Ferret"
 msgid "Can't tell"
 msgstr "Nie mogę znaleźć"
 
-#: src/Bambuddy.tsx src/Boxes.tsx src/BulkEdit.tsx src/Cards.tsx
-#: src/Catalog.tsx src/Claims.tsx src/Collections.tsx src/Connect.tsx
-#: src/DataExport.tsx src/DeleteForGood.tsx src/Duplicates.tsx src/FromWeb.tsx
-#: src/Gone.tsx src/Graded.tsx src/GuestLinks.tsx src/Household.tsx
-#: src/ImportFerret.tsx src/Inbox.tsx src/ItemEditor.tsx src/Kits.tsx
-#: src/Life.tsx src/Loans.tsx src/Maintenance.tsx src/NewHousehold.tsx
-#: src/Notifications.tsx src/Overview.tsx src/Pairing.tsx src/Paperless.tsx
-#: src/Parts.tsx src/PayOff.tsx src/PhotoCrop.tsx src/Places.tsx
-#: src/Prompts.tsx src/Providers.tsx src/Reading.tsx src/ReadingServers.tsx
-#: src/ReceiptLines.tsx src/Repairs.tsx src/Security.tsx src/Series.tsx
-#: src/Server.tsx src/Settings.tsx src/Shares.tsx src/StarterTasks.tsx
-#: src/Templates.tsx src/Tracking.tsx src/Usage.tsx src/Warranties.tsx
-#: src/Webhooks.tsx
+#: src/Arrange.tsx src/Bambuddy.tsx src/Boxes.tsx src/BulkEdit.tsx
+#: src/Cards.tsx src/Catalog.tsx src/Claims.tsx src/Collections.tsx
+#: src/Connect.tsx src/DataExport.tsx src/DeleteForGood.tsx src/Duplicates.tsx
+#: src/FromWeb.tsx src/Gone.tsx src/Graded.tsx src/GuestLinks.tsx
+#: src/Household.tsx src/ImportFerret.tsx src/Inbox.tsx src/ItemEditor.tsx
+#: src/Kits.tsx src/Life.tsx src/Loans.tsx src/Maintenance.tsx
+#: src/NewHousehold.tsx src/Notifications.tsx src/Overview.tsx src/Pairing.tsx
+#: src/Paperless.tsx src/Parts.tsx src/PayOff.tsx src/PhotoCrop.tsx
+#: src/PlaceMenu.tsx src/Places.tsx src/Prompts.tsx src/Providers.tsx
+#: src/Reading.tsx src/ReadingServers.tsx src/ReceiptLines.tsx src/Repairs.tsx
+#: src/Security.tsx src/Series.tsx src/Server.tsx src/Settings.tsx
+#: src/Shares.tsx src/StarterTasks.tsx src/Templates.tsx src/Tracking.tsx
+#: src/Usage.tsx src/Warranties.tsx src/Webhooks.tsx
 msgid "Cancel"
 msgstr "Anuluj"
 
@@ -5819,7 +5889,7 @@ msgstr "Nazwa karty i numer"
 msgid "Carry on"
 msgstr "Kontynuuj"
 
-#: src/Tracking.tsx
+#: src/PlaceMenu.tsx src/Tracking.tsx
 msgid "Carry on the room review"
 msgstr "Kontynuuj przegląd pomieszczenia"
 
@@ -6271,8 +6341,8 @@ msgid "Clocks sprang forward"
 msgstr "Zegary przestawione do przodu"
 
 #: src/DocumentViewer.tsx src/Everything.tsx src/Maintenance.tsx src/Modal.tsx
-#: src/Overview.tsx src/PhotoViewer.tsx src/Series.tsx src/Shares.tsx
-#: src/Videos.tsx
+#: src/Overview.tsx src/PhotoViewer.tsx src/PlaceMenu.tsx src/Series.tsx
+#: src/Shares.tsx src/Videos.tsx
 msgid "Close"
 msgstr "Zamknij"
 
@@ -7952,6 +8022,12 @@ msgstr ""
 "Każdy, kto próbuje Ferret, widzi ten dom, a co noc zaczyna się on od nowa. "
 "Ustawienia konta są tu zablokowane — załóż własne konto, aby wypróbować i je."
 
+#: src/GuestLinks.tsx
+#, fuzzy
+#| msgid "Everything"
+msgid "everything"
+msgstr "Wszystko"
+
 #: src/Everything.tsx src/GuestLinks.tsx src/ItemSearch.tsx src/Nav.tsx
 #: src/NotFound.tsx src/PayOff.tsx src/Settings.tsx src/TabBar.tsx
 msgid "Everything"
@@ -8777,6 +8853,10 @@ msgstr ""
 "modelami AI, Apprise, dostawcą logowania. Pobieranie z internetu zawsze ufa "
 "tylko zwykłym urzędom certyfikacji."
 
+#: src/ItemPage.tsx
+msgid "For guests: {note}"
+msgstr ""
+
 #: src/AiFill.tsx
 msgid ""
 "For households on this server that haven't chosen for themselves (Settings → "
@@ -9377,20 +9457,6 @@ msgstr ""
 #| msgid "Reset link"
 msgid "Guests also see"
 msgstr "Utwórz nowy link"
-
-#: src/GuestLinks.tsx
-#, fuzzy
-#| msgid "Remove this collection"
-msgid "Guests can see this collection:"
-msgstr "Usuń tę kolekcję"
-
-#: src/GuestLinks.tsx
-msgid "Guests can see this:"
-msgstr ""
-
-#: src/GuestLinks.tsx
-msgid "Guests can see what's here:"
-msgstr ""
 
 #: src/GuestLinks.tsx
 msgid "Guests: scan to see what's here"
@@ -10039,8 +10105,7 @@ msgstr "W pudełku: {box}."
 msgid "In {home}"
 msgstr "W {home}"
 
-#: src/GuestLinks.tsx src/ImportHomeAssistant.tsx src/ItemPage.tsx
-#: src/ItemRow.tsx
+#: src/GuestLinks.tsx src/ImportHomeAssistant.tsx src/ItemRow.tsx
 msgid "In {name}"
 msgstr "W {name}"
 
@@ -10213,13 +10278,17 @@ msgstr ""
 "Zawiera AI: sugestie ze zdjęć, „Zapytaj Ferret”, czytanie dokumentów i "
 "wyszukiwanie po znaczeniu."
 
-#: src/Boxes.tsx src/Catalog.tsx src/Places.tsx
+#: src/Catalog.tsx src/Places.tsx
 msgid "Inside"
 msgstr "W środku"
 
-#: src/App.tsx
+#: src/App.tsx src/Boxes.tsx
 msgid "Inside {name}"
 msgstr "W środku: {name}"
+
+#: src/Boxes.tsx
+msgid "Inside <0>{outer}</0> › {name}"
+msgstr ""
 
 #: src/StarterTasks.tsx
 msgid "Inspect the roof"
@@ -11051,6 +11120,10 @@ msgstr "Wytrzymuje (lata)"
 msgid "Later"
 msgstr "Później"
 
+#: src/App.tsx src/Boxes.tsx
+msgid "Latest changes first again"
+msgstr ""
+
 #: src/lib/words.ts
 msgid "lawn mower"
 msgstr "kosiarka"
@@ -11807,7 +11880,7 @@ msgstr "Miesiąc"
 msgid "months"
 msgstr "miesięcy"
 
-#: src/ItemMenu.tsx src/Nav.tsx src/Overview.tsx src/Product.tsx src/TabBar.tsx
+#: src/MoreMenu.tsx src/Nav.tsx src/Overview.tsx src/Product.tsx src/TabBar.tsx
 msgid "More"
 msgstr "Więcej"
 
@@ -11827,11 +11900,17 @@ msgstr "Najcenniejsze"
 msgid "Move"
 msgstr "Przenieś"
 
-#: src/Overview.tsx
+#: src/Arrange.tsx src/Overview.tsx
 msgid "Move {name} down"
 msgstr "Przesuń {name} w dół"
 
-#: src/Overview.tsx
+#: src/Arrange.tsx
+#, fuzzy
+#| msgid "Move {name} up"
+msgid "Move {name} to the top"
+msgstr "Przesuń {name} w górę"
+
+#: src/Arrange.tsx src/Overview.tsx
 msgid "Move {name} up"
 msgstr "Przesuń {name} w górę"
 
@@ -12055,7 +12134,7 @@ msgstr "Stan nowy"
 msgid "New guest link"
 msgstr "Utwórz nowy link"
 
-#: src/GuestLinks.tsx
+#: src/GuestLinks.tsx src/PlaceMenu.tsx
 #, fuzzy
 #| msgid "New thing…"
 msgid "New guest link…"
@@ -12854,6 +12933,12 @@ msgstr "Notatka"
 #: src/Pairing.tsx
 msgid "Note (optional)"
 msgstr "Notatka (opcjonalnie)"
+
+#: src/ItemEditor.tsx
+#, fuzzy
+#| msgid "Added from Paperless"
+msgid "Note for guests"
+msgstr "Dodane z Paperless"
 
 #: ../server/src/lib/item-sheet.ts src/Claims.tsx src/Duplicates.tsx
 #: src/ItemEditor.tsx src/ItemSearch.tsx src/ItemSheet.tsx src/lib/words.ts
@@ -14761,6 +14846,12 @@ msgstr "Dodawaj przy każdym skanie"
 msgid "Put the label on it"
 msgstr "Naklej na nią etykietę"
 
+#: src/Arrange.tsx
+msgid ""
+"Put them in the order they're really in, top to bottom. Guests see the same "
+"order."
+msgstr ""
+
 #: src/Tracking.tsx
 msgid "Put things in places first — then each place can be reviewed."
 msgstr ""
@@ -15103,9 +15194,9 @@ msgstr "Przypominam {email} {every} · ostatnio {date}"
 
 #: src/Claims.tsx src/Collections.tsx src/GuestLinks.tsx src/Household.tsx
 #: src/ItemEditor.tsx src/Life.tsx src/Maintenance.tsx src/Notifications.tsx
-#: src/Offline.tsx src/Pairing.tsx src/Places.tsx src/Security.tsx
-#: src/Server.tsx src/Stock.tsx src/Templates.tsx src/Videos.tsx
-#: src/Webhooks.tsx
+#: src/Offline.tsx src/Pairing.tsx src/PlaceMenu.tsx src/Places.tsx
+#: src/Security.tsx src/Server.tsx src/Stock.tsx src/Templates.tsx
+#: src/Videos.tsx src/Webhooks.tsx
 msgid "Remove"
 msgstr "Usuń"
 
@@ -15145,7 +15236,7 @@ msgstr "Usuń {k}"
 msgid "Remove {name}"
 msgstr "Usuń {name}"
 
-#: src/Household.tsx src/PayOff.tsx
+#: src/Household.tsx src/PayOff.tsx src/PlaceMenu.tsx
 msgid "Remove {name}?"
 msgstr "Usunąć {name}?"
 
@@ -15318,7 +15409,7 @@ msgstr "Usuń webhook"
 msgid "Remove your instructions from this prompt?"
 msgstr "Usunąć Twoje instrukcje z tego promptu?"
 
-#: src/GuestLinks.tsx src/Server.tsx
+#: src/GuestLinks.tsx src/PlaceMenu.tsx src/Server.tsx
 msgid "Remove…"
 msgstr "Usuń…"
 
@@ -15338,6 +15429,12 @@ msgstr "Zmień nazwę gospodarstwa domowego"
 
 #: src/Places.tsx
 msgid "Rename or move {name}"
+msgstr "Zmień nazwę lub przenieś {name}"
+
+#: src/PlaceMenu.tsx
+#, fuzzy
+#| msgid "Rename or move {name}"
+msgid "Rename or move…"
 msgstr "Zmień nazwę lub przenieś {name}"
 
 #: src/Catalog.tsx
@@ -15551,7 +15648,7 @@ msgstr "Przejrzyj inne miejsce"
 msgid "Review connected apps"
 msgstr "Sprawdź połączone aplikacje"
 
-#: src/Tracking.tsx
+#: src/PlaceMenu.tsx
 msgid "Review this room"
 msgstr "Przejrzyj to pomieszczenie"
 
@@ -15738,6 +15835,12 @@ msgstr "Zapisz link"
 #: src/App.tsx
 msgid "Save the barcode on it"
 msgstr "Zapisz na niej kod kreskowy"
+
+#: src/Arrange.tsx
+#, fuzzy
+#| msgid "See the report"
+msgid "Save the order"
+msgstr "Zobacz raport"
 
 #: src/Security.tsx
 msgid ""
@@ -17002,6 +17105,12 @@ msgstr "Coś się skończyło"
 msgid "Somewhere else…"
 msgstr "Gdzie indziej…"
 
+#: src/Arrange.tsx
+#, fuzzy
+#| msgid " by {name}"
+msgid "Sort by name"
+msgstr " przez: {name}"
+
 #: src/ImportCsv.tsx
 msgid "Sort with AI"
 msgstr "Posortuj z AI"
@@ -17009,6 +17118,12 @@ msgstr "Posortuj z AI"
 #: src/Paperless.tsx
 msgid "Sorted"
 msgstr "Posortowane"
+
+#: src/Arrange.tsx
+#, fuzzy
+#| msgid "Imported {name}"
+msgid "Sorted by name"
+msgstr "Zaimportowano: {name}"
 
 #: src/ImportCsv.tsx
 msgid "Sorted with AI"
@@ -19770,7 +19885,8 @@ msgstr "Gdzie to jest?"
 msgid "Where it goes"
 msgstr "Gdzie trafi"
 
-#: src/Labels.tsx src/lib/words.ts src/ShareIn.tsx src/Tracking.tsx
+#: src/Browse.tsx src/Labels.tsx src/lib/words.ts src/ShareIn.tsx
+#: src/Tracking.tsx
 msgid "Where it is"
 msgstr "Gdzie to jest"
 
@@ -20468,6 +20584,17 @@ msgstr "Powiększ"
 #: src/DocumentViewer.tsx src/PhotoViewer.tsx
 msgid "Zoom out"
 msgstr "Pomniejsz"
+
+#~ msgid "{contents} inside"
+#~ msgstr "W środku: {contents}"
+
+#~ msgid "Box · {contents} inside"
+#~ msgstr "Pudełko · w środku: {contents}"
+
+#, fuzzy
+#~| msgid "Remove this collection"
+#~ msgid "Guests can see this collection:"
+#~ msgstr "Usuń tę kolekcję"
 
 #~ msgid "Or put something already in Ferret in it"
 #~ msgstr "Albo włóż do niego coś, co już jest w Ferret"

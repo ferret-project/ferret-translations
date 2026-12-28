@@ -300,11 +300,6 @@ msgstr "(klart)"
 msgid "(not in this plan)"
 msgstr "(ingår inte i denna plan)"
 
-#. placeholder {0}: count(id)
-#: src/Guest.tsx
-msgid "{0, plural, =0 {Empty} one {# thing inside} other {# things inside}}"
-msgstr "{0, plural, =0 {Tomt} one {# sak i den} other {# saker i den}}"
-
 #. placeholder {0}: matches.length
 #: src/DocumentViewer.tsx
 msgid "{0, plural, one {“{find}” on page {page}} other {“{find}” on # pages}}"
@@ -1036,6 +1031,26 @@ msgstr ""
 "{0, plural, one {Ifyllt av AI – kontrollera det} other {Ifyllt av AI – "
 "kontrollera dessa}}"
 
+#. placeholder {0}: a.links.length
+#: src/GuestLinks.tsx
+#, fuzzy
+#| msgid ""
+#| "{0, plural, one {A receipt with # thing on it.} other {A receipt with # "
+#| "things on it.}}"
+msgid ""
+"{0, plural, one {Guests can see this with the guest link} other {Guests can "
+"see this with the guest links}}"
+msgstr ""
+"{0, plural, one {Ett kvitto med # sak på.} other {Ett kvitto med # saker "
+"på.}}"
+
+#. placeholder {0}: a.links.length
+#: src/GuestLinks.tsx
+msgid ""
+"{0, plural, one {Guests can see what's here with the guest link} other "
+"{Guests can see what's here with the guest links}}"
+msgstr ""
+
 #. placeholder {0}: chosen.length
 #: src/ImportCsv.tsx
 msgid "{0, plural, one {Import # thing} other {Import # things}}"
@@ -1332,9 +1347,12 @@ msgstr "{city} stad"
 msgid "{COMMAND_K} or / to search"
 msgstr "{COMMAND_K} eller / för att söka"
 
-#: src/Boxes.tsx
-msgid "{contents} inside"
-msgstr "{contents} inuti"
+#: src/lib/words.ts
+#, fuzzy
+#| msgid "{0, plural, =0 {Empty} one {# thing inside} other {# things inside}}"
+msgid ""
+"{count, plural, =0 {Empty} one {# thing inside} other {# things inside}}"
+msgstr "{0, plural, =0 {Tomt} one {# sak i den} other {# saker i den}}"
 
 #: ../server/src/lib/attention.ts
 msgid ""
@@ -1752,6 +1770,19 @@ msgstr ""
 msgid "{from} to {to}"
 msgstr "{from} till {to}"
 
+#: src/PlaceMenu.tsx
+#, fuzzy
+#| msgid ""
+#| "{0, plural, one {# thing changed to match Home Assistant.} other {# "
+#| "things changed to match Home Assistant.}}"
+msgid ""
+"{held, plural, one {# thing is still kept here. Move it somewhere else "
+"first.} other {# things are still kept here. Move them somewhere else "
+"first.}}"
+msgstr ""
+"{0, plural, one {# sak ändrad för att matcha Home Assistant.} other {# saker "
+"ändrade för att matcha Home Assistant.}}"
+
 #: src/Life.tsx
 msgid ""
 "{hiddenCount, plural, one {Show # earlier moment} other {Show # earlier "
@@ -1775,6 +1806,13 @@ msgstr "{householdName} – donationer under {year}"
 #: src/Server.tsx
 msgid "{indexed} of {things} things embedded."
 msgstr "{indexed} av {things} saker har fått inbäddningar."
+
+#: src/PlaceMenu.tsx
+msgid ""
+"{inside, plural, one {The # place inside it goes too, and any documents and "
+"photos of theirs.} other {The # places inside it go too, and any documents "
+"and photos of theirs.}}"
+msgstr ""
 
 #: src/Overview.tsx
 msgid "{itemsWithoutValue} without a value"
@@ -2064,6 +2102,12 @@ msgstr "{name} flyttades till Tidigare saker"
 #: src/Bambuddy.tsx
 msgid "{name}, from its camera"
 msgstr "{name}, från dess kamera"
+
+#: src/Arrange.tsx
+#, fuzzy
+#| msgid "{label}: {have} of {total}"
+msgid "{name}: {position} of {total}"
+msgstr "{label}: {have} av {total}"
 
 #: src/ScanSession.tsx
 msgid "{name}: use, restock or open?"
@@ -3587,7 +3631,7 @@ msgstr "Lägg till ett klientcertifikat…"
 msgid "Add a document"
 msgstr "Lägg till ett dokument"
 
-#: src/Files.tsx
+#: src/Files.tsx src/PlaceMenu.tsx
 msgid "Add a document or photo"
 msgstr "Lägg till ett dokument eller foto"
 
@@ -3631,6 +3675,12 @@ msgstr "Lägg till en plats i {parentName}"
 
 #: src/Places.tsx
 msgid "Add a place inside {name}"
+msgstr "Lägg till en plats inuti {name}"
+
+#: src/PlaceMenu.tsx
+#, fuzzy
+#| msgid "Add a place inside {name}"
+msgid "Add a place inside…"
 msgstr "Lägg till en plats inuti {name}"
 
 #: src/Places.tsx
@@ -4568,6 +4618,12 @@ msgstr "Valfri kategori"
 msgid "Any country"
 msgstr "Valfritt land"
 
+#: src/PlaceMenu.tsx
+#, fuzzy
+#| msgid "Another photo of the same thing"
+msgid "Any documents and photos of the place go with it."
+msgstr "Ett annat foto av samma sak"
+
 #: src/Import.tsx
 msgid ""
 "Any list of things — you say which column is which. Ferret's own export and "
@@ -4583,6 +4639,12 @@ msgstr "Valfri etikett"
 #: src/Everything.tsx
 msgid "Any time"
 msgstr "När som helst"
+
+#: src/ItemEditor.tsx
+msgid ""
+"Anyone who opens a guest link to this can read it. They never see your notes "
+"above."
+msgstr ""
 
 #: src/Shares.tsx
 msgid ""
@@ -4690,6 +4752,12 @@ msgstr ""
 #: src/Life.tsx
 msgid "Around {year}"
 msgstr "Omkring {year}"
+
+#: src/Arrange.tsx
+#, fuzzy
+#| msgid "Change"
+msgid "Arrange"
+msgstr "Ändra"
 
 #: src/PayOff.tsx
 msgid "Art & collectibles"
@@ -5162,10 +5230,6 @@ msgstr "Köpt den"
 msgid "Bought until {date}"
 msgstr "Köpt fram till {date}"
 
-#: src/Everything.tsx src/ItemRow.tsx
-msgid "Box · {contents} inside"
-msgstr "Låda · {contents} inuti"
-
 #: src/Labels.tsx
 msgid "Box {code}"
 msgstr "Låda {code}"
@@ -5254,6 +5318,12 @@ msgstr "genom att beskriva det med ord"
 #: ../server/src/lib/item-sheet.ts src/Stock.tsx
 msgid "by hand"
 msgstr "för hand"
+
+#: src/Browse.tsx
+#, fuzzy
+#| msgid "The same again"
+msgid "By name again"
+msgstr "Samma igen"
 
 #: src/PlanUsage.tsx
 msgid "By person"
@@ -5361,19 +5431,19 @@ msgstr "Kan inte nå Ferret"
 msgid "Can't tell"
 msgstr "Kan inte avgöra"
 
-#: src/Bambuddy.tsx src/Boxes.tsx src/BulkEdit.tsx src/Cards.tsx
-#: src/Catalog.tsx src/Claims.tsx src/Collections.tsx src/Connect.tsx
-#: src/DataExport.tsx src/DeleteForGood.tsx src/Duplicates.tsx src/FromWeb.tsx
-#: src/Gone.tsx src/Graded.tsx src/GuestLinks.tsx src/Household.tsx
-#: src/ImportFerret.tsx src/Inbox.tsx src/ItemEditor.tsx src/Kits.tsx
-#: src/Life.tsx src/Loans.tsx src/Maintenance.tsx src/NewHousehold.tsx
-#: src/Notifications.tsx src/Overview.tsx src/Pairing.tsx src/Paperless.tsx
-#: src/Parts.tsx src/PayOff.tsx src/PhotoCrop.tsx src/Places.tsx
-#: src/Prompts.tsx src/Providers.tsx src/Reading.tsx src/ReadingServers.tsx
-#: src/ReceiptLines.tsx src/Repairs.tsx src/Security.tsx src/Series.tsx
-#: src/Server.tsx src/Settings.tsx src/Shares.tsx src/StarterTasks.tsx
-#: src/Templates.tsx src/Tracking.tsx src/Usage.tsx src/Warranties.tsx
-#: src/Webhooks.tsx
+#: src/Arrange.tsx src/Bambuddy.tsx src/Boxes.tsx src/BulkEdit.tsx
+#: src/Cards.tsx src/Catalog.tsx src/Claims.tsx src/Collections.tsx
+#: src/Connect.tsx src/DataExport.tsx src/DeleteForGood.tsx src/Duplicates.tsx
+#: src/FromWeb.tsx src/Gone.tsx src/Graded.tsx src/GuestLinks.tsx
+#: src/Household.tsx src/ImportFerret.tsx src/Inbox.tsx src/ItemEditor.tsx
+#: src/Kits.tsx src/Life.tsx src/Loans.tsx src/Maintenance.tsx
+#: src/NewHousehold.tsx src/Notifications.tsx src/Overview.tsx src/Pairing.tsx
+#: src/Paperless.tsx src/Parts.tsx src/PayOff.tsx src/PhotoCrop.tsx
+#: src/PlaceMenu.tsx src/Places.tsx src/Prompts.tsx src/Providers.tsx
+#: src/Reading.tsx src/ReadingServers.tsx src/ReceiptLines.tsx src/Repairs.tsx
+#: src/Security.tsx src/Series.tsx src/Server.tsx src/Settings.tsx
+#: src/Shares.tsx src/StarterTasks.tsx src/Templates.tsx src/Tracking.tsx
+#: src/Usage.tsx src/Warranties.tsx src/Webhooks.tsx
 msgid "Cancel"
 msgstr "Avbryt"
 
@@ -5421,7 +5491,7 @@ msgstr "Kortnamn och nummer"
 msgid "Carry on"
 msgstr "Fortsätt"
 
-#: src/Tracking.tsx
+#: src/PlaceMenu.tsx src/Tracking.tsx
 msgid "Carry on the room review"
 msgstr "Fortsätt granskningen av rummet"
 
@@ -5867,8 +5937,8 @@ msgid "Clocks sprang forward"
 msgstr "Klockorna ställdes fram"
 
 #: src/DocumentViewer.tsx src/Everything.tsx src/Maintenance.tsx src/Modal.tsx
-#: src/Overview.tsx src/PhotoViewer.tsx src/Series.tsx src/Shares.tsx
-#: src/Videos.tsx
+#: src/Overview.tsx src/PhotoViewer.tsx src/PlaceMenu.tsx src/Series.tsx
+#: src/Shares.tsx src/Videos.tsx
 msgid "Close"
 msgstr "Stäng"
 
@@ -7554,6 +7624,12 @@ msgstr ""
 "Kontoinställningarna är låsta här. Skapa ett eget konto för att prova dem "
 "också."
 
+#: src/GuestLinks.tsx
+#, fuzzy
+#| msgid "Everything"
+msgid "everything"
+msgstr "Allt"
+
 #: src/Everything.tsx src/GuestLinks.tsx src/ItemSearch.tsx src/Nav.tsx
 #: src/NotFound.tsx src/PayOff.tsx src/Settings.tsx src/TabBar.tsx
 msgid "Everything"
@@ -8369,6 +8445,10 @@ msgstr ""
 "AI-modellerna, Apprise och din inloggningsleverantör. Hämtningar från "
 "internet litar alltid bara på de vanliga certifikatutfärdarna."
 
+#: src/ItemPage.tsx
+msgid "For guests: {note}"
+msgstr ""
+
 #: src/AiFill.tsx
 msgid ""
 "For households on this server that haven't chosen for themselves (Settings → "
@@ -8958,18 +9038,6 @@ msgstr "Gästlänkar utelämnar den och det som finns inuti om det är en låda.
 #: src/GuestLinks.tsx
 msgid "Guests also see"
 msgstr "Gäster ser också"
-
-#: src/GuestLinks.tsx
-msgid "Guests can see this collection:"
-msgstr "Gäster kan se den här samlingen"
-
-#: src/GuestLinks.tsx
-msgid "Guests can see this:"
-msgstr "Gäster kan se detta"
-
-#: src/GuestLinks.tsx
-msgid "Guests can see what's here:"
-msgstr "Gäster kan se vad som finns här"
 
 #: src/GuestLinks.tsx
 msgid "Guests: scan to see what's here"
@@ -9612,8 +9680,7 @@ msgstr "I {box}."
 msgid "In {home}"
 msgstr "I {home}"
 
-#: src/GuestLinks.tsx src/ImportHomeAssistant.tsx src/ItemPage.tsx
-#: src/ItemRow.tsx
+#: src/GuestLinks.tsx src/ImportHomeAssistant.tsx src/ItemRow.tsx
 msgid "In {name}"
 msgstr "I {name}"
 
@@ -9786,13 +9853,17 @@ msgstr ""
 "Inkluderar AI: fotoförslag, Fråga Ferret, dokumentläsning och sökning efter "
 "betydelse."
 
-#: src/Boxes.tsx src/Catalog.tsx src/Places.tsx
+#: src/Catalog.tsx src/Places.tsx
 msgid "Inside"
 msgstr "Inuti"
 
-#: src/App.tsx
+#: src/App.tsx src/Boxes.tsx
 msgid "Inside {name}"
 msgstr "Inuti {name}"
+
+#: src/Boxes.tsx
+msgid "Inside <0>{outer}</0> › {name}"
+msgstr ""
 
 #: src/StarterTasks.tsx
 msgid "Inspect the roof"
@@ -10614,6 +10685,10 @@ msgstr "Håller i (år)"
 msgid "Later"
 msgstr "Senare"
 
+#: src/App.tsx src/Boxes.tsx
+msgid "Latest changes first again"
+msgstr ""
+
 #: src/lib/words.ts
 msgid "lawn mower"
 msgstr "gräsklippare"
@@ -11363,7 +11438,7 @@ msgstr "Månad"
 msgid "months"
 msgstr "månader"
 
-#: src/ItemMenu.tsx src/Nav.tsx src/Overview.tsx src/Product.tsx src/TabBar.tsx
+#: src/MoreMenu.tsx src/Nav.tsx src/Overview.tsx src/Product.tsx src/TabBar.tsx
 msgid "More"
 msgstr "Mer"
 
@@ -11383,11 +11458,17 @@ msgstr "Mest värdefulla"
 msgid "Move"
 msgstr "Flytta"
 
-#: src/Overview.tsx
+#: src/Arrange.tsx src/Overview.tsx
 msgid "Move {name} down"
 msgstr "Flytta ned {name}"
 
-#: src/Overview.tsx
+#: src/Arrange.tsx
+#, fuzzy
+#| msgid "Move {name} up"
+msgid "Move {name} to the top"
+msgstr "Flytta upp {name}"
+
+#: src/Arrange.tsx src/Overview.tsx
 msgid "Move {name} up"
 msgstr "Flytta upp {name}"
 
@@ -11605,7 +11686,7 @@ msgstr "Nytt skick"
 msgid "New guest link"
 msgstr "Ny gästlänk"
 
-#: src/GuestLinks.tsx
+#: src/GuestLinks.tsx src/PlaceMenu.tsx
 msgid "New guest link…"
 msgstr "Ny gästlänk…"
 
@@ -12395,6 +12476,12 @@ msgstr "Anteckning"
 #: src/Pairing.tsx
 msgid "Note (optional)"
 msgstr "Anteckning (valfritt)"
+
+#: src/ItemEditor.tsx
+#, fuzzy
+#| msgid "Hide from guests"
+msgid "Note for guests"
+msgstr "Dölj för gäster"
 
 #: ../server/src/lib/item-sheet.ts src/Claims.tsx src/Duplicates.tsx
 #: src/ItemEditor.tsx src/ItemSearch.tsx src/ItemSheet.tsx src/lib/words.ts
@@ -14264,6 +14351,12 @@ msgstr "Lägg till några för varje skanning"
 msgid "Put the label on it"
 msgstr "Sätt etiketten på den"
 
+#: src/Arrange.tsx
+msgid ""
+"Put them in the order they're really in, top to bottom. Guests see the same "
+"order."
+msgstr ""
+
 #: src/Tracking.tsx
 msgid "Put things in places first — then each place can be reviewed."
 msgstr "Lägg först saker på platser – sedan kan varje plats granskas."
@@ -14605,9 +14698,9 @@ msgstr "Påminner {email} {every} · senast {date}"
 
 #: src/Claims.tsx src/Collections.tsx src/GuestLinks.tsx src/Household.tsx
 #: src/ItemEditor.tsx src/Life.tsx src/Maintenance.tsx src/Notifications.tsx
-#: src/Offline.tsx src/Pairing.tsx src/Places.tsx src/Security.tsx
-#: src/Server.tsx src/Stock.tsx src/Templates.tsx src/Videos.tsx
-#: src/Webhooks.tsx
+#: src/Offline.tsx src/Pairing.tsx src/PlaceMenu.tsx src/Places.tsx
+#: src/Security.tsx src/Server.tsx src/Stock.tsx src/Templates.tsx
+#: src/Videos.tsx src/Webhooks.tsx
 msgid "Remove"
 msgstr "Ta bort"
 
@@ -14647,7 +14740,7 @@ msgstr "Ta bort {k}"
 msgid "Remove {name}"
 msgstr "Ta bort {name}"
 
-#: src/Household.tsx src/PayOff.tsx
+#: src/Household.tsx src/PayOff.tsx src/PlaceMenu.tsx
 msgid "Remove {name}?"
 msgstr "Ta bort {name}?"
 
@@ -14822,7 +14915,7 @@ msgstr "Ta bort webhook"
 msgid "Remove your instructions from this prompt?"
 msgstr "Ta bort dina instruktioner från den här uppmaningen?"
 
-#: src/GuestLinks.tsx src/Server.tsx
+#: src/GuestLinks.tsx src/PlaceMenu.tsx src/Server.tsx
 msgid "Remove…"
 msgstr "Ta bort …"
 
@@ -14840,6 +14933,12 @@ msgstr "Byt namn på hushållet"
 
 #: src/Places.tsx
 msgid "Rename or move {name}"
+msgstr "Byt namn på eller flytta {name}"
+
+#: src/PlaceMenu.tsx
+#, fuzzy
+#| msgid "Rename or move {name}"
+msgid "Rename or move…"
 msgstr "Byt namn på eller flytta {name}"
 
 #: src/Catalog.tsx
@@ -15052,7 +15151,7 @@ msgstr "Granska en annan plats"
 msgid "Review connected apps"
 msgstr "Granska anslutna appar"
 
-#: src/Tracking.tsx
+#: src/PlaceMenu.tsx
 msgid "Review this room"
 msgstr "Granska det här rummet"
 
@@ -15236,6 +15335,12 @@ msgstr "Spara länk"
 #: src/App.tsx
 msgid "Save the barcode on it"
 msgstr "Spara streckkoden på den"
+
+#: src/Arrange.tsx
+#, fuzzy
+#| msgid "See the report"
+msgid "Save the order"
+msgstr "Se rapporten"
 
 #: src/Security.tsx
 msgid ""
@@ -16479,6 +16584,12 @@ msgstr "Något har tagit slut"
 msgid "Somewhere else…"
 msgstr "Någon annanstans …"
 
+#: src/Arrange.tsx
+#, fuzzy
+#| msgid " by {name}"
+msgid "Sort by name"
+msgstr " av {name}"
+
 #: src/ImportCsv.tsx
 msgid "Sort with AI"
 msgstr "Sortera med AI"
@@ -16486,6 +16597,12 @@ msgstr "Sortera med AI"
 #: src/Paperless.tsx
 msgid "Sorted"
 msgstr "Sorterat"
+
+#: src/Arrange.tsx
+#, fuzzy
+#| msgid "Imported {name}"
+msgid "Sorted by name"
+msgstr "Importerade {name}"
 
 #: src/ImportCsv.tsx
 msgid "Sorted with AI"
@@ -19229,7 +19346,8 @@ msgstr "Var finns den?"
 msgid "Where it goes"
 msgstr "Där den hör hemma"
 
-#: src/Labels.tsx src/lib/words.ts src/ShareIn.tsx src/Tracking.tsx
+#: src/Browse.tsx src/Labels.tsx src/lib/words.ts src/ShareIn.tsx
+#: src/Tracking.tsx
 msgid "Where it is"
 msgstr "Där den finns"
 
@@ -19922,3 +20040,18 @@ msgstr "Zooma in"
 #: src/DocumentViewer.tsx src/PhotoViewer.tsx
 msgid "Zoom out"
 msgstr "Zooma ut"
+
+#~ msgid "{contents} inside"
+#~ msgstr "{contents} inuti"
+
+#~ msgid "Box · {contents} inside"
+#~ msgstr "Låda · {contents} inuti"
+
+#~ msgid "Guests can see this collection:"
+#~ msgstr "Gäster kan se den här samlingen"
+
+#~ msgid "Guests can see this:"
+#~ msgstr "Gäster kan se detta"
+
+#~ msgid "Guests can see what's here:"
+#~ msgstr "Gäster kan se vad som finns här"
