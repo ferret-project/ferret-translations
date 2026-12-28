@@ -9,7 +9,7 @@ msgstr ""
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/ferret/app/sv/>\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"PO-Revision-Date: 2026-12-28 14:53+0000\n"
+"PO-Revision-Date: 2026-12-28 14:54+0000\n"
 
 #: src/Gone.tsx
 msgid " — for {amount}"
@@ -4577,73 +4577,78 @@ msgstr ""
 
 #: src/Nav.tsx
 msgid "Blank QR labels"
-msgstr ""
+msgstr "Tomma QR-etiketter"
 
 #: src/lib/words.ts
 msgid "boiler"
-msgstr ""
+msgstr "värmepanna"
 
 #: src/lib/holidays.ts
 msgid "Boo! Did Ferret scare you? Your decorations are in the attic, by the way."
 msgstr ""
+"Bu! Blev du skrämd av Ferret? Dina dekorationer finns förresten på vinden."
 
 #: src/Collectibles.tsx
 msgid "Book"
-msgstr ""
+msgstr "Bok"
 
 #: src/Server.tsx
 msgid "Book look-ups"
-msgstr ""
+msgstr "Boksökningar"
 
 #: ../server/src/lib/attention.ts
 msgid "Book look-ups stopped asking Hardcover on {date}. Settings → Server → Book look-ups → Connect Hardcover."
 msgstr ""
+"Boksökningar slutade fråga Hardcover den {date}. Inställningar → Server → "
+"Boksökningar → Anslut Hardcover."
 
 #: src/AttentionBell.tsx
 #: src/ReadingServers.tsx
 msgid "Book servers"
-msgstr ""
+msgstr "Bokservrar"
 
 #: src/Collectibles.tsx
 msgid "Books"
-msgstr ""
+msgstr "Böcker"
 
 #: src/Nav.tsx
 msgid "Books by title"
-msgstr ""
+msgstr "Böcker efter titel"
 
 #: src/Server.tsx
 msgid "Books, music, cards, coins and other things people collect."
-msgstr ""
+msgstr "Böcker, musik, kort, mynt och annat som folk samlar på."
 
 #: src/Gone.tsx
 msgid "Borrow again"
-msgstr ""
+msgstr "Låna igen"
 
 #: src/Loans.tsx
 msgid "Borrowed"
-msgstr ""
+msgstr "Lånad"
 
 #: ../server/src/lib/alerts.ts
 msgid "Borrowed {name} from {person}"
-msgstr ""
+msgstr "Lånade {name} av {person}"
 
 #: src/Everything.tsx
 #: src/Life.tsx
 msgid "Borrowed from {person}"
-msgstr ""
+msgstr "Lånad av {person}"
 
 #: ../server/src/lib/item-sheet.ts
 msgid "Borrowed from {person} on {date}"
-msgstr ""
+msgstr "Lånad av {person} den {date}"
 
 #: src/Loans.tsx
 msgid "Borrowed from {person} since {since}"
-msgstr ""
+msgstr "Lånad av {person} sedan {since}"
 
 #: src/ItemEditor.tsx
 msgid "Both things show the same files, stored once, so they take no extra space."
 msgstr ""
+"Båda sakerna visar samma filer, som lagras en gång och därför inte tar extra "
+"plats."
 
 #: ../server/src/lib/item-sheet.ts
 #: src/Duplicates.tsx
@@ -4653,48 +4658,48 @@ msgstr ""
 #: src/Replacements.tsx
 #: src/Report.tsx
 msgid "Bought"
-msgstr ""
+msgstr "Köpt"
 
 #: src/QuickAdd.tsx
 msgid "Bought {on}"
-msgstr ""
+msgstr "Köpt {on}"
 
 #: src/Replacements.tsx
 msgid "bought {year}"
-msgstr ""
+msgstr "köpt {year}"
 
 #: src/PlainWordsFilter.tsx
 msgid "Bought from {date}"
-msgstr ""
+msgstr "Köpt från {date}"
 
 #: src/Everything.tsx
 msgid "Bought most recently"
-msgstr ""
+msgstr "Senast köpta"
 
 #: src/ItemEditor.tsx
 msgid "Bought on"
-msgstr ""
+msgstr "Köpt den"
 
 #: src/PlainWordsFilter.tsx
 msgid "Bought until {date}"
-msgstr ""
+msgstr "Köpt fram till {date}"
 
 #: src/Everything.tsx
 #: src/ItemRow.tsx
 msgid "Box · {contents} inside"
-msgstr ""
+msgstr "Låda · {contents} inuti"
 
 #: src/Labels.tsx
 msgid "Box {code}"
-msgstr ""
+msgstr "Låda {code}"
 
 #: src/Labels.tsx
 msgid "Box name"
-msgstr ""
+msgstr "Lådans namn"
 
 #: src/Setup.tsx
 msgid "Boxes and storage"
-msgstr ""
+msgstr "Lådor och förvaring"
 
 #: ../server/src/lib/item-sheet.ts
 #: src/AiFill.tsx
@@ -4709,166 +4714,175 @@ msgstr ""
 #: src/Suggestions.tsx
 #: src/Walkthrough.tsx
 msgid "Brand"
-msgstr ""
+msgstr "Varumärke"
 
 #: src/lib/words.ts
 msgid "Brand / maker"
-msgstr ""
+msgstr "Varumärke / tillverkare"
 
 #: src/lib/words.ts
 msgid "Brand, model, serial number, barcode, purchase date and price paid — only empty fields"
 msgstr ""
+"Varumärke, modell, serienummer, streckkod, inköpsdatum och inköpspris – "
+"endast tomma fält"
 
 #: src/ImportFerret.tsx
 msgid "Bring along"
-msgstr ""
+msgstr "Ta med"
 
 #: src/Gone.tsx
 msgid "Bring it back"
-msgstr ""
+msgstr "Lämna tillbaka den"
 
 #: src/Browse.tsx
 #: src/Report.tsx
 msgid "Built {year}"
-msgstr ""
+msgstr "Byggd {year}"
 
 #: src/Shopping.tsx
 msgid "Buy {count}"
-msgstr ""
+msgstr "Köp {count}"
 
 #: ../server/src/lib/attention.ts
 msgid "Buy {thing}"
-msgstr ""
+msgstr "Köp {thing}"
 
 #: ../server/src/lib/alerts.ts
 msgid "By {person}."
-msgstr ""
+msgstr "Av {person}."
 
 #: src/lib/origin.ts
 msgid "by a script (API key)"
-msgstr ""
+msgstr "av ett skript (API-nyckel)"
 
 #: src/Overview.tsx
 #: src/Report.tsx
 msgid "By category"
-msgstr ""
+msgstr "Efter kategori"
 
 #: src/lib/origin.ts
 msgid "by Claude"
-msgstr ""
+msgstr "av Claude"
 
 #: src/Nav.tsx
 msgid "By country, year and name, or a photo — from Numista, with prices by grade"
 msgstr ""
+"Efter land, år och namn eller ett foto – från Numista, med priser efter skick"
 
 #: src/Demo.tsx
 msgid "By day (UTC)"
-msgstr ""
+msgstr "Per dag (UTC)"
 
 #: src/lib/origin.ts
 msgid "by describing it in words"
-msgstr ""
+msgstr "genom att beskriva det med ord"
 
 #: ../server/src/lib/item-sheet.ts
 #: src/Stock.tsx
 msgid "by hand"
-msgstr ""
+msgstr "för hand"
 
 #: src/PlanUsage.tsx
 msgid "By person"
-msgstr ""
+msgstr "Efter person"
 
 #: src/Report.tsx
 msgid "By property"
-msgstr ""
+msgstr "Efter fastighet"
 
 #: src/Overview.tsx
 #: src/Report.tsx
 msgid "By room"
-msgstr ""
+msgstr "Efter rum"
 
 #: src/lib/origin.ts
 msgid "by scanning its barcode"
-msgstr ""
+msgstr "genom att skanna dess streckkod"
 
 #: src/Nav.tsx
 msgid "By series and issue number, or a photo of the cover — from Comic Vine"
 msgstr ""
+"Efter serie och utgåvenummer eller ett foto av omslaget – från Comic Vine"
 
 #: src/Nav.tsx
 msgid "By set number or name, or a photo of the box — from Rebrickable"
-msgstr ""
+msgstr "Efter setnummer eller namn eller ett foto av lådan – från Rebrickable"
 
 #: src/lib/origin.ts
 msgid "by sharing it to Ferret from another app"
-msgstr ""
+msgstr "genom att dela den till Ferret från en annan app"
 
 #: src/Nav.tsx
 msgid "By title or a photo of the case, for the console you have — from IGDB"
-msgstr ""
+msgstr "Efter titel eller foto av fodralet för din konsol – från IGDB"
 
 #: src/Maintenance.tsx
 msgid "By use (miles, hours…)"
-msgstr ""
+msgstr "Efter användning (engelska mil, timmar …)"
 
 #: src/Overview.tsx
 msgid "by when things came in"
-msgstr ""
+msgstr "efter när sakerna kom in"
 
 #: src/Reminders.tsx
 msgid "Calendar (maintenance)"
-msgstr ""
+msgstr "Kalender (underhåll)"
 
 #: src/lib/words.ts
 msgid "Calendar feeds"
-msgstr ""
+msgstr "Kalenderflöden"
 
 #: src/Reminders.tsx
 msgid "Calendar link"
-msgstr ""
+msgstr "Kalenderlänk"
 
 #: src/ReadingServers.tsx
 msgid "Calibre's content server (Connect/share → Start Content server). A user name and password only if you turned sign-in on (Basic, not Digest)."
 msgstr ""
+"Calibres innehållsserver (Connect/share → Start Content server). "
+"Användarnamn och lösenord behövs bara om du aktiverat inloggning (Basic, "
+"inte Digest)."
 
 #: src/lib/words.ts
 msgid "camera"
-msgstr ""
+msgstr "kamera"
 
 #: src/Scanner.tsx
 msgid "Camera not available — take a photo of the barcode instead."
-msgstr ""
+msgstr "Kameran är inte tillgänglig. Ta ett foto av streckkoden i stället."
 
 #: src/Server.tsx
 msgid "Can be replaced: everyone signs in again, and two-step sign-in is set up again."
 msgstr ""
+"Kan ersättas. Alla loggar in igen och tvåstegsinloggningen konfigureras på "
+"nytt."
 
 #: src/Household.tsx
 msgid "Can look and ask, but not change anything"
-msgstr ""
+msgstr "Kan titta och fråga, men inte ändra något"
 
 #: src/Settings.tsx
 msgid "Can search and ask, but not add, change or remove anything."
-msgstr ""
+msgstr "Kan söka och fråga, men inte lägga till, ändra eller ta bort något."
 
 #: src/Settings.tsx
 msgid "Can't delete things, mark them gone or merge them."
-msgstr ""
+msgstr "Kan inte ta bort saker, markera dem som försvunna eller slå ihop dem."
 
 #: src/Nav.tsx
 #: src/Tracking.tsx
 msgid "Can't find"
-msgstr ""
+msgstr "Hittar inte"
 
 #: src/ItemMenu.tsx
 #: src/Kits.tsx
 #: src/Tracking.tsx
 msgid "Can't find it"
-msgstr ""
+msgstr "Hittar den inte"
 
 #: src/Offline.tsx
 msgid "Can't reach Ferret"
-msgstr ""
+msgstr "Kan inte nå Ferret"
 
 #: src/Boxes.tsx
 #: src/BulkEdit.tsx
@@ -4922,68 +4936,70 @@ msgstr "Avbryt"
 
 #: src/Security.tsx
 msgid "Cancelled — nothing was added."
-msgstr ""
+msgstr "Avbrutet – inget lades till."
 
 #: src/ImportCsv.tsx
 msgid "cancelled or returned"
-msgstr ""
+msgstr "avbruten eller återlämnad"
 
 #: src/Offline.tsx
 msgid "Captured offline"
-msgstr ""
+msgstr "Registrerad offline"
 
 #: src/lib/words.ts
 msgid "car"
-msgstr ""
+msgstr "bil"
 
 #: src/lib/words.ts
 msgid "car battery"
-msgstr ""
+msgstr "bilbatteri"
 
 #: src/lib/words.ts
 msgid "carbon monoxide alarm"
-msgstr ""
+msgstr "kolmonoxidvarnare"
 
 #: src/CardScan.tsx
 msgid "Card"
-msgstr ""
+msgstr "Kort"
 
 #: src/CardScan.tsx
 msgid "Card look-ups aren't switched on on this server. Its admin can turn them on in Settings → Server."
 msgstr ""
+"Kortuppslagning är inte aktiverad på servern. Administratören kan aktivera "
+"den under Inställningar → Server."
 
 #: src/CardScan.tsx
 msgid "Card name, and number"
-msgstr ""
+msgstr "Kortnamn och nummer"
 
 #: src/Overview.tsx
 msgid "Carry on"
-msgstr ""
+msgstr "Fortsätt"
 
 #: src/Tracking.tsx
 msgid "Carry on the room review"
-msgstr ""
+msgstr "Fortsätt granskningen av rummet"
 
 #: src/PayOff.tsx
 msgid "Cash & coins"
-msgstr ""
+msgstr "Kontanter och mynt"
 
 #: src/Catalog.tsx
 #: src/lib/words.ts
 #: src/Setup.tsx
 #: src/TidyNames.tsx
 msgid "Categories"
-msgstr ""
+msgstr "Kategorier"
 
 #: src/Catalog.tsx
 #: src/Nav.tsx
 #: src/Overview.tsx
 msgid "Categories & tags"
-msgstr ""
+msgstr "Kategorier och etiketter"
 
 #: src/ItemEditor.tsx
 msgid "category"
-msgstr ""
+msgstr "kategori"
 
 #: ../server/src/lib/item-sheet.ts
 #: src/AiFill.tsx
@@ -4999,190 +5015,198 @@ msgstr ""
 #: src/QuickAdd.tsx
 #: src/Suggestions.tsx
 msgid "Category"
-msgstr ""
+msgstr "Kategori"
 
 #: src/RoomScan.tsx
 msgid "Category of thing {number}"
-msgstr ""
+msgstr "Kategori för sak {number}"
 
 #: src/Nav.tsx
 msgid "CDs and records, one after another: Ferret looks each up on MusicBrainz"
-msgstr ""
+msgstr "Cd-skivor och skivor, en i taget. Ferret slår upp varje på MusicBrainz"
 
 #: src/lib/holidays.ts
 msgid "Celebrating family, community and culture, one candle at a time."
-msgstr ""
+msgstr "Fira familj, gemenskap och kultur, ett ljus i taget."
 
 #: src/lib/holidays.ts
 msgid "Celebrating freedom, and the people who never stopped fighting for it."
-msgstr ""
+msgstr "Fira friheten och människorna som aldrig slutade kämpa för den."
 
 #: src/Labels.tsx
 msgid "Center on the page"
-msgstr ""
+msgstr "Centrera på sidan"
 
 #: ../server/src/lib/attention.ts
 msgid "Certificate “{name}” expires soon"
-msgstr ""
+msgstr "Certifikatet ”{name}” löper snart ut"
 
 #: ../server/src/lib/attention.ts
 msgid "Certificate “{name}” has expired"
-msgstr ""
+msgstr "Certifikatet ”{name}” har löpt ut"
 
 #: src/Graded.tsx
 msgid "Certificate number"
-msgstr ""
+msgstr "Certifikatnummer"
 
 #: src/Server.tsx
 msgid "Certificates"
-msgstr ""
+msgstr "Certifikat"
 
 #: src/Energy.tsx
 msgid "Certified as {brand} {model} — the asterisks stand for any letter (a colour or version)."
 msgstr ""
+"Certifierad som {brand} {model} – asteriskerna står för valfri bokstav (färg "
+"eller version)."
 
 #: src/ReceiptLines.tsx
 #: src/Tracking.tsx
 #: src/Webhooks.tsx
 msgid "Change"
-msgstr ""
+msgstr "Ändra"
 
 #: src/Webhooks.tsx
 msgid "Change {name}"
-msgstr ""
+msgstr "Ändra {name}"
 
 #: src/Server.tsx
 msgid "Change key"
-msgstr ""
+msgstr "Ändra nyckel"
 
 #: src/Life.tsx
 msgid "Change the note"
-msgstr ""
+msgstr "Ändra anteckningen"
 
 #: src/Life.tsx
 msgid "Change the note: {note}"
-msgstr ""
+msgstr "Ändra anteckningen: {note}"
 
 #: src/Paperless.tsx
 #: src/ReadingServers.tsx
 #: src/Series.tsx
 msgid "Change…"
-msgstr ""
+msgstr "Ändra…"
 
 #: src/ImportHomeAssistant.tsx
 msgid "Changed in Home Assistant since the last import"
-msgstr ""
+msgstr "Ändrad i Home Assistant sedan den senaste importen"
 
 #: src/Graded.tsx
 #: src/Server.tsx
 msgid "Check"
-msgstr ""
+msgstr "Kontrollera"
 
 #: src/Server.tsx
 msgid "Check again"
-msgstr ""
+msgstr "Kontrollera igen"
 
 #: src/Server.tsx
 msgid "Check and save"
-msgstr ""
+msgstr "Kontrollera och spara"
 
 #: src/ImportCsv.tsx
 msgid "Check before importing — tick anything it got wrong."
-msgstr ""
+msgstr "Kontrollera före importen och markera allt som blev fel."
 
 #: src/StarterTasks.tsx
 msgid "Check caulk around tubs, sinks and windows"
-msgstr ""
+msgstr "Kontrollera fogmassan kring badkar, handfat och fönster"
 
 #: src/ImportCsv.tsx
 msgid "Check columns and rows"
-msgstr ""
+msgstr "Kontrollera kolumner och rader"
 
 #: src/Ebay.tsx
 msgid "Check eBay"
-msgstr ""
+msgstr "Kontrollera eBay"
 
 #: src/StarterTasks.tsx
 msgid "Check fire extinguishers"
-msgstr ""
+msgstr "Kontrollera brandsläckarna"
 
 #: src/Paperless.tsx
 #: src/Server.tsx
 msgid "Check now"
-msgstr ""
+msgstr "Kontrollera nu"
 
 #: src/Kits.tsx
 msgid "Check the kit"
-msgstr ""
+msgstr "Kontrollera uppsättningen"
 
 #: src/CollectibleScan.tsx
 msgid "Check the list, then save them all; nothing is added until you do."
 msgstr ""
+"Kontrollera listan och spara sedan allt. Inget läggs till förrän du gör det."
 
 #: ../server/src/lib/attention.ts
 msgid "Check what AI filled in and read off your photos and receipts"
-msgstr ""
+msgstr "Kontrollera vad AI fyllde i och läste av från dina foton och kvitton"
 
 #: ../server/src/lib/attention.ts
 msgid "Check what AI read off your photos and receipts"
-msgstr ""
+msgstr "Kontrollera vad AI läste av från dina foton och kvitton"
 
 #: src/App.tsx
 msgid "Check your email"
-msgstr ""
+msgstr "Kontrollera din e-post"
 
 #: src/Kits.tsx
 #: src/Tracking.tsx
 msgid "Checked"
-msgstr ""
+msgstr "Kontrollerad"
 
 #: src/lib/last-scanned.ts
 msgid "Checked in a room review {when}"
-msgstr ""
+msgstr "Kontrollerad vid rumsgranskning {when}"
 
 #: src/lib/last-scanned.ts
 msgid "Checked in a room review {when} by {person}"
-msgstr ""
+msgstr "Kontrollerad vid rumsgranskning {when} av {person}"
 
 #: src/lib/last-scanned.ts
 msgid "Checked with its box in a room review {when}"
-msgstr ""
+msgstr "Kontrollerad med sin låda vid rumsgranskning {when}"
 
 #: src/lib/last-scanned.ts
 msgid "Checked with its box in a room review {when} by {person}"
-msgstr ""
+msgstr "Kontrollerad med sin låda vid rumsgranskning {when} av {person}"
 
 #: src/Ebay.tsx
 msgid "Checking eBay…"
-msgstr ""
+msgstr "Kontrollerar eBay…"
 
 #: src/ImportCsv.tsx
 msgid "Checking what's already in Ferret…"
-msgstr ""
+msgstr "Kontrollerar vad som redan finns i Ferret…"
 
 #: src/App.tsx
 msgid "Checking you're not a robot…"
-msgstr ""
+msgstr "Kontrollerar att du inte är en robot…"
 
 #: src/Server.tsx
 msgid "Checks everyone's things against the US Consumer Product Safety Commission's recalls, daily, and says when one matches — on the thing's page and in the bell. To do that, the brands people own are sent to the CPSC (saferproducts.gov), each at most once a week; nothing else is."
 msgstr ""
+"Kontrollerar dagligen allas saker mot återkallelser från USA:s "
+"produktsäkerhetsmyndighet och meddelar vid en träff på sakens sida och i "
+"klockan. För detta skickas de varumärken som folk äger till CPSC "
+"(saferproducts.gov), vart och ett högst en gång i veckan. Inget annat "
+"skickas."
 
 #: src/lib/holidays.ts
 msgid "Cheers to a year of finding things on the first try."
-msgstr ""
+msgstr "Skål för ett år av att hitta saker på första försöket."
 
 #: src/Fields.tsx
 msgid "Choices"
-msgstr ""
+msgstr "Val"
 
 #: src/Fields.tsx
 msgid "Choices, separated by commas"
-msgstr ""
+msgstr "Val, åtskilda med kommatecken"
 
 #: src/ImportCsv.tsx
 msgid "Choose a CSV file"
-msgstr ""
+msgstr "Välj en CSV-fil"
 
 #: src/ImportCsv.tsx
 msgid "Choose a file"
@@ -5190,93 +5214,99 @@ msgstr "Välj en fil"
 
 #: ../server/src/app.ts
 msgid "Choose a new Ferret password"
-msgstr ""
+msgstr "Välj ett nytt Ferret-lösenord"
 
 #: ../server/src/app.ts
 #: src/App.tsx
 msgid "Choose a new password"
-msgstr ""
+msgstr "Välj ett nytt lösenord"
 
 #: src/Labels.tsx
 msgid "Choose a place"
-msgstr ""
+msgstr "Välj en plats"
 
 #: src/RoomScan.tsx
 #: src/Walkthrough.tsx
 msgid "Choose a room"
-msgstr ""
+msgstr "Välj ett rum"
 
 #: src/BulkEdit.tsx
 #: src/Catalog.tsx
 msgid "Choose a tag"
-msgstr ""
+msgstr "Välj en etikett"
 
 #: src/ImportFerret.tsx
 msgid "Choose a ZIP"
-msgstr ""
+msgstr "Välj en ZIP-fil"
 
 #: src/ImportFerret.tsx
 msgid "Choose another ZIP"
-msgstr ""
+msgstr "Välj en annan ZIP-fil"
 
 #: src/Setup.tsx
 msgid "Choose categories"
-msgstr ""
+msgstr "Välj kategorier"
 
 #: src/CardScan.tsx
 #: src/CollectibleScan.tsx
 #: src/PhotoAdd.tsx
 #: src/RoomScan.tsx
 msgid "Choose photos"
-msgstr ""
+msgstr "Välj foton"
 
 #: src/ImportHomeAssistant.tsx
 msgid "Choose rooms and things"
-msgstr ""
+msgstr "Välj rum och saker"
 
 #: src/Server.tsx
 msgid "Choose the certificate's file"
-msgstr ""
+msgstr "Välj certifikatets fil"
 
 #: src/ImportCsv.tsx
 msgid "Choose the column with each thing's name."
-msgstr ""
+msgstr "Välj kolumnen med varje saks namn."
 
 #: src/ImportFerret.tsx
 msgid "Choose the ZIP from a thing's Print or export. Ferret checks its signature first and shows you what's in it; nothing is added until you say so. It comes in as a new thing, with its photos, documents, warranties, maintenance and repairs — and its history and loans, if you like."
 msgstr ""
+"Välj ZIP-filen från en saks Skriv ut eller exportera. Ferret kontrollerar "
+"först signaturen och visar vad den innehåller. Inget läggs till förrän du "
+"godkänner det. Den läggs till som en ny sak med foton, dokument, garantier, "
+"underhåll och reparationer, samt historik och lån om du vill."
 
 #: src/Labels.tsx
 msgid "Choose what it's on first"
-msgstr ""
+msgstr "Välj först vad det sitter på"
 
 #: src/Overview.tsx
 msgid "Choose what's on your dashboard and in what order. Only you see it this way."
 msgstr ""
+"Välj vad som visas på instrumentpanelen och i vilken ordning. Bara du ser "
+"den så här."
 
 #: src/Overview.tsx
 msgid "Choose where each section goes"
-msgstr ""
+msgstr "Välj var varje avsnitt ska placeras"
 
 #: src/ShareIn.tsx
 msgid "Choose which thing first"
-msgstr ""
+msgstr "Välj vilken sak först"
 
 #: src/Labels.tsx
 msgid "Choose your label printer, and its paper: {paper}"
-msgstr ""
+msgstr "Välj etikettskrivare och dess papper: {paper}"
 
 #: src/Install.tsx
 msgid "Chrome's"
-msgstr ""
+msgstr "Chromes"
 
 #: src/Places.tsx
 msgid "City"
-msgstr ""
+msgstr "Stad"
 
 #: src/AttentionBell.tsx
 msgid "Claim"
-msgstr ""
+msgstr "Anspråk"
 
 #: src/Life.tsx
 msgid "Claim closed"
