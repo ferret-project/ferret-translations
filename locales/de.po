@@ -293,6 +293,11 @@ msgstr ""
 msgid "(not in this plan)"
 msgstr ""
 
+#. placeholder {0}: count(id)
+#: src/Guest.tsx
+msgid "{0, plural, =0 {Empty} one {# thing inside} other {# things inside}}"
+msgstr ""
+
 #. placeholder {0}: matches.length
 #: src/DocumentViewer.tsx
 msgid "{0, plural, one {“{find}” on page {page}} other {“{find}” on # pages}}"
@@ -418,7 +423,7 @@ msgstr ""
 msgid "{0, plural, one {# file} other {# files}}"
 msgstr ""
 
-#. placeholder {0}: found.length
+#. placeholder {0}: found.length + foundPlaces.length
 #: src/Guest.tsx
 msgid "{0, plural, one {# found} other {# found}}"
 msgstr ""
@@ -661,6 +666,13 @@ msgstr ""
 #. placeholder {0}: sheets.length
 #: src/Labels.tsx
 msgid "{0, plural, one {# sheet} other {# sheets}}"
+msgstr ""
+
+#. placeholder {0}: sure.length
+#: src/Bambuddy.tsx
+msgid ""
+"{0, plural, one {# spool matches one of your things.} other {# spools each "
+"match one of your things.}}"
 msgstr ""
 
 #. placeholder {0}: k.toGet
@@ -1696,6 +1708,10 @@ msgstr ""
 msgid "{left} → {after} left"
 msgstr ""
 
+#: src/Bambuddy.tsx
+msgid "{left} g left of {full} g"
+msgstr ""
+
 #: ../server/src/lib/item-sheet.ts
 msgid "{left} left"
 msgstr ""
@@ -1893,6 +1909,10 @@ msgstr ""
 
 #: ../server/src/lib/alerts.ts
 msgid "{name} went to Past things"
+msgstr ""
+
+#: src/Bambuddy.tsx
+msgid "{name}, from its camera"
 msgstr ""
 
 #: src/ScanSession.tsx
@@ -2227,6 +2247,11 @@ msgstr ""
 
 #: src/Everything.tsx
 msgid "{total, plural, one {# thing} other {# things}}"
+msgstr ""
+
+#. placeholder {0}: d.spools.length
+#: src/Bambuddy.tsx
+msgid "{total} g on {0, plural, one {# spool} other {# spools}}"
 msgstr ""
 
 #: src/Places.tsx
@@ -2665,6 +2690,10 @@ msgstr ""
 
 #: src/Labels.tsx
 msgid "30336 — 1″ × 2⅛″ (multi-purpose)"
+msgstr ""
+
+#: src/AttentionBell.tsx src/Bambuddy.tsx src/Nav.tsx
+msgid "3D printers"
 msgstr ""
 
 #: src/Labels.tsx
@@ -3133,12 +3162,20 @@ msgstr ""
 msgid "About {cost} a year in fuel"
 msgstr ""
 
+#: src/Bambuddy.tsx
+msgid "About {hours} h {rest} min left"
+msgstr ""
+
 #: src/Overview.tsx
 msgid "About {name}"
 msgstr ""
 
 #: src/CollectibleScan.tsx
 msgid "About {price}"
+msgstr ""
+
+#: src/Bambuddy.tsx
+msgid "About {rest} min left"
 msgstr ""
 
 #: ../server/src/lib/item-sheet.ts
@@ -3554,6 +3591,10 @@ msgstr ""
 msgid "Add to Calendar"
 msgstr ""
 
+#: src/Bambuddy.tsx
+msgid "Add to Ferret"
+msgstr ""
+
 #: src/Install.tsx
 msgid "Add to Home Screen"
 msgstr ""
@@ -3679,6 +3720,10 @@ msgid "Added from a receipt"
 msgstr ""
 
 #: src/lib/origin.ts
+msgid "Added from Bambuddy"
+msgstr ""
+
+#: src/lib/origin.ts
 msgid "Added from Paperless"
 msgstr ""
 
@@ -3732,12 +3777,17 @@ msgstr ""
 msgid "Adding…"
 msgstr ""
 
-#: src/Paperless.tsx src/Providers.tsx src/ReadingServers.tsx src/Webhooks.tsx
+#: src/Bambuddy.tsx src/Paperless.tsx src/Providers.tsx src/ReadingServers.tsx
+#: src/Webhooks.tsx
 msgid "Address"
 msgstr ""
 
 #: src/FromWeb.tsx
 msgid "Address of a photo or PDF"
+msgstr ""
+
+#: src/Bambuddy.tsx
+msgid "Address you open it at (optional)"
 msgstr ""
 
 #: src/Server.tsx
@@ -3874,6 +3924,10 @@ msgstr ""
 msgid "All of one thing"
 msgstr ""
 
+#: src/Bambuddy.tsx
+msgid "All printers and spools"
+msgstr ""
+
 #: src/Report.tsx
 msgid "All properties"
 msgstr ""
@@ -3982,7 +4036,7 @@ msgid ""
 "download later brings in only the new orders."
 msgstr ""
 
-#: src/Paperless.tsx
+#: src/Bambuddy.tsx src/Paperless.tsx
 msgid ""
 "An address on the internet: only whoever runs this Ferret can connect it to "
 "one on its own network."
@@ -4180,7 +4234,7 @@ msgstr ""
 msgid "Anywhere"
 msgstr ""
 
-#: src/ReadingServers.tsx src/Settings.tsx
+#: src/Bambuddy.tsx src/ReadingServers.tsx src/Settings.tsx
 msgid "API key"
 msgstr ""
 
@@ -4519,6 +4573,22 @@ msgstr ""
 msgid "Backups have stopped"
 msgstr ""
 
+#: src/Bambuddy.tsx
+msgid "Bambuddy"
+msgstr ""
+
+#: src/Bambuddy.tsx
+msgid "Bambuddy couldn't say what it's doing just now."
+msgstr ""
+
+#: src/Bambuddy.tsx
+msgid "Bambuddy has no spools yet."
+msgstr ""
+
+#: src/Bambuddy.tsx
+msgid "Bambuddy's address"
+msgstr ""
+
 #: ../server/src/lib/item-sheet.ts src/AiFill.tsx src/Duplicates.tsx
 #: src/ItemEditor.tsx src/lib/last-scanned.ts src/lib/words.ts
 #: src/Suggestions.tsx src/Walkthrough.tsx
@@ -4685,6 +4755,10 @@ msgstr ""
 
 #: src/Labels.tsx
 msgid "Box name"
+msgstr ""
+
+#: src/Guest.tsx
+msgid "Boxes"
 msgstr ""
 
 #: src/Setup.tsx
@@ -4857,15 +4931,19 @@ msgstr ""
 msgid "Can't reach Ferret"
 msgstr ""
 
-#: src/Boxes.tsx src/BulkEdit.tsx src/Cards.tsx src/Catalog.tsx src/Claims.tsx
-#: src/Collections.tsx src/Connect.tsx src/DataExport.tsx src/DeleteForGood.tsx
-#: src/Duplicates.tsx src/FromWeb.tsx src/Gone.tsx src/Graded.tsx
-#: src/GuestLinks.tsx src/Household.tsx src/ImportFerret.tsx src/Inbox.tsx
-#: src/ItemEditor.tsx src/Kits.tsx src/Life.tsx src/Loans.tsx
-#: src/Maintenance.tsx src/NewHousehold.tsx src/Notifications.tsx
-#: src/Overview.tsx src/Pairing.tsx src/Paperless.tsx src/Parts.tsx
-#: src/PayOff.tsx src/PhotoCrop.tsx src/Places.tsx src/Prompts.tsx
-#: src/Providers.tsx src/Reading.tsx src/ReadingServers.tsx
+#: src/Bambuddy.tsx
+msgid "Can't tell"
+msgstr ""
+
+#: src/Bambuddy.tsx src/Boxes.tsx src/BulkEdit.tsx src/Cards.tsx
+#: src/Catalog.tsx src/Claims.tsx src/Collections.tsx src/Connect.tsx
+#: src/DataExport.tsx src/DeleteForGood.tsx src/Duplicates.tsx src/FromWeb.tsx
+#: src/Gone.tsx src/Graded.tsx src/GuestLinks.tsx src/Household.tsx
+#: src/ImportFerret.tsx src/Inbox.tsx src/ItemEditor.tsx src/Kits.tsx
+#: src/Life.tsx src/Loans.tsx src/Maintenance.tsx src/NewHousehold.tsx
+#: src/Notifications.tsx src/Overview.tsx src/Pairing.tsx src/Paperless.tsx
+#: src/Parts.tsx src/PayOff.tsx src/PhotoCrop.tsx src/Places.tsx
+#: src/Prompts.tsx src/Providers.tsx src/Reading.tsx src/ReadingServers.tsx
 #: src/ReceiptLines.tsx src/Repairs.tsx src/Security.tsx src/Series.tsx
 #: src/Server.tsx src/Settings.tsx src/Shares.tsx src/StarterTasks.tsx
 #: src/Templates.tsx src/Tracking.tsx src/Usage.tsx src/Warranties.tsx
@@ -5004,7 +5082,7 @@ msgstr ""
 msgid "Change the note: {note}"
 msgstr ""
 
-#: src/Paperless.tsx src/ReadingServers.tsx src/Series.tsx
+#: src/Bambuddy.tsx src/Paperless.tsx src/ReadingServers.tsx src/Series.tsx
 msgid "Change…"
 msgstr ""
 
@@ -5044,7 +5122,7 @@ msgstr ""
 msgid "Check fire extinguishers"
 msgstr ""
 
-#: src/Paperless.tsx src/Server.tsx
+#: src/Bambuddy.tsx src/Paperless.tsx src/Server.tsx
 msgid "Check now"
 msgstr ""
 
@@ -5146,6 +5224,10 @@ msgstr ""
 
 #: src/BulkEdit.tsx src/Catalog.tsx
 msgid "Choose a tag"
+msgstr ""
+
+#: src/Bambuddy.tsx
+msgid "Choose a thing…"
 msgstr ""
 
 #: src/ImportFerret.tsx
@@ -5474,7 +5556,8 @@ msgstr ""
 msgid "Confirm your email for Ferret"
 msgstr ""
 
-#: src/ImportHomeAssistant.tsx src/Paperless.tsx src/ReadingServers.tsx
+#: src/Bambuddy.tsx src/ImportHomeAssistant.tsx src/Paperless.tsx
+#: src/ReadingServers.tsx
 msgid "Connect"
 msgstr ""
 
@@ -5502,13 +5585,19 @@ msgstr ""
 msgid "Connect your account…"
 msgstr ""
 
+#: src/Bambuddy.tsx
+msgid ""
+"Connect your Bambuddy to see your printers and the filament left on each "
+"spool."
+msgstr ""
+
 #: src/Paperless.tsx
 msgid ""
 "Connect your Paperless-ngx and tag receipts and manuals there for Ferret: "
 "each one comes here, to add as a new thing or put on one you have."
 msgstr ""
 
-#: src/Paperless.tsx src/ReadingServers.tsx
+#: src/Bambuddy.tsx src/Paperless.tsx src/ReadingServers.tsx
 msgid "Connect…"
 msgstr ""
 
@@ -6013,7 +6102,7 @@ msgstr ""
 msgid "Didn't catch that — try again"
 msgstr ""
 
-#: src/Reading.tsx
+#: src/Bambuddy.tsx src/Reading.tsx
 msgid "Didn't finish"
 msgstr ""
 
@@ -6039,7 +6128,8 @@ msgid ""
 "need the account's seller settings saved once."
 msgstr ""
 
-#: src/Paperless.tsx src/ReadingServers.tsx src/Server.tsx src/Settings.tsx
+#: src/Bambuddy.tsx src/Paperless.tsx src/ReadingServers.tsx src/Server.tsx
+#: src/Settings.tsx
 msgid "Disconnect"
 msgstr ""
 
@@ -6059,7 +6149,11 @@ msgstr ""
 msgid "Disconnect? Its titles go from your books; your reading stays."
 msgstr ""
 
-#: src/Paperless.tsx src/ReadingServers.tsx
+#: src/Bambuddy.tsx
+msgid "Disconnect? Your things stay; which spool is which is forgotten."
+msgstr ""
+
+#: src/Bambuddy.tsx src/Paperless.tsx src/ReadingServers.tsx
 msgid "Disconnect…"
 msgstr ""
 
@@ -6144,6 +6238,10 @@ msgstr ""
 
 #: src/Loans.tsx
 msgid "Don't"
+msgstr ""
+
+#: src/Bambuddy.tsx
+msgid "Don't ask"
 msgstr ""
 
 #: src/PayOff.tsx
@@ -6878,6 +6976,12 @@ msgstr ""
 msgid "Every printed copy of this code stops working, and you print a new one."
 msgstr ""
 
+#: src/GuestLinks.tsx
+msgid ""
+"Every printed copy of this code stops working, and you print a new one. "
+"Labels keep opening for guests until you switch that off."
+msgstr ""
+
 #: src/PayOff.tsx
 msgid "Every property"
 msgstr ""
@@ -7337,6 +7441,14 @@ msgstr ""
 msgid "Field type"
 msgstr ""
 
+#: src/Bambuddy.tsx
+msgid "Filament"
+msgstr ""
+
+#: src/Bambuddy.tsx
+msgid "Filament left"
+msgstr ""
+
 #: src/DocumentViewer.tsx
 msgid "File"
 msgstr ""
@@ -7513,7 +7625,7 @@ msgstr ""
 msgid "Finish the review"
 msgstr ""
 
-#: src/Reading.tsx
+#: src/Bambuddy.tsx src/Reading.tsx
 msgid "Finished"
 msgstr ""
 
@@ -7641,6 +7753,10 @@ msgstr ""
 
 #: src/Places.tsx
 msgid "for insurance"
+msgstr ""
+
+#: src/Bambuddy.tsx
+msgid "For links to Bambuddy, when that isn't the address above."
 msgstr ""
 
 #: src/Usage.tsx
@@ -7814,6 +7930,10 @@ msgstr ""
 msgid "From a visit to coming back"
 msgstr ""
 
+#: src/lib/origin.ts
+msgid "from Bambuddy"
+msgstr ""
+
 #: src/DeviceSupport.tsx
 msgid "From endoflife.date — check it's the right model before saying yes."
 msgstr ""
@@ -7950,6 +8070,10 @@ msgstr ""
 msgid ""
 "Get the same daily reminder in ntfy, Pushover, Telegram, email and <0>100+ "
 "other apps</0>. Just for you."
+msgstr ""
+
+#: src/Bambuddy.tsx
+msgid "Getting ready"
 msgstr ""
 
 #: src/Setup.tsx
@@ -8597,6 +8721,10 @@ msgstr ""
 msgid "Icon"
 msgstr ""
 
+#: src/Bambuddy.tsx
+msgid "Idle"
+msgstr ""
+
 #: src/App.tsx
 msgid ""
 "If an account uses that email, a link to choose a new password is on its "
@@ -8786,6 +8914,10 @@ msgstr ""
 msgid "In {name}"
 msgstr ""
 
+#: src/Bambuddy.tsx
+msgid "In {printer}"
+msgstr ""
+
 #: src/ItemEditor.tsx
 msgid "In a box"
 msgstr ""
@@ -8798,6 +8930,11 @@ msgstr ""
 
 #: src/Graded.tsx
 msgid "In a slab? Its certificate number gives the grade and how rare it is."
+msgstr ""
+
+#: src/Bambuddy.tsx
+msgid ""
+"In Bambuddy: Settings → API keys. A key that can only read status is enough."
 msgstr ""
 
 #: src/Settings.tsx
@@ -9215,6 +9352,10 @@ msgstr ""
 msgid "It works until {until}, and only for {email}."
 msgstr ""
 
+#: src/Bambuddy.tsx
+msgid "It's {name}"
+msgstr ""
+
 #: src/Loans.tsx
 msgid ""
 "It's {person}'s, so it isn't counted in your totals or the insurance report. "
@@ -9247,6 +9388,10 @@ msgstr ""
 
 #: src/Loans.tsx
 msgid "It's back"
+msgstr ""
+
+#: src/Bambuddy.tsx
+msgid "It's from {name}"
 msgstr ""
 
 #: src/Tracking.tsx
@@ -9422,12 +9567,12 @@ msgstr ""
 msgid "Just open it"
 msgstr ""
 
-#: src/Boxes.tsx src/Collections.tsx src/Deleted.tsx src/Duplicates.tsx
-#: src/Household.tsx src/Import.tsx src/ItemEditor.tsx src/Maintenance.tsx
-#: src/Notifications.tsx src/Pairing.tsx src/Paperless.tsx src/Places.tsx
-#: src/Reading.tsx src/ReadingServers.tsx src/RoomScan.tsx src/Series.tsx
-#: src/Settings.tsx src/Shares.tsx src/Stock.tsx src/Templates.tsx
-#: src/Videos.tsx src/Walkthrough.tsx src/Webhooks.tsx
+#: src/Bambuddy.tsx src/Boxes.tsx src/Collections.tsx src/Deleted.tsx
+#: src/Duplicates.tsx src/Household.tsx src/Import.tsx src/ItemEditor.tsx
+#: src/Maintenance.tsx src/Notifications.tsx src/Pairing.tsx src/Paperless.tsx
+#: src/Places.tsx src/Reading.tsx src/ReadingServers.tsx src/RoomScan.tsx
+#: src/Series.tsx src/Settings.tsx src/Shares.tsx src/Stock.tsx
+#: src/Templates.tsx src/Videos.tsx src/Walkthrough.tsx src/Webhooks.tsx
 msgid "Keep"
 msgstr ""
 
@@ -9577,6 +9722,10 @@ msgstr ""
 msgid "Labels down"
 msgstr ""
 
+#: src/GuestLinks.tsx
+msgid "Labels open for guests too"
+msgstr ""
+
 #: src/lib/holidays.ts
 msgid "Land of the free, home of the well-organized."
 msgstr ""
@@ -9625,7 +9774,7 @@ msgstr ""
 msgid "Last changed"
 msgstr ""
 
-#: src/Paperless.tsx
+#: src/Bambuddy.tsx src/Paperless.tsx
 msgid "Last checked"
 msgstr ""
 
@@ -9681,6 +9830,12 @@ msgstr ""
 msgid "lawn mower"
 msgstr ""
 
+#. placeholder {0}: s.layer
+#. placeholder {1}: s.layers
+#: src/Bambuddy.tsx
+msgid "Layer {0} of {1}"
+msgstr ""
+
 #: src/Household.tsx
 msgid "Leave"
 msgstr ""
@@ -9693,7 +9848,7 @@ msgstr ""
 msgid "Leave blank to keep it"
 msgstr ""
 
-#: src/Paperless.tsx
+#: src/Bambuddy.tsx src/Paperless.tsx
 msgid "Leave empty to keep the one saved"
 msgstr ""
 
@@ -9860,7 +10015,7 @@ msgstr ""
 msgid "Line {line}: {name}"
 msgstr ""
 
-#: src/Household.tsx
+#: src/Bambuddy.tsx src/Household.tsx
 msgid "Link"
 msgstr ""
 
@@ -9878,6 +10033,14 @@ msgstr ""
 
 #: src/Boxes.tsx src/ItemPage.tsx
 msgid "Link copied"
+msgstr ""
+
+#: src/Bambuddy.tsx
+msgid "Link it after all"
+msgstr ""
+
+#: src/Bambuddy.tsx
+msgid "Link them"
 msgstr ""
 
 #: src/Paperless.tsx
@@ -9920,6 +10083,10 @@ msgstr ""
 
 #: src/Nav.tsx
 msgid "Lists"
+msgstr ""
+
+#: src/Bambuddy.tsx
+msgid "Live video"
 msgstr ""
 
 #: src/DeleteForGood.tsx src/PlanUsage.tsx
@@ -10646,6 +10813,10 @@ msgstr ""
 msgid "New password"
 msgstr ""
 
+#: src/Bambuddy.tsx
+msgid "New picture"
+msgstr ""
+
 #: src/ImportHomeAssistant.tsx
 msgid "New place: {where} › {newPath}"
 msgstr ""
@@ -11254,6 +11425,10 @@ msgstr ""
 msgid "Not in your lists or totals any more."
 msgstr ""
 
+#: src/Bambuddy.tsx
+msgid "Not linked to a thing yet."
+msgstr ""
+
 #: src/PayOff.tsx
 msgid "Not mine"
 msgstr ""
@@ -11340,7 +11515,7 @@ msgstr ""
 msgid "Not worth keeping"
 msgstr ""
 
-#: src/Paperless.tsx
+#: src/Bambuddy.tsx src/Paperless.tsx
 msgid "Not yet"
 msgstr ""
 
@@ -11714,6 +11889,10 @@ msgstr ""
 msgid "Off"
 msgstr ""
 
+#: src/Bambuddy.tsx
+msgid "Off or not connected"
+msgstr ""
+
 #: src/GuestLinks.tsx
 msgid ""
 "Off, the code stops working until you turn it on again. No need to print a "
@@ -12050,8 +12229,16 @@ msgstr ""
 msgid "Open {title} on YouTube"
 msgstr ""
 
+#: src/Bambuddy.tsx
+msgid "Open 3D printers"
+msgstr ""
+
 #: src/Labels.tsx
 msgid "Open a box or place to print its label."
+msgstr ""
+
+#: src/Bambuddy.tsx
+msgid "Open Bambuddy"
 msgstr ""
 
 #: ../server/src/lib/digest.ts
@@ -12092,6 +12279,10 @@ msgstr ""
 
 #: src/Videos.tsx
 msgid "Open on YouTube"
+msgstr ""
+
+#: src/Bambuddy.tsx
+msgid "Open Settings"
 msgstr ""
 
 #: src/ReadingServers.tsx
@@ -12455,7 +12646,7 @@ msgstr ""
 msgid "Pause"
 msgstr ""
 
-#: src/Webhooks.tsx
+#: src/Bambuddy.tsx src/Webhooks.tsx
 msgid "Paused"
 msgstr ""
 
@@ -12705,8 +12896,8 @@ msgstr ""
 msgid "Place"
 msgstr ""
 
-#: src/Browse.tsx src/Nav.tsx src/Overview.tsx src/Places.tsx src/Setup.tsx
-#: src/TabBar.tsx src/TidyNames.tsx
+#: src/Browse.tsx src/Guest.tsx src/Nav.tsx src/Overview.tsx src/Places.tsx
+#: src/Setup.tsx src/TabBar.tsx src/TidyNames.tsx
 msgid "Places"
 msgstr ""
 
@@ -12889,8 +13080,16 @@ msgstr ""
 msgid "Print or save as PDF"
 msgstr ""
 
+#: src/Bambuddy.tsx
+msgid "Print progress"
+msgstr ""
+
 #: src/Setup.tsx
 msgid "Print QR labels"
+msgstr ""
+
+#: src/Bambuddy.tsx
+msgid "Print still on the plate"
 msgstr ""
 
 #: src/GuestLinks.tsx
@@ -12903,6 +13102,10 @@ msgstr ""
 
 #: src/lib/words.ts
 msgid "printer"
+msgstr ""
+
+#: src/Bambuddy.tsx
+msgid "Printing"
 msgstr ""
 
 #: src/Labels.tsx
@@ -13979,12 +14182,12 @@ msgstr ""
 msgid "Same engine as the VIN"
 msgstr ""
 
-#: src/Automations.tsx src/BulkEdit.tsx src/Catalog.tsx src/Claims.tsx
-#: src/Collections.tsx src/GuestLinks.tsx src/Household.tsx src/ItemEditor.tsx
-#: src/Life.tsx src/Loans.tsx src/Maintenance.tsx src/Overview.tsx
-#: src/Paperless.tsx src/PayOff.tsx src/Places.tsx src/Prompts.tsx
-#: src/Providers.tsx src/Reading.tsx src/ReadingServers.tsx src/Repairs.tsx
-#: src/Stock.tsx src/Templates.tsx src/Webhooks.tsx
+#: src/Automations.tsx src/Bambuddy.tsx src/BulkEdit.tsx src/Catalog.tsx
+#: src/Claims.tsx src/Collections.tsx src/GuestLinks.tsx src/Household.tsx
+#: src/ItemEditor.tsx src/Life.tsx src/Loans.tsx src/Maintenance.tsx
+#: src/Overview.tsx src/Paperless.tsx src/PayOff.tsx src/Places.tsx
+#: src/Prompts.tsx src/Providers.tsx src/Reading.tsx src/ReadingServers.tsx
+#: src/Repairs.tsx src/Stock.tsx src/Templates.tsx src/Webhooks.tsx
 msgid "Save"
 msgstr ""
 
@@ -14238,6 +14441,10 @@ msgstr ""
 msgid "Search everything for “{q}”"
 msgstr ""
 
+#: src/Guest.tsx
+msgid "Search everything in {name}"
+msgstr ""
+
 #: src/App.tsx
 msgid "Search everywhere"
 msgstr ""
@@ -14364,6 +14571,12 @@ msgstr ""
 
 #: src/Ebay.tsx
 msgid "See what others are asking for it on eBay."
+msgstr ""
+
+#: src/Bambuddy.tsx
+msgid ""
+"See what your 3D printers are doing and how much filament is left on each "
+"spool. Ferret only reads Bambuddy."
 msgstr ""
 
 #: src/ImportHomeAssistant.tsx
@@ -14715,6 +14928,10 @@ msgstr ""
 msgid "Show secret"
 msgstr ""
 
+#: src/Bambuddy.tsx
+msgid "Show the camera"
+msgstr ""
+
 #: src/Nav.tsx
 msgid "Show the menu's names"
 msgstr ""
@@ -14780,7 +14997,7 @@ msgstr ""
 msgid "Shut off and drain outdoor faucets"
 msgstr ""
 
-#: src/App.tsx
+#: src/App.tsx src/Guest.tsx
 msgid "Sign in"
 msgstr ""
 
@@ -15081,6 +15298,12 @@ msgstr ""
 
 #: src/Automations.tsx
 msgid "Someone unpacks a kit"
+msgstr ""
+
+#: src/GuestLinks.tsx
+msgid ""
+"Someone who isn't signed in and scans a QR label here sees what that label "
+"is on and what's inside it, not the rest. For you, labels work as always."
 msgstr ""
 
 #: src/Loans.tsx
@@ -15749,7 +15972,7 @@ msgstr ""
 msgid "The 6-digit code from your authenticator app"
 msgstr ""
 
-#: src/Paperless.tsx
+#: src/Bambuddy.tsx src/Paperless.tsx
 msgid "The address Ferret's server reaches it at — on your network is fine."
 msgstr ""
 
@@ -15771,6 +15994,10 @@ msgstr ""
 
 #: src/Install.tsx
 msgid "The browser's"
+msgstr ""
+
+#: src/Bambuddy.tsx
+msgid "The camera didn't answer. It may be off or busy; try again in a moment."
 msgstr ""
 
 #: src/Cards.tsx
@@ -16141,7 +16368,12 @@ msgid ""
 "joins the kit."
 msgstr ""
 
-#: src/Demo.tsx src/Overview.tsx src/PlanUsage.tsx src/TidyNames.tsx
+#: src/Bambuddy.tsx
+msgid "Thing"
+msgstr ""
+
+#: src/Demo.tsx src/Guest.tsx src/Overview.tsx src/PlanUsage.tsx
+#: src/TidyNames.tsx
 msgid "Things"
 msgstr ""
 
@@ -16836,6 +17068,10 @@ msgstr ""
 
 #: src/lib/device.ts
 msgid "Unknown network"
+msgstr ""
+
+#: src/Bambuddy.tsx
+msgid "Unlink"
 msgstr ""
 
 #: src/Settings.tsx
@@ -17743,6 +17979,10 @@ msgstr ""
 msgid "Where visits came from"
 msgstr ""
 
+#: src/Guest.tsx
+msgid "Where you are"
+msgstr ""
+
 #: src/Offline.tsx
 msgid "Where you are (optional)"
 msgstr ""
@@ -17800,6 +18040,10 @@ msgstr ""
 
 #: src/RoomScan.tsx src/Walkthrough.tsx
 msgid "Which room?"
+msgstr ""
+
+#: src/Bambuddy.tsx
+msgid "Which thing is {name}?"
 msgstr ""
 
 #: src/App.tsx
