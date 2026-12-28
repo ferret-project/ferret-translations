@@ -445,6 +445,13 @@ msgstr "{0, plural, one {# hozzáadandó fájl} other {# hozzáadandó fájl}}"
 msgid "{0, plural, one {# file} other {# files}}"
 msgstr "{0, plural, one {# fájl} other {# fájl}}"
 
+#. placeholder {0}: found.length
+#: src/Guest.tsx
+#, fuzzy
+#| msgid "{0, plural, one {# owned} other {# owned}}"
+msgid "{0, plural, one {# found} other {# found}}"
+msgstr "{0, plural, one {# meglévő darab} other {# meglévő darab}}"
+
 #. placeholder {0}: sorted.categorised
 #: src/ImportCsv.tsx
 msgid ""
@@ -766,6 +773,13 @@ msgstr ""
 "beszámításához add meg az élettartamot a tárgynál vagy a kategóriájánál.} "
 "other {# tárgy várható élettartamát nem ismeri a Ferret. A beszámításukhoz "
 "add meg az élettartamot a tárgyaknál vagy a kategóriájuknál.}}"
+
+#. placeholder {0}: v.things.length
+#: src/Guest.tsx
+#, fuzzy
+#| msgid "{0, plural, one {# thing} other {# things}}"
+msgid "{0, plural, one {# thing here} other {# things here}}"
+msgstr "{0, plural, one {# tárgy} other {# tárgy}}"
 
 #. placeholder {0}: it.contents
 #: src/Tracking.tsx
@@ -1118,7 +1132,7 @@ msgid "{0, plural, one {On # item.} other {On # items.}}"
 msgstr "{0, plural, one {# tárgy} other {# tárgy}}"
 
 #. placeholder {0}: l.views
-#: src/Shares.tsx
+#: src/GuestLinks.tsx src/Shares.tsx
 msgid "{0, plural, one {opened # time} other {opened # times}}"
 msgstr ""
 "{0, plural, one {# alkalommal megnyitva} other {# alkalommal megnyitva}}"
@@ -3314,6 +3328,13 @@ msgstr ""
 msgid "A property — or several: a cabin, a storage unit."
 msgstr "Egy vagy több ingatlan: nyaraló, bérelt tároló."
 
+#: src/GuestLinks.tsx
+msgid ""
+"A QR code for a cabinet, a box or a room: a guest scans it and sees what's "
+"in there, without an account. They see names, photos and where things are, "
+"nothing else."
+msgstr ""
+
 #: src/Server.tsx
 msgid ""
 "A question reads up to about {reads} characters of your things and documents "
@@ -4764,6 +4785,10 @@ msgstr ""
 "Authenticator, Authy…) származó kódot is kérünk. Így egy kiszivárgott jelszó "
 "önmagában nem elég."
 
+#: src/Guest.tsx
+msgid "Ask whoever put it up."
+msgstr ""
+
 #: src/SuggestedMaintenance.tsx
 msgid "Asked — new suggestions appear here"
 msgstr "Kérés elküldve – az új javaslatok itt jelennek meg"
@@ -5382,15 +5407,16 @@ msgstr "A Ferret nem érhető el"
 #: src/Boxes.tsx src/BulkEdit.tsx src/Cards.tsx src/Catalog.tsx src/Claims.tsx
 #: src/Collections.tsx src/Connect.tsx src/DataExport.tsx src/DeleteForGood.tsx
 #: src/Duplicates.tsx src/FromWeb.tsx src/Gone.tsx src/Graded.tsx
-#: src/Household.tsx src/ImportFerret.tsx src/Inbox.tsx src/ItemEditor.tsx
-#: src/Kits.tsx src/Life.tsx src/Loans.tsx src/Maintenance.tsx
-#: src/NewHousehold.tsx src/Notifications.tsx src/Overview.tsx src/Pairing.tsx
-#: src/Paperless.tsx src/Parts.tsx src/PayOff.tsx src/PhotoCrop.tsx
-#: src/Places.tsx src/Prompts.tsx src/Providers.tsx src/Reading.tsx
-#: src/ReadingServers.tsx src/ReceiptLines.tsx src/Repairs.tsx src/Security.tsx
-#: src/Series.tsx src/Server.tsx src/Settings.tsx src/Shares.tsx
-#: src/StarterTasks.tsx src/Templates.tsx src/Tracking.tsx src/Usage.tsx
-#: src/Warranties.tsx src/Webhooks.tsx
+#: src/GuestLinks.tsx src/Household.tsx src/ImportFerret.tsx src/Inbox.tsx
+#: src/ItemEditor.tsx src/Kits.tsx src/Life.tsx src/Loans.tsx
+#: src/Maintenance.tsx src/NewHousehold.tsx src/Notifications.tsx
+#: src/Overview.tsx src/Pairing.tsx src/Paperless.tsx src/Parts.tsx
+#: src/PayOff.tsx src/PhotoCrop.tsx src/Places.tsx src/Prompts.tsx
+#: src/Providers.tsx src/Reading.tsx src/ReadingServers.tsx
+#: src/ReceiptLines.tsx src/Repairs.tsx src/Security.tsx src/Series.tsx
+#: src/Server.tsx src/Settings.tsx src/Shares.tsx src/StarterTasks.tsx
+#: src/Templates.tsx src/Tracking.tsx src/Usage.tsx src/Warranties.tsx
+#: src/Webhooks.tsx
 msgid "Cancel"
 msgstr "Mégse"
 
@@ -6092,8 +6118,8 @@ msgstr "Kontextusméret"
 msgid "Continue"
 msgstr "Folytatás"
 
-#: src/Listing.tsx src/Pairing.tsx src/Security.tsx src/Server.tsx
-#: src/Shares.tsx src/Shopping.tsx src/SigningKey.tsx
+#: src/GuestLinks.tsx src/Listing.tsx src/Pairing.tsx src/Security.tsx
+#: src/Server.tsx src/Shares.tsx src/Shopping.tsx src/SigningKey.tsx
 msgid "Copied"
 msgstr "Másolva"
 
@@ -6137,7 +6163,7 @@ msgstr ""
 "Másold ki most. A Ferret csak az ujjlenyomatát tárolja, ezért többé nem "
 "tudja megmutatni."
 
-#: src/ItemPage.tsx src/Shares.tsx
+#: src/GuestLinks.tsx src/ItemPage.tsx src/Shares.tsx
 msgid "Copy link"
 msgstr "Hivatkozás másolása"
 
@@ -7044,6 +7070,12 @@ msgstr "pl. a garázsból – rendőrségi jegyzőkönyv 26-1234"
 msgid "e.g. Garage"
 msgstr "pl. Garázs"
 
+#: src/GuestLinks.tsx
+#, fuzzy
+#| msgid "e.g. Garage"
+msgid "e.g. Garage cabinet"
+msgstr "pl. Garázs"
+
 #: src/Places.tsx
 msgid "e.g. Highland House"
 msgstr "pl. Felvidéki Ház"
@@ -7516,6 +7548,14 @@ msgstr ""
 "adatbázist és az összes háztartás fájljait, majd megnyitja a másolatokat a "
 "visszaállíthatóság ellenőrzéséhez. A legutóbbi {keep} mentés marad meg."
 
+#: src/GuestLinks.tsx
+msgid "Every printed copy of this code stops working for good."
+msgstr ""
+
+#: src/GuestLinks.tsx
+msgid "Every printed copy of this code stops working, and you print a new one."
+msgstr ""
+
 #: src/PayOff.tsx
 msgid "Every property"
 msgstr "Minden ingatlan"
@@ -7557,8 +7597,8 @@ msgstr ""
 "éjjel alaphelyzetbe állnak. A fiókbeállítások itt zárolva vannak – saját "
 "fiókkal ezeket is kipróbálhatod."
 
-#: src/Everything.tsx src/ItemSearch.tsx src/Nav.tsx src/NotFound.tsx
-#: src/PayOff.tsx src/Settings.tsx src/TabBar.tsx
+#: src/Everything.tsx src/GuestLinks.tsx src/ItemSearch.tsx src/Nav.tsx
+#: src/NotFound.tsx src/PayOff.tsx src/Settings.tsx src/TabBar.tsx
 msgid "Everything"
 msgstr "Minden tárgy"
 
@@ -7615,6 +7655,12 @@ msgstr ""
 #: src/App.tsx
 msgid "everything in {name}"
 msgstr "minden, ami itt található: {name}"
+
+#: src/GuestLinks.tsx
+#, fuzzy
+#| msgid "Everything, including removing the household"
+msgid "Everything in this household"
+msgstr "Minden, a háztartás eltávolítását is beleértve"
 
 #: src/Server.tsx
 msgid "Everything looks right."
@@ -8316,6 +8362,10 @@ msgstr ""
 "dolgozott vagy korábban sikertelen fotókat és dokumentumokat. Az eredmények "
 "javaslatként várnak a tárgyak oldalán. Minden fájl egy MI-műveletnek számít."
 
+#: src/GuestLinks.tsx
+msgid "For a box, open its page and make the link there."
+msgstr ""
+
 #: src/StarterTasks.tsx
 msgid "For a place (optional)"
 msgstr "Helyhez (nem kötelező)"
@@ -8925,6 +8975,34 @@ msgstr ""
 msgid "Groceries and household goods"
 msgstr "Élelmiszerek és háztartási cikkek"
 
+#: src/GuestLinks.tsx
+#, fuzzy
+#| msgid "Reset link"
+msgid "Guest link"
+msgstr "Hivatkozás visszaállítása"
+
+#: src/GuestLinks.tsx
+#, fuzzy
+#| msgid "Reset link"
+msgid "Guest links"
+msgstr "Hivatkozás visszaállítása"
+
+#: src/ItemEditor.tsx
+msgid "Guest links leave it out, and what's inside it if it's a box."
+msgstr ""
+
+#: src/GuestLinks.tsx
+msgid "Guests can see this:"
+msgstr ""
+
+#: src/GuestLinks.tsx
+msgid "Guests can see what's here:"
+msgstr ""
+
+#: src/GuestLinks.tsx
+msgid "Guests: scan to see what's here"
+msgstr ""
+
 #: src/Server.tsx
 msgid "ha.example.lan, *.example.lan"
 msgstr "ha.example.lan, *.example.lan"
@@ -9138,9 +9216,25 @@ msgstr "Szia {name}!"
 msgid "Hi {person} — you have {owner}'s {itemName}"
 msgstr "Szia, {person}! Nálad van {owner} következő tárgya: {itemName}"
 
+#: src/GuestLinks.tsx
+#, fuzzy
+#| msgid "Added from Paperless"
+msgid "Hidden from guests"
+msgstr "Paperlessből hozzáadva"
+
+#: src/GuestLinks.tsx
+msgid "Hidden from guests: it's in <0>{box}</0>"
+msgstr ""
+
 #: src/Pairing.tsx src/PayOff.tsx src/Setup.tsx
 msgid "Hide"
 msgstr "Elrejtés"
+
+#: src/GuestLinks.tsx src/ItemEditor.tsx
+#, fuzzy
+#| msgid "Added from Paperless"
+msgid "Hide from guests"
+msgstr "Paperlessből hozzáadva"
 
 #: src/Overview.tsx
 msgid "Hide the details"
@@ -9551,7 +9645,8 @@ msgstr "Ebben: {box}."
 msgid "In {home}"
 msgstr "Itt: {home}"
 
-#: src/ImportHomeAssistant.tsx src/ItemPage.tsx src/ItemRow.tsx
+#: src/GuestLinks.tsx src/ImportHomeAssistant.tsx src/ItemPage.tsx
+#: src/ItemRow.tsx
 msgid "In {name}"
 msgstr "Itt: {name}"
 
@@ -9655,6 +9750,12 @@ msgstr ""
 "bejelentkezésed. A jelszó és a biztonság, az API-kulcsok, a Minden letöltése "
 "funkció, a tagok és a biztonsági mentések kezeléséhez nyisd meg a Ferretet a "
 "böngészőben."
+
+#: src/GuestLinks.tsx
+#, fuzzy
+#| msgid "In {name}"
+msgid "In the box {name}"
+msgstr "Itt: {name}"
 
 #: src/Tracking.tsx
 msgid "In the car"
@@ -10223,6 +10324,10 @@ msgstr ""
 msgid "Its password"
 msgstr "A jelszava"
 
+#: src/GuestLinks.tsx
+msgid "Its place or box was removed, so it shows nothing"
+msgstr ""
+
 #: src/Pairing.tsx
 msgid "Its QR code, or the code as printed"
 msgstr "A QR-kód vagy a nyomtatott kód"
@@ -10312,6 +10417,12 @@ msgstr ""
 "Folytathatod: a fényképek és beolvasások ezen a telefonon várakoznak, majd "
 "ha helyreáll a hálózati kapcsolat, automatikusan feltöltődnek ide: "
 "{householdName}."
+
+#: src/GuestLinks.tsx
+#, fuzzy
+#| msgid "Keep"
+msgid "Keep it"
+msgstr "Megtartás"
 
 #: src/Gone.tsx src/Loans.tsx
 msgid "Keep it in my things"
@@ -10461,6 +10572,10 @@ msgstr "Nyelv"
 #: src/lib/words.ts
 msgid "laptop"
 msgstr "hordozható számítógép"
+
+#: src/GuestLinks.tsx
+msgid "Large — 5 in (12.5 cm) wide"
+msgstr ""
 
 #: src/Demo.tsx
 msgid "Last 30 days"
@@ -11040,6 +11155,12 @@ msgstr "Kulcsfájl létrehozása"
 msgid "Make a kit from a tag"
 msgstr "Készlet létrehozása címkéből"
 
+#: src/GuestLinks.tsx
+#, fuzzy
+#| msgid "Make new codes"
+msgid "Make a new code"
+msgstr "Új kódok készítése"
+
 #: src/Boxes.tsx
 msgid "Make a new label"
 msgstr "Új címke létrehozása"
@@ -11068,7 +11189,7 @@ msgstr "Új kódok készítése"
 msgid "Make the box"
 msgstr "Doboz létrehozása"
 
-#: src/Shares.tsx
+#: src/GuestLinks.tsx src/Shares.tsx
 msgid "Make the link"
 msgstr "Hivatkozás létrehozása"
 
@@ -11081,6 +11202,13 @@ msgstr "Doboz létrehozása"
 #: src/ImportHomeAssistant.tsx
 msgid "Maker"
 msgstr "készítő"
+
+#: src/GuestLinks.tsx
+msgid ""
+"Makes a QR code to print. Anyone who scans it sees what's in there: names, "
+"photos and where things are. Not values, notes, serial numbers or files, and "
+"they can't change anything."
+msgstr ""
 
 #: src/PlanUsage.tsx
 msgid "Manage billing"
@@ -11182,6 +11310,10 @@ msgstr ""
 #: src/Labels.tsx
 msgid "Measured in"
 msgstr "Mértékegység"
+
+#: src/GuestLinks.tsx
+msgid "Medium — 3 in (7.5 cm) wide"
+msgstr ""
 
 #: src/Household.tsx
 msgid "Member"
@@ -11433,6 +11565,10 @@ msgstr "Saját hirdetésem – itt árulom: {market}"
 msgid "Name"
 msgstr "Név"
 
+#: src/GuestLinks.tsx
+msgid "Name (guests see it)"
+msgstr ""
+
 #: src/ReadingServers.tsx
 msgid "Name (optional)"
 msgstr "Név (opcionális)"
@@ -11522,9 +11658,27 @@ msgstr "Új helyreállító kódok"
 msgid "New category"
 msgstr "Új kategória"
 
+#: src/GuestLinks.tsx
+#, fuzzy
+#| msgid "New household…"
+msgid "New code…"
+msgstr "Új háztartás…"
+
 #: src/lib/words.ts
 msgid "New condition"
 msgstr "Új állapot"
+
+#: src/GuestLinks.tsx
+#, fuzzy
+#| msgid "Reset link"
+msgid "New guest link"
+msgstr "Hivatkozás visszaállítása"
+
+#: src/GuestLinks.tsx
+#, fuzzy
+#| msgid "New thing…"
+msgid "New guest link…"
+msgstr "Új tárgy…"
 
 #: src/App.tsx
 msgid "New here? <0>Create an account</0>"
@@ -12232,7 +12386,7 @@ msgstr "Nem szükséges"
 msgid "Not now"
 msgstr "Most nem"
 
-#: src/Shares.tsx
+#: src/GuestLinks.tsx src/Shares.tsx
 msgid "not opened yet"
 msgstr "még nincs megnyitva"
 
@@ -12275,6 +12429,12 @@ msgstr "Még nincs elkezdve"
 #: src/Paperless.tsx
 msgid "Not sure yet"
 msgstr "Még nem biztos"
+
+#: src/Guest.tsx
+#, fuzzy
+#| msgid "at the top right"
+msgid "Not there right now"
+msgstr "a jobb felső sarokban"
 
 #: src/ReceiptLines.tsx
 msgid "Not these"
@@ -12402,6 +12562,12 @@ msgstr "A(z) <0>{code}</0> vonalkód még nem tartozik tárgyhoz. Mi ez?"
 msgid "Nothing here has that code."
 msgstr "Itt semminek nincs ilyen kódja."
 
+#: src/Guest.tsx
+#, fuzzy
+#| msgid "Nothing matches \"{q}\""
+msgid "Nothing here matches \"{query}\"."
+msgstr "Semmi sem egyezik a következővel: \"{q}\""
+
 #: src/App.tsx
 msgid "Nothing here matches that — try Search everywhere."
 msgstr "Itt semmi sem felel meg – próbáld meg a Keresést mindenhol."
@@ -12449,6 +12615,12 @@ msgstr ""
 msgid ""
 "Nothing is limited on this server — these are just this month's numbers."
 msgstr "Semmi sem korlátozott ezen a szerveren – ezek csak az e havi számok."
+
+#: src/Guest.tsx
+#, fuzzy
+#| msgid "Nothing with this barcode is listed on eBay right now."
+msgid "Nothing is listed here right now."
+msgstr "Jelenleg nincs ilyen vonalkódú termék az eBay-en."
 
 #: src/ShareIn.tsx
 msgid "Nothing is waiting here."
@@ -12695,9 +12867,15 @@ msgstr "Kilométerszámláló"
 msgid "of, the, mm"
 msgstr ""
 
-#: src/Security.tsx src/Server.tsx
+#: src/GuestLinks.tsx src/Security.tsx src/Server.tsx
 msgid "Off"
 msgstr "Kikapcsolva"
+
+#: src/GuestLinks.tsx
+msgid ""
+"Off, the code stops working until you turn it on again. No need to print a "
+"new one."
+msgstr ""
 
 #: src/Connect.tsx
 msgid ""
@@ -12744,7 +12922,8 @@ msgstr ""
 "Régebbi, vonalkód nélküli könyvek cím és szerző vagy fénykép alapján – az "
 "Open Library adatbázisából"
 
-#: src/Life.tsx src/Security.tsx src/Server.tsx src/Usage.tsx
+#: src/GuestLinks.tsx src/Life.tsx src/Security.tsx src/Server.tsx
+#: src/Usage.tsx
 msgid "On"
 msgstr "Bekapcsolva"
 
@@ -13004,6 +13183,10 @@ msgstr "Még egy"
 msgid "One photo of a room: Ferret lists what's in it"
 msgstr "Egy fotó a szobáról: a Ferret felsorolja, mi van benne"
 
+#: src/GuestLinks.tsx
+msgid "One place, and everything inside it"
+msgstr ""
+
 #: src/Walkthrough.tsx
 msgid "One thing per photo. Keep going — they upload while you work."
 msgstr "Fényképenként egy tárgy. Folytasd – a feltöltés közben is haladhatsz."
@@ -13052,6 +13235,12 @@ msgstr ""
 #: src/Overview.tsx
 msgid "Only people's"
 msgstr "Csak a felhasználóké"
+
+#: src/GuestLinks.tsx
+#, fuzzy
+#| msgid "The household's owner manages its plan."
+msgid "Only the household's owner and admins can manage guest links."
+msgstr "Az előfizetést a háztartás tulajdonosa kezeli."
 
 #: src/Heirs.tsx
 msgid "Only the household's owner and admins can see who should have what."
@@ -13762,7 +13951,7 @@ msgstr ""
 msgid "Pick a household first."
 msgstr "Előbb válassz háztartást."
 
-#: src/ImportHomeAssistant.tsx src/Tracking.tsx
+#: src/GuestLinks.tsx src/ImportHomeAssistant.tsx src/Tracking.tsx
 msgid "Pick a place"
 msgstr "Válassz helyet"
 
@@ -13780,7 +13969,7 @@ msgstr "Másik készítése"
 msgid "Picture: {by} on Numista"
 msgstr "Kép: {by} (Numista)"
 
-#: src/Duplicates.tsx src/Everything.tsx
+#: src/Duplicates.tsx src/Everything.tsx src/GuestLinks.tsx
 msgid "Place"
 msgstr "Hely"
 
@@ -13951,6 +14140,12 @@ msgstr ""
 msgid "Print"
 msgstr "Nyomtatás"
 
+#: src/GuestLinks.tsx
+#, fuzzy
+#| msgid "Pairing code"
+msgid "Print a guest code"
+msgstr "Párosítási kód"
+
 #: src/Labels.tsx
 msgid ""
 "Print at <0>100% / Actual size</0> (not \"Fit to page\"), with no headers or "
@@ -13970,7 +14165,7 @@ msgstr "Címkék nyomtatása"
 msgid "Print or export"
 msgstr "Nyomtatás vagy exportálás"
 
-#: src/Gone.tsx src/Heirs.tsx src/Report.tsx src/Shared.tsx
+#: src/Gone.tsx src/GuestLinks.tsx src/Heirs.tsx src/Report.tsx src/Shared.tsx
 msgid "Print or save as PDF"
 msgstr "Nyomtatás vagy mentés PDF formátumban"
 
@@ -13979,6 +14174,12 @@ msgstr "Nyomtatás vagy mentés PDF formátumban"
 #| msgid "Print labels"
 msgid "Print QR labels"
 msgstr "Címkék nyomtatása"
+
+#: src/GuestLinks.tsx
+#, fuzzy
+#| msgid "Print"
+msgid "Print…"
+msgstr "Nyomtatás"
 
 #: src/Reading.tsx
 msgid "Printed copy"
@@ -14516,10 +14717,11 @@ msgstr "Emlékeztetés: {email}, {every}"
 msgid "Reminding {email} {every} · last {date}"
 msgstr "Emlékeztetés: {email}, {every} · legutóbb: {date}"
 
-#: src/Claims.tsx src/Collections.tsx src/Household.tsx src/ItemEditor.tsx
-#: src/Life.tsx src/Maintenance.tsx src/Notifications.tsx src/Offline.tsx
-#: src/Pairing.tsx src/Places.tsx src/Security.tsx src/Server.tsx src/Stock.tsx
-#: src/Templates.tsx src/Videos.tsx src/Webhooks.tsx
+#: src/Claims.tsx src/Collections.tsx src/GuestLinks.tsx src/Household.tsx
+#: src/ItemEditor.tsx src/Life.tsx src/Maintenance.tsx src/Notifications.tsx
+#: src/Offline.tsx src/Pairing.tsx src/Places.tsx src/Security.tsx
+#: src/Server.tsx src/Stock.tsx src/Templates.tsx src/Videos.tsx
+#: src/Webhooks.tsx
 msgid "Remove"
 msgstr "Eltávolítás"
 
@@ -14750,7 +14952,7 @@ msgstr "Webhook eltávolítása"
 msgid "Remove your instructions from this prompt?"
 msgstr "Eltávolítod saját utasításaidat ebből a promptból?"
 
-#: src/Server.tsx
+#: src/GuestLinks.tsx src/Server.tsx
 msgid "Remove…"
 msgstr "Eltávolítás…"
 
@@ -15135,11 +15337,11 @@ msgid "Same engine as the VIN"
 msgstr "Az alvázszám szerinti motorral megegyező"
 
 #: src/Automations.tsx src/BulkEdit.tsx src/Catalog.tsx src/Claims.tsx
-#: src/Collections.tsx src/Household.tsx src/ItemEditor.tsx src/Life.tsx
-#: src/Loans.tsx src/Maintenance.tsx src/Overview.tsx src/Paperless.tsx
-#: src/PayOff.tsx src/Places.tsx src/Prompts.tsx src/Providers.tsx
-#: src/Reading.tsx src/ReadingServers.tsx src/Repairs.tsx src/Stock.tsx
-#: src/Templates.tsx src/Webhooks.tsx
+#: src/Collections.tsx src/GuestLinks.tsx src/Household.tsx src/ItemEditor.tsx
+#: src/Life.tsx src/Loans.tsx src/Maintenance.tsx src/Overview.tsx
+#: src/Paperless.tsx src/PayOff.tsx src/Places.tsx src/Prompts.tsx
+#: src/Providers.tsx src/Reading.tsx src/ReadingServers.tsx src/Repairs.tsx
+#: src/Stock.tsx src/Templates.tsx src/Webhooks.tsx
 msgid "Save"
 msgstr "Mentés"
 
@@ -15380,7 +15582,7 @@ msgstr ""
 "Titkosít minden fényképet, dokumentumot, párosítási kódot és a biztonsági "
 "mentéseket is."
 
-#: src/Paperless.tsx src/Videos.tsx
+#: src/Guest.tsx src/Paperless.tsx src/Videos.tsx
 msgid "Search"
 msgstr "Keresés"
 
@@ -15536,6 +15738,12 @@ msgstr "Nézd meg mindet"
 #: src/MusicScan.tsx
 msgid "See them there"
 msgstr "Megtekintés ott"
+
+#: src/GuestLinks.tsx
+#, fuzzy
+#| msgid "Say what it is"
+msgid "See what guests see"
+msgstr "Add meg, mi ez"
 
 #: src/Ebay.tsx
 msgid "See what it's listed for on eBay right now."
@@ -15880,7 +16088,7 @@ msgstr "Megmutatni neki:"
 msgid "Show me where"
 msgstr "Mutasd meg, hol"
 
-#: src/TidyNames.tsx
+#: src/Guest.tsx src/TidyNames.tsx
 #, fuzzy
 #| msgid "Show older"
 msgid "Show more"
@@ -15889,6 +16097,18 @@ msgstr "Régebbi megjelenítése"
 #: src/History.tsx
 msgid "Show older"
 msgstr "Régebbi megjelenítése"
+
+#: src/GuestLinks.tsx
+#, fuzzy
+#| msgid "Share or save {name}"
+msgid "Show or change {name}"
+msgstr "{name} megosztása vagy mentése"
+
+#: src/GuestLinks.tsx
+#, fuzzy
+#| msgid "Show what the barcode found"
+msgid "Show or change…"
+msgstr "Vonalkódos keresés találatainak megjelenítése"
 
 #: src/ItemPage.tsx
 msgid "Show photo {number}"
@@ -15919,6 +16139,12 @@ msgstr "Javaslatok a fájlokból"
 #: src/MaintenanceCalendar.tsx
 msgid "Show the whole month"
 msgstr "Az egész hónap megjelenítése"
+
+#: src/GuestLinks.tsx
+#, fuzzy
+#| msgid "Show it to"
+msgid "Show to guests"
+msgstr "Megmutatni neki:"
 
 #: src/Product.tsx
 msgid "Show what the barcode found"
@@ -16135,9 +16361,17 @@ msgstr ""
 "Az egyszeri bejelentkezés nem működött – próbáld újra, vagy jelentkezz be "
 "jelszavaddal."
 
+#: src/GuestLinks.tsx
+msgid "Size"
+msgstr ""
+
 #: src/Walkthrough.tsx
 msgid "Skip"
 msgstr "Kihagyás"
+
+#: src/GuestLinks.tsx
+msgid "Small — 2 in (5 cm) wide"
+msgstr ""
 
 #: src/Files.tsx src/ItemPage.tsx
 msgid "Small copy only"
@@ -16939,6 +17173,10 @@ msgstr "A fájl fejléce alatt nincs sor."
 msgid "That file is over 20 MB — split it into smaller ones."
 msgstr "Ez a fájl nagyobb, mint 20 MB – bontsd kisebb részekre."
 
+#: src/GuestLinks.tsx
+msgid "That guest link was removed."
+msgstr ""
+
 #: src/lib/scan-place.ts
 msgid "That isn't a place's or a box's label."
 msgstr "Ez nem hely vagy doboz címkéje."
@@ -17062,6 +17300,12 @@ msgstr "A böngésző"
 #: src/Cards.tsx
 msgid "The card catalog can't be reached right now."
 msgstr "A kártyakatalógus jelenleg nem érhető el."
+
+#: src/GuestLinks.tsx
+msgid ""
+"The code opens {address}, the address you're using now. A guest's phone has "
+"to be able to reach it, so on a home network they need to be on your Wi-Fi."
+msgstr ""
 
 #: src/Server.tsx
 msgid "The code ran out before it was entered. Try again."
@@ -18897,6 +19141,12 @@ msgstr ""
 msgid "What are you adding?"
 msgstr "Mit adsz hozzá?"
 
+#: src/Guest.tsx
+#, fuzzy
+#| msgid "What are you adding?"
+msgid "What are you looking for?"
+msgstr "Mit adsz hozzá?"
+
 #: src/Labels.tsx
 msgid "What did you stick it on?"
 msgstr "Mire ragasztottad?"
@@ -18934,6 +19184,12 @@ msgstr "Jelenlegi állás ({unit}"
 #: src/Maintenance.tsx
 msgid "What it says now, in {unit}"
 msgstr "Jelenlegi mérőállás, mértékegység: {unit}"
+
+#: src/GuestLinks.tsx
+#, fuzzy
+#| msgid "What it's of"
+msgid "What it shows"
+msgstr "Mit ábrázol"
 
 #: src/Collections.tsx
 msgid "What it's of"
