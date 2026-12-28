@@ -9,7 +9,7 @@ msgstr ""
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/ferret/app/sv/>\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"PO-Revision-Date: 2026-12-28 15:09+0000\n"
+"PO-Revision-Date: 2026-12-28 15:10+0000\n"
 
 #: src/Gone.tsx
 msgid " — for {amount}"
@@ -11445,231 +11445,243 @@ msgstr "Ingen sedan {date}"
 #: src/Warranties.tsx
 #: src/Webhooks.tsx
 msgid "None yet."
-msgstr ""
+msgstr "Inga ännu."
 
 #: src/Warranties.tsx
 msgid "None yet. Add one, or upload the warranty card and Ferret will read it."
 msgstr ""
+"Inga ännu. Lägg till en eller ladda upp garantibeviset så läser Ferret det."
 
 #: src/Webhooks.tsx
 msgid "None yet. Add the address of an n8n or Home Assistant webhook, or your own."
 msgstr ""
+"Inga ännu. Lägg till adressen till en webhook för n8n eller Home Assistant, "
+"eller din egen."
 
 #: src/Shares.tsx
 msgid "None yet. Share the insurance report (Report → Share…), or a tag's or category's things, with someone who has no account."
 msgstr ""
+"Inga ännu. Dela försäkringsrapporten (Rapport → Dela …), eller saker med en "
+"viss tagg eller kategori, med någon som saknar konto."
 
 #: src/Server.tsx
 msgid "None."
-msgstr ""
+msgstr "Inga."
 
 #: src/AiFill.tsx
 msgid "Normally what the AI reads from photos and receipts waits as a suggestion for you to apply. Switch a kind on and it fills in by itself — only empty fields, only what it read plainly, each marked until someone checks it, and each can be undone."
 msgstr ""
+"Normalt väntar det som AI läser från foton och kvitton som ett förslag tills "
+"du tillämpar det. Aktivera en typ så fylls den i automatiskt – bara tomma "
+"fält och bara det som kunde läsas tydligt. Varje uppgift markeras tills "
+"någon kontrollerar den och kan ångras."
 
 #: src/Duplicates.tsx
 msgid "Not a duplicate"
-msgstr ""
+msgstr "Inte en dubblett"
 
 #: src/ReceiptLines.tsx
 msgid "Not a part"
-msgstr ""
+msgstr "Inte en del"
 
 #: src/ReceiptLines.tsx
 msgid "Not a part of anything"
-msgstr ""
+msgstr "Inte en del av något"
 
 #: src/Parts.tsx
 msgid "Not a part of this (the part itself stays)"
-msgstr ""
+msgstr "Inte en del av detta (själva delen finns kvar)"
 
 #: src/ImportHomeAssistant.tsx
 msgid "Not a place in Ferret"
-msgstr ""
+msgstr "Inte en plats i Ferret"
 
 #: src/Series.tsx
 msgid "Not a series…"
-msgstr ""
+msgstr "Inte en serie …"
 
 #: ../server/src/lib/item-sheet.ts
 msgid "not back yet"
-msgstr ""
+msgstr "inte tillbaka ännu"
 
 #: src/TimeZone.tsx
 msgid "Not chosen (the server's: {serverTimeZone})"
-msgstr ""
+msgstr "Inte vald (serverns: {serverTimeZone})"
 
 #: src/Labels.tsx
 #: src/ShareIn.tsx
 msgid "Not decided yet"
-msgstr ""
+msgstr "Inte bestämt ännu"
 
 #: src/Webhooks.tsx
 msgid "Not delivered"
-msgstr ""
+msgstr "Inte levererat"
 
 #: src/Household.tsx
 msgid "Not emailed — send them the link yourself"
-msgstr ""
+msgstr "Inget mejl skickat – skicka länken själv"
 
 #: src/Household.tsx
 msgid "Not emailed yet"
-msgstr ""
+msgstr "Inget mejl skickat ännu"
 
 #: ../server/src/lib/attention.ts
 msgid "not enough {part} left (other tasks use it too)"
-msgstr ""
+msgstr "för få {part} kvar (andra uppgifter använder dem också)"
 
 #: src/MaintenanceCalendar.tsx
 msgid "Not enough parts left by then"
-msgstr ""
+msgstr "För få delar kvar då"
 
 #: src/NotFound.tsx
 msgid "Not found"
-msgstr ""
+msgstr "Hittades inte"
 
 #: src/MusicScan.tsx
 msgid "Not found — you can name it in the list."
-msgstr ""
+msgstr "Hittades inte – du kan namnge den i listan."
 
 #: src/Graded.tsx
 msgid "Not graded"
-msgstr ""
+msgstr "Inte graderad"
 
 #: src/Everything.tsx
 msgid "Not in 6 months"
-msgstr ""
+msgstr "Inte på 6 månader"
 
 #: src/ItemEditor.tsx
 msgid "Not in a box"
-msgstr ""
+msgstr "Inte i en låda"
 
 #: src/Everything.tsx
 msgid "Not in a month"
-msgstr ""
+msgstr "Inte på en månad"
 
 #: src/Report.tsx
 msgid "Not in a place"
-msgstr ""
+msgstr "Inte på en plats"
 
 #: src/Inbox.tsx
 #: src/QuickAdd.tsx
 #: src/ReceiptLines.tsx
 msgid "Not in a place yet"
-msgstr ""
+msgstr "Inte på en plats ännu"
 
 #: src/Offline.tsx
 msgid "Not in a room"
-msgstr ""
+msgstr "Inte i ett rum"
 
 #: src/Everything.tsx
 msgid "Not in a year"
-msgstr ""
+msgstr "Inte på ett år"
 
 #: src/BulkEdit.tsx
 #: src/Overview.tsx
 msgid "Not in any place"
-msgstr ""
+msgstr "Inte på någon plats"
 
 #: src/PlanUsage.tsx
 msgid "Not in this plan"
-msgstr ""
+msgstr "Inte i den här planen"
 
 #: src/Gone.tsx
 msgid "Not in your lists or totals any more."
-msgstr ""
+msgstr "Finns inte längre i dina listor eller summor."
 
 #: src/PayOff.tsx
 msgid "Not mine"
-msgstr ""
+msgstr "Inte min"
 
 #: src/Parts.tsx
 #: src/SuggestedMaintenance.tsx
 msgid "Not needed"
-msgstr ""
+msgstr "Behövs inte"
 
 #: src/Install.tsx
 #: src/NewVersion.tsx
 #: src/StarterTasks.tsx
 msgid "Not now"
-msgstr ""
+msgstr "Inte nu"
 
 #: src/Shares.tsx
 msgid "not opened yet"
-msgstr ""
+msgstr "inte öppnad ännu"
 
 #: src/Report.tsx
 msgid "Not placed"
-msgstr ""
+msgstr "Inte placerad"
 
 #: src/Gone.tsx
 #: src/ItemEditor.tsx
 msgid "Not recorded"
-msgstr ""
+msgstr "Inte registrerad"
 
 #: src/Bikes.tsx
 msgid "Not reported stolen on Bike Index."
-msgstr ""
+msgstr "Inte anmäld som stulen på Bike Index."
 
 #: src/Everything.tsx
 msgid "Not seen the longest"
-msgstr ""
+msgstr "Inte sedd på längst tid"
 
 #: src/Server.tsx
 msgid "Not set"
-msgstr ""
+msgstr "Inte angivet"
 
 #: src/Notifications.tsx
 msgid "Not set up on this server yet (it needs the Apprise container and APPRISE_URL)."
 msgstr ""
+"Inte konfigurerat på den här servern ännu (Apprise-containern och "
+"APPRISE_URL behövs)."
 
 #: src/Reminders.tsx
 msgid "Not set up on this server yet (it needs VAPID keys)."
-msgstr ""
+msgstr "Inte konfigurerat på den här servern ännu (VAPID-nycklar behövs)."
 
 #: src/Reading.tsx
 msgid "Not started"
-msgstr ""
+msgstr "Inte påbörjad"
 
 #: src/Paperless.tsx
 msgid "Not sure yet"
-msgstr ""
+msgstr "Inte säkert ännu"
 
 #: src/ReceiptLines.tsx
 msgid "Not these"
-msgstr ""
+msgstr "Inte dessa"
 
 #: src/ToConfirm.tsx
 msgid "Not this"
-msgstr ""
+msgstr "Inte den här"
 
 #: src/ReadingServers.tsx
 msgid "Not this book"
-msgstr ""
+msgstr "Inte den här boken"
 
 #: src/ToConfirm.tsx
 msgid "Not this estimate for {name}"
-msgstr ""
+msgstr "Inte den här uppskattningen för {name}"
 
 #: src/FuelEconomy.tsx
 msgid "Not this one?"
-msgstr ""
+msgstr "Inte den här?"
 
 #: src/Import.tsx
 msgid "Not what you wanted? Undo it under Import → Recent imports."
 msgstr ""
+"Blev det inte som du ville? Ångra det under Importera → Senaste importer."
 
 #: src/Walkthrough.tsx
 msgid "Not worth keeping"
-msgstr ""
+msgstr "Inte värd att behålla"
 
 #: src/Paperless.tsx
 msgid "Not yet"
-msgstr ""
+msgstr "Inte ännu"
 
 #: src/Connect.tsx
 msgid "Not your other households, your password or your settings"
-msgstr ""
+msgstr "Inte dina andra hushåll, ditt lösenord eller dina inställningar"
 
 #: src/Gone.tsx
 #: src/Life.tsx
@@ -11677,11 +11689,11 @@ msgstr ""
 #: src/Maintenance.tsx
 #: src/PayOff.tsx
 msgid "Note"
-msgstr ""
+msgstr "Anteckning"
 
 #: src/Pairing.tsx
 msgid "Note (optional)"
-msgstr ""
+msgstr "Anteckning (valfritt)"
 
 #: ../server/src/lib/item-sheet.ts
 #: src/Claims.tsx
@@ -11695,278 +11707,294 @@ msgstr ""
 #: src/Places.tsx
 #: src/Providers.tsx
 msgid "Notes"
-msgstr ""
+msgstr "Anteckningar"
 
 #: src/Gone.tsx
 #: src/Maintenance.tsx
 msgid "Nothing"
-msgstr ""
+msgstr "Inget"
 
 #: src/App.tsx
 #: src/Everything.tsx
 msgid "Nothing added this way yet."
-msgstr ""
+msgstr "Inget har lagts till på det här sättet ännu."
 
 #: src/Server.tsx
 msgid "Nothing asked yet — the allowance shows after the first lookup."
-msgstr ""
+msgstr "Inga frågor ännu – kvoten visas efter den första uppslagningen."
 
 #: src/Deleted.tsx
 msgid "Nothing deleted lately"
-msgstr ""
+msgstr "Inget raderat på sistone"
 
 #: src/MaintenanceCalendar.tsx
 msgid "nothing due"
-msgstr ""
+msgstr "inget förfaller"
 
 #: src/Replacements.tsx
 msgid "Nothing due in the next ten years"
-msgstr ""
+msgstr "Inget förfaller de närmaste tio åren"
 
 #: src/Overview.tsx
 msgid "Nothing due soon"
-msgstr ""
+msgstr "Inget förfaller snart"
 
 #: src/MaintenanceCalendar.tsx
 msgid "Nothing due that day."
-msgstr ""
+msgstr "Inget förfaller den dagen."
 
 #: src/MaintenanceCalendar.tsx
 msgid "Nothing due this month."
-msgstr ""
+msgstr "Inget förfaller den här månaden."
 
 #: src/Repairs.tsx
 msgid "Nothing fixed yet. When something is, log it here — it counts in what owning it has cost."
 msgstr ""
+"Inget är reparerat ännu. När något repareras registrerar du det här – det "
+"räknas in i ägandekostnaden."
 
 #: src/CollectibleScan.tsx
 msgid "Nothing found for \"{words}\" — fix the words and look again."
-msgstr ""
+msgstr "Inget hittades för ”{words}” – rätta orden och sök igen."
 
 #: ../server/src/lib/attention.ts
 msgid "Nothing found yet — add what's there"
-msgstr ""
+msgstr "Inget hittat ännu – lägg till det som finns där"
 
 #: ../server/src/lib/attention.ts
 msgid "Nothing found yet in {place} — add what's there"
-msgstr ""
+msgstr "Inget hittat i {place} ännu – lägg till det som finns där"
 
 #: src/CollectibleScan.tsx
 msgid "Nothing found. Check the spelling, or try fewer words."
-msgstr ""
+msgstr "Inget hittades. Kontrollera stavningen eller prova färre ord."
 
 #: src/App.tsx
 msgid "Nothing has barcode"
-msgstr ""
+msgstr "Inget har streckkoden"
 
 #: src/App.tsx
 msgid "Nothing has barcode <0>{code}</0> yet. What is it?"
-msgstr ""
+msgstr "Inget har streckkoden <0>{code}</0> ännu. Vad är det?"
 
 #: src/MoveHere.tsx
 msgid "Nothing here has that code."
-msgstr ""
+msgstr "Inget här har den koden."
 
 #: src/App.tsx
 msgid "Nothing here matches that — try Search everywhere."
-msgstr ""
+msgstr "Inget här matchar det – prova Sök överallt."
 
 #: src/Gone.tsx
 msgid "Nothing here yet"
-msgstr ""
+msgstr "Inget här ännu"
 
 #: src/Everything.tsx
 msgid "Nothing here yet — + Add puts in your first thing."
-msgstr ""
+msgstr "Inget här ännu – + Lägg till lägger in din första sak."
 
 #: src/App.tsx
 msgid "Nothing here yet — add your first item above."
-msgstr ""
+msgstr "Inget här ännu – lägg till din första sak ovan."
 
 #: src/Offline.tsx
 msgid "nothing in Ferret has this code."
-msgstr ""
+msgstr "inget i Ferret har den här koden."
 
 #: src/Collections.tsx
 msgid "Nothing in it yet — add the first one."
-msgstr ""
+msgstr "Inget i den ännu – lägg till det första."
 
 #. placeholder {0}: kit.name
 #: src/Kits.tsx
 msgid "Nothing in it yet. Tag things {0} to put them in the kit."
-msgstr ""
+msgstr "Inget i det ännu. Märk saker med {0} för att lägga dem i kitet."
 
 #: src/Paperless.tsx
 msgid "Nothing in Paperless matches that."
-msgstr ""
+msgstr "Inget i Paperless matchar det."
 
 #: src/Cards.tsx
 msgid "Nothing in this collection has a market price yet."
-msgstr ""
+msgstr "Inget i den här samlingen har ett marknadspris ännu."
 
 #: src/ItemSearch.tsx
 msgid "Nothing in this item's documents, warranties or notes says “{q}”."
 msgstr ""
+"Inget i den här sakens dokument, garantier eller anteckningar nämner ”{q}”."
 
 #: src/PlanUsage.tsx
 msgid "Nothing is limited on this server — these are just this month's numbers."
 msgstr ""
+"Inget är begränsat på den här servern – det här är bara månadens siffror."
 
 #: src/ShareIn.tsx
 msgid "Nothing is waiting here."
-msgstr ""
+msgstr "Inget väntar här."
 
 #: src/App.tsx
 msgid "Nothing kept here yet."
-msgstr ""
+msgstr "Inget förvaras här ännu."
 
 #: src/Walkthrough.tsx
 msgid "Nothing left to review"
-msgstr ""
+msgstr "Inget kvar att granska"
 
 #: src/ReadingServers.tsx
 msgid "Nothing like that on your book servers yet."
-msgstr ""
+msgstr "Inget sådant på dina bokservrar ännu."
 
 #: src/Combobox.tsx
 msgid "Nothing matches \"{q}\""
-msgstr ""
+msgstr "Inget matchar ”{q}”"
 
 #: src/App.tsx
 msgid "Nothing matches that yet. Try fewer words, or what it's for (“something to cut wood”)."
 msgstr ""
+"Inget matchar det ännu. Prova färre ord eller beskriv vad det används till (”"
+"något att såga trä med”)."
 
 #: src/Everything.tsx
 msgid "Nothing matches these filters."
-msgstr ""
+msgstr "Inget matchar de här filtren."
 
 #: src/Ebay.tsx
 msgid "Nothing matching its brand and model is listed on eBay right now."
-msgstr ""
+msgstr "Inget som matchar märket och modellen är utlagt på eBay just nu."
 
 #: src/Tracking.tsx
 msgid "Nothing missing"
-msgstr ""
+msgstr "Inget saknas"
 
 #: src/AttentionBell.tsx
 msgid "Nothing needs attention"
-msgstr ""
+msgstr "Inget kräver uppmärksamhet"
 
 #: src/Overview.tsx
 msgid "Nothing needs you today."
-msgstr ""
+msgstr "Inget behöver dig i dag."
 
 #: src/ImportHomeAssistant.tsx
 msgid "Nothing new"
-msgstr ""
+msgstr "Inget nytt"
 
 #: src/Paperless.tsx
 msgid "Nothing new in Paperless."
-msgstr ""
+msgstr "Inget nytt i Paperless."
 
 #: src/ItemEditor.tsx
 msgid "Nothing new to fill in from that photo."
-msgstr ""
+msgstr "Inget nytt att fylla i från det fotot."
 
 #: src/Import.tsx
 msgid "Nothing new to import"
-msgstr ""
+msgstr "Inget nytt att importera"
 
 #: src/Collections.tsx
 msgid "Nothing on the want list — add the ones you're still looking for."
-msgstr ""
+msgstr "Inget på önskelistan – lägg till dem du fortfarande letar efter."
 
 #: src/AttentionBell.tsx
 msgid "Nothing overdue, ending soon or waiting on you."
-msgstr ""
+msgstr "Inget försenat, snart avslutat eller väntande på dig."
 
 #: src/Walkthrough.tsx
 msgid "Nothing photographed in {roomName} yet."
-msgstr ""
+msgstr "Inget fotograferat i {roomName} ännu."
 
 #: src/Overview.tsx
 msgid "Nothing scheduled — track filters, servicing and the like."
-msgstr ""
+msgstr "Inget schemalagt – följ upp filter, service och liknande."
 
 #: src/Maintenance.tsx
 msgid "Nothing scheduled. Upload the manual and Ferret will suggest what it needs."
 msgstr ""
+"Inget schemalagt. Ladda upp handboken så föreslår Ferret vad som behövs."
 
 #: src/Webhooks.tsx
 msgid "Nothing sent yet"
-msgstr ""
+msgstr "Inget skickat ännu"
 
 #: src/Paperless.tsx
 msgid "Nothing sorted yet."
-msgstr ""
+msgstr "Inget sorterat ännu."
 
 #: src/BulkEdit.tsx
 msgid "Nothing there was waiting to be read"
-msgstr ""
+msgstr "Inget där väntade på att läsas"
 
 #: src/Shopping.tsx
 msgid "Nothing to buy"
-msgstr ""
+msgstr "Inget att köpa"
 
 #: src/AiFill.tsx
 msgid "Nothing to check"
-msgstr ""
+msgstr "Inget att kontrollera"
 
 #: src/ToConfirm.tsx
 msgid "Nothing to confirm"
-msgstr ""
+msgstr "Inget att bekräfta"
 
 #: src/Maintenance.tsx
 msgid "Nothing to keep up with yet"
-msgstr ""
+msgstr "Inget att hålla reda på ännu"
 
 #: src/Walkthrough.tsx
 msgid "Nothing to review yet"
-msgstr ""
+msgstr "Inget att granska ännu"
 
 #: src/Paperless.tsx
 msgid "Nothing to sort. Tag a document in Paperless and it comes here within ten minutes."
 msgstr ""
+"Inget att sortera. Tagga ett dokument i Paperless så kommer det hit inom tio "
+"minuter."
 
 #: src/Inbox.tsx
 msgid "Nothing waiting. Photos and receipts you add with + Add come here to be read before they become things."
 msgstr ""
+"Inget väntar. Foton och kvitton som du lägger till med + Lägg till kommer "
+"hit för avläsning innan de blir saker."
 
 #: src/Connect.tsx
 msgid "Nothing was connected. To connect an app, start again from the app itself."
-msgstr ""
+msgstr "Inget anslöts. För att ansluta en app, börja om från själva appen."
 
 #: src/Gone.tsx
 msgid "Nothing was marked donated in this year."
-msgstr ""
+msgstr "Inget markerades som skänkt under det här året."
 
 #: src/ShareIn.tsx
 msgid "Nothing was shared"
-msgstr ""
+msgstr "Inget delades"
 
 #: src/Automations.tsx
 msgid "Nothing will arrive yet: turn on push on this device under Reminders, or add another app below."
 msgstr ""
+"Inget kommer fram ännu: aktivera push på den här enheten under Påminnelser "
+"eller lägg till en annan app nedan."
 
 #: src/Ebay.tsx
 msgid "Nothing with this barcode is listed on eBay right now."
-msgstr ""
+msgstr "Inget med den här streckkoden finns utlagt på eBay just nu."
 
 #: src/Offline.tsx
 msgid "Nothing yet."
-msgstr ""
+msgstr "Inget ännu."
 
 #: src/Notifications.tsx
 msgid "Nothing yet. Add your ntfy topic, Pushover or anything else Apprise can send to."
 msgstr ""
+"Inget ännu. Lägg till ditt ntfy-ämne, Pushover eller något annat som Apprise "
+"kan skicka till."
 
 #: src/Loans.tsx
 msgid "Nothing's out"
-msgstr ""
+msgstr "Inget är utlånat"
 
 #: src/WarrantyList.tsx
 msgid "Nothing's under warranty right now. Add one from a thing's page, under Warranties."
 msgstr ""
+"Inget har garanti just nu. Lägg till en från en saks sida under Garantier."
 
 #: src/Settings.tsx
 msgid "Notifications"
@@ -11975,103 +12003,113 @@ msgstr "Aviseringar"
 #: src/Reminders.tsx
 msgid "Notifications are blocked for Ferret — allow them in your browser or iPhone Settings"
 msgstr ""
+"Aviseringar är blockerade för Ferret – tillåt dem i webbläsaren eller i "
+"iPhones inställningar"
 
 #: src/Setup.tsx
 msgid "Notifications on this device, or the tasks in your calendar."
-msgstr ""
+msgstr "Aviseringar på den här enheten, eller uppgifterna i din kalender."
 
 #: ../server/src/lib/alerts.ts
 msgid "Now {count}."
-msgstr ""
+msgstr "Nu {count}."
 
 #: src/Usage.tsx
 msgid "Now {reading}"
-msgstr ""
+msgstr "Nu {reading}"
 
 #: src/Tracking.tsx
 msgid "Now kept in"
-msgstr ""
+msgstr "Förvaras nu i"
 
 #: src/Usage.tsx
 msgid "Now unknown"
-msgstr ""
+msgstr "Nu okänd"
 
 #: src/ImportFerret.tsx
 msgid "Nowhere yet (I'll place it)"
-msgstr ""
+msgstr "Ingen plats ännu (jag placerar den)"
 
 #: src/Collections.tsx
 msgid "Number in the collection"
-msgstr ""
+msgstr "Nummer i samlingen"
 
 #: src/ImportCsv.tsx
 msgid "Numbers, Excel or Google Sheets: File → Export / Download → CSV."
 msgstr ""
+"Numbers, Excel eller Google Sheets: Arkiv → Exportera / Ladda ned → CSV."
 
 #: src/Collectibles.tsx
 msgid "Numista has no price for this coin in this grade."
-msgstr ""
+msgstr "Numista har inget pris för det här myntet i den här graderingen."
 
 #: src/Usage.tsx
 msgid "Odometer"
-msgstr ""
+msgstr "Mätarställning"
 
 #: src/Security.tsx
 #: src/Server.tsx
 msgid "Off"
-msgstr ""
+msgstr "Av"
 
 #: src/Connect.tsx
 msgid "Off: it can add and change things, but not delete them, mark them gone or merge them."
 msgstr ""
+"Av: den kan lägga till och ändra saker, men inte radera dem, markera dem som "
+"borta eller slå samman dem."
 
 #: src/Connect.tsx
 msgid "Off: it can search and ask, but not add, change or remove anything."
 msgstr ""
+"Av: den kan söka och fråga, men inte lägga till, ändra eller ta bort något."
 
 #: src/Offline.tsx
 msgid "Offline"
-msgstr ""
+msgstr "Offline"
 
 #: src/PayOff.tsx
 msgid "Often $2,500."
-msgstr ""
+msgstr "Ofta 2 500 dollar."
 
 #: src/PayOff.tsx
 msgid "Often $200."
-msgstr ""
+msgstr "Ofta 200 dollar."
 
 #: src/ScanSession.tsx
 msgid "OK"
-msgstr ""
+msgstr "OK"
 
 #: src/ImportFerret.tsx
 msgid "Old history keeps its dates and who did what, marked as from the export."
 msgstr ""
+"Äldre historik behåller sina datum och vem som gjorde vad, markerat som från "
+"exporten."
 
 #: src/Nav.tsx
 msgid "Older books without a barcode, by title and author or a photo — from Open Library"
 msgstr ""
+"Äldre böcker utan streckkod, via titel och författare eller ett foto – från "
+"Open Library"
 
 #: src/Life.tsx
 #: src/Security.tsx
 #: src/Server.tsx
 #: src/Usage.tsx
 msgid "On"
-msgstr ""
+msgstr "På"
 
 #. placeholder {0}: d.item.name
 #: src/Paperless.tsx
 msgid "On {0}"
-msgstr ""
+msgstr "På {0}"
 
 #: ../server/src/lib/attention.ts
 msgid "On {date} ({device}) — time to plan a replacement"
-msgstr ""
+msgstr "På {date} ({device}) – dags att planera ett byte"
 
 #: src/Series.tsx
 msgid "On {servers}"
-msgstr ""
+msgstr "På {servers}"
 
 #: src/Collectibles.tsx
 #: src/CollectibleScan.tsx
