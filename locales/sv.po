@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-28 23:05+0000\n"
+"PO-Revision-Date: 2026-12-29 03:39+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/ferret/app/sv/>\n"
@@ -3103,11 +3103,11 @@ msgid ""
 "0> opens the file with the passphrase and gives them back. On the server, in "
 "Ferret's folder (or the container's console):"
 msgstr ""
-"En nyckelfil lagrar dessa hemligheter förseglade med en lösenfras som du "
-"väljer, så att den kan förvaras tillsammans med säkerhetskopiorna. Om de "
-"någonsin går förlorade öppnar <0>cli.js key recover</0> filen med "
-"lösenfrasen och återställer dem. På servern i Ferrets mapp, eller i "
-"containerns konsol."
+"En nyckelfil lagrar dessa hemligheter krypterade med en lösenfras som du "
+"väljer, så att den kan förvaras tillsammans med säkerhetskopiorna. Om "
+"hemligheterna går förlorade kan du återställa dem med <0>cli.js key recover</"
+"0>, som öppnar filen med lösenfrasen. Kör kommandot på servern i Ferrets "
+"mapp eller i containerns konsol:"
 
 #: src/Webhooks.tsx
 msgid "A kit is packed (some or all of it)"
@@ -3268,7 +3268,7 @@ msgid ""
 "the things on it"
 msgstr ""
 "Ett foto eller en PDF av ett kvitto, en faktura eller en beställning. Ferret "
-"läser det och sedan lägger du till sakerna på det."
+"läser innehållet och sedan lägger du till sakerna som står där."
 
 #: src/PlanUsage.tsx
 msgid ""
@@ -4340,7 +4340,7 @@ msgstr "Tillåt"
 msgid "Already given it back, or don't want these reminders? Let {who} know:"
 msgstr ""
 "Har du redan lämnat tillbaka den eller vill du slippa påminnelserna? Meddela "
-"{who} på det."
+"{who}:"
 
 #: src/ImportCsv.tsx
 msgid "already in Ferret"
@@ -8518,7 +8518,7 @@ msgstr "Glömde du den?"
 
 #: src/App.tsx
 msgid "Forgot your password?"
-msgstr "Glömt ditt lösenord?"
+msgstr "Har du glömt lösenordet?"
 
 #: src/CollectibleScan.tsx
 msgid "Format"
@@ -9948,7 +9948,7 @@ msgstr "Är det den här?"
 
 #: ../server/src/lib/attention.ts
 msgid "Is it? Mark it back on its page"
-msgstr "Är det den? Markera den som återlämnad på dess sida."
+msgstr "Är den återlämnad? Markera den som återlämnad på dess sida."
 
 #: src/DeviceSupport.tsx
 msgid "Is this a {device}?"
@@ -14591,8 +14591,8 @@ msgid ""
 "Receipts and manuals you tag in Paperless — each becomes a new thing, or "
 "goes onto one you have."
 msgstr ""
-"Kvitton och handböcker som du taggar i Paperless blir var och en en ny sak "
-"eller läggs till på en du har."
+"Kvitton och handböcker som du taggar i Paperless blir antingen nya saker "
+"eller läggs till på saker som du redan har."
 
 #: src/lib/holidays.ts
 msgid "Receipts in order? Ferret's been keeping them."
