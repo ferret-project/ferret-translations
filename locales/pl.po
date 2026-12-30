@@ -278,10 +278,8 @@ msgid "“{find}” isn't in this file's text — it may be a scan."
 msgstr "„{find}” nie występuje w tekście tego pliku — to może być skan."
 
 #: src/TidyNames.tsx
-#, fuzzy
-#| msgid "{failed} couldn't be: {reasons}"
 msgid "\"{name}\" wasn't changed: {reason}"
-msgstr "Nie udało się: {failed} ({reasons})"
+msgstr "Nie zmieniono „{name}”: {reason}"
 
 #: src/lib/holidays.ts
 msgid ""
@@ -488,12 +486,10 @@ msgstr ""
 
 #. placeholder {0}: found.length + foundPlaces.length
 #: src/Guest.tsx
-#, fuzzy
-#| msgid "{0, plural, one {# owned} other {# owned}}"
 msgid "{0, plural, one {# found} other {# found}}"
 msgstr ""
-"{0, plural, one {# posiadana} few {# posiadane} many {# posiadanych} other "
-"{# posiadanej}}"
+"{0, plural, one {Znaleziono #} few {Znaleziono #} many {Znaleziono #} other "
+"{Znaleziono #}}"
 
 #. placeholder {0}: sorted.categorised
 #: src/ImportCsv.tsx
@@ -618,12 +614,10 @@ msgstr ""
 
 #. placeholder {0}: result.renamed
 #: src/TidyNames.tsx
-#, fuzzy
-#| msgid "{0, plural, one {# scanned} other {# scanned}}"
 msgid "{0, plural, one {# name changed.} other {# names changed.}}"
 msgstr ""
-"{0, plural, one {Zeskanowano #} few {Zeskanowano #} many {Zeskanowano #} "
-"other {Zeskanowano #}}"
+"{0, plural, one {Zmieniono # nazwę.} few {Zmieniono # nazwy.} many "
+"{Zmieniono # nazw.} other {Zmieniono # nazwy.}}"
 
 #. placeholder {0}: r.categoriesCreated
 #: src/Import.tsx
@@ -833,17 +827,14 @@ msgstr ""
 
 #. placeholder {0}: sure.length
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid ""
-#| "{0, plural, one {# recall on your things} other {# recalls on your "
-#| "things}}"
 msgid ""
 "{0, plural, one {# spool matches one of your things.} other {# spools each "
 "match one of your things.}}"
 msgstr ""
-"{0, plural, one {# wycofanie dotyczy twoich rzeczy} few {# wycofania dotyczą "
-"twoich rzeczy} many {# wycofań dotyczy twoich rzeczy} other {# wycofania "
-"dotyczy twoich rzeczy}}"
+"{0, plural, one {# szpula pasuje do jednej z twoich rzeczy.} few {# szpule "
+"pasują do twoich rzeczy, każda do jednej.} many {# szpul pasuje do twoich "
+"rzeczy, każda do jednej.} other {# szpuli pasuje do twoich rzeczy, każda do "
+"jednej.}}"
 
 #. placeholder {0}: k.toGet
 #: src/Kits.tsx
@@ -915,11 +906,10 @@ msgstr ""
 
 #. placeholder {0}: v.things.length
 #: src/Guest.tsx
-#, fuzzy
-#| msgid "{0, plural, one {# thing} other {# things}}"
 msgid "{0, plural, one {# thing here} other {# things here}}"
 msgstr ""
-"{0, plural, one {# rzecz} few {# rzeczy} many {# rzeczy} other {# rzeczy}}"
+"{0, plural, one {# rzecz tutaj} few {# rzeczy tutaj} many {# rzeczy tutaj} "
+"other {# rzeczy tutaj}}"
 
 #. placeholder {0}: it.contents
 #: src/Tracking.tsx
@@ -1168,15 +1158,13 @@ msgstr ""
 
 #. placeholder {0}: result.failed.length - 5
 #: src/TidyNames.tsx
-#, fuzzy
-#| msgid ""
-#| "{0, plural, one {# price has changed:} other {# prices have changed:}}"
 msgid ""
 "{0, plural, one {And # more wasn't changed.} other {And # more weren't "
 "changed.}}"
 msgstr ""
-"{0, plural, one {Zmieniła się # cena:} few {Zmieniły się # ceny:} many "
-"{Zmieniło się # cen:} other {Zmieniło się # ceny:}}"
+"{0, plural, one {I jeszcze # nie została zmieniona.} few {I jeszcze # nie "
+"zostały zmienione.} many {I jeszcze # nie zostało zmienionych.} other {I "
+"jeszcze # nie zostało zmienionych.}}"
 
 #. placeholder {0}: things.length - 3
 #: src/PayOff.tsx
@@ -1244,16 +1232,13 @@ msgstr ""
 
 #. placeholder {0}: a.links.length
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid ""
-#| "{0, plural, one {A receipt with # thing on it.} other {A receipt with # "
-#| "things on it.}}"
 msgid ""
 "{0, plural, one {Guests can see this with the guest link} other {Guests can "
 "see this with the guest links}}"
 msgstr ""
-"{0, plural, one {Paragon z # rzeczą.} few {Paragon z # rzeczami.} many "
-"{Paragon z # rzeczami.} other {Paragon z # rzeczami.}}"
+"{0, plural, one {Goście widzą to przez link dla gości} few {Goście widzą to "
+"przez linki dla gości} many {Goście widzą to przez linki dla gości} other "
+"{Goście widzą to przez linki dla gości}}"
 
 #. placeholder {0}: a.links.length
 #: src/GuestLinks.tsx
@@ -1261,6 +1246,10 @@ msgid ""
 "{0, plural, one {Guests can see what's here with the guest link} other "
 "{Guests can see what's here with the guest links}}"
 msgstr ""
+"{0, plural, one {Goście widzą, co tu jest, przez link dla gości} few {Goście "
+"widzą, co tu jest, przez linki dla gości} many {Goście widzą, co tu jest, "
+"przez linki dla gości} other {Goście widzą, co tu jest, przez linki dla "
+"gości}}"
 
 #. placeholder {0}: chosen.length
 #: src/ImportCsv.tsx
@@ -1410,12 +1399,10 @@ msgstr ""
 
 #. placeholder {0}: chosen.length
 #: src/TidyNames.tsx
-#, fuzzy
-#| msgid "{0, plural, one {opened # time} other {opened # times}}"
 msgid "{0, plural, one {Rename #} other {Rename #}}"
 msgstr ""
-"{0, plural, one {otwarto # raz} few {otwarto # razy} many {otwarto # razy} "
-"other {otwarto # razy}}"
+"{0, plural, one {Zmień # nazwę} few {Zmień # nazwy} many {Zmień # nazw} "
+"other {Zmień # nazwy}}"
 
 #. placeholder {0}: r.blobs.length
 #: src/Offline.tsx
@@ -1618,13 +1605,11 @@ msgid "{COMMAND_K} or / to search"
 msgstr "{COMMAND_K} lub /, aby szukać"
 
 #: src/lib/words.ts
-#, fuzzy
-#| msgid "{0, plural, one {With # thing inside} other {With # things inside}}"
 msgid ""
 "{count, plural, =0 {Empty} one {# thing inside} other {# things inside}}"
 msgstr ""
-"{0, plural, one {Z # rzeczą w środku} few {Z # rzeczami w środku} many {Z # "
-"rzeczami w środku} other {Z # rzeczy w środku}}"
+"{count, plural, =0 {Puste} one {# rzecz w środku} few {# rzeczy w środku} "
+"many {# rzeczy w środku} other {# rzeczy w środku}}"
 
 #: ../server/src/lib/attention.ts
 msgid ""
@@ -2010,10 +1995,8 @@ msgid "{done} of {total} done"
 msgstr "Zrobione: {done} z {total}"
 
 #: src/TidyNames.tsx
-#, fuzzy
-#| msgid "{done} of {total} done"
 msgid "{done} of {total} renamed"
-msgstr "Zrobione: {done} z {total}"
+msgstr "Zmieniono nazwy: {done} z {total}"
 
 #: src/Maintenance.tsx
 msgid "{due} · at {reading}"
@@ -2110,19 +2093,15 @@ msgid "{from} to {to}"
 msgstr "{from} – {to}"
 
 #: src/PlaceMenu.tsx
-#, fuzzy
-#| msgid ""
-#| "{0, plural, one {# thing changed to match Home Assistant.} other {# "
-#| "things changed to match Home Assistant.}}"
 msgid ""
 "{held, plural, one {# thing is still kept here. Move it somewhere else "
 "first.} other {# things are still kept here. Move them somewhere else "
 "first.}}"
 msgstr ""
-"{0, plural, one {# rzecz zmieniono, by zgadzała się z Home Assistant.} few "
-"{# rzeczy zmieniono, by zgadzały się z Home Assistant.} many {# rzeczy "
-"zmieniono, by zgadzały się z Home Assistant.} other {# rzeczy zmieniono, by "
-"zgadzały się z Home Assistant.}}"
+"{held, plural, one {Wciąż jest tu # rzecz. Najpierw przenieś ją gdzie "
+"indziej.} few {Wciąż są tu # rzeczy. Najpierw przenieś je gdzie indziej.} "
+"many {Wciąż jest tu # rzeczy. Najpierw przenieś je gdzie indziej.} other "
+"{Wciąż jest tu # rzeczy. Najpierw przenieś je gdzie indziej.}}"
 
 #: src/Life.tsx
 msgid ""
@@ -2155,6 +2134,11 @@ msgid ""
 "photos of theirs.} other {The # places inside it go too, and any documents "
 "and photos of theirs.}}"
 msgstr ""
+"{inside, plural, one {Usunięte zostanie też # miejsce w środku oraz jego "
+"dokumenty i zdjęcia.} few {Usunięte zostaną też # miejsca w środku oraz ich "
+"dokumenty i zdjęcia.} many {Usunięte zostanie też # miejsc w środku oraz ich "
+"dokumenty i zdjęcia.} other {Usunięte zostanie też # miejsca w środku oraz "
+"ich dokumenty i zdjęcia.}}"
 
 #: src/Overview.tsx
 msgid "{itemsWithoutValue} without a value"
@@ -2238,10 +2222,8 @@ msgid "{left} → {after} left"
 msgstr "Zostało {left} → {after}"
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "{left} left · {reason}"
 msgid "{left} g left of {full} g"
-msgstr "Zostało {left} · {reason}"
+msgstr "Zostało {left} g z {full} g"
 
 #: ../server/src/lib/item-sheet.ts
 msgid "{left} left"
@@ -2456,16 +2438,12 @@ msgid "{name} went to Past things"
 msgstr "{name}: przeniesiono do Dawnych rzeczy"
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "{name} is ready"
 msgid "{name}, from its camera"
-msgstr "{name} jest gotowy"
+msgstr "{name}, obraz z kamery"
 
 #: src/Arrange.tsx
-#, fuzzy
-#| msgid "{label}: {have} of {total}"
 msgid "{name}: {position} of {total}"
-msgstr "{label}: {have} z {total}"
+msgstr "{name}: {position} z {total}"
 
 #: src/ScanSession.tsx
 msgid "{name}: use, restock or open?"
@@ -2855,12 +2833,10 @@ msgstr ""
 
 #. placeholder {0}: d.spools.length
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "{photos, plural, one {# photo} other {# photos}}"
 msgid "{total} g on {0, plural, one {# spool} other {# spools}}"
 msgstr ""
-"{photos, plural, one {# zdjęcie} few {# zdjęcia} many {# zdjęć} other {# "
-"zdjęcia}}"
+"{total} g na {0, plural, one {# szpuli} few {# szpulach} many {# szpulach} "
+"other {# szpuli}}"
 
 #: src/Places.tsx
 msgid "{totalCount} ({itemCount} here)"
@@ -3342,10 +3318,8 @@ msgid "30336 — 1″ × 2⅛″ (multi-purpose)"
 msgstr "30336 — 1″ × 2⅛″ (uniwersalne)"
 
 #: src/AttentionBell.tsx src/Bambuddy.tsx src/Nav.tsx
-#, fuzzy
-#| msgid "printer"
 msgid "3D printers"
-msgstr "drukarka"
+msgstr "Drukarki 3D"
 
 #: src/Labels.tsx
 msgid "4″ × 6″ (shipping)"
@@ -3439,7 +3413,7 @@ msgstr "Kolekcja"
 
 #: src/GuestLinks.tsx
 msgid "A collection, wherever its things are"
-msgstr ""
+msgstr "Kolekcja, gdziekolwiek są jej rzeczy"
 
 #: src/lib/holidays.ts
 msgid ""
@@ -3710,9 +3684,13 @@ msgstr "Nieruchomość — albo kilka: domek, magazyn samoobsługowy."
 msgid ""
 "A QR code or link for a room, a cabinet, a box or a collection: a guest "
 "opens it and sees what's in there, without an account. They see names, "
-"photos and where things are, and only the other details you pick for a "
-"collection."
+"photos, where things are and your notes for guests, and only the other "
+"details you pick."
 msgstr ""
+"Kod QR lub link do pomieszczenia, szafki, pudełka albo kolekcji: gość "
+"otwiera go i widzi, co tam jest, bez konta. Widzi nazwy, zdjęcia, gdzie co "
+"jest i twoje notatki dla gości, a z innych szczegółów tylko te, które "
+"wybierzesz."
 
 #: src/Server.tsx
 msgid ""
@@ -3898,10 +3876,8 @@ msgid "About {cost} a year in fuel"
 msgstr "Około {cost} rocznie na paliwo"
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "About {cost} a year in fuel"
 msgid "About {hours} h {rest} min left"
-msgstr "Około {cost} rocznie na paliwo"
+msgstr "Zostało około {hours} godz. {rest} min"
 
 #: src/Overview.tsx
 msgid "About {name}"
@@ -3912,10 +3888,8 @@ msgid "About {price}"
 msgstr "Około {price}"
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "About {cost} a year"
 msgid "About {rest} min left"
-msgstr "Około {cost} rocznie"
+msgstr "Zostało około {rest} min"
 
 #: ../server/src/lib/item-sheet.ts
 msgid "about {years} years"
@@ -4071,10 +4045,8 @@ msgid "Add a place inside {name}"
 msgstr "Dodaj miejsce w {name}"
 
 #: src/PlaceMenu.tsx
-#, fuzzy
-#| msgid "Add a place inside {name}"
 msgid "Add a place inside…"
-msgstr "Dodaj miejsce w {name}"
+msgstr "Dodaj miejsce w środku…"
 
 #: src/Places.tsx
 msgid "Add a property"
@@ -4344,10 +4316,8 @@ msgid "Add to Calendar"
 msgstr "Dodaj do kalendarza"
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "Added to Ferret"
 msgid "Add to Ferret"
-msgstr "Dodane do Ferret"
+msgstr "Dodaj do Ferret"
 
 #: src/Install.tsx
 msgid "Add to Home Screen"
@@ -4485,10 +4455,8 @@ msgid "Added from a receipt"
 msgstr "Dodane z paragonu"
 
 #: src/lib/origin.ts
-#, fuzzy
-#| msgid "Added from a QR label"
 msgid "Added from Bambuddy"
-msgstr "Dodane z etykiety QR"
+msgstr "Dodano z Bambuddy"
 
 #: src/lib/origin.ts
 msgid "Added from Paperless"
@@ -4556,10 +4524,8 @@ msgid "Address of a photo or PDF"
 msgstr "Adres zdjęcia lub pliku PDF"
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "Where you are (optional)"
 msgid "Address you open it at (optional)"
-msgstr "Gdzie jesteś (opcjonalnie)"
+msgstr "Adres, pod którym go otwierasz (opcjonalnie)"
 
 #: src/Server.tsx
 msgid ""
@@ -4721,7 +4687,7 @@ msgstr "Wszystkie jednej rzeczy"
 
 #: src/Bambuddy.tsx
 msgid "All printers and spools"
-msgstr ""
+msgstr "Wszystkie drukarki i szpule"
 
 #: src/Report.tsx
 msgid "All properties"
@@ -5011,10 +4977,8 @@ msgid "Any country"
 msgstr "Dowolny kraj"
 
 #: src/PlaceMenu.tsx
-#, fuzzy
-#| msgid "Another photo of the same thing"
 msgid "Any documents and photos of the place go with it."
-msgstr "Kolejne zdjęcie tej samej rzeczy"
+msgstr "Dokumenty i zdjęcia tego miejsca zostaną usunięte razem z nim."
 
 #: src/Import.tsx
 msgid ""
@@ -5037,6 +5001,8 @@ msgid ""
 "Anyone who opens a guest link to this can read it. They never see your notes "
 "above."
 msgstr ""
+"Może to przeczytać każdy, kto otworzy link dla gości, który to obejmuje. "
+"Twoich notatek powyżej nigdy nie zobaczy."
 
 #: src/Shares.tsx
 msgid ""
@@ -5146,10 +5112,8 @@ msgid "Around {year}"
 msgstr "Około {year}"
 
 #: src/Arrange.tsx
-#, fuzzy
-#| msgid "Change"
 msgid "Arrange"
-msgstr "Zmień"
+msgstr "Ułóż"
 
 #: src/PayOff.tsx
 msgid "Art & collectibles"
@@ -5189,7 +5153,7 @@ msgstr ""
 
 #: src/Guest.tsx
 msgid "Ask whoever put it up."
-msgstr ""
+msgstr "Zapytaj osobę, która go umieściła."
 
 #: src/SuggestedMaintenance.tsx
 msgid "Asked — new suggestions appear here"
@@ -5439,21 +5403,19 @@ msgstr "Kopie zapasowe przestały się wykonywać"
 
 #: src/Bambuddy.tsx
 msgid "Bambuddy"
-msgstr ""
+msgstr "Bambuddy"
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "eBay didn't answer about your listing just now."
 msgid "Bambuddy couldn't say what it's doing just now."
-msgstr "eBay nie odpowiedział teraz w sprawie twojej oferty."
+msgstr "Bambuddy nie może teraz powiedzieć, co robi ta drukarka."
 
 #: src/Bambuddy.tsx
 msgid "Bambuddy has no spools yet."
-msgstr ""
+msgstr "W Bambuddy nie ma jeszcze szpul."
 
 #: src/Bambuddy.tsx
 msgid "Bambuddy's address"
-msgstr ""
+msgstr "Adres Bambuddy"
 
 #: ../server/src/lib/item-sheet.ts src/AiFill.tsx src/Duplicates.tsx
 #: src/ItemEditor.tsx src/lib/last-scanned.ts src/lib/words.ts
@@ -5634,7 +5596,7 @@ msgstr "Nazwa pudełka"
 
 #: src/Guest.tsx
 msgid "Boxes"
-msgstr ""
+msgstr "Pudełka"
 
 #: src/Setup.tsx
 msgid "Boxes and storage"
@@ -5715,10 +5677,8 @@ msgid "by hand"
 msgstr "ręcznie"
 
 #: src/Browse.tsx
-#, fuzzy
-#| msgid "The same again"
 msgid "By name again"
-msgstr "Jeszcze raz to samo"
+msgstr "Z powrotem według nazwy"
 
 #: src/PlanUsage.tsx
 msgid "By person"
@@ -5824,10 +5784,8 @@ msgid "Can't reach Ferret"
 msgstr "Nie można połączyć się z Ferret"
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "Can't find it"
 msgid "Can't tell"
-msgstr "Nie mogę znaleźć"
+msgstr "Nie wiadomo"
 
 #: src/Arrange.tsx src/Bambuddy.tsx src/Boxes.tsx src/BulkEdit.tsx
 #: src/Cards.tsx src/Catalog.tsx src/Claims.tsx src/Collections.tsx
@@ -6134,10 +6092,8 @@ msgid "Choose a tag"
 msgstr "Wybierz tag"
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "Choose a tag"
 msgid "Choose a thing…"
-msgstr "Wybierz tag"
+msgstr "Wybierz rzecz…"
 
 #: src/ImportFerret.tsx
 msgid "Choose a ZIP"
@@ -6515,6 +6471,8 @@ msgid ""
 "Connect your Bambuddy to see your printers and the filament left on each "
 "spool."
 msgstr ""
+"Połącz swoje Bambuddy, aby widzieć drukarki i ilość filamentu na każdej "
+"szpuli."
 
 #: src/Paperless.tsx
 msgid ""
@@ -7092,6 +7050,7 @@ msgstr "Odłączyć? Jego tytuły znikną z twoich książek; twoje czytanie zos
 #: src/Bambuddy.tsx
 msgid "Disconnect? Your things stay; which spool is which is forgotten."
 msgstr ""
+"Rozłączyć? Twoje rzeczy zostaną, ale powiązania szpul z rzeczami przepadną."
 
 #: src/Bambuddy.tsx src/Paperless.tsx src/ReadingServers.tsx
 msgid "Disconnect…"
@@ -7186,10 +7145,8 @@ msgid "Don't"
 msgstr "Nie przypominaj"
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "Don't"
 msgid "Don't ask"
-msgstr "Nie przypominaj"
+msgstr "Nie pytaj"
 
 #: src/PayOff.tsx
 msgid "Don't send one"
@@ -7498,10 +7455,8 @@ msgid "e.g. Garage"
 msgstr "np. Garaż"
 
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid "e.g. Garage"
 msgid "e.g. Garage cabinet"
-msgstr "np. Garaż"
+msgstr "np. Szafka w garażu"
 
 #: src/Places.tsx
 msgid "e.g. Highland House"
@@ -7955,10 +7910,8 @@ msgid "Every month"
 msgstr "Co miesiąc"
 
 #: src/TidyNames.tsx
-#, fuzzy
-#| msgid "{name} is ready"
 msgid "Every name is tidy"
-msgstr "{name} jest gotowy"
+msgstr "Wszystkie nazwy są uporządkowane"
 
 #: src/Server.tsx
 msgid ""
@@ -7972,17 +7925,22 @@ msgstr ""
 
 #: src/GuestLinks.tsx
 msgid "Every printed copy of this code stops working for good."
-msgstr ""
+msgstr "Każdy wydrukowany egzemplarz tego kodu przestanie działać na dobre."
 
 #: src/GuestLinks.tsx
 msgid "Every printed copy of this code stops working, and you print a new one."
 msgstr ""
+"Każdy wydrukowany egzemplarz tego kodu przestanie działać i trzeba będzie "
+"wydrukować nowy."
 
 #: src/GuestLinks.tsx
 msgid ""
 "Every printed copy of this code stops working, and you print a new one. "
 "Labels keep opening for guests until you switch that off."
 msgstr ""
+"Każdy wydrukowany egzemplarz tego kodu przestanie działać i trzeba będzie "
+"wydrukować nowy. Etykiety nadal będą się otwierać gościom, dopóki tego nie "
+"wyłączysz."
 
 #: src/PayOff.tsx
 msgid "Every property"
@@ -8023,10 +7981,8 @@ msgstr ""
 "Ustawienia konta są tu zablokowane — załóż własne konto, aby wypróbować i je."
 
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid "Everything"
 msgid "everything"
-msgstr "Wszystko"
+msgstr "wszystko"
 
 #: src/Everything.tsx src/GuestLinks.tsx src/ItemSearch.tsx src/Nav.tsx
 #: src/NotFound.tsx src/PayOff.tsx src/Settings.tsx src/TabBar.tsx
@@ -8088,10 +8044,8 @@ msgid "everything in {name}"
 msgstr "wszystko w {name}"
 
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid "Everything, including removing the household"
 msgid "Everything in this household"
-msgstr "Wszystko, łącznie z usunięciem gospodarstwa domowego"
+msgstr "Wszystko w tym gospodarstwie domowym"
 
 #: src/Server.tsx
 msgid "Everything looks right."
@@ -8522,13 +8476,11 @@ msgstr "Typ pola"
 
 #: src/Bambuddy.tsx
 msgid "Filament"
-msgstr ""
+msgstr "Filament"
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "{left} left"
 msgid "Filament left"
-msgstr "Zostało: {left}"
+msgstr "Pozostały filament"
 
 #: src/DocumentViewer.tsx
 msgid "File"
@@ -8808,7 +8760,7 @@ msgstr ""
 
 #: src/GuestLinks.tsx
 msgid "For a box, open its page and make the link there."
-msgstr ""
+msgstr "Aby zrobić link do pudełka, otwórz jego stronę i utwórz go tam."
 
 #: src/StarterTasks.tsx
 msgid "For a place (optional)"
@@ -8855,7 +8807,7 @@ msgstr ""
 
 #: src/ItemPage.tsx
 msgid "For guests: {note}"
-msgstr ""
+msgstr "Dla gości: {note}"
 
 #: src/AiFill.tsx
 msgid ""
@@ -8870,10 +8822,8 @@ msgid "for insurance"
 msgstr "do celów ubezpieczeniowych"
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "Fix or remove the link that isn't a web address."
 msgid "For links to Bambuddy, when that isn't the address above."
-msgstr "Popraw lub usuń link, który nie jest adresem internetowym."
+msgstr "Do linków do Bambuddy, gdy nie jest to adres powyżej."
 
 #: src/Usage.tsx
 msgid ""
@@ -9060,7 +9010,7 @@ msgstr "Od wizyty do powrotu"
 
 #: src/lib/origin.ts
 msgid "from Bambuddy"
-msgstr ""
+msgstr "z Bambuddy"
 
 #: src/DeviceSupport.tsx
 msgid "From endoflife.date — check it's the right model before saying yes."
@@ -9209,10 +9159,8 @@ msgstr ""
 "mailu i <0>ponad 100 innych aplikacjach</0>. Tylko dla ciebie."
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "Getting started"
 msgid "Getting ready"
-msgstr "Pierwsze kroki"
+msgstr "Przygotowuje się"
 
 #: src/Setup.tsx
 msgid "Getting started"
@@ -9437,30 +9385,26 @@ msgid "Groceries and household goods"
 msgstr "Artykuły spożywcze i domowe"
 
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid "Reset link"
 msgid "Guest link"
-msgstr "Utwórz nowy link"
+msgstr "Link dla gości"
 
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid "Reset link"
 msgid "Guest links"
-msgstr "Utwórz nowy link"
+msgstr "Linki dla gości"
 
 #: src/ItemEditor.tsx
 msgid "Guest links leave it out, and what's inside it if it's a box."
 msgstr ""
+"Linki dla gości pomijają tę rzecz, a jeśli to pudełko, także to, co jest w "
+"środku."
 
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid "Reset link"
 msgid "Guests also see"
-msgstr "Utwórz nowy link"
+msgstr "Goście widzą też"
 
 #: src/GuestLinks.tsx
 msgid "Guests: scan to see what's here"
-msgstr ""
+msgstr "Dla gości: zeskanuj, aby zobaczyć, co tu jest"
 
 #: src/Server.tsx
 msgid "ha.example.lan, *.example.lan"
@@ -9672,24 +9616,20 @@ msgid "Hi {person} — you have {owner}'s {itemName}"
 msgstr "Cześć {person} — masz {itemName}, które należy do: {owner}"
 
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid "Added from Paperless"
 msgid "Hidden from guests"
-msgstr "Dodane z Paperless"
+msgstr "Ukryte przed gośćmi"
 
 #: src/GuestLinks.tsx
 msgid "Hidden from guests: it's in <0>{box}</0>"
-msgstr ""
+msgstr "Ukryte przed gośćmi: jest w <0>{box}</0>"
 
 #: src/Pairing.tsx src/PayOff.tsx src/Setup.tsx
 msgid "Hide"
 msgstr "Ukryj"
 
 #: src/GuestLinks.tsx src/ItemEditor.tsx
-#, fuzzy
-#| msgid "Added from Paperless"
 msgid "Hide from guests"
-msgstr "Dodane z Paperless"
+msgstr "Ukryj przed gośćmi"
 
 #: src/Overview.tsx
 msgid "Hide the details"
@@ -9891,7 +9831,7 @@ msgstr "Ikona"
 
 #: src/Bambuddy.tsx
 msgid "Idle"
-msgstr ""
+msgstr "Bezczynna"
 
 #: src/App.tsx
 msgid ""
@@ -10110,10 +10050,8 @@ msgid "In {name}"
 msgstr "W {name}"
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "printer"
 msgid "In {printer}"
-msgstr "drukarka"
+msgstr "W drukarce {printer}"
 
 #: src/ItemEditor.tsx
 msgid "In a box"
@@ -10135,6 +10073,8 @@ msgstr "W slabie? Numer certyfikatu podaje ocenę i rzadkość."
 msgid ""
 "In Bambuddy: Settings → API keys. A key that can only read status is enough."
 msgstr ""
+"W Bambuddy: Settings → API keys. Wystarczy klucz, który może tylko "
+"odczytywać stan."
 
 #: src/Settings.tsx
 msgid ""
@@ -10217,10 +10157,8 @@ msgstr ""
 "wymagają Ferret w przeglądarce."
 
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid "In {name}"
 msgid "In the box {name}"
-msgstr "W {name}"
+msgstr "W pudełku {name}"
 
 #: src/Tracking.tsx
 msgid "In the car"
@@ -10288,7 +10226,7 @@ msgstr "W środku: {name}"
 
 #: src/Boxes.tsx
 msgid "Inside <0>{outer}</0> › {name}"
-msgstr ""
+msgstr "W środku <0>{outer}</0> › {name}"
 
 #: src/StarterTasks.tsx
 msgid "Inspect the roof"
@@ -10622,10 +10560,8 @@ msgid "It works until {until}, and only for {email}."
 msgstr "Działa do {until} i tylko dla {email}."
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "Its name"
 msgid "It's {name}"
-msgstr "Nazwa"
+msgstr "To {name}"
 
 #: src/Loans.tsx
 msgid ""
@@ -10664,10 +10600,8 @@ msgid "It's back"
 msgstr "Wróciło"
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "Read from {name}"
 msgid "It's from {name}"
-msgstr "Odczytano z: {name}"
+msgstr "To z {name}"
 
 #: src/Tracking.tsx
 msgid "It's lost"
@@ -10881,8 +10815,6 @@ msgstr ""
 "{householdName}, gdy znów będzie zasięg."
 
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid "Keep"
 msgid "Keep it"
 msgstr "Zostaw"
 
@@ -10923,10 +10855,8 @@ msgid "Kept in"
 msgstr "Przechowywane w"
 
 #: src/App.tsx
-#, fuzzy
-#| msgid " in {name}"
 msgid "Kept in {name}"
-msgstr " w {name}"
+msgstr "Przechowywane w {name}"
 
 #: src/Heirs.tsx
 msgid "Kept in {place}"
@@ -10938,7 +10868,7 @@ msgstr "Przechowywane w: {place}."
 
 #: src/App.tsx
 msgid "Kept in <0>{outer}</0> › {name}"
-msgstr ""
+msgstr "Przechowywane w <0>{outer}</0> › {name}"
 
 #: src/Life.tsx
 msgid "Kept it, from {person}"
@@ -11028,7 +10958,7 @@ msgstr "Etykiet w pionie"
 
 #: src/GuestLinks.tsx
 msgid "Labels open for guests too"
-msgstr ""
+msgstr "Etykiety otwierają się też gościom"
 
 #: src/lib/holidays.ts
 msgid "Land of the free, home of the well-organized."
@@ -11048,7 +10978,7 @@ msgstr "laptop"
 
 #: src/GuestLinks.tsx
 msgid "Large — 5 in (12.5 cm) wide"
-msgstr ""
+msgstr "Duży — 5 cali (12,5 cm) szerokości"
 
 #: src/Demo.tsx
 msgid "Last 30 days"
@@ -11132,7 +11062,7 @@ msgstr "Później"
 
 #: src/App.tsx src/Boxes.tsx
 msgid "Latest changes first again"
-msgstr ""
+msgstr "Znowu od ostatnio zmienionych"
 
 #: src/lib/words.ts
 msgid "lawn mower"
@@ -11142,7 +11072,7 @@ msgstr "kosiarka"
 #. placeholder {1}: s.layers
 #: src/Bambuddy.tsx
 msgid "Layer {0} of {1}"
-msgstr ""
+msgstr "Warstwa {0} z {1}"
 
 #: src/Household.tsx
 msgid "Leave"
@@ -11355,13 +11285,11 @@ msgstr "Skopiowano link"
 
 #: src/Bambuddy.tsx
 msgid "Link it after all"
-msgstr ""
+msgstr "Jednak powiąż"
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "Remind them"
 msgid "Link them"
-msgstr "Przypomnij im"
+msgstr "Powiąż je"
 
 #: src/Paperless.tsx
 msgid "Linked only"
@@ -11411,10 +11339,8 @@ msgid "Lists"
 msgstr "Listy"
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "this video"
 msgid "Live video"
-msgstr "ten film"
+msgstr "Obraz na żywo"
 
 #: src/DeleteForGood.tsx src/PlanUsage.tsx
 msgid "Loading"
@@ -11639,10 +11565,8 @@ msgid "Make a kit from a tag"
 msgstr "Zrób zestaw z tagu"
 
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid "Make new codes"
 msgid "Make a new code"
-msgstr "Utwórz nowe kody"
+msgstr "Utwórz nowy kod"
 
 #: src/Boxes.tsx
 msgid "Make a new label"
@@ -11687,9 +11611,14 @@ msgstr "Producent"
 #: src/GuestLinks.tsx
 msgid ""
 "Makes a QR code to print and a link to send. Anyone who opens it sees what's "
-"in there: names, photos and where things are. Not values, notes, serial "
-"numbers or files, and they can't change anything."
+"in there: names, photos, where things are and your notes for guests. Not "
+"values, your own notes, serial numbers or files, and they can't change "
+"anything."
 msgstr ""
+"Tworzy kod QR do wydrukowania i link do wysłania. Każdy, kto go otworzy, "
+"zobaczy, co tam jest: nazwy, zdjęcia, gdzie co jest i twoje notatki dla "
+"gości. Nie zobaczy wartości, twoich własnych notatek, numerów seryjnych ani "
+"plików i nie może niczego zmienić."
 
 #: src/PlanUsage.tsx
 msgid "Manage billing"
@@ -11793,7 +11722,7 @@ msgstr "Jednostki"
 
 #: src/GuestLinks.tsx
 msgid "Medium — 3 in (7.5 cm) wide"
-msgstr ""
+msgstr "Średni — 3 cale (7,5 cm) szerokości"
 
 #: src/Household.tsx
 msgid "Member"
@@ -11915,10 +11844,8 @@ msgid "Move {name} down"
 msgstr "Przesuń {name} w dół"
 
 #: src/Arrange.tsx
-#, fuzzy
-#| msgid "Move {name} up"
 msgid "Move {name} to the top"
-msgstr "Przesuń {name} w górę"
+msgstr "Przenieś {name} na górę"
 
 #: src/Arrange.tsx src/Overview.tsx
 msgid "Move {name} up"
@@ -12037,7 +11964,7 @@ msgstr "Nazwa"
 
 #: src/GuestLinks.tsx
 msgid "Name (guests see it)"
-msgstr ""
+msgstr "Nazwa (widoczna dla gości)"
 
 #: src/ReadingServers.tsx
 msgid "Name (optional)"
@@ -12060,10 +11987,8 @@ msgid "Name your household"
 msgstr "Nadaj nazwę swojemu gospodarstwu domowemu"
 
 #: src/Automations.tsx
-#, fuzzy
-#| msgid "Name"
 msgid "Names"
-msgstr "Nazwa"
+msgstr "Nazwy"
 
 #: src/lib/words.ts
 msgid "NAS"
@@ -12129,26 +12054,20 @@ msgid "New category"
 msgstr "Nowa kategoria"
 
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid "New household…"
 msgid "New code…"
-msgstr "Nowe gospodarstwo domowe…"
+msgstr "Nowy kod…"
 
 #: src/lib/words.ts
 msgid "New condition"
 msgstr "Stan nowy"
 
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid "Reset link"
 msgid "New guest link"
-msgstr "Utwórz nowy link"
+msgstr "Nowy link dla gości"
 
 #: src/GuestLinks.tsx src/PlaceMenu.tsx
-#, fuzzy
-#| msgid "New thing…"
 msgid "New guest link…"
-msgstr "Nowa rzecz…"
+msgstr "Nowy link dla gości…"
 
 #: src/App.tsx
 msgid "New here? <0>Create an account</0>"
@@ -12179,20 +12098,16 @@ msgid "New maintenance task"
 msgstr "Nowe zadanie konserwacyjne"
 
 #: src/TidyNames.tsx
-#, fuzzy
-#| msgid "Rename or move {name}"
 msgid "New name for {name}"
-msgstr "Zmień nazwę lub przenieś {name}"
+msgstr "Nowa nazwa dla {name}"
 
 #: src/App.tsx
 msgid "New password"
 msgstr "Nowe hasło"
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "New item"
 msgid "New picture"
-msgstr "Nowa rzecz"
+msgstr "Nowy obraz"
 
 #: src/ImportHomeAssistant.tsx
 msgid "New place: {where} › {newPath}"
@@ -12833,10 +12748,8 @@ msgid "Not in your lists or totals any more."
 msgstr "Już nie ma tego na twoich listach ani w sumach."
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "linked to {thing}"
 msgid "Not linked to a thing yet."
-msgstr "połączona z {thing}"
+msgstr "Jeszcze niepowiązane z żadną rzeczą."
 
 #: src/PayOff.tsx
 msgid "Not mine"
@@ -12895,10 +12808,8 @@ msgid "Not sure yet"
 msgstr "Jeszcze nie wiem"
 
 #: src/Guest.tsx
-#, fuzzy
-#| msgid "at the top right"
 msgid "Not there right now"
-msgstr "w prawym górnym rogu"
+msgstr "Teraz tego tam nie ma"
 
 #: src/ReceiptLines.tsx
 msgid "Not these"
@@ -12945,10 +12856,8 @@ msgid "Note (optional)"
 msgstr "Notatka (opcjonalnie)"
 
 #: src/ItemEditor.tsx
-#, fuzzy
-#| msgid "Added from Paperless"
 msgid "Note for guests"
-msgstr "Dodane z Paperless"
+msgstr "Notatka dla gości"
 
 #: ../server/src/lib/item-sheet.ts src/Claims.tsx src/Duplicates.tsx
 #: src/ItemEditor.tsx src/ItemSearch.tsx src/ItemSheet.tsx src/lib/words.ts
@@ -13029,10 +12938,8 @@ msgid "Nothing here has that code."
 msgstr "Nic tutaj nie ma tego kodu."
 
 #: src/Guest.tsx
-#, fuzzy
-#| msgid "Nothing matches \"{q}\""
 msgid "Nothing here matches \"{query}\"."
-msgstr "Nic nie pasuje do „{q}”"
+msgstr "Nic tutaj nie pasuje do „{query}”."
 
 #: src/App.tsx
 msgid "Nothing here matches that — try Search everywhere."
@@ -13084,10 +12991,8 @@ msgstr ""
 "Na tym serwerze nic nie jest ograniczone — to tylko liczby z tego miesiąca."
 
 #: src/Guest.tsx
-#, fuzzy
-#| msgid "Nothing with this barcode is listed on eBay right now."
 msgid "Nothing is listed here right now."
-msgstr "Na eBay nie ma teraz nic z tym kodem kreskowym."
+msgstr "Teraz nic tu nie ma na liście."
 
 #: src/ShareIn.tsx
 msgid "Nothing is waiting here."
@@ -13329,23 +13234,23 @@ msgstr "Licznik przebiegu"
 
 #: src/Automations.tsx
 msgid "of, the, mm"
-msgstr ""
+msgstr "i, z, mm"
 
 #: src/GuestLinks.tsx src/Security.tsx src/Server.tsx
 msgid "Off"
 msgstr "Wyłączone"
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "Paperless isn't connected"
 msgid "Off or not connected"
-msgstr "Paperless nie jest połączony"
+msgstr "Wyłączona lub niepołączona"
 
 #: src/GuestLinks.tsx
 msgid ""
 "Off, the code stops working until you turn it on again. No need to print a "
 "new one."
 msgstr ""
+"Po wyłączeniu kod nie działa, dopóki nie włączysz go ponownie. Nie trzeba "
+"drukować nowego."
 
 #: src/Connect.tsx
 msgid ""
@@ -13645,10 +13550,8 @@ msgid "One photo of a room: Ferret lists what's in it"
 msgstr "Jedno zdjęcie pomieszczenia: Ferret wypisze, co w nim jest"
 
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid "In this place (and inside it)"
 msgid "One place, and everything inside it"
-msgstr "W tym miejscu (i w jego wnętrzu)"
+msgstr "Jedno miejsce i wszystko, co jest w środku"
 
 #: src/Walkthrough.tsx
 msgid "One thing per photo. Keep going — they upload while you work."
@@ -13698,10 +13601,10 @@ msgid "Only people's"
 msgstr "Tylko zmiany ludzi"
 
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid "The household's owner and admins change these."
 msgid "Only the household's owner and admins can manage guest links."
-msgstr "Zmienia je właściciel i administratorzy gospodarstwa domowego."
+msgstr ""
+"Linkami dla gości mogą zarządzać tylko właściciel i administratorzy "
+"gospodarstwa domowego."
 
 #: src/Heirs.tsx
 msgid "Only the household's owner and admins can see who should have what."
@@ -13734,10 +13637,8 @@ msgid "Open {title} on YouTube"
 msgstr "Otwórz „{title}” na YouTube"
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "Other thermal printers"
 msgid "Open 3D printers"
-msgstr "Inne drukarki termiczne"
+msgstr "Otwórz drukarki 3D"
 
 #: src/Labels.tsx
 msgid "Open a box or place to print its label."
@@ -13745,7 +13646,7 @@ msgstr "Otwórz pudełko lub miejsce, aby wydrukować jego etykietę."
 
 #: src/Bambuddy.tsx
 msgid "Open Bambuddy"
-msgstr ""
+msgstr "Otwórz Bambuddy"
 
 #: ../server/src/lib/digest.ts
 msgid "Open Ferret"
@@ -13788,10 +13689,8 @@ msgid "Open on YouTube"
 msgstr "Otwórz na YouTube"
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "Settings"
 msgid "Open Settings"
-msgstr "Ustawienia"
+msgstr "Otwórz ustawienia"
 
 #: src/ReadingServers.tsx
 msgid "Open the {format} in {server}"
@@ -14419,10 +14318,8 @@ msgstr ""
 "Wyłączone: tylko lista.</0>"
 
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid "its collection"
 msgid "Pick a collection"
-msgstr "jej kolekcja"
+msgstr "Wybierz kolekcję"
 
 #: src/Connect.tsx
 msgid "Pick a household first."
@@ -14614,10 +14511,8 @@ msgid "Print"
 msgstr "Drukuj"
 
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid "Pairing code"
 msgid "Print a guest code"
-msgstr "Kod parowania"
+msgstr "Wydrukuj kod dla gości"
 
 #: src/Labels.tsx
 msgid ""
@@ -14642,26 +14537,20 @@ msgid "Print or save as PDF"
 msgstr "Wydrukuj lub zapisz jako PDF"
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "in progress"
 msgid "Print progress"
-msgstr "w toku"
+msgstr "Postęp wydruku"
 
 #: src/Setup.tsx
 msgid "Print QR labels"
 msgstr "Wydrukuj etykiety QR"
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "Center on the page"
 msgid "Print still on the plate"
-msgstr "Wyśrodkuj na stronie"
+msgstr "Wydruk wciąż na płycie"
 
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid "Print"
 msgid "Print…"
-msgstr "Drukuj"
+msgstr "Drukuj…"
 
 #: src/Reading.tsx
 msgid "Printed copy"
@@ -14672,10 +14561,8 @@ msgid "printer"
 msgstr "drukarka"
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "Print"
 msgid "Printing"
-msgstr "Drukuj"
+msgstr "Drukuje"
 
 #: src/Labels.tsx
 msgid "Printing tips and alignment"
@@ -14861,6 +14748,8 @@ msgid ""
 "Put them in the order they're really in, top to bottom. Guests see the same "
 "order."
 msgstr ""
+"Ułóż je w takiej kolejności, w jakiej naprawdę są, od góry do dołu. Goście "
+"widzą tę samą kolejność."
 
 #: src/Tracking.tsx
 msgid "Put things in places first — then each place can be reviewed."
@@ -15428,10 +15317,8 @@ msgid "Rename"
 msgstr "Zmień nazwę"
 
 #: src/TidyNames.tsx
-#, fuzzy
-#| msgid "Remove {name}"
 msgid "Rename {name}"
-msgstr "Usuń {name}"
+msgstr "Zmień nazwę: {name}"
 
 #: src/Household.tsx
 msgid "Rename household"
@@ -15442,10 +15329,8 @@ msgid "Rename or move {name}"
 msgstr "Zmień nazwę lub przenieś {name}"
 
 #: src/PlaceMenu.tsx
-#, fuzzy
-#| msgid "Rename or move {name}"
 msgid "Rename or move…"
-msgstr "Zmień nazwę lub przenieś {name}"
+msgstr "Zmień nazwę lub przenieś…"
 
 #: src/Catalog.tsx
 msgid "Rename or remove {name}"
@@ -15847,10 +15732,8 @@ msgid "Save the barcode on it"
 msgstr "Zapisz na niej kod kreskowy"
 
 #: src/Arrange.tsx
-#, fuzzy
-#| msgid "See the report"
 msgid "Save the order"
-msgstr "Zobacz raport"
+msgstr "Zapisz kolejność"
 
 #: src/Security.tsx
 msgid ""
@@ -16096,10 +15979,8 @@ msgid "Search everything for “{q}”"
 msgstr "Szukaj „{q}” wszędzie"
 
 #: src/Guest.tsx
-#, fuzzy
-#| msgid "everything in {name}"
 msgid "Search everything in {name}"
-msgstr "wszystko w {name}"
+msgstr "Szukaj we wszystkim w {name}"
 
 #: src/App.tsx
 msgid "Search everywhere"
@@ -16220,10 +16101,8 @@ msgid "See them there"
 msgstr "Zobacz je tam"
 
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid "Say what it is"
 msgid "See what guests see"
-msgstr "Powiedz, co to jest"
+msgstr "Zobacz to, co widzą goście"
 
 #: src/Ebay.tsx
 msgid "See what it's listed for on eBay right now."
@@ -16238,6 +16117,8 @@ msgid ""
 "See what your 3D printers are doing and how much filament is left on each "
 "spool. Ferret only reads Bambuddy."
 msgstr ""
+"Zobacz, co robią twoje drukarki 3D i ile filamentu zostało na każdej szpuli. "
+"Ferret tylko odczytuje dane z Bambuddy."
 
 #: src/ImportHomeAssistant.tsx
 msgid "seen {times} times in HA"
@@ -16268,20 +16149,16 @@ msgid "Select {name}"
 msgstr "Zaznacz {name}"
 
 #: src/TidyNames.tsx
-#, fuzzy
-#| msgid "See all"
 msgid "Select all"
-msgstr "Zobacz wszystko"
+msgstr "Zaznacz wszystko"
 
 #: src/Everything.tsx
 msgid "Select everything on this page"
 msgstr "Zaznacz wszystko na tej stronie"
 
 #: src/TidyNames.tsx
-#, fuzzy
-#| msgid "Select {name}"
 msgid "Select none"
-msgstr "Zaznacz {name}"
+msgstr "Odznacz wszystko"
 
 #: src/BulkEdit.tsx
 msgid "Selected"
@@ -16356,6 +16233,9 @@ msgid ""
 "Separate them with commas. Suggestions and Tidy names leave these words "
 "alone; a phone's keyboard may still capitalize them as you type."
 msgstr ""
+"Oddziel je przecinkami. Podpowiedzi i Porządkowanie nazw nie ruszają tych "
+"słów; klawiatura telefonu może je mimo to pisać wielką literą podczas "
+"wpisywania."
 
 #: src/Everything.tsx src/Suggestions.tsx src/Walkthrough.tsx
 msgid "Serial"
@@ -16578,26 +16458,20 @@ msgid "Show me where"
 msgstr "Pokaż mi, gdzie"
 
 #: src/Guest.tsx src/TidyNames.tsx
-#, fuzzy
-#| msgid "Show older"
 msgid "Show more"
-msgstr "Pokaż starsze"
+msgstr "Pokaż więcej"
 
 #: src/History.tsx
 msgid "Show older"
 msgstr "Pokaż starsze"
 
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid "Share or save {name}"
 msgid "Show or change {name}"
-msgstr "Udostępnij lub zapisz {name}"
+msgstr "Pokaż lub zmień {name}"
 
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid "Show the record of changes"
 msgid "Show or change…"
-msgstr "Pokaż zapis zmian"
+msgstr "Pokaż lub zmień…"
 
 #: src/ItemPage.tsx
 msgid "Show photo {number}"
@@ -16608,10 +16482,8 @@ msgid "Show secret"
 msgstr "Pokaż sekret"
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "Show the menu's names"
 msgid "Show the camera"
-msgstr "Pokaż nazwy w menu"
+msgstr "Pokaż kamerę"
 
 #: src/Nav.tsx
 msgid "Show the menu's names"
@@ -16634,10 +16506,8 @@ msgid "Show the whole month"
 msgstr "Pokaż cały miesiąc"
 
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid "Show it to"
 msgid "Show to guests"
-msgstr "Przedstawiaj go"
+msgstr "Pokaż gościom"
 
 #: src/Product.tsx
 msgid "Show what the barcode found"
@@ -16851,7 +16721,7 @@ msgstr ""
 
 #: src/GuestLinks.tsx
 msgid "Size"
-msgstr ""
+msgstr "Rozmiar"
 
 #: src/Walkthrough.tsx
 msgid "Skip"
@@ -16859,7 +16729,7 @@ msgstr "Pomiń"
 
 #: src/GuestLinks.tsx
 msgid "Small — 2 in (5 cm) wide"
-msgstr ""
+msgstr "Mały — 2 cale (5 cm) szerokości"
 
 #: src/Files.tsx src/ItemPage.tsx
 msgid "Small copy only"
@@ -17029,6 +16899,9 @@ msgid ""
 "Someone who isn't signed in and scans a QR label here sees what that label "
 "is on and what's inside it, not the rest. For you, labels work as always."
 msgstr ""
+"Ktoś niezalogowany, kto zeskanuje tu etykietę QR, zobaczy to, na czym ona "
+"jest, i co jest w środku, ale nie resztę. Dla ciebie etykiety działają jak "
+"zawsze."
 
 #: src/Loans.tsx
 msgid "Someone's, borrowed by us"
@@ -17116,10 +16989,8 @@ msgid "Somewhere else…"
 msgstr "Gdzie indziej…"
 
 #: src/Arrange.tsx
-#, fuzzy
-#| msgid " by {name}"
 msgid "Sort by name"
-msgstr " przez: {name}"
+msgstr "Sortuj według nazwy"
 
 #: src/ImportCsv.tsx
 msgid "Sort with AI"
@@ -17130,10 +17001,8 @@ msgid "Sorted"
 msgstr "Posortowane"
 
 #: src/Arrange.tsx
-#, fuzzy
-#| msgid "Imported {name}"
 msgid "Sorted by name"
-msgstr "Zaimportowano: {name}"
+msgstr "Posortowano według nazwy"
 
 #: src/ImportCsv.tsx
 msgid "Sorted with AI"
@@ -17357,10 +17226,8 @@ msgid "Street address"
 msgstr "Ulica i numer"
 
 #: src/Automations.tsx
-#, fuzzy
-#| msgid "Suggestions"
 msgid "Suggest capitals"
-msgstr "Sugestie"
+msgstr "Podpowiadaj wielkie litery"
 
 #: src/SuggestedMaintenance.tsx
 msgid "Suggest typical upkeep"
@@ -17648,7 +17515,7 @@ msgstr "Ten plik ma ponad 20 MB — podziel go na mniejsze."
 
 #: src/GuestLinks.tsx
 msgid "That guest link was removed."
-msgstr ""
+msgstr "Ten link dla gości został usunięty."
 
 #: src/lib/scan-place.ts
 msgid "That isn't a place's or a box's label."
@@ -17770,10 +17637,10 @@ msgid "The browser's"
 msgstr "przeglądarki"
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "eBay didn't answer just now — try again in a while."
 msgid "The camera didn't answer. It may be off or busy; try again in a moment."
-msgstr "eBay teraz nie odpowiada — spróbuj ponownie za jakiś czas."
+msgstr ""
+"Kamera nie odpowiedziała. Może być wyłączona lub zajęta; spróbuj ponownie za "
+"chwilę."
 
 #: src/Cards.tsx
 msgid "The card catalog can't be reached right now."
@@ -17784,16 +17651,16 @@ msgid ""
 "The code opens {address}, the address you're using now. A guest's phone has "
 "to be able to reach it, so on a home network they need to be on your Wi-Fi."
 msgstr ""
+"Kod otwiera {address}, czyli adres, którego teraz używasz. Telefon gościa "
+"musi mieć do niego dostęp, więc w sieci domowej gość musi być w twoim Wi-Fi."
 
 #: src/Server.tsx
 msgid "The code ran out before it was entered. Try again."
 msgstr "Kod wygasł, zanim został wpisany. Spróbuj ponownie."
 
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid "Select {name}"
 msgid "The collection {name}"
-msgstr "Zaznacz {name}"
+msgstr "Kolekcja {name}"
 
 #: src/Collections.tsx
 msgid ""
@@ -17900,10 +17767,8 @@ msgid "The household's owner and admins change these."
 msgstr "Zmienia je właściciel i administratorzy gospodarstwa domowego."
 
 #: src/Automations.tsx
-#, fuzzy
-#| msgid "The household's owner and admins change these."
 msgid "The household's owner and admins change this."
-msgstr "Zmienia je właściciel i administratorzy gospodarstwa domowego."
+msgstr "Zmieniają to właściciel i administratorzy gospodarstwa domowego."
 
 #: src/PlanUsage.tsx
 msgid "The household's owner manages its plan."
@@ -18167,6 +18032,8 @@ msgid ""
 "These names have words that don't start with a capital. Tick the ones to "
 "change, and correct a new name if you want it another way."
 msgstr ""
+"W tych nazwach są słowa, które nie zaczynają się wielką literą. Zaznacz te, "
+"które chcesz zmienić, i popraw nową nazwę, jeśli ma być inna."
 
 #: src/Household.tsx
 msgid "They can…"
@@ -18189,10 +18056,8 @@ msgstr ""
 "do zestawu."
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "Things"
 msgid "Thing"
-msgstr "Rzeczy"
+msgstr "Rzecz"
 
 #: src/Demo.tsx src/Guest.tsx src/Overview.tsx src/PlanUsage.tsx
 #: src/TidyNames.tsx
@@ -18301,6 +18166,8 @@ msgid ""
 "Things, places and categories with words that don't start with a capital "
 "show up here."
 msgstr ""
+"Tutaj pojawiają się rzeczy, miejsca i kategorie ze słowami, które nie "
+"zaczynają się wielką literą."
 
 #: src/PhotoCrop.tsx
 msgid "This browser can't crop photos"
@@ -18565,14 +18432,12 @@ msgstr ""
 "i nie będą proponowane ponownie."
 
 #: src/Nav.tsx src/TidyNames.tsx
-#, fuzzy
-#| msgid "To name"
 msgid "Tidy names"
-msgstr "Do nazwania"
+msgstr "Porządkowanie nazw"
 
 #: src/Automations.tsx
 msgid "Tidy the names you have…"
-msgstr ""
+msgstr "Uporządkuj nazwy, które już masz…"
 
 #: src/lib/holidays.ts
 msgid "Time to check the furnace filter before the cold sets in."
@@ -18853,6 +18718,9 @@ msgid ""
 "or keep what you typed. Phone keyboards start each word with a capital. For "
 "things, places and categories."
 msgstr ""
+"Wpisz „szuflada 1 lewa”, a Ferret zaproponuje „Szuflada 1 Lewa”: dotknij, "
+"aby jej użyć, albo zostaw to, co wpisano. Klawiatury telefonów zaczynają "
+"każde słowo wielką literą. Dotyczy rzeczy, miejsc i kategorii."
 
 #: src/CardScan.tsx
 msgid ""
@@ -18966,7 +18834,7 @@ msgstr "Nieznana sieć"
 
 #: src/Bambuddy.tsx
 msgid "Unlink"
-msgstr ""
+msgstr "Odłącz"
 
 #: src/Settings.tsx
 msgid "Unnamed key"
@@ -19086,10 +18954,8 @@ msgid "Use"
 msgstr "Zużyj"
 
 #: src/NameField.tsx
-#, fuzzy
-#| msgid "Use one {name}"
 msgid "Use \"{name}\""
-msgstr "Zużyj jedną sztukę: {name}"
+msgstr "Użyj „{name}”"
 
 #: src/Stock.tsx
 msgid "Use (take out)"
@@ -19607,10 +19473,8 @@ msgid "What are you adding?"
 msgstr "Co dodajesz?"
 
 #: src/Guest.tsx
-#, fuzzy
-#| msgid "What are you adding?"
 msgid "What are you looking for?"
-msgstr "Co dodajesz?"
+msgstr "Czego szukasz?"
 
 #: src/Labels.tsx
 msgid "What did you stick it on?"
@@ -19654,13 +19518,11 @@ msgstr "Co teraz pokazuje, w {unit}"
 
 #: src/GuestLinks.tsx
 msgid "What it showed was removed, so it shows nothing"
-msgstr ""
+msgstr "To, co pokazywał, zostało usunięte, więc nie pokazuje niczego"
 
 #: src/GuestLinks.tsx
-#, fuzzy
-#| msgid "What it's of"
 msgid "What it shows"
-msgstr "Czego dotyczy"
+msgstr "Co pokazuje"
 
 #: src/Collections.tsx
 msgid "What it's of"
@@ -19943,10 +19805,8 @@ msgid "Where visits came from"
 msgstr "Skąd przyszły wizyty"
 
 #: src/Guest.tsx
-#, fuzzy
-#| msgid "Where to search"
 msgid "Where you are"
-msgstr "Gdzie szukać"
+msgstr "Gdzie jesteś"
 
 #: src/Offline.tsx
 msgid "Where you are (optional)"
@@ -20011,10 +19871,8 @@ msgid "Which room?"
 msgstr "Które pomieszczenie?"
 
 #: src/Bambuddy.tsx
-#, fuzzy
-#| msgid "Which thing is it?"
 msgid "Which thing is {name}?"
-msgstr "Która to rzecz?"
+msgstr "Która rzecz to {name}?"
 
 #: src/App.tsx
 msgid "Which thing is it on?"
@@ -20161,7 +20019,7 @@ msgstr "Bez wartości"
 
 #: src/Automations.tsx
 msgid "Words to leave as typed"
-msgstr ""
+msgstr "Słowa pozostawiane bez zmian"
 
 #: src/Currency.tsx
 msgid "Worked out: {store}"
