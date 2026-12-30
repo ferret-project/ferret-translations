@@ -3026,8 +3026,8 @@ msgstr ""
 msgid ""
 "A QR code or link for a room, a cabinet, a box or a collection: a guest "
 "opens it and sees what's in there, without an account. They see names, "
-"photos and where things are, and only the other details you pick for a "
-"collection."
+"photos, where things are and your notes for guests, and only the other "
+"details you pick."
 msgstr ""
 
 #: src/Server.tsx
@@ -10399,8 +10399,9 @@ msgstr ""
 #: src/GuestLinks.tsx
 msgid ""
 "Makes a QR code to print and a link to send. Anyone who opens it sees what's "
-"in there: names, photos and where things are. Not values, notes, serial "
-"numbers or files, and they can't change anything."
+"in there: names, photos, where things are and your notes for guests. Not "
+"values, your own notes, serial numbers or files, and they can't change "
+"anything."
 msgstr ""
 
 #: src/PlanUsage.tsx
