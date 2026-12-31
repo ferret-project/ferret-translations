@@ -5915,6 +5915,12 @@ msgstr "Rensa sökningen"
 msgid "Clear this {serviceName} error"
 msgstr "Rensa detta fel för {serviceName}"
 
+#: src/Combobox.tsx
+#, fuzzy
+#| msgid "Also from what you said"
+msgid "Clear what you typed"
+msgstr "Även utifrån vad du sa"
+
 #: src/Server.tsx
 msgid "Client certificates"
 msgstr "Klientcertifikat"
@@ -6380,6 +6386,12 @@ msgstr "Täcker – tryck på en för att lägga till den"
 msgid "Create \"{name}\""
 msgstr "Skapa ”{name}”"
 
+#: src/Catalog.tsx
+#, fuzzy
+#| msgid "Create \"{name}\""
+msgid "Create \"{name}\" and save"
+msgstr "Skapa ”{name}”"
+
 #: src/App.tsx
 msgid "Create account"
 msgstr "Skapa konto"
@@ -6391,6 +6403,10 @@ msgstr "Skapa hushåll"
 #: src/Household.tsx
 msgid "Create invitation"
 msgstr "Skapa inbjudan"
+
+#: src/Catalog.tsx
+msgid "Create it? It starts at the top level, with no extra fields."
+msgstr ""
 
 #: src/Settings.tsx
 msgid "Create key"
@@ -8837,6 +8853,12 @@ msgstr "Återlämnad till ägaren."
 #: src/Gone.tsx
 msgid "Given to"
 msgstr "Gavs till"
+
+#: src/Catalog.tsx
+#, fuzzy
+#| msgid "Given back"
+msgid "Go back"
+msgstr "Återlämnad"
 
 #: src/Kits.tsx
 msgid ""
@@ -11450,6 +11472,10 @@ msgstr "månader"
 msgid "More"
 msgstr "Mer"
 
+#: src/Combobox.tsx
+msgid "More than one is called \"{name}\". Pick the one you mean."
+msgstr ""
+
 #: src/Energy.tsx
 msgid "Most efficient"
 msgstr "Effektivast"
@@ -12564,6 +12590,12 @@ msgstr "Inget har streckkoden <0>{code}</0> ännu. Vad är det?"
 #: src/MoveHere.tsx
 msgid "Nothing here has that code."
 msgstr "Inget här har den koden."
+
+#: src/Combobox.tsx
+msgid ""
+"Nothing here is called \"{name}\". Pick one from the list, or clear what you "
+"typed."
+msgstr ""
 
 #: src/Guest.tsx
 msgid "Nothing here matches \"{query}\"."
@@ -13950,6 +13982,10 @@ msgstr "Välj ett rum"
 msgid "Pick another"
 msgstr "Välj en annan"
 
+#: src/Combobox.tsx
+msgid "Pick one from the list, or clear what you typed."
+msgstr ""
+
 #: src/Collectibles.tsx
 msgid "Picture: {by} on Numista"
 msgstr "Bild: {by} på Numista"
@@ -15320,6 +15356,12 @@ msgstr "Spara och nästa"
 msgid "Save a copy of Ferret's keys"
 msgstr "Spara en kopia av Ferrets nycklar"
 
+#: src/Catalog.tsx
+#, fuzzy
+#| msgid "Create \"{name}\""
+msgid "Save and keep \"{name}\""
+msgstr "Skapa ”{name}”"
+
 #: src/Boxes.tsx
 msgid "Save as its barcode"
 msgstr "Spara som dess streckkod"
@@ -15354,6 +15396,12 @@ msgstr ""
 #: src/Warranties.tsx
 msgid "Save warranty"
 msgstr "Spara garanti"
+
+#: src/Catalog.tsx
+#, fuzzy
+#| msgid "Set the category"
+msgid "Save with no category"
+msgstr "Ange kategorin"
 
 #: src/ReadingServers.tsx
 msgid "Saved — leave empty to keep it"
@@ -17595,6 +17643,12 @@ msgstr ""
 #: src/Kits.tsx
 msgid "There"
 msgstr "Där"
+
+#: src/Catalog.tsx
+#, fuzzy
+#| msgid "There's no page here"
+msgid "There's no \"{name}\" category yet"
+msgstr "Det finns ingen sida här"
 
 #: src/App.tsx
 msgid ""

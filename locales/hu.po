@@ -6085,6 +6085,12 @@ msgstr "Keresés törlése"
 msgid "Clear this {serviceName} error"
 msgstr "A(z) {serviceName} hiba törlése"
 
+#: src/Combobox.tsx
+#, fuzzy
+#| msgid "Also from what you said"
+msgid "Clear what you typed"
+msgstr "Szintén a leírásból"
+
 #: src/Server.tsx
 msgid "Client certificates"
 msgstr "Ügyféltanúsítványok"
@@ -6550,6 +6556,12 @@ msgstr "Borítók — koppints az egyikre a hozzáadásához"
 msgid "Create \"{name}\""
 msgstr "{name} módosítása"
 
+#: src/Catalog.tsx
+#, fuzzy
+#| msgid "Change {name}"
+msgid "Create \"{name}\" and save"
+msgstr "{name} módosítása"
+
 #: src/App.tsx
 msgid "Create account"
 msgstr "Fiók létrehozása"
@@ -6561,6 +6573,10 @@ msgstr "Háztartás létrehozása"
 #: src/Household.tsx
 msgid "Create invitation"
 msgstr "Meghívó létrehozása"
+
+#: src/Catalog.tsx
+msgid "Create it? It starts at the top level, with no extra fields."
+msgstr ""
 
 #: src/Settings.tsx
 msgid "Create key"
@@ -9042,6 +9058,12 @@ msgstr "Add vissza neki: {person} – {thing}"
 #: src/Gone.tsx
 msgid "Given to"
 msgstr "Átvevő"
+
+#: src/Catalog.tsx
+#, fuzzy
+#| msgid "Given back"
+msgid "Go back"
+msgstr "Visszaadva"
 
 #: src/Kits.tsx
 msgid ""
@@ -11729,6 +11751,10 @@ msgstr "hónap"
 msgid "More"
 msgstr "Továbbiak"
 
+#: src/Combobox.tsx
+msgid "More than one is called \"{name}\". Pick the one you mean."
+msgstr ""
+
 #: src/Energy.tsx
 msgid "Most efficient"
 msgstr "Legtakarékosabb"
@@ -12896,6 +12922,12 @@ msgstr "A(z) <0>{code}</0> vonalkód még nem tartozik tárgyhoz. Mi ez?"
 #: src/MoveHere.tsx
 msgid "Nothing here has that code."
 msgstr "Itt semminek nincs ilyen kódja."
+
+#: src/Combobox.tsx
+msgid ""
+"Nothing here is called \"{name}\". Pick one from the list, or clear what you "
+"typed."
+msgstr ""
 
 #: src/Guest.tsx
 #, fuzzy
@@ -14328,6 +14360,10 @@ msgstr "Válassz helyiséget"
 msgid "Pick another"
 msgstr "Másik készítése"
 
+#: src/Combobox.tsx
+msgid "Pick one from the list, or clear what you typed."
+msgstr ""
+
 #: src/Collectibles.tsx
 msgid "Picture: {by} on Numista"
 msgstr "Kép: {by} (Numista)"
@@ -15746,6 +15782,12 @@ msgstr "Mentés és tovább"
 msgid "Save a copy of Ferret's keys"
 msgstr "Mentsd el a Ferret kulcsainak másolatát"
 
+#: src/Catalog.tsx
+#, fuzzy
+#| msgid "Change {name}"
+msgid "Save and keep \"{name}\""
+msgstr "{name} módosítása"
+
 #: src/Boxes.tsx
 msgid "Save as its barcode"
 msgstr "Mentés vonalkódként"
@@ -15784,6 +15826,12 @@ msgstr ""
 #: src/Warranties.tsx
 msgid "Save warranty"
 msgstr "Garancia mentése"
+
+#: src/Catalog.tsx
+#, fuzzy
+#| msgid "Set the category"
+msgid "Save with no category"
+msgstr "Állítsd be a kategóriát"
 
 #: src/ReadingServers.tsx
 msgid "Saved — leave empty to keep it"
@@ -18099,6 +18147,12 @@ msgstr ""
 #: src/Kits.tsx
 msgid "There"
 msgstr "Ott"
+
+#: src/Catalog.tsx
+#, fuzzy
+#| msgid "There's no page here"
+msgid "There's no \"{name}\" category yet"
+msgstr "Itt nincs oldal"
 
 #: src/App.tsx
 msgid ""

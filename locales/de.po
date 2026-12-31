@@ -5452,6 +5452,10 @@ msgstr ""
 msgid "Clear this {serviceName} error"
 msgstr ""
 
+#: src/Combobox.tsx
+msgid "Clear what you typed"
+msgstr ""
+
 #: src/Server.tsx
 msgid "Client certificates"
 msgstr ""
@@ -5901,6 +5905,10 @@ msgstr ""
 msgid "Create \"{name}\""
 msgstr ""
 
+#: src/Catalog.tsx
+msgid "Create \"{name}\" and save"
+msgstr ""
+
 #: src/App.tsx
 msgid "Create account"
 msgstr ""
@@ -5911,6 +5919,10 @@ msgstr ""
 
 #: src/Household.tsx
 msgid "Create invitation"
+msgstr ""
+
+#: src/Catalog.tsx
+msgid "Create it? It starts at the top level, with no extra fields."
 msgstr ""
 
 #: src/Settings.tsx
@@ -8169,6 +8181,10 @@ msgstr ""
 
 #: src/Gone.tsx
 msgid "Given to"
+msgstr ""
+
+#: src/Catalog.tsx
+msgid "Go back"
 msgstr ""
 
 #: src/Kits.tsx
@@ -10599,6 +10615,10 @@ msgstr ""
 msgid "More"
 msgstr ""
 
+#: src/Combobox.tsx
+msgid "More than one is called \"{name}\". Pick the one you mean."
+msgstr ""
+
 #: src/Energy.tsx
 msgid "Most efficient"
 msgstr ""
@@ -11671,6 +11691,12 @@ msgstr ""
 
 #: src/MoveHere.tsx
 msgid "Nothing here has that code."
+msgstr ""
+
+#: src/Combobox.tsx
+msgid ""
+"Nothing here is called \"{name}\". Pick one from the list, or clear what you "
+"typed."
 msgstr ""
 
 #: src/Guest.tsx
@@ -12952,6 +12978,10 @@ msgstr ""
 
 #: src/App.tsx
 msgid "Pick another"
+msgstr ""
+
+#: src/Combobox.tsx
+msgid "Pick one from the list, or clear what you typed."
 msgstr ""
 
 #: src/Collectibles.tsx
@@ -14275,6 +14305,10 @@ msgstr ""
 msgid "Save a copy of Ferret's keys"
 msgstr ""
 
+#: src/Catalog.tsx
+msgid "Save and keep \"{name}\""
+msgstr ""
+
 #: src/Boxes.tsx
 msgid "Save as its barcode"
 msgstr ""
@@ -14306,6 +14340,10 @@ msgstr ""
 
 #: src/Warranties.tsx
 msgid "Save warranty"
+msgstr ""
+
+#: src/Catalog.tsx
+msgid "Save with no category"
 msgstr ""
 
 #: src/ReadingServers.tsx
@@ -16402,6 +16440,10 @@ msgstr ""
 
 #: src/Kits.tsx
 msgid "There"
+msgstr ""
+
+#: src/Catalog.tsx
+msgid "There's no \"{name}\" category yet"
 msgstr ""
 
 #: src/App.tsx
