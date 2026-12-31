@@ -5113,10 +5113,6 @@ msgstr "Kölcsönkapva tőle: {person}"
 msgid "Back to Ferret"
 msgstr "Vissza a Ferrethez"
 
-#: src/Overview.tsx
-msgid "Back to Ferret's"
-msgstr "Vissza a Ferret sajátjához"
-
 #: src/App.tsx
 msgid "Back to sign in"
 msgstr "Vissza a bejelentkezéshez"
@@ -5943,8 +5939,11 @@ msgid "Choose what it's on first"
 msgstr "Először válaszd ki, mire kerüljön"
 
 #: src/Overview.tsx
-msgid ""
-"Choose what's on your dashboard and in what order. Only you see it this way."
+#, fuzzy
+#| msgid ""
+#| "Choose what's on your dashboard and in what order. Only you see it this "
+#| "way."
+msgid "Choose what's on your dashboard. Only you see it this way."
 msgstr ""
 "Válaszd ki, mi jelenjen meg az irányítópultodon, és milyen sorrendben. Csak "
 "te látod így."
@@ -6663,6 +6662,10 @@ msgstr ""
 #: src/Server.tsx
 msgid "Default ({size})"
 msgstr "Alapértelmezett ({size})"
+
+#: src/Overview.tsx
+msgid "Default layout"
+msgstr ""
 
 #: src/lib/words.ts
 msgid "dehumidifier"
@@ -13875,6 +13878,10 @@ msgstr ""
 msgid "Over time"
 msgstr "Időbeli alakulás"
 
+#: src/Overview.tsx
+msgid "Over time, by room or by category"
+msgstr ""
+
 #: src/Maintenance.tsx src/MaintenanceCalendar.tsx
 msgid "Overdue"
 msgstr "Késedelmes"
@@ -15666,6 +15673,10 @@ msgstr "Helyiség"
 msgid "Room review"
 msgstr "Szobaellenőrzés"
 
+#: src/Overview.tsx
+msgid "Room reviews, and what may need replacing soon"
+msgstr ""
+
 #: src/Offline.tsx
 msgid "room scan"
 msgstr "szobafelmérés"
@@ -17393,6 +17404,12 @@ msgstr "Javaslatok"
 msgid "Suggestions from your files"
 msgstr "Javaslatok a fájlokból"
 
+#: src/Overview.tsx
+#, fuzzy
+#| msgid "Scan cards"
+msgid "Summary cards"
+msgstr "Kártyák beolvasása"
+
 #: src/lib/words.ts
 msgid "sump pump"
 msgstr "zsomp-/aknaszivattyú"
@@ -18050,6 +18067,10 @@ msgstr ""
 "A Ferret működéséhez szükséges titkok. A beállítottakat használja, a többit "
 "maga hozta létre és az adatmappájában őrzi — a mentéseiben soha."
 
+#: src/Overview.tsx
+msgid "The sections below them, in the order you want:"
+msgstr ""
+
 #: src/Series.tsx
 msgid "The series"
 msgstr "A sorozat"
@@ -18105,6 +18126,12 @@ msgstr ""
 #: src/Maintenance.tsx
 msgid "the thing"
 msgstr "a tárgy"
+
+#: src/Overview.tsx
+#, fuzzy
+#| msgid "Things with a tag"
+msgid "The things worth the most"
+msgstr "Címkével ellátott tárgyak"
 
 #: src/App.tsx
 msgid "The two passwords don't match"
@@ -19733,6 +19760,12 @@ msgstr ""
 msgid "What scanning {label} does"
 msgstr "Mi történjen a(z) {label} kód beolvasásakor?"
 
+#: src/Overview.tsx
+#, fuzzy
+#| msgid "the insurance report"
+msgid "What the insurance report still needs"
+msgstr "a biztosítási jelentés"
+
 #: src/Demo.tsx
 msgid "What they tried"
 msgstr "Amit próbáltak"
@@ -19788,6 +19821,12 @@ msgstr "a doboz tartalma"
 #: src/Kits.tsx
 msgid "What's it packed for? (optional)"
 msgstr "Mihez van bepakolva? (nem kötelező)"
+
+#: src/Overview.tsx
+#, fuzzy
+#| msgid "On the shopping list"
+msgid "What's on the shopping list"
+msgstr "A bevásárlólistán"
 
 #: src/Gone.tsx src/Loans.tsx src/Repairs.tsx
 msgid "When"
@@ -20256,6 +20295,10 @@ msgstr "Értéke {amount} alatt"
 msgid "Worth when given"
 msgstr "Érték az adományozáskor"
 
+#: src/Overview.tsx
+msgid "Worth, things, maintenance and warranties"
+msgstr ""
+
 #: src/Listing.tsx
 msgid "Write a listing to sell it"
 msgstr "Eladási hirdetés írása"
@@ -20651,6 +20694,9 @@ msgstr "Nagyítás"
 #: src/DocumentViewer.tsx src/PhotoViewer.tsx
 msgid "Zoom out"
 msgstr "Kicsinyítés"
+
+#~ msgid "Back to Ferret's"
+#~ msgstr "Vissza a Ferret sajátjához"
 
 #~ msgid "Things kept here"
 #~ msgstr "Itt tárolt tárgyak"

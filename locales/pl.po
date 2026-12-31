@@ -5329,10 +5329,6 @@ msgstr "Zwrot od: {person}"
 msgid "Back to Ferret"
 msgstr "Wróć do Ferret"
 
-#: src/Overview.tsx
-msgid "Back to Ferret's"
-msgstr "Przywróć układ Ferret"
-
 #: src/App.tsx
 msgid "Back to sign in"
 msgstr "Wróć do logowania"
@@ -6141,8 +6137,11 @@ msgid "Choose what it's on first"
 msgstr "Najpierw wybierz, na czym jest"
 
 #: src/Overview.tsx
-msgid ""
-"Choose what's on your dashboard and in what order. Only you see it this way."
+#, fuzzy
+#| msgid ""
+#| "Choose what's on your dashboard and in what order. Only you see it this "
+#| "way."
+msgid "Choose what's on your dashboard. Only you see it this way."
 msgstr ""
 "Wybierz, co jest na twoim pulpicie i w jakiej kolejności. Tylko ty widzisz "
 "go w ten sposób."
@@ -6860,6 +6859,10 @@ msgstr ""
 #: src/Server.tsx
 msgid "Default ({size})"
 msgstr "Domyślny ({size})"
+
+#: src/Overview.tsx
+msgid "Default layout"
+msgstr ""
 
 #: src/lib/words.ts
 msgid "dehumidifier"
@@ -13896,6 +13899,10 @@ msgstr "Precz z bałaganem, witaj, słońce!"
 msgid "Over time"
 msgstr "W czasie"
 
+#: src/Overview.tsx
+msgid "Over time, by room or by category"
+msgstr ""
+
 #: src/Maintenance.tsx src/MaintenanceCalendar.tsx
 msgid "Overdue"
 msgstr "Po terminie"
@@ -15631,6 +15638,10 @@ msgstr "Pomieszczenie"
 msgid "Room review"
 msgstr "Przegląd pomieszczenia"
 
+#: src/Overview.tsx
+msgid "Room reviews, and what may need replacing soon"
+msgstr ""
+
 #: src/Offline.tsx
 msgid "room scan"
 msgstr "skan pomieszczenia"
@@ -17305,6 +17316,12 @@ msgstr "Sugestie"
 msgid "Suggestions from your files"
 msgstr "Sugestie z twoich plików"
 
+#: src/Overview.tsx
+#, fuzzy
+#| msgid "Scan cards"
+msgid "Summary cards"
+msgstr "Skanuj karty"
+
 #: src/lib/words.ts
 msgid "sump pump"
 msgstr "pompa zatapialna"
@@ -17948,6 +17965,10 @@ msgstr ""
 "Ferret; resztę Ferret utworzył sam i trzyma w swoim folderze danych — nigdy "
 "w swoich kopiach zapasowych."
 
+#: src/Overview.tsx
+msgid "The sections below them, in the order you want:"
+msgstr ""
+
 #: src/Series.tsx
 msgid "The series"
 msgstr "Seria"
@@ -18002,6 +18023,12 @@ msgstr ""
 #: src/Maintenance.tsx
 msgid "the thing"
 msgstr "ta rzecz"
+
+#: src/Overview.tsx
+#, fuzzy
+#| msgid "Things with a tag"
+msgid "The things worth the most"
+msgstr "Rzeczy z tagiem"
 
 #: src/App.tsx
 msgid "The two passwords don't match"
@@ -19608,6 +19635,12 @@ msgstr ""
 msgid "What scanning {label} does"
 msgstr "Co robi zeskanowanie {label}"
 
+#: src/Overview.tsx
+#, fuzzy
+#| msgid "the insurance report"
+msgid "What the insurance report still needs"
+msgstr "raport dla ubezpieczyciela"
+
 #: src/Demo.tsx
 msgid "What they tried"
 msgstr "Co wypróbowali"
@@ -19660,6 +19693,12 @@ msgstr "co jest w pudełku"
 #: src/Kits.tsx
 msgid "What's it packed for? (optional)"
 msgstr "Na co spakowane? (opcjonalnie)"
+
+#: src/Overview.tsx
+#, fuzzy
+#| msgid "It's on the shopping list."
+msgid "What's on the shopping list"
+msgstr "Jest na liście zakupów."
 
 #: src/Gone.tsx src/Loans.tsx src/Repairs.tsx
 msgid "When"
@@ -20116,6 +20155,10 @@ msgstr "Warte poniżej {amount}"
 msgid "Worth when given"
 msgstr "Wartość przy oddaniu"
 
+#: src/Overview.tsx
+msgid "Worth, things, maintenance and warranties"
+msgstr ""
+
 #: src/Listing.tsx
 msgid "Write a listing to sell it"
 msgstr "Napisz ogłoszenie sprzedaży"
@@ -20502,6 +20545,9 @@ msgstr "Powiększ"
 #: src/DocumentViewer.tsx src/PhotoViewer.tsx
 msgid "Zoom out"
 msgstr "Pomniejsz"
+
+#~ msgid "Back to Ferret's"
+#~ msgstr "Przywróć układ Ferret"
 
 #~ msgid "Things kept here"
 #~ msgstr "Rzeczy przechowywane tutaj"
