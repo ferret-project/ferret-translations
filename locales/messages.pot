@@ -4298,10 +4298,6 @@ msgstr ""
 msgid "Back to Ferret"
 msgstr ""
 
-#: src/Overview.tsx
-msgid "Back to Ferret's"
-msgstr ""
-
 #: src/App.tsx
 msgid "Back to sign in"
 msgstr ""
@@ -5129,7 +5125,7 @@ msgid "Choose what it's on first"
 msgstr ""
 
 #: src/Overview.tsx
-msgid "Choose what's on your dashboard and in what order. Only you see it this way."
+msgid "Choose what's on your dashboard. Only you see it this way."
 msgstr ""
 
 #: src/Overview.tsx
@@ -5857,6 +5853,10 @@ msgstr ""
 
 #: src/Server.tsx
 msgid "Default ({size})"
+msgstr ""
+
+#: src/Overview.tsx
+msgid "Default layout"
 msgstr ""
 
 #: src/lib/words.ts
@@ -12281,6 +12281,10 @@ msgstr ""
 msgid "Over time"
 msgstr ""
 
+#: src/Overview.tsx
+msgid "Over time, by room or by category"
+msgstr ""
+
 #: src/Maintenance.tsx
 #: src/MaintenanceCalendar.tsx
 msgid "Overdue"
@@ -13976,6 +13980,10 @@ msgstr ""
 msgid "Room review"
 msgstr ""
 
+#: src/Overview.tsx
+msgid "Room reviews, and what may need replacing soon"
+msgstr ""
+
 #: src/Offline.tsx
 msgid "room scan"
 msgstr ""
@@ -15557,6 +15565,10 @@ msgstr ""
 msgid "Suggestions from your files"
 msgstr ""
 
+#: src/Overview.tsx
+msgid "Summary cards"
+msgstr ""
+
 #: src/lib/words.ts
 msgid "sump pump"
 msgstr ""
@@ -16114,6 +16126,10 @@ msgstr ""
 msgid "The secrets Ferret needs. Any set in Ferret's settings are used; the rest Ferret made itself and keeps in its data folder — never in its backups."
 msgstr ""
 
+#: src/Overview.tsx
+msgid "The sections below them, in the order you want:"
+msgstr ""
+
 #: src/Series.tsx
 msgid "The series"
 msgstr ""
@@ -16152,6 +16168,10 @@ msgstr ""
 
 #: src/Maintenance.tsx
 msgid "the thing"
+msgstr ""
+
+#: src/Overview.tsx
+msgid "The things worth the most"
 msgstr ""
 
 #: src/App.tsx
@@ -17603,6 +17623,10 @@ msgstr ""
 msgid "What scanning {label} does"
 msgstr ""
 
+#: src/Overview.tsx
+msgid "What the insurance report still needs"
+msgstr ""
+
 #: src/Demo.tsx
 msgid "What they tried"
 msgstr ""
@@ -17650,6 +17674,10 @@ msgstr ""
 
 #: src/Kits.tsx
 msgid "What's it packed for? (optional)"
+msgstr ""
+
+#: src/Overview.tsx
+msgid "What's on the shopping list"
 msgstr ""
 
 #: src/Gone.tsx
@@ -18067,6 +18095,10 @@ msgstr ""
 
 #: src/Gone.tsx
 msgid "Worth when given"
+msgstr ""
+
+#: src/Overview.tsx
+msgid "Worth, things, maintenance and warranties"
 msgstr ""
 
 #: src/Listing.tsx
