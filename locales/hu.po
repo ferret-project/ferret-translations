@@ -9096,6 +9096,12 @@ msgstr ""
 msgid "game console"
 msgstr "játékkonzol"
 
+#: src/PlaceIcon.tsx
+#, fuzzy
+#| msgid "Name"
+msgid "Games"
+msgstr "Név"
+
 #: src/Labels.tsx
 msgid "Gap between columns ({unit})"
 msgstr "Oszlopok közötti távolság ({unit})"
@@ -9432,6 +9438,10 @@ msgstr "ha.example.lan, *.example.lan"
 #: src/lib/words.ts
 msgid "hair dryer"
 msgstr "hajszárító"
+
+#: src/PlaceIcon.tsx
+msgid "Hallway"
+msgstr ""
 
 #: src/Server.tsx
 msgid "Hand over"
@@ -16586,6 +16596,12 @@ msgstr "Szerverellenőrzés"
 #: src/Server.tsx
 msgid "Server settings"
 msgstr "Szerverbeállítások"
+
+#: src/PlaceIcon.tsx
+#, fuzzy
+#| msgid "Server"
+msgid "Servers"
+msgstr "Szerver"
 
 #: src/AttentionBell.tsx
 msgid "Service"

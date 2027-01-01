@@ -8901,6 +8901,12 @@ msgstr "Pannfilter, brandvarnare, hängrännor – välj dem som ditt hus behöv
 msgid "game console"
 msgstr "spelkonsol"
 
+#: src/PlaceIcon.tsx
+#, fuzzy
+#| msgid "Names"
+msgid "Games"
+msgstr "Namn"
+
 #: src/Labels.tsx
 msgid "Gap between columns ({unit})"
 msgstr "Avstånd mellan kolumner ({unit})"
@@ -9227,6 +9233,10 @@ msgstr "ha.example.lan, *.example.lan"
 #: src/lib/words.ts
 msgid "hair dryer"
 msgstr "hårfön"
+
+#: src/PlaceIcon.tsx
+msgid "Hallway"
+msgstr ""
 
 #: src/Server.tsx
 msgid "Hand over"
@@ -16153,6 +16163,12 @@ msgstr "Serverkontroll"
 #: src/Server.tsx
 msgid "Server settings"
 msgstr "Serverinställningar"
+
+#: src/PlaceIcon.tsx
+#, fuzzy
+#| msgid "Server"
+msgid "Servers"
+msgstr "Server"
 
 #: src/AttentionBell.tsx
 msgid "Service"
