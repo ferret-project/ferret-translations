@@ -630,6 +630,13 @@ msgid "{0, plural, one {# piece} other {# pieces}}"
 msgstr "{0, plural, one {# darab} other {# darab}}"
 
 #. placeholder {0}: n.children.length
+#: src/Places.tsx
+#, fuzzy
+#| msgid "{0, plural, one {# place inside} other {# places inside}}"
+msgid "{0, plural, one {# place here} other {# places here}}"
+msgstr "{0, plural, one {# belső hely} other {# belső hely}}"
+
+#. placeholder {0}: n.children.length
 #: src/Browse.tsx
 msgid "{0, plural, one {# place inside} other {# places inside}}"
 msgstr "{0, plural, one {# belső hely} other {# belső hely}}"
@@ -3425,6 +3432,12 @@ msgstr "egy hely"
 msgid "A place I have"
 msgstr "Saját hely"
 
+#: src/ItemEditor.tsx
+#, fuzzy
+#| msgid "A place I have"
+msgid "A place or a box?"
+msgstr "Saját hely"
+
 #: src/Boxes.tsx
 msgid ""
 "A printed {code} will stop opening {name} (it becomes a blank label you can "
@@ -6001,7 +6014,8 @@ msgstr "Másik ZIP-fájl kiválasztása"
 msgid "Choose categories"
 msgstr "Válassz kategóriákat"
 
-#: src/CardScan.tsx src/CollectibleScan.tsx src/PhotoAdd.tsx src/RoomScan.tsx
+#: src/CardScan.tsx src/CollectibleScan.tsx src/EditPhotos.tsx src/PhotoAdd.tsx
+#: src/RoomScan.tsx
 msgid "Choose photos"
 msgstr "Fotók kiválasztása"
 
@@ -7075,6 +7089,12 @@ msgstr ""
 msgid "Don't"
 msgstr "Ne"
 
+#: src/EditPhotos.tsx
+#, fuzzy
+#| msgid "Show photo {number}"
+msgid "Don't add new photo {number}"
+msgstr "{number}. fotó megjelenítése"
+
 #: src/Bambuddy.tsx
 #, fuzzy
 #| msgid "Don't"
@@ -7596,8 +7616,7 @@ msgstr "Az eBay most nem válaszolt — próbáld meg később."
 msgid "eBay listings"
 msgstr "eBay-hirdetések"
 
-#: src/Collections.tsx src/ItemPage.tsx src/Loans.tsx src/PayOff.tsx
-#: src/Providers.tsx src/Repairs.tsx
+#: src/Loans.tsx src/MoreMenu.tsx src/PayOff.tsx src/Repairs.tsx
 msgid "Edit"
 msgstr "Szerkesztés"
 
@@ -7610,10 +7629,6 @@ msgstr "Szerkesztés: {label}"
 msgid "Edit {name}"
 msgstr "Szerkesztés: {name}"
 
-#: src/Browse.tsx
-msgid "Edit {name}'s rooms"
-msgstr "A(z) {name} szobáinak szerkesztése"
-
 #: src/Maintenance.tsx
 msgid "Edit maintenance"
 msgstr "Karbantartás szerkesztése"
@@ -7622,12 +7637,6 @@ msgstr "Karbantartás szerkesztése"
 #, fuzzy
 #| msgid "Rename or move {name}"
 msgid "Edit or move {name}"
-msgstr "{name} átnevezése vagy áthelyezése"
-
-#: src/PlaceMenu.tsx
-#, fuzzy
-#| msgid "Rename or move {name}"
-msgid "Edit or move…"
 msgstr "{name} átnevezése vagy áthelyezése"
 
 #: src/Browse.tsx
@@ -9661,6 +9670,12 @@ msgstr ""
 #: src/Pairing.tsx src/PayOff.tsx src/Setup.tsx
 msgid "Hide"
 msgstr "Elrejtés"
+
+#: src/Places.tsx
+#, fuzzy
+#| msgid "See all"
+msgid "Hide all"
+msgstr "Az összes megtekintése"
 
 #: src/GuestLinks.tsx src/ItemEditor.tsx
 #, fuzzy
@@ -12240,6 +12255,16 @@ msgstr "{name} átnevezése vagy áthelyezése"
 msgid "New password"
 msgstr "Új jelszó"
 
+#: src/EditPhotos.tsx
+#, fuzzy
+#| msgid "Show photo {number}"
+msgid "New photo {number}"
+msgstr "{number}. fotó megjelenítése"
+
+#: src/EditPhotos.tsx
+msgid "New photos are added when you save."
+msgstr ""
+
 #: src/Bambuddy.tsx src/PlaceIcon.tsx
 #, fuzzy
 #| msgid "New item"
@@ -14352,7 +14377,7 @@ msgstr "Telefon"
 msgid "Photo"
 msgstr "Fénykép"
 
-#: src/PhotoViewer.tsx src/PlaceIcon.tsx src/RoomScan.tsx
+#: src/EditPhotos.tsx src/PhotoViewer.tsx src/PlaceIcon.tsx src/RoomScan.tsx
 msgid "Photo {number}"
 msgstr "{number}. fénykép"
 
@@ -14473,8 +14498,8 @@ msgstr ""
 msgid "Photograph more"
 msgstr "További fényképek készítése"
 
-#: src/Collections.tsx src/Heirs.tsx src/ItemPage.tsx src/ItemSheet.tsx
-#: src/PhotoViewer.tsx
+#: src/Collections.tsx src/EditPhotos.tsx src/Heirs.tsx src/ItemPage.tsx
+#: src/ItemSheet.tsx src/PhotoViewer.tsx
 msgid "Photos"
 msgstr "Fényképek"
 
@@ -14591,6 +14616,12 @@ msgstr "Hely"
 #: src/Setup.tsx src/TabBar.tsx src/TidyNames.tsx
 msgid "Places"
 msgstr "Helyek"
+
+#: src/Places.tsx
+#, fuzzy
+#| msgid " in {name}"
+msgid "Places and boxes in {name}"
+msgstr " itt: {name}"
 
 #: src/Server.tsx
 msgid ""
@@ -16752,7 +16783,7 @@ msgstr "A(z) {filename} teljes képernyős megjelenítése"
 msgid "Show {name}, where this was read"
 msgstr "{name} megjelenítése, ahonnan ez származik"
 
-#: src/History.tsx
+#: src/History.tsx src/Places.tsx
 msgid "Show all"
 msgstr "Összes megjelenítése"
 
@@ -17776,7 +17807,7 @@ msgstr "Minden beolvasáskor egy kivétele"
 msgid "Take out"
 msgstr "Vedd ki"
 
-#: src/ItemPage.tsx
+#: src/EditPhotos.tsx src/ItemPage.tsx
 msgid "Take photo"
 msgstr "Fotó készítése"
 
@@ -18274,6 +18305,11 @@ msgstr "A javítás saját jótállása lejár"
 #: src/Report.tsx
 msgid "the report for {property}"
 msgstr "a(z) {property} jelentése"
+
+#: src/ItemEditor.tsx
+msgid ""
+"The rest is saved, but a photo wasn't added: {reason}. Save tries it again."
+msgstr ""
 
 #: src/App.tsx
 msgid "The same again"
@@ -20514,6 +20550,10 @@ msgstr "Megadott érték nélküli tárgyak"
 msgid "Words to leave as typed"
 msgstr ""
 
+#: src/PlaceIcon.tsx
+msgid "Workbench"
+msgstr ""
+
 #: src/Currency.tsx
 msgid "Worked out: {store}"
 msgstr "Automatikus: {store}"
@@ -20960,6 +21000,14 @@ msgstr "Nagyítás"
 #: src/DocumentViewer.tsx src/PhotoViewer.tsx
 msgid "Zoom out"
 msgstr "Kicsinyítés"
+
+#~ msgid "Edit {name}'s rooms"
+#~ msgstr "A(z) {name} szobáinak szerkesztése"
+
+#, fuzzy
+#~| msgid "Rename or move {name}"
+#~ msgid "Edit or move…"
+#~ msgstr "{name} átnevezése vagy áthelyezése"
 
 #~ msgid "Back to Ferret's"
 #~ msgstr "Vissza a Ferret sajátjához"

@@ -612,6 +612,13 @@ msgid "{0, plural, one {# piece} other {# pieces}}"
 msgstr "{0, plural, one {# del} other {# delar}}"
 
 #. placeholder {0}: n.children.length
+#: src/Places.tsx
+#, fuzzy
+#| msgid "{0, plural, one {# place inside} other {# places inside}}"
+msgid "{0, plural, one {# place here} other {# places here}}"
+msgstr "{0, plural, one {# plats inuti} other {# platser inuti}}"
+
+#. placeholder {0}: n.children.length
 #: src/Browse.tsx
 msgid "{0, plural, one {# place inside} other {# places inside}}"
 msgstr "{0, plural, one {# plats inuti} other {# platser inuti}}"
@@ -3314,6 +3321,12 @@ msgstr "en plats"
 msgid "A place I have"
 msgstr "En plats jag har"
 
+#: src/ItemEditor.tsx
+#, fuzzy
+#| msgid "A place I have"
+msgid "A place or a box?"
+msgstr "En plats jag har"
+
 #: src/Boxes.tsx
 msgid ""
 "A printed {code} will stop opening {name} (it becomes a blank label you can "
@@ -5839,7 +5852,8 @@ msgstr "Välj en annan ZIP-fil"
 msgid "Choose categories"
 msgstr "Välj kategorier"
 
-#: src/CardScan.tsx src/CollectibleScan.tsx src/PhotoAdd.tsx src/RoomScan.tsx
+#: src/CardScan.tsx src/CollectibleScan.tsx src/EditPhotos.tsx src/PhotoAdd.tsx
+#: src/RoomScan.tsx
 msgid "Choose photos"
 msgstr "Välj foton"
 
@@ -6909,6 +6923,12 @@ msgstr ""
 msgid "Don't"
 msgstr "Gör inte"
 
+#: src/EditPhotos.tsx
+#, fuzzy
+#| msgid "Show photo {number}"
+msgid "Don't add new photo {number}"
+msgstr "Visa foto {number}"
+
 #: src/Bambuddy.tsx
 msgid "Don't ask"
 msgstr "Fråga inte"
@@ -7411,8 +7431,7 @@ msgstr "eBay svarade inte just nu – försök igen om en stund."
 msgid "eBay listings"
 msgstr "eBay-annonser"
 
-#: src/Collections.tsx src/ItemPage.tsx src/Loans.tsx src/PayOff.tsx
-#: src/Providers.tsx src/Repairs.tsx
+#: src/Loans.tsx src/MoreMenu.tsx src/PayOff.tsx src/Repairs.tsx
 msgid "Edit"
 msgstr "Redigera"
 
@@ -7425,10 +7444,6 @@ msgstr "Redigera {label}"
 msgid "Edit {name}"
 msgstr "Redigera {name}"
 
-#: src/Browse.tsx
-msgid "Edit {name}'s rooms"
-msgstr "Redigera rummen för {name}"
-
 #: src/Maintenance.tsx
 msgid "Edit maintenance"
 msgstr "Redigera underhåll"
@@ -7438,12 +7453,6 @@ msgstr "Redigera underhåll"
 #| msgid "Rename or move {name}"
 msgid "Edit or move {name}"
 msgstr "Byt namn på eller flytta {name}"
-
-#: src/PlaceMenu.tsx
-#, fuzzy
-#| msgid "Rename or move…"
-msgid "Edit or move…"
-msgstr "Byt namn eller flytta…"
 
 #: src/Browse.tsx
 msgid "Edit places"
@@ -9449,6 +9458,12 @@ msgstr "Dold för gäster eftersom den finns i <0>{box}</0>"
 #: src/Pairing.tsx src/PayOff.tsx src/Setup.tsx
 msgid "Hide"
 msgstr "Dölj"
+
+#: src/Places.tsx
+#, fuzzy
+#| msgid "See all"
+msgid "Hide all"
+msgstr "Visa alla"
 
 #: src/GuestLinks.tsx src/ItemEditor.tsx
 msgid "Hide from guests"
@@ -11941,6 +11956,16 @@ msgstr "Nytt namn för {name}"
 msgid "New password"
 msgstr "Nytt lösenord"
 
+#: src/EditPhotos.tsx
+#, fuzzy
+#| msgid "Show photo {number}"
+msgid "New photo {number}"
+msgstr "Visa foto {number}"
+
+#: src/EditPhotos.tsx
+msgid "New photos are added when you save."
+msgstr ""
+
 #: src/Bambuddy.tsx src/PlaceIcon.tsx
 msgid "New picture"
 msgstr "Ny bild"
@@ -13993,7 +14018,7 @@ msgstr "Telefon"
 msgid "Photo"
 msgstr "Foto"
 
-#: src/PhotoViewer.tsx src/PlaceIcon.tsx src/RoomScan.tsx
+#: src/EditPhotos.tsx src/PhotoViewer.tsx src/PlaceIcon.tsx src/RoomScan.tsx
 msgid "Photo {number}"
 msgstr "Foto {number}"
 
@@ -14109,8 +14134,8 @@ msgstr ""
 msgid "Photograph more"
 msgstr "Fotografera fler"
 
-#: src/Collections.tsx src/Heirs.tsx src/ItemPage.tsx src/ItemSheet.tsx
-#: src/PhotoViewer.tsx
+#: src/Collections.tsx src/EditPhotos.tsx src/Heirs.tsx src/ItemPage.tsx
+#: src/ItemSheet.tsx src/PhotoViewer.tsx
 msgid "Photos"
 msgstr "Foton"
 
@@ -14217,6 +14242,12 @@ msgstr "Plats"
 #: src/Setup.tsx src/TabBar.tsx src/TidyNames.tsx
 msgid "Places"
 msgstr "Platser"
+
+#: src/Places.tsx
+#, fuzzy
+#| msgid " in {name}"
+msgid "Places and boxes in {name}"
+msgstr " i {name}"
 
 #: src/Server.tsx
 msgid ""
@@ -16320,7 +16351,7 @@ msgstr "Visa {filename} i helskärm"
 msgid "Show {name}, where this was read"
 msgstr "Visa {name}, där detta lästes"
 
-#: src/History.tsx
+#: src/History.tsx src/Places.tsx
 msgid "Show all"
 msgstr "Visa alla"
 
@@ -17287,7 +17318,7 @@ msgstr "Ta ut en för varje skanning"
 msgid "Take out"
 msgstr "Ta ut"
 
-#: src/ItemPage.tsx
+#: src/EditPhotos.tsx src/ItemPage.tsx
 msgid "Take photo"
 msgstr "Ta foto"
 
@@ -17777,6 +17808,11 @@ msgstr "Reparationens egen garanti löper ut"
 #: src/Report.tsx
 msgid "the report for {property}"
 msgstr "rapporten för {property}"
+
+#: src/ItemEditor.tsx
+msgid ""
+"The rest is saved, but a photo wasn't added: {reason}. Save tries it again."
+msgstr ""
 
 #: src/App.tsx
 msgid "The same again"
@@ -19966,6 +20002,10 @@ msgstr "Utan värde"
 msgid "Words to leave as typed"
 msgstr "Ord som ska lämnas som de skrivits"
 
+#: src/PlaceIcon.tsx
+msgid "Workbench"
+msgstr ""
+
 #: src/Currency.tsx
 msgid "Worked out: {store}"
 msgstr "Uträknat: {store}"
@@ -20403,6 +20443,14 @@ msgstr "Zooma in"
 #: src/DocumentViewer.tsx src/PhotoViewer.tsx
 msgid "Zoom out"
 msgstr "Zooma ut"
+
+#~ msgid "Edit {name}'s rooms"
+#~ msgstr "Redigera rummen för {name}"
+
+#, fuzzy
+#~| msgid "Rename or move…"
+#~ msgid "Edit or move…"
+#~ msgstr "Byt namn eller flytta…"
 
 #~ msgid "Back to Ferret's"
 #~ msgstr "Tillbaka till Ferret"

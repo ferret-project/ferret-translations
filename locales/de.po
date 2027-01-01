@@ -581,6 +581,11 @@ msgid "{0, plural, one {# piece} other {# pieces}}"
 msgstr ""
 
 #. placeholder {0}: n.children.length
+#: src/Places.tsx
+msgid "{0, plural, one {# place here} other {# places here}}"
+msgstr ""
+
+#. placeholder {0}: n.children.length
 #: src/Browse.tsx
 msgid "{0, plural, one {# place inside} other {# places inside}}"
 msgstr ""
@@ -3026,6 +3031,10 @@ msgstr ""
 msgid "A place I have"
 msgstr ""
 
+#: src/ItemEditor.tsx
+msgid "A place or a box?"
+msgstr ""
+
 #: src/Boxes.tsx
 msgid ""
 "A printed {code} will stop opening {name} (it becomes a blank label you can "
@@ -5362,7 +5371,8 @@ msgstr ""
 msgid "Choose categories"
 msgstr ""
 
-#: src/CardScan.tsx src/CollectibleScan.tsx src/PhotoAdd.tsx src/RoomScan.tsx
+#: src/CardScan.tsx src/CollectibleScan.tsx src/EditPhotos.tsx src/PhotoAdd.tsx
+#: src/RoomScan.tsx
 msgid "Choose photos"
 msgstr ""
 
@@ -6383,6 +6393,10 @@ msgstr ""
 msgid "Don't"
 msgstr ""
 
+#: src/EditPhotos.tsx
+msgid "Don't add new photo {number}"
+msgstr ""
+
 #: src/Bambuddy.tsx
 msgid "Don't ask"
 msgstr ""
@@ -6865,8 +6879,7 @@ msgstr ""
 msgid "eBay listings"
 msgstr ""
 
-#: src/Collections.tsx src/ItemPage.tsx src/Loans.tsx src/PayOff.tsx
-#: src/Providers.tsx src/Repairs.tsx
+#: src/Loans.tsx src/MoreMenu.tsx src/PayOff.tsx src/Repairs.tsx
 msgid "Edit"
 msgstr ""
 
@@ -6879,20 +6892,12 @@ msgstr ""
 msgid "Edit {name}"
 msgstr ""
 
-#: src/Browse.tsx
-msgid "Edit {name}'s rooms"
-msgstr ""
-
 #: src/Maintenance.tsx
 msgid "Edit maintenance"
 msgstr ""
 
 #: src/Places.tsx
 msgid "Edit or move {name}"
-msgstr ""
-
-#: src/PlaceMenu.tsx
-msgid "Edit or move…"
 msgstr ""
 
 #: src/Browse.tsx
@@ -8711,6 +8716,10 @@ msgstr ""
 
 #: src/Pairing.tsx src/PayOff.tsx src/Setup.tsx
 msgid "Hide"
+msgstr ""
+
+#: src/Places.tsx
+msgid "Hide all"
 msgstr ""
 
 #: src/GuestLinks.tsx src/ItemEditor.tsx
@@ -11036,6 +11045,14 @@ msgstr ""
 msgid "New password"
 msgstr ""
 
+#: src/EditPhotos.tsx
+msgid "New photo {number}"
+msgstr ""
+
+#: src/EditPhotos.tsx
+msgid "New photos are added when you save."
+msgstr ""
+
 #: src/Bambuddy.tsx src/PlaceIcon.tsx
 msgid "New picture"
 msgstr ""
@@ -12969,7 +12986,7 @@ msgstr ""
 msgid "Photo"
 msgstr ""
 
-#: src/PhotoViewer.tsx src/PlaceIcon.tsx src/RoomScan.tsx
+#: src/EditPhotos.tsx src/PhotoViewer.tsx src/PlaceIcon.tsx src/RoomScan.tsx
 msgid "Photo {number}"
 msgstr ""
 
@@ -13067,8 +13084,8 @@ msgstr ""
 msgid "Photograph more"
 msgstr ""
 
-#: src/Collections.tsx src/Heirs.tsx src/ItemPage.tsx src/ItemSheet.tsx
-#: src/PhotoViewer.tsx
+#: src/Collections.tsx src/EditPhotos.tsx src/Heirs.tsx src/ItemPage.tsx
+#: src/ItemSheet.tsx src/PhotoViewer.tsx
 msgid "Photos"
 msgstr ""
 
@@ -13166,6 +13183,10 @@ msgstr ""
 #: src/Browse.tsx src/Guest.tsx src/Nav.tsx src/Overview.tsx src/Places.tsx
 #: src/Setup.tsx src/TabBar.tsx src/TidyNames.tsx
 msgid "Places"
+msgstr ""
+
+#: src/Places.tsx
+msgid "Places and boxes in {name}"
 msgstr ""
 
 #: src/Server.tsx
@@ -15181,7 +15202,7 @@ msgstr ""
 msgid "Show {name}, where this was read"
 msgstr ""
 
-#: src/History.tsx
+#: src/History.tsx src/Places.tsx
 msgid "Show all"
 msgstr ""
 
@@ -16091,7 +16112,7 @@ msgstr ""
 msgid "Take out"
 msgstr ""
 
-#: src/ItemPage.tsx
+#: src/EditPhotos.tsx src/ItemPage.tsx
 msgid "Take photo"
 msgstr ""
 
@@ -16535,6 +16556,11 @@ msgstr ""
 
 #: src/Report.tsx
 msgid "the report for {property}"
+msgstr ""
+
+#: src/ItemEditor.tsx
+msgid ""
+"The rest is saved, but a photo wasn't added: {reason}. Save tries it again."
 msgstr ""
 
 #: src/App.tsx
@@ -18555,6 +18581,10 @@ msgstr ""
 
 #: src/Automations.tsx
 msgid "Words to leave as typed"
+msgstr ""
+
+#: src/PlaceIcon.tsx
+msgid "Workbench"
 msgstr ""
 
 #: src/Currency.tsx
