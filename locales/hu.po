@@ -3144,6 +3144,14 @@ msgstr ""
 "menübe bekerül a „Könyvek cím szerint” lehetőség is a régebbi, vonalkód "
 "nélküli könyvekhez (ilyenkor a keresett szavakat küldi el)."
 
+#: src/Nav.tsx
+msgid "A box, bin or toolbox, for other things to go in"
+msgstr ""
+
+#: src/Places.tsx
+msgid "A box…"
+msgstr ""
+
 #: src/PayOff.tsx
 msgid "A category"
 msgstr "Egy kategória"
@@ -3437,6 +3445,12 @@ msgstr "Saját hely"
 #| msgid "A place I have"
 msgid "A place or a box?"
 msgstr "Saját hely"
+
+#: src/Places.tsx
+#, fuzzy
+#| msgid "a place"
+msgid "A place…"
+msgstr "egy hely"
 
 #: src/Boxes.tsx
 msgid ""
@@ -3760,6 +3774,18 @@ msgstr "{thing} hozzáadása"
 msgid "Add {title}"
 msgstr "{title} hozzáadása"
 
+#: src/Nav.tsx
+#, fuzzy
+#| msgid "Add another"
+msgid "Add a box"
+msgstr "Újabb hozzáadása"
+
+#: src/Nav.tsx src/Places.tsx
+#, fuzzy
+#| msgid "Add to {place}"
+msgid "Add a box to {place}"
+msgstr "Hozzáadás ehhez: {place}"
+
 #: src/Catalog.tsx
 msgid "Add a category inside {name}"
 msgstr "Alkategória hozzáadása ehhez: {name}"
@@ -3824,10 +3850,6 @@ msgstr "Kártyakép hozzáadása"
 #: src/Places.tsx
 msgid "Add a place in {parentName}"
 msgstr "Hely hozzáadása itt: {parentName}"
-
-#: src/Places.tsx
-msgid "Add a place inside {name}"
-msgstr "Hely hozzáadása a(z) {name} alá"
 
 #: src/PlaceMenu.tsx
 #, fuzzy
@@ -4087,7 +4109,7 @@ msgstr "Tárgyak hozzáadása"
 msgid "Add this"
 msgstr "Ennek hozzáadása"
 
-#: src/Boxes.tsx src/Collections.tsx src/ShareIn.tsx
+#: src/Boxes.tsx src/Collections.tsx src/Places.tsx src/ShareIn.tsx
 msgid "Add to {name}"
 msgstr "Hozzáadás ehhez: {name}"
 
@@ -5687,10 +5709,11 @@ msgstr "Nem találom"
 #: src/NewHousehold.tsx src/Notifications.tsx src/Overview.tsx src/Pairing.tsx
 #: src/Paperless.tsx src/Parts.tsx src/PayOff.tsx src/PhotoCrop.tsx
 #: src/PlaceMenu.tsx src/Places.tsx src/Prompts.tsx src/Providers.tsx
-#: src/Reading.tsx src/ReadingServers.tsx src/ReceiptLines.tsx src/Repairs.tsx
-#: src/Security.tsx src/Series.tsx src/Server.tsx src/Settings.tsx
-#: src/Shares.tsx src/StarterTasks.tsx src/SuggestTypes.tsx src/Templates.tsx
-#: src/Tracking.tsx src/Usage.tsx src/Warranties.tsx src/Webhooks.tsx
+#: src/QuickAdd.tsx src/Reading.tsx src/ReadingServers.tsx src/ReceiptLines.tsx
+#: src/Repairs.tsx src/Security.tsx src/Series.tsx src/Server.tsx
+#: src/Settings.tsx src/Shares.tsx src/StarterTasks.tsx src/SuggestTypes.tsx
+#: src/Templates.tsx src/Tracking.tsx src/Usage.tsx src/Warranties.tsx
+#: src/Webhooks.tsx
 msgid "Cancel"
 msgstr "Mégse"
 
@@ -12096,9 +12119,9 @@ msgstr "Saját hirdetésem – itt árulom: {market}"
 #: src/Duplicates.tsx src/Everything.tsx src/ImportHomeAssistant.tsx
 #: src/Inbox.tsx src/ItemEditor.tsx src/lib/words.ts src/Notifications.tsx
 #: src/Paperless.tsx src/Parts.tsx src/PayOff.tsx src/Places.tsx
-#: src/Product.tsx src/Providers.tsx src/ReceiptLines.tsx src/Server.tsx
-#: src/Settings.tsx src/ShareIn.tsx src/Suggestions.tsx src/Templates.tsx
-#: src/Webhooks.tsx
+#: src/Product.tsx src/Providers.tsx src/QuickAdd.tsx src/ReceiptLines.tsx
+#: src/Server.tsx src/Settings.tsx src/ShareIn.tsx src/Suggestions.tsx
+#: src/Templates.tsx src/Webhooks.tsx
 msgid "Name"
 msgstr "Név"
 
@@ -15972,7 +15995,9 @@ msgid "Rooms go in"
 msgstr "A szobák helye"
 
 #: src/Places.tsx
-msgid "Rooms, closets, shelves, boxes — as fine as you like"
+#, fuzzy
+#| msgid "Rooms, closets, shelves, boxes — as fine as you like"
+msgid "Rooms, closets, shelves — as fine as you like"
 msgstr "Szobák, gardróbok, polcok, dobozok – ahogy tetszik"
 
 #: src/lib/holidays.ts
@@ -21000,6 +21025,9 @@ msgstr "Nagyítás"
 #: src/DocumentViewer.tsx src/PhotoViewer.tsx
 msgid "Zoom out"
 msgstr "Kicsinyítés"
+
+#~ msgid "Add a place inside {name}"
+#~ msgstr "Hely hozzáadása a(z) {name} alá"
 
 #~ msgid "Edit {name}'s rooms"
 #~ msgstr "A(z) {name} szobáinak szerkesztése"

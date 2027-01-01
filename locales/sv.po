@@ -3036,6 +3036,14 @@ msgstr ""
 "sökkvoten. Endast ISBN skickas. Det lägger också till ”Böcker efter titel” "
 "under + Lägg till för äldre böcker utan streckkod (sökorden skickas)."
 
+#: src/Nav.tsx
+msgid "A box, bin or toolbox, for other things to go in"
+msgstr ""
+
+#: src/Places.tsx
+msgid "A box…"
+msgstr ""
+
 #: src/PayOff.tsx
 msgid "A category"
 msgstr "En kategori"
@@ -3326,6 +3334,12 @@ msgstr "En plats jag har"
 #| msgid "A place I have"
 msgid "A place or a box?"
 msgstr "En plats jag har"
+
+#: src/Places.tsx
+#, fuzzy
+#| msgid "a place"
+msgid "A place…"
+msgstr "en plats"
 
 #: src/Boxes.tsx
 msgid ""
@@ -3649,6 +3663,18 @@ msgstr "Lägg till {thing}"
 msgid "Add {title}"
 msgstr "Lägg till {title}"
 
+#: src/Nav.tsx
+#, fuzzy
+#| msgid "Add a note"
+msgid "Add a box"
+msgstr "Lägg till en anteckning"
+
+#: src/Nav.tsx src/Places.tsx
+#, fuzzy
+#| msgid "Add to {place}"
+msgid "Add a box to {place}"
+msgstr "Lägg till i {place}"
+
 #: src/Catalog.tsx
 msgid "Add a category inside {name}"
 msgstr "Lägg till en kategori inuti {name}"
@@ -3712,10 +3738,6 @@ msgstr "Lägg till kortets bild"
 #: src/Places.tsx
 msgid "Add a place in {parentName}"
 msgstr "Lägg till en plats i {parentName}"
-
-#: src/Places.tsx
-msgid "Add a place inside {name}"
-msgstr "Lägg till en plats inuti {name}"
 
 #: src/PlaceMenu.tsx
 msgid "Add a place inside…"
@@ -3965,7 +3987,7 @@ msgstr "Lägg till saker"
 msgid "Add this"
 msgstr "Lägg till detta"
 
-#: src/Boxes.tsx src/Collections.tsx src/ShareIn.tsx
+#: src/Boxes.tsx src/Collections.tsx src/Places.tsx src/ShareIn.tsx
 msgid "Add to {name}"
 msgstr "Lägg till i {name}"
 
@@ -5534,10 +5556,11 @@ msgstr "Kan inte avgöra"
 #: src/NewHousehold.tsx src/Notifications.tsx src/Overview.tsx src/Pairing.tsx
 #: src/Paperless.tsx src/Parts.tsx src/PayOff.tsx src/PhotoCrop.tsx
 #: src/PlaceMenu.tsx src/Places.tsx src/Prompts.tsx src/Providers.tsx
-#: src/Reading.tsx src/ReadingServers.tsx src/ReceiptLines.tsx src/Repairs.tsx
-#: src/Security.tsx src/Series.tsx src/Server.tsx src/Settings.tsx
-#: src/Shares.tsx src/StarterTasks.tsx src/SuggestTypes.tsx src/Templates.tsx
-#: src/Tracking.tsx src/Usage.tsx src/Warranties.tsx src/Webhooks.tsx
+#: src/QuickAdd.tsx src/Reading.tsx src/ReadingServers.tsx src/ReceiptLines.tsx
+#: src/Repairs.tsx src/Security.tsx src/Series.tsx src/Server.tsx
+#: src/Settings.tsx src/Shares.tsx src/StarterTasks.tsx src/SuggestTypes.tsx
+#: src/Templates.tsx src/Tracking.tsx src/Usage.tsx src/Warranties.tsx
+#: src/Webhooks.tsx
 msgid "Cancel"
 msgstr "Avbryt"
 
@@ -11807,9 +11830,9 @@ msgstr "Min annons – jag säljer den på {market}"
 #: src/Duplicates.tsx src/Everything.tsx src/ImportHomeAssistant.tsx
 #: src/Inbox.tsx src/ItemEditor.tsx src/lib/words.ts src/Notifications.tsx
 #: src/Paperless.tsx src/Parts.tsx src/PayOff.tsx src/Places.tsx
-#: src/Product.tsx src/Providers.tsx src/ReceiptLines.tsx src/Server.tsx
-#: src/Settings.tsx src/ShareIn.tsx src/Suggestions.tsx src/Templates.tsx
-#: src/Webhooks.tsx
+#: src/Product.tsx src/Providers.tsx src/QuickAdd.tsx src/ReceiptLines.tsx
+#: src/Server.tsx src/Settings.tsx src/ShareIn.tsx src/Suggestions.tsx
+#: src/Templates.tsx src/Webhooks.tsx
 msgid "Name"
 msgstr "Namn"
 
@@ -15552,7 +15575,9 @@ msgid "Rooms go in"
 msgstr "Rum läggs in"
 
 #: src/Places.tsx
-msgid "Rooms, closets, shelves, boxes — as fine as you like"
+#, fuzzy
+#| msgid "Rooms, closets, shelves, boxes — as fine as you like"
+msgid "Rooms, closets, shelves — as fine as you like"
 msgstr "Rum, skåp, hyllor, lådor – så detaljerat du vill"
 
 #: src/lib/holidays.ts
@@ -20443,6 +20468,9 @@ msgstr "Zooma in"
 #: src/DocumentViewer.tsx src/PhotoViewer.tsx
 msgid "Zoom out"
 msgstr "Zooma ut"
+
+#~ msgid "Add a place inside {name}"
+#~ msgstr "Lägg till en plats inuti {name}"
 
 #~ msgid "Edit {name}'s rooms"
 #~ msgstr "Redigera rummen för {name}"

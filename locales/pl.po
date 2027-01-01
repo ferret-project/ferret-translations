@@ -3415,6 +3415,14 @@ msgstr ""
 "jest tylko ISBN. Dodaje też „Książki po tytule” do + Dodaj, dla starszych "
 "książek bez kodu kreskowego (wysyłane są wyszukiwane słowa)."
 
+#: src/Nav.tsx
+msgid "A box, bin or toolbox, for other things to go in"
+msgstr ""
+
+#: src/Places.tsx
+msgid "A box…"
+msgstr ""
+
 #: src/PayOff.tsx
 msgid "A category"
 msgstr "Kategoria"
@@ -3702,6 +3710,12 @@ msgstr "Miejsce, które już mam"
 #| msgid "A place I have"
 msgid "A place or a box?"
 msgstr "Miejsce, które już mam"
+
+#: src/Places.tsx
+#, fuzzy
+#| msgid "a place"
+msgid "A place…"
+msgstr "miejsce"
 
 #: src/Boxes.tsx
 msgid ""
@@ -4019,6 +4033,18 @@ msgstr "Dodaj {thing}"
 msgid "Add {title}"
 msgstr "Dodaj {title}"
 
+#: src/Nav.tsx
+#, fuzzy
+#| msgid "Add a note"
+msgid "Add a box"
+msgstr "Dodaj notatkę"
+
+#: src/Nav.tsx src/Places.tsx
+#, fuzzy
+#| msgid "Add to {place}"
+msgid "Add a box to {place}"
+msgstr "Dodaj do: {place}"
+
 #: src/Catalog.tsx
 msgid "Add a category inside {name}"
 msgstr "Dodaj kategorię w {name}"
@@ -4078,10 +4104,6 @@ msgstr "Dodaj obrazek"
 #: src/Places.tsx
 msgid "Add a place in {parentName}"
 msgstr "Dodaj miejsce w {parentName}"
-
-#: src/Places.tsx
-msgid "Add a place inside {name}"
-msgstr "Dodaj miejsce w {name}"
 
 #: src/PlaceMenu.tsx
 msgid "Add a place inside…"
@@ -4330,7 +4352,7 @@ msgstr "Dodaj rzeczy"
 msgid "Add this"
 msgstr "Dodaj to"
 
-#: src/Boxes.tsx src/Collections.tsx src/ShareIn.tsx
+#: src/Boxes.tsx src/Collections.tsx src/Places.tsx src/ShareIn.tsx
 msgid "Add to {name}"
 msgstr "Dodaj do {name}"
 
@@ -5883,10 +5905,11 @@ msgstr "Nie wiadomo"
 #: src/NewHousehold.tsx src/Notifications.tsx src/Overview.tsx src/Pairing.tsx
 #: src/Paperless.tsx src/Parts.tsx src/PayOff.tsx src/PhotoCrop.tsx
 #: src/PlaceMenu.tsx src/Places.tsx src/Prompts.tsx src/Providers.tsx
-#: src/Reading.tsx src/ReadingServers.tsx src/ReceiptLines.tsx src/Repairs.tsx
-#: src/Security.tsx src/Series.tsx src/Server.tsx src/Settings.tsx
-#: src/Shares.tsx src/StarterTasks.tsx src/SuggestTypes.tsx src/Templates.tsx
-#: src/Tracking.tsx src/Usage.tsx src/Warranties.tsx src/Webhooks.tsx
+#: src/QuickAdd.tsx src/Reading.tsx src/ReadingServers.tsx src/ReceiptLines.tsx
+#: src/Repairs.tsx src/Security.tsx src/Series.tsx src/Server.tsx
+#: src/Settings.tsx src/Shares.tsx src/StarterTasks.tsx src/SuggestTypes.tsx
+#: src/Templates.tsx src/Tracking.tsx src/Usage.tsx src/Warranties.tsx
+#: src/Webhooks.tsx
 msgid "Cancel"
 msgstr "Anuluj"
 
@@ -12142,9 +12165,9 @@ msgstr "Moja oferta — sprzedaję to na {market}"
 #: src/Duplicates.tsx src/Everything.tsx src/ImportHomeAssistant.tsx
 #: src/Inbox.tsx src/ItemEditor.tsx src/lib/words.ts src/Notifications.tsx
 #: src/Paperless.tsx src/Parts.tsx src/PayOff.tsx src/Places.tsx
-#: src/Product.tsx src/Providers.tsx src/ReceiptLines.tsx src/Server.tsx
-#: src/Settings.tsx src/ShareIn.tsx src/Suggestions.tsx src/Templates.tsx
-#: src/Webhooks.tsx
+#: src/Product.tsx src/Providers.tsx src/QuickAdd.tsx src/ReceiptLines.tsx
+#: src/Server.tsx src/Settings.tsx src/ShareIn.tsx src/Suggestions.tsx
+#: src/Templates.tsx src/Webhooks.tsx
 msgid "Name"
 msgstr "Nazwa"
 
@@ -15901,7 +15924,9 @@ msgid "Rooms go in"
 msgstr "Pomieszczenia trafiają do"
 
 #: src/Places.tsx
-msgid "Rooms, closets, shelves, boxes — as fine as you like"
+#, fuzzy
+#| msgid "Rooms, closets, shelves, boxes — as fine as you like"
+msgid "Rooms, closets, shelves — as fine as you like"
 msgstr "Pomieszczenia, szafy, półki, pudełka — tak szczegółowo, jak chcesz"
 
 #: src/lib/holidays.ts
@@ -20795,6 +20820,9 @@ msgstr "Powiększ"
 #: src/DocumentViewer.tsx src/PhotoViewer.tsx
 msgid "Zoom out"
 msgstr "Pomniejsz"
+
+#~ msgid "Add a place inside {name}"
+#~ msgstr "Dodaj miejsce w {name}"
 
 #~ msgid "Edit {name}'s rooms"
 #~ msgstr "Edytuj pomieszczenia: {name}"
