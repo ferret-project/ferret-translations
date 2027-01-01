@@ -2632,6 +2632,14 @@ msgstr ""
 msgid "A book's barcode is its ISBN: scanned or saved, it's asked of Open Library (openlibrary.org) for the title, author and cover — each once for the whole server, free, and not counted against any lookup allowance. Only the ISBN is sent. It also adds \"Books by title\" to + Add, for older books without a barcode (the words searched for are sent)."
 msgstr ""
 
+#: src/Nav.tsx
+msgid "A box, bin or toolbox, for other things to go in"
+msgstr ""
+
+#: src/Places.tsx
+msgid "A box…"
+msgstr ""
+
 #: src/PayOff.tsx
 msgid "A category"
 msgstr ""
@@ -2832,6 +2840,10 @@ msgstr ""
 
 #: src/ItemEditor.tsx
 msgid "A place or a box?"
+msgstr ""
+
+#: src/Places.tsx
+msgid "A place…"
 msgstr ""
 
 #: src/Boxes.tsx
@@ -3114,6 +3126,15 @@ msgstr ""
 msgid "Add {title}"
 msgstr ""
 
+#: src/Nav.tsx
+msgid "Add a box"
+msgstr ""
+
+#: src/Nav.tsx
+#: src/Places.tsx
+msgid "Add a box to {place}"
+msgstr ""
+
 #: src/Catalog.tsx
 msgid "Add a category inside {name}"
 msgstr ""
@@ -3174,10 +3195,6 @@ msgstr ""
 
 #: src/Places.tsx
 msgid "Add a place in {parentName}"
-msgstr ""
-
-#: src/Places.tsx
-msgid "Add a place inside {name}"
 msgstr ""
 
 #: src/PlaceMenu.tsx
@@ -3422,6 +3439,7 @@ msgstr ""
 
 #: src/Boxes.tsx
 #: src/Collections.tsx
+#: src/Places.tsx
 #: src/ShareIn.tsx
 msgid "Add to {name}"
 msgstr ""
@@ -4849,6 +4867,7 @@ msgstr ""
 #: src/Places.tsx
 #: src/Prompts.tsx
 #: src/Providers.tsx
+#: src/QuickAdd.tsx
 #: src/Reading.tsx
 #: src/ReadingServers.tsx
 #: src/ReceiptLines.tsx
@@ -10676,6 +10695,7 @@ msgstr ""
 #: src/Places.tsx
 #: src/Product.tsx
 #: src/Providers.tsx
+#: src/QuickAdd.tsx
 #: src/ReceiptLines.tsx
 #: src/Server.tsx
 #: src/Settings.tsx
@@ -14232,7 +14252,7 @@ msgid "Rooms go in"
 msgstr ""
 
 #: src/Places.tsx
-msgid "Rooms, closets, shelves, boxes — as fine as you like"
+msgid "Rooms, closets, shelves — as fine as you like"
 msgstr ""
 
 #: src/lib/holidays.ts
