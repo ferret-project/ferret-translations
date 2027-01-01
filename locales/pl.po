@@ -370,12 +370,10 @@ msgstr ""
 
 #. placeholder {0}: n.boxCount
 #: src/Places.tsx
-#, fuzzy
-#| msgid "{0, plural, one {# sheet} other {# sheets}}"
 msgid "{0, plural, one {# box here} other {# boxes here}}"
 msgstr ""
-"{0, plural, one {# arkusz} few {# arkusze} many {# arkuszy} other {# "
-"arkusza}}"
+"{0, plural, one {# pudełko tutaj} few {# pudełka tutaj} many {# pudełek "
+"tutaj} other {# pudełka tutaj}}"
 
 #. placeholder {0}: s.brands
 #: src/Server.tsx
@@ -1468,10 +1466,10 @@ msgstr ""
 
 #. placeholder {0}: chosen.length
 #: src/SuggestTypes.tsx
-#, fuzzy
-#| msgid "{0, plural, one {# try} other {# tries}}"
 msgid "{0, plural, one {Set # type} other {Set # types}}"
-msgstr "{0, plural, one {# próba} few {# próby} many {# prób} other {# próby}}"
+msgstr ""
+"{0, plural, one {Ustaw # rodzaj} few {Ustaw # rodzaje} many {Ustaw # "
+"rodzajów} other {Ustaw # rodzaju}}"
 
 #. placeholder {0}: suggested.length - FIRST_SUGGESTIONS
 #: src/Parts.tsx
@@ -2305,12 +2303,10 @@ msgstr ""
 "many {i # wcześniejszych zmian} other {i # wcześniejszej zmiany}}"
 
 #: src/Places.tsx
-#, fuzzy
-#| msgid "{0, plural, one {and # more} other {and # more}}"
 msgid "{more, plural, one {And # more box} other {And # more boxes}}"
 msgstr ""
-"{0, plural, one {i jeszcze #} few {i jeszcze #} many {i jeszcze #} other {i "
-"jeszcze #}}"
+"{more, plural, one {I jeszcze # pudełko} few {I jeszcze # pudełka} many {I "
+"jeszcze # pudełek} other {I jeszcze # pudełka}}"
 
 #: src/lib/words.ts
 msgid "{n, plural, one {# cycle} other {# cycles}}"
@@ -4061,10 +4057,8 @@ msgid "Add a passkey"
 msgstr "Dodaj klucz dostępu"
 
 #: src/PlaceIcon.tsx
-#, fuzzy
-#| msgid "Add the card's picture"
 msgid "Add a picture"
-msgstr "Dodaj obrazek karty"
+msgstr "Dodaj obrazek"
 
 #: src/Places.tsx
 msgid "Add a place in {parentName}"
@@ -5139,7 +5133,7 @@ msgstr ""
 
 #: src/PlaceIcon.tsx
 msgid "Armchair"
-msgstr ""
+msgstr "Fotel"
 
 #: src/Life.tsx
 msgid "Around {year}"
@@ -5150,10 +5144,8 @@ msgid "Arrange"
 msgstr "Ułóż"
 
 #: src/PlaceIcon.tsx
-#, fuzzy
-#| msgid "At"
 msgid "Art"
-msgstr "W"
+msgstr "Plastyka"
 
 #: src/PayOff.tsx
 msgid "Art & collectibles"
@@ -5438,10 +5430,8 @@ msgid "Backups have stopped"
 msgstr "Kopie zapasowe przestały się wykonywać"
 
 #: src/PlaceIcon.tsx
-#, fuzzy
-#| msgid "Tag"
 msgid "Bag"
-msgstr "Tag"
+msgstr "Torba"
 
 #: src/Bambuddy.tsx
 msgid "Bambuddy"
@@ -5485,22 +5475,20 @@ msgstr ""
 "kodów, a o resztę zapyta się później."
 
 #: src/PlaceIcon.tsx
-#, fuzzy
-#| msgid "Filament"
 msgid "Basement"
-msgstr "Filament"
+msgstr "Piwnica"
 
 #: src/PlaceIcon.tsx
 msgid "Basket"
-msgstr ""
+msgstr "Kosz"
 
 #: src/PlaceIcon.tsx
 msgid "Bath"
-msgstr ""
+msgstr "Łazienka"
 
 #: src/PlaceIcon.tsx
 msgid "Bed"
-msgstr ""
+msgstr "Łóżko"
 
 #: src/StarterTasks.tsx
 msgid "Before the first freeze"
@@ -5528,13 +5516,11 @@ msgstr "Wyszukiwanie w Bike Index"
 
 #: src/PlaceIcon.tsx
 msgid "Bikes"
-msgstr ""
+msgstr "Rowery"
 
 #: src/PlaceIcon.tsx
-#, fuzzy
-#| msgid "in"
 msgid "Bin"
-msgstr "cale"
+msgstr "Pojemnik"
 
 #: src/Labels.tsx
 msgid ""
@@ -5657,10 +5643,8 @@ msgid "Bought until {date}"
 msgstr "Kupione do {date}"
 
 #: src/PlaceIcon.tsx
-#, fuzzy
-#| msgid "Boxes"
 msgid "Box"
-msgstr "Pudełka"
+msgstr "Pudełko"
 
 #: src/Labels.tsx
 msgid "Box {code}"
@@ -5679,10 +5663,8 @@ msgid "Boxes and storage"
 msgstr "Pudełka i przechowywanie"
 
 #: src/Places.tsx
-#, fuzzy
-#| msgid " in {name}"
 msgid "Boxes in {name}"
-msgstr " w {name}"
+msgstr "Pudełka w: {name}"
 
 #: ../server/src/lib/item-sheet.ts src/AiFill.tsx src/App.tsx
 #: src/Duplicates.tsx src/Everything.tsx src/GuestLinks.tsx src/Inbox.tsx
@@ -5804,7 +5786,7 @@ msgstr "według tego, kiedy rzeczy się pojawiły"
 
 #: src/PlaceIcon.tsx
 msgid "Cabinet"
-msgstr ""
+msgstr "Szafka"
 
 #: src/Reminders.tsx
 msgid "Calendar (maintenance)"
@@ -5837,7 +5819,7 @@ msgstr "Aparat niedostępny — zamiast tego zrób zdjęcie kodu kreskowego."
 
 #: src/PlaceIcon.tsx
 msgid "Camping"
-msgstr ""
+msgstr "Kemping"
 
 #: src/Server.tsx
 msgid ""
@@ -5943,7 +5925,7 @@ msgstr "Kontynuuj przegląd pomieszczenia"
 
 #: src/PlaceIcon.tsx
 msgid "Case"
-msgstr ""
+msgstr "Skrzynka"
 
 #: src/PayOff.tsx
 msgid "Cash & coins"
@@ -6194,10 +6176,8 @@ msgid "Choose a ZIP"
 msgstr "Wybierz ZIP"
 
 #: src/PlaceIcon.tsx
-#, fuzzy
-#| msgid "Choose another ZIP"
 msgid "Choose another icon"
-msgstr "Wybierz inny ZIP"
+msgstr "Wybierz inną ikonę"
 
 #: src/ImportFerret.tsx
 msgid "Choose another ZIP"
@@ -6241,14 +6221,9 @@ msgid "Choose what it's on first"
 msgstr "Najpierw wybierz, na czym jest"
 
 #: src/Overview.tsx
-#, fuzzy
-#| msgid ""
-#| "Choose what's on your dashboard and in what order. Only you see it this "
-#| "way."
 msgid "Choose what's on your dashboard. Only you see it this way."
 msgstr ""
-"Wybierz, co jest na twoim pulpicie i w jakiej kolejności. Tylko ty widzisz "
-"go w ten sposób."
+"Wybierz, co ma być na twoim pulpicie. Tylko ty widzisz go w ten sposób."
 
 #: src/Overview.tsx
 msgid "Choose where each section goes"
@@ -6384,10 +6359,8 @@ msgid "Clear this {serviceName} error"
 msgstr "Wyczyść ten błąd {serviceName}"
 
 #: src/Combobox.tsx
-#, fuzzy
-#| msgid "Also from what you said"
 msgid "Clear what you typed"
-msgstr "Również z tego, co napisano"
+msgstr "Wyczyść wpisany tekst"
 
 #: src/Server.tsx
 msgid "Client certificates"
@@ -6424,10 +6397,8 @@ msgid "Closed on"
 msgstr "Zamknięta dnia"
 
 #: src/PlaceIcon.tsx
-#, fuzzy
-#| msgid "Close"
 msgid "Closet"
-msgstr "Zamknij"
+msgstr "Garderoba"
 
 #: src/lib/words.ts
 msgid "clothes dryer"
@@ -6861,10 +6832,8 @@ msgid "Create \"{name}\""
 msgstr "Utwórz „{name}”"
 
 #: src/Catalog.tsx
-#, fuzzy
-#| msgid "Create \"{name}\""
 msgid "Create \"{name}\" and save"
-msgstr "Utwórz „{name}”"
+msgstr "Utwórz „{name}” i zapisz"
 
 #: src/App.tsx
 msgid "Create account"
@@ -6880,7 +6849,7 @@ msgstr "Utwórz zaproszenie"
 
 #: src/Catalog.tsx
 msgid "Create it? It starts at the top level, with no extra fields."
-msgstr ""
+msgstr "Utworzyć ją? Zacznie na najwyższym poziomie, bez dodatkowych pól."
 
 #: src/Settings.tsx
 msgid "Create key"
@@ -6972,7 +6941,7 @@ msgstr "Domyślny ({size})"
 
 #: src/Overview.tsx
 msgid "Default layout"
-msgstr ""
+msgstr "Układ domyślny"
 
 #: src/lib/words.ts
 msgid "dehumidifier"
@@ -7097,7 +7066,7 @@ msgstr "Opis"
 
 #: src/PlaceIcon.tsx
 msgid "Desk"
-msgstr ""
+msgstr "Biurko"
 
 #: src/lib/words.ts
 msgid "desktop computer"
@@ -7428,7 +7397,7 @@ msgstr ""
 
 #: src/PlaceIcon.tsx
 msgid "Drawer"
-msgstr ""
+msgstr "Szuflada"
 
 #: src/Parts.tsx
 msgid "Drum collection bags (5-pack)"
@@ -7806,16 +7775,12 @@ msgid "Edit maintenance"
 msgstr "Edytuj konserwację"
 
 #: src/Places.tsx
-#, fuzzy
-#| msgid "Rename or move {name}"
 msgid "Edit or move {name}"
-msgstr "Zmień nazwę lub przenieś {name}"
+msgstr "Edytuj lub przenieś {name}"
 
 #: src/PlaceMenu.tsx
-#, fuzzy
-#| msgid "Rename or move…"
 msgid "Edit or move…"
-msgstr "Zmień nazwę lub przenieś…"
+msgstr "Edytuj lub przenieś…"
 
 #: src/Browse.tsx
 msgid "Edit places"
@@ -8870,10 +8835,8 @@ msgid "Fix or remove the link that isn't a web address."
 msgstr "Popraw lub usuń link, który nie jest adresem internetowym."
 
 #: src/PlaceIcon.tsx
-#, fuzzy
-#| msgid "No floor"
 msgid "Floor"
-msgstr "Brak piętra"
+msgstr "Piętro"
 
 #: src/StarterTasks.tsx
 msgid "Flush the water heater"
@@ -9089,7 +9052,7 @@ msgstr "zamrażarka"
 
 #: src/PlaceIcon.tsx
 msgid "Fridge or freezer"
-msgstr ""
+msgstr "Lodówka lub zamrażarka"
 
 #: src/App.tsx
 msgid "From {database}"
@@ -9197,10 +9160,8 @@ msgid "from its manual"
 msgstr "z jej instrukcji"
 
 #: src/PlaceIcon.tsx
-#, fuzzy
-#| msgid "Away from its place"
 msgid "From its type"
-msgstr "Poza swoim miejscem"
+msgstr "Według rodzaju"
 
 #: src/Product.tsx
 msgid "From NHTSA's VIN decoder ({vin}) — check before applying."
@@ -9270,6 +9231,10 @@ msgstr ""
 msgid "game console"
 msgstr "konsola do gier"
 
+#: src/PlaceIcon.tsx
+msgid "Games"
+msgstr "Gry"
+
 #: src/Labels.tsx
 msgid "Gap between columns ({unit})"
 msgstr "Odstęp między kolumnami ({unit})"
@@ -9279,10 +9244,8 @@ msgid "Gap between rows ({unit})"
 msgstr "Odstęp między rzędami ({unit})"
 
 #: src/PlaceIcon.tsx
-#, fuzzy
-#| msgid "e.g. Garage"
 msgid "Garage"
-msgstr "np. Garaż"
+msgstr "Garaż"
 
 #: src/lib/words.ts
 msgid "garage door"
@@ -9375,10 +9338,8 @@ msgid "Given to"
 msgstr "Komu"
 
 #: src/Catalog.tsx
-#, fuzzy
-#| msgid "Given back"
 msgid "Go back"
-msgstr "Oddane"
+msgstr "Wróć"
 
 #: src/Kits.tsx
 msgid ""
@@ -9552,10 +9513,8 @@ msgid "grill"
 msgstr "grill"
 
 #: src/PlaceIcon.tsx
-#, fuzzy
-#| msgid "grill"
 msgid "Grill"
-msgstr "grill"
+msgstr "Grill"
 
 #: src/lib/holidays.ts
 msgid "Grill, cooler, folding chairs: Ferret knows where the whole cookout is."
@@ -9591,7 +9550,7 @@ msgstr "Dla gości: zeskanuj, aby zobaczyć, co tu jest"
 
 #: src/PlaceIcon.tsx
 msgid "Gym"
-msgstr ""
+msgstr "Siłownia"
 
 #: src/Server.tsx
 msgid "ha.example.lan, *.example.lan"
@@ -9600,6 +9559,10 @@ msgstr "ha.example.lan, *.example.lan"
 #: src/lib/words.ts
 msgid "hair dryer"
 msgstr "suszarka do włosów"
+
+#: src/PlaceIcon.tsx
+msgid "Hallway"
+msgstr "Korytarz"
 
 #: src/Server.tsx
 msgid "Hand over"
@@ -11097,7 +11060,7 @@ msgstr "Zestaw"
 
 #: src/PlaceIcon.tsx
 msgid "Kitchen"
-msgstr ""
+msgstr "Kuchnia"
 
 #: src/Setup.tsx
 msgid "Kitchen, garage, shelves and closets inside them."
@@ -11257,7 +11220,7 @@ msgstr "Znowu od ostatnio zmienionych"
 
 #: src/PlaceIcon.tsx
 msgid "Laundry"
-msgstr ""
+msgstr "Pralnia"
 
 #: src/lib/words.ts
 msgid "lawn mower"
@@ -12021,6 +11984,7 @@ msgstr "Więcej"
 #: src/Combobox.tsx
 msgid "More than one is called \"{name}\". Pick the one you mean."
 msgstr ""
+"Więcej niż jedna pozycja nazywa się „{name}”. Wybierz tę, o którą ci chodzi."
 
 #: src/Energy.tsx
 msgid "Most efficient"
@@ -12132,7 +12096,7 @@ msgstr "MPGe w cyklu mieszanym"
 
 #: src/PlaceIcon.tsx
 msgid "Music"
-msgstr ""
+msgstr "Muzyka"
 
 #: src/Server.tsx
 msgid "Music look-ups"
@@ -12623,10 +12587,8 @@ msgid "No photos yet. A photo makes it easy to recognise later."
 msgstr "Na razie brak zdjęć. Zdjęcie ułatwi rozpoznanie tej rzeczy później."
 
 #: src/PlaceIcon.tsx
-#, fuzzy
-#| msgid "New picture"
 msgid "No picture"
-msgstr "Nowy obraz"
+msgstr "Bez obrazka"
 
 #: ../server/src/lib/alerts.ts
 msgid "no place"
@@ -12874,7 +12836,7 @@ msgstr "To nie seria…"
 
 #: src/SuggestTypes.tsx
 msgid "Not all of them were set: {reason}"
-msgstr ""
+msgstr "Nie wszystkie udało się ustawić: {reason}"
 
 #: ../server/src/lib/item-sheet.ts
 msgid "not back yet"
@@ -13155,6 +13117,8 @@ msgid ""
 "Nothing here is called \"{name}\". Pick one from the list, or clear what you "
 "typed."
 msgstr ""
+"Nic tutaj nie nazywa się „{name}”. Wybierz coś z listy albo wyczyść wpisany "
+"tekst."
 
 #: src/Guest.tsx
 msgid "Nothing here matches \"{query}\"."
@@ -13345,6 +13309,8 @@ msgid ""
 "Nothing to suggest: every place and box has a type, or a name that doesn't "
 "say what it is."
 msgstr ""
+"Brak podpowiedzi: każde miejsce i pudełko ma już rodzaj albo nazwę, która "
+"nie mówi, co to jest."
 
 #: src/Inbox.tsx
 msgid ""
@@ -13455,7 +13421,7 @@ msgstr "Numista nie ma ceny tej monety w tym stanie zachowania."
 
 #: src/PlaceIcon.tsx
 msgid "Nursery"
-msgstr ""
+msgstr "Pokój dziecięcy"
 
 #: src/Usage.tsx
 msgid "Odometer"
@@ -14090,10 +14056,8 @@ msgid "Out with the clutter, in with the sunshine."
 msgstr "Precz z bałaganem, witaj, słońce!"
 
 #: src/PlaceIcon.tsx
-#, fuzzy
-#| msgid "Put aside"
 msgid "Outside"
-msgstr "Odłóż na bok"
+msgstr "Na zewnątrz"
 
 #: src/Overview.tsx
 msgid "Over time"
@@ -14101,7 +14065,7 @@ msgstr "W czasie"
 
 #: src/Overview.tsx
 msgid "Over time, by room or by category"
-msgstr ""
+msgstr "W czasie, według pomieszczeń lub kategorii"
 
 #: src/Maintenance.tsx src/MaintenanceCalendar.tsx
 msgid "Overdue"
@@ -14578,13 +14542,11 @@ msgstr "Wybierz inną"
 
 #: src/Combobox.tsx
 msgid "Pick one from the list, or clear what you typed."
-msgstr ""
+msgstr "Wybierz coś z listy albo wyczyść wpisany tekst."
 
 #: src/PlaceIcon.tsx
-#, fuzzy
-#| msgid "New picture"
 msgid "Picture"
-msgstr "Nowy obraz"
+msgstr "Obrazek"
 
 #: src/Collectibles.tsx
 msgid "Picture: {by} on Numista"
@@ -14628,7 +14590,7 @@ msgstr "Plan i użycie"
 
 #: src/PlaceIcon.tsx
 msgid "Plants"
-msgstr ""
+msgstr "Rośliny"
 
 #: src/CollectibleScan.tsx
 msgid "Platform"
@@ -14661,7 +14623,7 @@ msgstr "Numer polisy, kod do bramy, kto ma klucze…"
 
 #: src/PlaceIcon.tsx
 msgid "Pool"
-msgstr ""
+msgstr "Basen"
 
 #: src/Providers.tsx
 msgid "Pool & spa"
@@ -15846,7 +15808,7 @@ msgstr "Przegląd pomieszczenia"
 
 #: src/Overview.tsx
 msgid "Room reviews, and what may need replacing soon"
-msgstr ""
+msgstr "Przeglądy pomieszczeń i to, co może wkrótce wymagać wymiany"
 
 #: src/Offline.tsx
 msgid "room scan"
@@ -15965,10 +15927,8 @@ msgid "Save a copy of Ferret's keys"
 msgstr "Zapisz kopię kluczy Ferret"
 
 #: src/Catalog.tsx
-#, fuzzy
-#| msgid "Create \"{name}\""
 msgid "Save and keep \"{name}\""
-msgstr "Utwórz „{name}”"
+msgstr "Zapisz i zostaw „{name}”"
 
 #: src/Boxes.tsx
 msgid "Save as its barcode"
@@ -16006,10 +15966,8 @@ msgid "Save warranty"
 msgstr "Zapisz gwarancję"
 
 #: src/Catalog.tsx
-#, fuzzy
-#| msgid "Set the category"
 msgid "Save with no category"
-msgstr "Ustaw kategorię"
+msgstr "Zapisz bez kategorii"
 
 #: src/ReadingServers.tsx
 msgid "Saved — leave empty to keep it"
@@ -16552,6 +16510,10 @@ msgstr "Sprawdzenie serwera"
 msgid "Server settings"
 msgstr "Ustawienia serwera"
 
+#: src/PlaceIcon.tsx
+msgid "Servers"
+msgstr "Serwery"
+
 #: src/AttentionBell.tsx
 msgid "Service"
 msgstr "Serwis"
@@ -16605,10 +16567,8 @@ msgid "Set the category"
 msgstr "Ustaw kategorię"
 
 #: src/Places.tsx src/SuggestTypes.tsx
-#, fuzzy
-#| msgid "It's from {name}"
 msgid "Set types from names"
-msgstr "To z {name}"
+msgstr "Ustaw rodzaje na podstawie nazw"
 
 #: src/Server.tsx src/Settings.tsx
 msgid "Settings"
@@ -16677,7 +16637,7 @@ msgstr "Arkusze (dowolna drukarka)"
 
 #: src/PlaceIcon.tsx
 msgid "Shelf"
-msgstr ""
+msgstr "Półka"
 
 #: src/lib/holidays.ts
 msgid "Shop smart: Ferret remembers what you already have."
@@ -16806,7 +16766,7 @@ msgstr "Wyświetlane jako (opcjonalnie)"
 
 #: src/PlaceIcon.tsx
 msgid "Shown instead of its icon. Guests see the icon."
-msgstr ""
+msgstr "Wyświetlany zamiast ikony. Goście widzą ikonę."
 
 #: src/Server.tsx
 msgid ""
@@ -17060,7 +17020,7 @@ msgstr "sofa"
 
 #: src/PlaceIcon.tsx
 msgid "Sofa"
-msgstr ""
+msgstr "Sofa"
 
 #: src/AttentionBell.tsx src/DeviceSupport.tsx
 msgid "Software updates"
@@ -17301,7 +17261,7 @@ msgstr "Sortowanie… {progress}"
 
 #: src/PlaceIcon.tsx
 msgid "Sounds like: {type}. Use it"
-msgstr ""
+msgstr "Wygląda na: {type}. Użyj"
 
 #: src/lib/words.ts
 msgid "speaker"
@@ -17546,13 +17506,11 @@ msgstr "Sugestie z twoich plików"
 
 #: src/PlaceIcon.tsx
 msgid "Suitcase"
-msgstr ""
+msgstr "Walizka"
 
 #: src/Overview.tsx
-#, fuzzy
-#| msgid "Scan cards"
 msgid "Summary cards"
-msgstr "Skanuj karty"
+msgstr "Karty podsumowania"
 
 #: src/lib/words.ts
 msgid "sump pump"
@@ -18199,7 +18157,7 @@ msgstr ""
 
 #: src/Overview.tsx
 msgid "The sections below them, in the order you want:"
-msgstr ""
+msgstr "Sekcje pod nimi, w wybranej przez ciebie kolejności:"
 
 #: src/Series.tsx
 msgid "The series"
@@ -18257,10 +18215,8 @@ msgid "the thing"
 msgstr "ta rzecz"
 
 #: src/Overview.tsx
-#, fuzzy
-#| msgid "Things with a tag"
 msgid "The things worth the most"
-msgstr "Rzeczy z tagiem"
+msgstr "Rzeczy o największej wartości"
 
 #: src/App.tsx
 msgid "The two passwords don't match"
@@ -18299,6 +18255,8 @@ msgid ""
 "Their names say what these are. Untick any that's wrong. Each one's type can "
 "be changed later."
 msgstr ""
+"Ich nazwy mówią, co to jest. Odznacz te, które się nie zgadzają. Każdy "
+"rodzaj można później zmienić."
 
 #: src/Videos.tsx
 msgid "Then copy the video's link (Share → Copy link) and paste it here."
@@ -18310,10 +18268,8 @@ msgid "There"
 msgstr "Jest"
 
 #: src/Catalog.tsx
-#, fuzzy
-#| msgid "There's no page here"
 msgid "There's no \"{name}\" category yet"
-msgstr "Nie ma tu żadnej strony"
+msgstr "Nie ma jeszcze kategorii „{name}”"
 
 #: src/App.tsx
 msgid ""
@@ -18897,7 +18853,7 @@ msgstr "Za dużo prób z tego adresu — odczekaj minutę."
 
 #: src/PlaceIcon.tsx
 msgid "Toolbox"
-msgstr ""
+msgstr "Skrzynka na narzędzia"
 
 #: src/Labels.tsx
 msgid "Top edge to first label ({unit})"
@@ -19832,10 +19788,8 @@ msgid "What it can do"
 msgstr "Co może robić"
 
 #: src/PlaceIcon.tsx
-#, fuzzy
-#| msgid "What it shows"
 msgid "What it is"
-msgstr "Co pokazuje"
+msgstr "Co to jest"
 
 #: src/Maintenance.tsx
 msgid "What it says now ({unit}"
@@ -19862,10 +19816,8 @@ msgid "What it's on"
 msgstr "Na czym jest"
 
 #: src/PlaceIcon.tsx
-#, fuzzy
-#| msgid "What it can do"
 msgid "What kind"
-msgstr "Co może robić"
+msgstr "Jaki rodzaj"
 
 #: src/Catalog.tsx
 msgid "What kind of thing is it?"
@@ -19890,10 +19842,8 @@ msgid "What scanning {label} does"
 msgstr "Co robi zeskanowanie {label}"
 
 #: src/Overview.tsx
-#, fuzzy
-#| msgid "the insurance report"
 msgid "What the insurance report still needs"
-msgstr "raport dla ubezpieczyciela"
+msgstr "Czego jeszcze brakuje w raporcie dla ubezpieczyciela"
 
 #: src/Demo.tsx
 msgid "What they tried"
@@ -19949,10 +19899,8 @@ msgid "What's it packed for? (optional)"
 msgstr "Na co spakowane? (opcjonalnie)"
 
 #: src/Overview.tsx
-#, fuzzy
-#| msgid "It's on the shopping list."
 msgid "What's on the shopping list"
-msgstr "Jest na liście zakupów."
+msgstr "Co jest na liście zakupów"
 
 #: src/Gone.tsx src/Loans.tsx src/Repairs.tsx
 msgid "When"
@@ -20377,10 +20325,8 @@ msgid "Works for"
 msgstr "Ważny przez"
 
 #: src/PlaceIcon.tsx
-#, fuzzy
-#| msgid "Works for"
 msgid "Workshop"
-msgstr "Ważny przez"
+msgstr "Warsztat"
 
 #: src/Collections.tsx src/Gone.tsx src/Offline.tsx src/Overview.tsx
 #: src/PayOff.tsx src/Places.tsx src/Product.tsx src/QuickAdd.tsx
@@ -20417,7 +20363,7 @@ msgstr "Wartość przy oddaniu"
 
 #: src/Overview.tsx
 msgid "Worth, things, maintenance and warranties"
-msgstr ""
+msgstr "Wartość, rzeczy, konserwacja i gwarancje"
 
 #: src/Listing.tsx
 msgid "Write a listing to sell it"
@@ -20805,71 +20751,3 @@ msgstr "Powiększ"
 #: src/DocumentViewer.tsx src/PhotoViewer.tsx
 msgid "Zoom out"
 msgstr "Pomniejsz"
-
-#~ msgid "Back to Ferret's"
-#~ msgstr "Przywróć układ Ferret"
-
-#~ msgid "Things kept here"
-#~ msgstr "Rzeczy przechowywane tutaj"
-
-#~ msgid "{contents} inside"
-#~ msgstr "W środku: {contents}"
-
-#~ msgid "Box · {contents} inside"
-#~ msgstr "Pudełko · w środku: {contents}"
-
-#, fuzzy
-#~| msgid "Remove this collection"
-#~ msgid "Guests can see this collection:"
-#~ msgstr "Usuń tę kolekcję"
-
-#~ msgid "Or put something already in Ferret in it"
-#~ msgstr "Albo włóż do niego coś, co już jest w Ferret"
-
-#~ msgid "Put in"
-#~ msgstr "Włóż"
-
-#~ msgid "about {amount} to replace"
-#~ msgstr "około {amount} za nową"
-
-#~ msgid "Bought {date}"
-#~ msgstr "Kupiono {date}"
-
-#~ msgid "Have another one? Add another like this"
-#~ msgstr "Masz jeszcze jedną? Dodaj kolejną taką samą"
-
-#~ msgid "In Ferret twice? Merge with…"
-#~ msgstr "Dwa razy w Ferret? Połącz z…"
-
-#~ msgid "Marked as still here"
-#~ msgstr "Oznaczono jako nadal tutaj"
-
-#~ msgid ""
-#~ "{0, plural, one {On # item. Renaming it to another tag's name merges the "
-#~ "two.} other {On # items. Renaming it to another tag's name merges the "
-#~ "two.}}"
-#~ msgstr ""
-#~ "{0, plural, one {Na # rzeczy. Zmiana nazwy na nazwę innego tagu połączy "
-#~ "oba tagi.} few {Na # rzeczach. Zmiana nazwy na nazwę innego tagu połączy "
-#~ "oba tagi.} many {Na # rzeczach. Zmiana nazwy na nazwę innego tagu połączy "
-#~ "oba tagi.} other {Na # rzeczy. Zmiana nazwy na nazwę innego tagu połączy "
-#~ "oba tagi.}}"
-
-#~ msgid "Worth, by category"
-#~ msgstr "Wartość według kategorii"
-
-#~ msgid ""
-#~ "<0>Read-only</0><1>Can search and ask, but not add, change or remove "
-#~ "anything.</1>"
-#~ msgstr ""
-#~ "<0>Tylko do odczytu</0><1>Może szukać i pytać, ale nie dodawać, zmieniać "
-#~ "ani usuwać.</1>"
-
-#~ msgid "Worth, room by room"
-#~ msgstr "Wartość według pomieszczeń"
-
-#~ msgid "from a receipt with several things on it"
-#~ msgstr "z paragonu z kilkoma rzeczami"
-
-#~ msgid "Tap a line to see the items that still need it."
-#~ msgstr "Dotknij wiersza, aby zobaczyć rzeczy, którym jeszcze tego brakuje."
