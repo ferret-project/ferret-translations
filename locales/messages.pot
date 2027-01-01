@@ -7989,6 +7989,10 @@ msgstr ""
 msgid "game console"
 msgstr ""
 
+#: src/PlaceIcon.tsx
+msgid "Games"
+msgstr ""
+
 #: src/Labels.tsx
 msgid "Gap between columns ({unit})"
 msgstr ""
@@ -8278,6 +8282,10 @@ msgstr ""
 
 #: src/lib/words.ts
 msgid "hair dryer"
+msgstr ""
+
+#: src/PlaceIcon.tsx
+msgid "Hallway"
 msgstr ""
 
 #: src/Server.tsx
@@ -14844,6 +14852,10 @@ msgstr ""
 
 #: src/Server.tsx
 msgid "Server settings"
+msgstr ""
+
+#: src/PlaceIcon.tsx
+msgid "Servers"
 msgstr ""
 
 #: src/AttentionBell.tsx
