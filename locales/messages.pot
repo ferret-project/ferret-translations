@@ -4587,6 +4587,7 @@ msgstr ""
 #: src/Everything.tsx
 #: src/Life.tsx
 #: src/Offline.tsx
+#: src/Places.tsx
 #: src/Replacements.tsx
 #: src/Report.tsx
 msgid "Bought"
@@ -4600,6 +4601,14 @@ msgstr ""
 msgid "bought {year}"
 msgstr ""
 
+#: src/Duplicates.tsx
+#: src/ItemEditor.tsx
+#: src/lib/words.ts
+#: src/Offline.tsx
+#: src/Places.tsx
+msgid "Bought from"
+msgstr ""
+
 #: src/PlainWordsFilter.tsx
 msgid "Bought from {date}"
 msgstr ""
@@ -4609,6 +4618,7 @@ msgid "Bought most recently"
 msgstr ""
 
 #: src/ItemEditor.tsx
+#: src/Places.tsx
 msgid "Bought on"
 msgstr ""
 
@@ -7769,6 +7779,10 @@ msgstr ""
 
 #: src/Templates.tsx
 msgid "For things you have lots of the same kind of — coins, cards, dolls: the details to fill in for each (year, grade…), and the category and tags they start with. Pick one when adding or editing a thing."
+msgstr ""
+
+#: src/Places.tsx
+msgid "For your records. It isn't counted in your totals or the insurance report; for that, make it a box."
 msgstr ""
 
 #: src/ReadingServers.tsx
@@ -12547,6 +12561,7 @@ msgstr ""
 #: src/ItemEditor.tsx
 #: src/Loans.tsx
 #: src/Offline.tsx
+#: src/Places.tsx
 #: src/Replacements.tsx
 msgid "Paid"
 msgstr ""
@@ -16403,6 +16418,11 @@ msgstr ""
 msgid "The server didn't offer an authenticator code"
 msgstr ""
 
+#: src/ItemEditor.tsx
+#: src/Places.tsx
+msgid "The shop, website or person"
+msgstr ""
+
 #: ../server/src/lib/item-import.ts
 msgid "The signature doesn't match SHA256SUMS"
 msgstr ""
@@ -17843,6 +17863,10 @@ msgstr ""
 
 #: src/Settings.tsx
 msgid "What it can do"
+msgstr ""
+
+#: src/Places.tsx
+msgid "What it cost"
 msgstr ""
 
 #: src/PlaceIcon.tsx
