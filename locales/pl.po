@@ -712,12 +712,10 @@ msgstr ""
 
 #. placeholder {0}: n.children.length
 #: src/Places.tsx
-#, fuzzy
-#| msgid "{0, plural, one {# place inside} other {# places inside}}"
 msgid "{0, plural, one {# place here} other {# places here}}"
 msgstr ""
-"{0, plural, one {# miejsce w środku} few {# miejsca w środku} many {# miejsc "
-"w środku} other {# miejsca w środku}}"
+"{0, plural, one {# miejsce tutaj} few {# miejsca tutaj} many {# miejsc "
+"tutaj} other {# miejsca tutaj}}"
 
 #. placeholder {0}: n.children.length
 #: src/Browse.tsx
@@ -3418,10 +3416,11 @@ msgstr ""
 #: src/Nav.tsx
 msgid "A box, bin or toolbox, for other things to go in"
 msgstr ""
+"Pudełko, pojemnik lub skrzynka na narzędzia, do której wkładasz inne rzeczy"
 
 #: src/Places.tsx
 msgid "A box…"
-msgstr ""
+msgstr "Pudełko…"
 
 #: src/PayOff.tsx
 msgid "A category"
@@ -3706,16 +3705,12 @@ msgid "A place I have"
 msgstr "Miejsce, które już mam"
 
 #: src/ItemEditor.tsx
-#, fuzzy
-#| msgid "A place I have"
 msgid "A place or a box?"
-msgstr "Miejsce, które już mam"
+msgstr "Miejsce czy pudełko?"
 
 #: src/Places.tsx
-#, fuzzy
-#| msgid "a place"
 msgid "A place…"
-msgstr "miejsce"
+msgstr "Miejsce…"
 
 #: src/Boxes.tsx
 msgid ""
@@ -4034,16 +4029,12 @@ msgid "Add {title}"
 msgstr "Dodaj {title}"
 
 #: src/Nav.tsx
-#, fuzzy
-#| msgid "Add a note"
 msgid "Add a box"
-msgstr "Dodaj notatkę"
+msgstr "Dodaj pudełko"
 
 #: src/Nav.tsx src/Places.tsx
-#, fuzzy
-#| msgid "Add to {place}"
 msgid "Add a box to {place}"
-msgstr "Dodaj do: {place}"
+msgstr "Dodaj pudełko do: {place}"
 
 #: src/Catalog.tsx
 msgid "Add a category inside {name}"
@@ -7286,10 +7277,8 @@ msgid "Don't"
 msgstr "Nie przypominaj"
 
 #: src/EditPhotos.tsx
-#, fuzzy
-#| msgid "Show photo {number}"
 msgid "Don't add new photo {number}"
-msgstr "Pokaż zdjęcie {number}"
+msgstr "Nie dodawaj nowego zdjęcia {number}"
 
 #: src/Bambuddy.tsx
 msgid "Don't ask"
@@ -9814,10 +9803,8 @@ msgid "Hide"
 msgstr "Ukryj"
 
 #: src/Places.tsx
-#, fuzzy
-#| msgid "See all"
 msgid "Hide all"
-msgstr "Zobacz wszystko"
+msgstr "Ukryj wszystko"
 
 #: src/GuestLinks.tsx src/ItemEditor.tsx
 msgid "Hide from guests"
@@ -12315,14 +12302,12 @@ msgid "New password"
 msgstr "Nowe hasło"
 
 #: src/EditPhotos.tsx
-#, fuzzy
-#| msgid "Show photo {number}"
 msgid "New photo {number}"
-msgstr "Pokaż zdjęcie {number}"
+msgstr "Nowe zdjęcie {number}"
 
 #: src/EditPhotos.tsx
 msgid "New photos are added when you save."
-msgstr ""
+msgstr "Nowe zdjęcia zostaną dodane, gdy zapiszesz."
 
 #: src/Bambuddy.tsx src/PlaceIcon.tsx
 msgid "New picture"
@@ -14614,10 +14599,8 @@ msgid "Places"
 msgstr "Miejsca"
 
 #: src/Places.tsx
-#, fuzzy
-#| msgid "Boxes in {name}"
 msgid "Places and boxes in {name}"
-msgstr "Pudełka w: {name}"
+msgstr "Miejsca i pudełka w: {name}"
 
 #: src/Server.tsx
 msgid ""
@@ -15924,10 +15907,8 @@ msgid "Rooms go in"
 msgstr "Pomieszczenia trafiają do"
 
 #: src/Places.tsx
-#, fuzzy
-#| msgid "Rooms, closets, shelves, boxes — as fine as you like"
 msgid "Rooms, closets, shelves — as fine as you like"
-msgstr "Pomieszczenia, szafy, półki, pudełka — tak szczegółowo, jak chcesz"
+msgstr "Pomieszczenia, szafy, półki — tak szczegółowo, jak chcesz"
 
 #: src/lib/holidays.ts
 msgid ""
@@ -18187,6 +18168,8 @@ msgstr "raport dla {property}"
 msgid ""
 "The rest is saved, but a photo wasn't added: {reason}. Save tries it again."
 msgstr ""
+"Reszta jest zapisana, ale nie udało się dodać zdjęcia: {reason}. Zapisz "
+"spróbuje ponownie."
 
 #: src/App.tsx
 msgid "The same again"
@@ -20383,7 +20366,7 @@ msgstr "Słowa pozostawiane bez zmian"
 
 #: src/PlaceIcon.tsx
 msgid "Workbench"
-msgstr ""
+msgstr "Stół warsztatowy"
 
 #: src/Currency.tsx
 msgid "Worked out: {store}"
