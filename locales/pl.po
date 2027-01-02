@@ -5642,7 +5642,8 @@ msgstr ""
 "dodatkowego miejsca."
 
 #: ../server/src/lib/item-sheet.ts src/Duplicates.tsx src/Everything.tsx
-#: src/Life.tsx src/Offline.tsx src/Replacements.tsx src/Report.tsx
+#: src/Life.tsx src/Offline.tsx src/Places.tsx src/Replacements.tsx
+#: src/Report.tsx
 msgid "Bought"
 msgstr "Kupiono"
 
@@ -5654,6 +5655,13 @@ msgstr "Kupione {on}"
 msgid "bought {year}"
 msgstr "kupiono {year}"
 
+#: src/Duplicates.tsx src/ItemEditor.tsx src/lib/words.ts src/Offline.tsx
+#: src/Places.tsx
+#, fuzzy
+#| msgid "Bought on"
+msgid "Bought from"
+msgstr "Data zakupu"
+
 #: src/PlainWordsFilter.tsx
 msgid "Bought from {date}"
 msgstr "Kupione od {date}"
@@ -5662,7 +5670,7 @@ msgstr "Kupione od {date}"
 msgid "Bought most recently"
 msgstr "Ostatnio kupione"
 
-#: src/ItemEditor.tsx
+#: src/ItemEditor.tsx src/Places.tsx
 msgid "Bought on"
 msgstr "Data zakupu"
 
@@ -9009,6 +9017,18 @@ msgstr ""
 "Dla rzeczy, których masz dużo tego samego rodzaju — monet, kart, lalek: "
 "szczegóły do uzupełnienia dla każdej (rok, stan…) oraz kategoria i tagi na "
 "start. Wybierz szablon przy dodawaniu lub edycji rzeczy."
+
+#: src/Places.tsx
+#, fuzzy
+#| msgid ""
+#| "It's {person}'s, so it isn't counted in your totals or the insurance "
+#| "report. Given back, it moves to Past things."
+msgid ""
+"For your records. It isn't counted in your totals or the insurance report; "
+"for that, make it a box."
+msgstr ""
+"To należy do: {person}, więc nie liczy się w twoich sumach ani w raporcie "
+"dla ubezpieczyciela. Po oddaniu trafi do Dawnych rzeczy."
 
 #: src/ReadingServers.tsx
 msgid "Forget it"
@@ -14156,7 +14176,7 @@ msgstr "strona {page}"
 msgid "Pages"
 msgstr "Strony"
 
-#: src/Gone.tsx src/ItemEditor.tsx src/Loans.tsx src/Offline.tsx
+#: src/Gone.tsx src/ItemEditor.tsx src/Loans.tsx src/Offline.tsx src/Places.tsx
 #: src/Replacements.tsx
 msgid "Paid"
 msgstr "Zapłacono"
@@ -18231,6 +18251,10 @@ msgstr ""
 msgid "The server didn't offer an authenticator code"
 msgstr "Serwer nie zaproponował kodu uwierzytelniającego"
 
+#: src/ItemEditor.tsx src/Places.tsx
+msgid "The shop, website or person"
+msgstr ""
+
 #: ../server/src/lib/item-import.ts
 msgid "The signature doesn't match SHA256SUMS"
 msgstr "Podpis nie zgadza się z SHA256SUMS"
@@ -19834,6 +19858,12 @@ msgstr "Co to jest?"
 #: src/Settings.tsx
 msgid "What it can do"
 msgstr "Co może robić"
+
+#: src/Places.tsx
+#, fuzzy
+#| msgid "What it is"
+msgid "What it cost"
+msgstr "Co to jest"
 
 #: src/PlaceIcon.tsx
 msgid "What it is"
